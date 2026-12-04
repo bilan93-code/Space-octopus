@@ -1,0 +1,3 @@
+Tile alone 14.500 x 28.400 mm; F.Cu = +0.84, body envelopes z [-2.29,+3.54] mm. Logic/rail wire tails, device legs, solder, mounting support and harness are outside the nominal assembly model.
+Six tile rectangles and 7 independent carrier reserve rectangles: minimum spacing 0.800 mm, minimum radial margin inside diameter 138 mm 5.742 mm.
+At the frozen six switch positions the adjacent U/V/W tile rectangles overlap by 2.50 mm. The independent re-spaced candidate requires a new carrier/plate/clamp layout.

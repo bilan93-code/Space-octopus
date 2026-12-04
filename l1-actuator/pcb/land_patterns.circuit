@@ -1,0 +1,118 @@
+runmat 0.7
+std 1
+
+// TI RTA0040B 6 x 6 mm WQFN. Top view. Review thermal via fill and segmented paste stencil.
+footprint WQFN40_RTA = {
+    pads = [
+        { number = "1", shape = roundrect, size = [0.6000, 0.2200], at = [-2.9000, 2.2500], layers = smd, ratio = 0.08 },
+        { number = "2", shape = roundrect, size = [0.6000, 0.2200], at = [-2.9000, 1.7500], layers = smd, ratio = 0.08 },
+        { number = "3", shape = roundrect, size = [0.6000, 0.2200], at = [-2.9000, 1.2500], layers = smd, ratio = 0.08 },
+        { number = "4", shape = roundrect, size = [0.6000, 0.2200], at = [-2.9000, 0.7500], layers = smd, ratio = 0.08 },
+        { number = "5", shape = roundrect, size = [0.6000, 0.2200], at = [-2.9000, 0.2500], layers = smd, ratio = 0.08 },
+        { number = "6", shape = roundrect, size = [0.6000, 0.2200], at = [-2.9000, -0.2500], layers = smd, ratio = 0.08 },
+        { number = "7", shape = roundrect, size = [0.6000, 0.2200], at = [-2.9000, -0.7500], layers = smd, ratio = 0.08 },
+        { number = "8", shape = roundrect, size = [0.6000, 0.2200], at = [-2.9000, -1.2500], layers = smd, ratio = 0.08 },
+        { number = "9", shape = roundrect, size = [0.6000, 0.2200], at = [-2.9000, -1.7500], layers = smd, ratio = 0.08 },
+        { number = "10", shape = roundrect, size = [0.6000, 0.2200], at = [-2.9000, -2.2500], layers = smd, ratio = 0.08 },
+        { number = "11", shape = roundrect, size = [0.2200, 0.6000], at = [-2.2500, -2.9000], layers = smd, ratio = 0.08 },
+        { number = "12", shape = roundrect, size = [0.2200, 0.6000], at = [-1.7500, -2.9000], layers = smd, ratio = 0.08 },
+        { number = "13", shape = roundrect, size = [0.2200, 0.6000], at = [-1.2500, -2.9000], layers = smd, ratio = 0.08 },
+        { number = "14", shape = roundrect, size = [0.2200, 0.6000], at = [-0.7500, -2.9000], layers = smd, ratio = 0.08 },
+        { number = "15", shape = roundrect, size = [0.2200, 0.6000], at = [-0.2500, -2.9000], layers = smd, ratio = 0.08 },
+        { number = "16", shape = roundrect, size = [0.2200, 0.6000], at = [0.2500, -2.9000], layers = smd, ratio = 0.08 },
+        { number = "17", shape = roundrect, size = [0.2200, 0.6000], at = [0.7500, -2.9000], layers = smd, ratio = 0.08 },
+        { number = "18", shape = roundrect, size = [0.2200, 0.6000], at = [1.2500, -2.9000], layers = smd, ratio = 0.08 },
+        { number = "19", shape = roundrect, size = [0.2200, 0.6000], at = [1.7500, -2.9000], layers = smd, ratio = 0.08 },
+        { number = "20", shape = roundrect, size = [0.2200, 0.6000], at = [2.2500, -2.9000], layers = smd, ratio = 0.08 },
+        { number = "21", shape = roundrect, size = [0.6000, 0.2200], at = [2.9000, -2.2500], layers = smd, ratio = 0.08 },
+        { number = "22", shape = roundrect, size = [0.6000, 0.2200], at = [2.9000, -1.7500], layers = smd, ratio = 0.08 },
+        { number = "23", shape = roundrect, size = [0.6000, 0.2200], at = [2.9000, -1.2500], layers = smd, ratio = 0.08 },
+        { number = "24", shape = roundrect, size = [0.6000, 0.2200], at = [2.9000, -0.7500], layers = smd, ratio = 0.08 },
+        { number = "25", shape = roundrect, size = [0.6000, 0.2200], at = [2.9000, -0.2500], layers = smd, ratio = 0.08 },
+        { number = "26", shape = roundrect, size = [0.6000, 0.2200], at = [2.9000, 0.2500], layers = smd, ratio = 0.08 },
+        { number = "27", shape = roundrect, size = [0.6000, 0.2200], at = [2.9000, 0.7500], layers = smd, ratio = 0.08 },
+        { number = "28", shape = roundrect, size = [0.6000, 0.2200], at = [2.9000, 1.2500], layers = smd, ratio = 0.08 },
+        { number = "29", shape = roundrect, size = [0.6000, 0.2200], at = [2.9000, 1.7500], layers = smd, ratio = 0.08 },
+        { number = "30", shape = roundrect, size = [0.6000, 0.2200], at = [2.9000, 2.2500], layers = smd, ratio = 0.08 },
+        { number = "31", shape = roundrect, size = [0.2200, 0.6000], at = [2.2500, 2.9000], layers = smd, ratio = 0.08 },
+        { number = "32", shape = roundrect, size = [0.2200, 0.6000], at = [1.7500, 2.9000], layers = smd, ratio = 0.08 },
+        { number = "33", shape = roundrect, size = [0.2200, 0.6000], at = [1.2500, 2.9000], layers = smd, ratio = 0.08 },
+        { number = "34", shape = roundrect, size = [0.2200, 0.6000], at = [0.7500, 2.9000], layers = smd, ratio = 0.08 },
+        { number = "35", shape = roundrect, size = [0.2200, 0.6000], at = [0.2500, 2.9000], layers = smd, ratio = 0.08 },
+        { number = "36", shape = roundrect, size = [0.2200, 0.6000], at = [-0.2500, 2.9000], layers = smd, ratio = 0.08 },
+        { number = "37", shape = roundrect, size = [0.2200, 0.6000], at = [-0.7500, 2.9000], layers = smd, ratio = 0.08 },
+        { number = "38", shape = roundrect, size = [0.2200, 0.6000], at = [-1.2500, 2.9000], layers = smd, ratio = 0.08 },
+        { number = "39", shape = roundrect, size = [0.2200, 0.6000], at = [-1.7500, 2.9000], layers = smd, ratio = 0.08 },
+        { number = "40", shape = roundrect, size = [0.2200, 0.6000], at = [-2.2500, 2.9000], layers = smd, ratio = 0.08 },
+        { number = "41", shape = rect, size = [4.1500, 4.1500], at = [0.0000, 0.0000], layers = smd, thermal = true, paste_expand = -0.275 }
+    ],
+    courtyard = rect([-3.4800, -3.4800], [3.4800, 3.4800]),
+    silk = [circle([-3.1500, 3.1500], 0.13, fill = true)],
+    fab = [rect([-3.0000, -3.0000], [3.0000, 3.0000])],
+    body = { height = 0.8000, size = [6.0000, 6.0000] }
+}
+
+// Infineon IRLB4030PbF TO-220AB. Vertical FETs. Marking faces -Y, live drain tab faces +Y. Use insulation to cold plate.
+footprint TO220_IRLB4030 = {
+    pads = [
+        { number = "1", shape = rect, size = [1.9500, 2.6000], at = [-2.5400, 0.0000], layers = through, drill = 1.4 },
+        { number = "2", shape = oval, size = [1.9500, 2.6000], at = [0.0000, 0.0000], layers = through, drill = 1.4 },
+        { number = "3", shape = oval, size = [1.9500, 2.6000], at = [2.5400, 0.0000], layers = through, drill = 1.4 }
+    ],
+    courtyard = rect([-5.6500, -2.4500], [5.6500, 3.3000]),
+    silk = [circle([-4.6000, -1.6000], 0.13, fill = true)],
+    fab = [rect([-5.3350, -1.9100], [5.3350, 2.9200])],
+    body = { height = 20.7000, size = [10.6700, 4.8300] }
+}
+
+// Vishay doc 30122. 10 milliohm 2512. Sense traces leave inner pad edges.
+footprint WSLP2512_10M = {
+    pads = [
+        { number = "1", shape = rect, size = [1.6500, 3.6800], at = [-2.8550, 0.0000], layers = smd },
+        { number = "2", shape = rect, size = [1.6500, 3.6800], at = [2.8550, 0.0000], layers = smd }
+    ],
+    courtyard = rect([-3.9400, -2.1000], [3.9400, 2.1000]),
+    fab = [rect([-3.1750, -1.5900], [3.1750, 1.5900])],
+    body = { height = 0.8900, size = [6.3500, 3.1800] }
+}
+
+// Wuerth 7460307 M4. 1.475 +/-0.05 mm finished hole for chemical surface, 1.60 -0.03 mm tool. Min/max 25/60 um PTH plating. Press-fit process mandatory.
+footprint REDCUBE7460307 = {
+    pads = [
+        { number = "1", shape = circle, size = [2.2000, 2.2000], at = [-3.8100, 3.8100], layers = through, drill = 1.475 },
+        { number = "2", shape = circle, size = [2.2000, 2.2000], at = [-1.2700, 3.8100], layers = through, drill = 1.475 },
+        { number = "3", shape = circle, size = [2.2000, 2.2000], at = [1.2700, 3.8100], layers = through, drill = 1.475 },
+        { number = "4", shape = circle, size = [2.2000, 2.2000], at = [3.8100, 3.8100], layers = through, drill = 1.475 },
+        { number = "5", shape = circle, size = [2.2000, 2.2000], at = [-3.8100, -3.8100], layers = through, drill = 1.475 },
+        { number = "6", shape = circle, size = [2.2000, 2.2000], at = [-1.2700, -3.8100], layers = through, drill = 1.475 },
+        { number = "7", shape = circle, size = [2.2000, 2.2000], at = [1.2700, -3.8100], layers = through, drill = 1.475 },
+        { number = "8", shape = circle, size = [2.2000, 2.2000], at = [3.8100, -3.8100], layers = through, drill = 1.475 }
+    ],
+    courtyard = rect([-7.5500, -7.5500], [7.5500, 7.5500]),
+    fab = [rect([-4.5000, -4.5000], [4.5000, 4.5000])],
+    body = { height = 10.5000, size = [9.0000, 9.0000] }
+}
+
+// Littelfuse SMBJ. Pad 1 is the cathode band, pad 2 the anode.
+footprint SMB_DO214AA = {
+    pads = [
+        { number = "1", shape = rect, size = [2.1600, 2.2600], at = [-2.4500, 0.0000], layers = smd },
+        { number = "2", shape = rect, size = [2.1600, 2.2600], at = [2.4500, 0.0000], layers = smd }
+    ],
+    courtyard = rect([-3.8200, -2.2500], [3.8200, 2.2500]),
+    silk = [circle([-2.6500, 1.7000], 0.13, fill = true)],
+    fab = [rect([-2.8000, -1.9700], [2.8000, 1.9700])],
+    body = { height = 2.6100, size = [5.6000, 3.9400] }
+}
+
+// Nichicon UPM2A471MHD. Pad 1 is positive. 40 mm body needs a mechanical restraint.
+footprint RADIAL16_P7_5 = {
+    pads = [
+        { number = "1", shape = rect, size = [2.4000, 2.4000], at = [-3.7500, 0.0000], layers = through, drill = 1.1 },
+        { number = "2", shape = circle, size = [2.4000, 2.4000], at = [3.7500, 0.0000], layers = through, drill = 1.1 }
+    ],
+    courtyard = circle([0, 0], 8.55),
+    silk = [circle([-5.8, 2.5], 0.15, fill = true)],
+    fab = [circle([0, 0], 8)],
+    body = { height = 42, size = [16.5, 16.5] }
+}

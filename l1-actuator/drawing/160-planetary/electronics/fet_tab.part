@@ -1,0 +1,13 @@
+runmat 0.7
+std 1
+part fet_tab {
+    sketch plan on origin.xy {
+        outline_1 = line(start = [-5.10000 mm, 0.00000 mm], end = [5.10000 mm, 0.00000 mm])
+        outline_2 = line(start = [5.10000 mm, 0.00000 mm], end = [5.10000 mm, 6.50000 mm])
+        outline_3 = line(start = [5.10000 mm, 6.50000 mm], end = [-5.10000 mm, 6.50000 mm])
+        outline_4 = line(start = [-5.10000 mm, 6.50000 mm], end = [-5.10000 mm, 0.00000 mm])
+        mount = circle(center = [0.00000 mm, 3.85000 mm], radius = 1.85000 mm)
+    }
+    feature body = extrude(profile = sketch.plan, distance = 1.350000 mm, mode = new)
+    output fet_tab = { body = feature.body.body, color = "#BAC6CC" }
+}

@@ -1,0 +1,56 @@
+[
+  {
+    "counts": {
+      "mates": 0,
+      "occurrences": 74,
+      "prototypes": 25
+    },
+    "diagnostics": [
+      {
+        "cause": "root",
+        "message": "74 item(s) of `/workspace/l1-actuator/brake-mechanical/cad/brake_released.assembly` have no lock entry; their ids are derived from their paths and change if they are renamed (run `lock.update`)",
+        "range": {
+          "column": 1,
+          "end": 0,
+          "line": 1,
+          "path": "/workspace/l1-actuator/brake-mechanical/cad/brake_released.assembly",
+          "start": 0
+        },
+        "severity": "info"
+      },
+      {
+        "cause": "root",
+        "code": "cad.asm.unlocked",
+        "id": 0,
+        "message": "74 item(s) of `/workspace/l1-actuator/brake-mechanical/cad/brake_released.assembly` have no lock entry; their ids are derived from their paths and change if they are renamed (run `lock.update`)",
+        "range": {
+          "column": 1,
+          "end": 11934,
+          "line": 3,
+          "path": "/workspace/l1-actuator/brake-mechanical/cad/brake_released.assembly",
+          "start": 17
+        },
+        "severity": "info",
+        "subject": "document"
+      }
+    ],
+    "errors": 0,
+    "fileState": "written",
+    "interference": {
+      "problems": [],
+      "result": {
+        "candidates": 238,
+        "clearance": 0.0,
+        "errors": [],
+        "overlaps": [],
+        "parts": 73
+      },
+      "summary": "73 parts checked · 0 overlapping pairs"
+    },
+    "kind": "assembly",
+    "ok": true,
+    "path": "/workspace/l1-actuator/brake-mechanical/cad/brake_released.assembly",
+    "summary": "/workspace/l1-actuator/brake-mechanical/cad/brake_released.assembly: 0 error(s), 0 warning(s); 74 occurrences, 25 prototypes",
+    "warnings": 0
+  }
+]

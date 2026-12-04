@@ -1,0 +1,7 @@
+Single guide carrying entire input torque: unsupported lever 21.50 mm.
+Torque 4.889 Nm: guide 80.15 N / 34.34 MPa bending / 0.0068 mm deflection, shear 1.62 MPa, armature bearing 1.00 MPa.
+    6x14mm key shear 5.82 MPa / effective bearing 13.97 MPa; 3/6 rivets shear 13.56 MPa, diaphragm bearing 79.89 MPa.
+Torque 7.036 Nm: guide 115.34 N / 49.42 MPa bending / 0.0098 mm deflection, shear 2.33 MPa, armature bearing 1.44 MPa.
+    6x14mm key shear 8.38 MPa / effective bearing 20.10 MPa; 3/6 rivets shear 19.52 MPa, diaphragm bearing 114.97 MPa.
+Torque 30.000 Nm: guide 491.80 N / 210.73 MPa bending / 0.0416 mm deflection, shear 9.95 MPa, armature bearing 6.15 MPa.
+    6x14mm key shear 35.71 MPa / effective bearing 85.71 MPa; 3/6 rivets shear 83.22 MPa, diaphragm bearing 490.20 MPa.

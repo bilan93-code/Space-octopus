@@ -1,0 +1,167 @@
+[
+  {
+    "path": "/workspace/l1-actuator/drawing/160-planetary/analysis/gate-followup/polarity/runs/drv8353_high_adverse_100/cell.circuit",
+    "passed": true,
+    "errors": 0,
+    "warnings": 0,
+    "findings": [],
+    "measurements": [
+      {
+        "simulation": "switching",
+        "name": "CSA_free",
+        "value": 1.0783739273287407,
+        "unit": "V"
+      },
+      {
+        "simulation": "switching",
+        "name": "CSA_max",
+        "value": 1.6656627824209762,
+        "unit": "V"
+      },
+      {
+        "simulation": "switching",
+        "name": "CSA_min",
+        "value": 1.0116036601491476,
+        "unit": "V"
+      },
+      {
+        "simulation": "switching",
+        "name": "CSA_on",
+        "value": 1.650782977793241,
+        "unit": "V"
+      },
+      {
+        "simulation": "switching",
+        "name": "SHUNT_max",
+        "value": 0.023340302438143112,
+        "unit": "V"
+      },
+      {
+        "simulation": "switching",
+        "name": "SHUNT_min",
+        "value": -0.14091718471169656,
+        "unit": "V"
+      },
+      {
+        "simulation": "switching",
+        "name": "VDS_on",
+        "value": -0.0018638958702533453,
+        "unit": "V"
+      },
+      {
+        "simulation": "switching",
+        "name": "active_vds_max",
+        "value": 65.12045060820552,
+        "unit": "V"
+      },
+      {
+        "simulation": "switching",
+        "name": "active_vgs_max",
+        "value": 12.020598558002325,
+        "unit": "V"
+      },
+      {
+        "simulation": "switching",
+        "name": "active_vgs_min",
+        "value": -1.1591372177061103,
+        "unit": "V"
+      },
+      {
+        "simulation": "switching",
+        "name": "energy_proxy",
+        "value": 31.592618335102078,
+        "unit": "V"
+      },
+      {
+        "simulation": "switching",
+        "name": "high_free",
+        "value": 5.4569682106375694e-11,
+        "unit": "V"
+      },
+      {
+        "simulation": "switching",
+        "name": "high_on",
+        "value": 12.180560742636006,
+        "unit": "V"
+      },
+      {
+        "simulation": "switching",
+        "name": "low_free",
+        "value": -3.9510406813101885e-11,
+        "unit": "V"
+      },
+      {
+        "simulation": "switching",
+        "name": "low_on",
+        "value": 5.388752618942149e-11,
+        "unit": "V"
+      },
+      {
+        "simulation": "switching",
+        "name": "off_vds_max",
+        "value": 57.5313032956043,
+        "unit": "V"
+      },
+      {
+        "simulation": "switching",
+        "name": "off_vgs_max",
+        "value": 1.7425180774120719,
+        "unit": "V"
+      },
+      {
+        "simulation": "switching",
+        "name": "off_vgs_min",
+        "value": -1.777346782329417,
+        "unit": "V"
+      },
+      {
+        "simulation": "switching",
+        "name": "overlap_avg",
+        "value": 0.0027121872011949045,
+        "unit": "V"
+      },
+      {
+        "simulation": "switching",
+        "name": "overlap_peak",
+        "value": 1.990105656441301,
+        "unit": "V"
+      },
+      {
+        "simulation": "switching",
+        "name": "phase_edge",
+        "value": 11.432232087027955,
+        "unit": "V"
+      },
+      {
+        "simulation": "switching",
+        "name": "phase_off",
+        "value": 12.485159710083606,
+        "unit": "V"
+      },
+      {
+        "simulation": "switching",
+        "name": "phase_on",
+        "value": 12.188328933489634,
+        "unit": "V"
+      },
+      {
+        "simulation": "switching",
+        "name": "shunt_free",
+        "value": -0.11568162758293321,
+        "unit": "V"
+      },
+      {
+        "simulation": "switching",
+        "name": "shunt_on",
+        "value": -0.00008363071310881184,
+        "unit": "V"
+      }
+    ],
+    "ran": [
+      "compile",
+      "erc",
+      "review",
+      "simulation:switching"
+    ]
+  }
+]

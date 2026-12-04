@@ -1,0 +1,6 @@
+Top U1.41 centered at (0.000,13.000) mm. Replaced one 3.600 mm square by 9 rounded 1.170 mm windows on 1.370 mm pitch. Radius 0.050 mm; web 0.200 mm.
+Read-back polygons: total area 12.30033 mm2, 71.42% of 4.15 mm square exposed pad, R0.05 chord sag 0.2408 um. TI example stencil thickness 0.125 mm.
+Compared all 117033 other top stencil bytes before/after U1.41. Wrote only ../../electronics/controlled-stencil/controller-F_Paste-U1-windowed.gbr; raw export untouched.
+SHA-256 before/after generating the derivative matched for all 28 files in the native raw export, including all copper, mask, production drill, IPC and bottom paste.
+2d6fb707ac0eabc0cc63885bc9855ce66f31a304598047c2269a8ae06bae8883  ../../electronics/review-exports/gerber/controller-F_Paste.gbr
+60af980cc5368d0da141a337cd5cfe68647f48d53db78a618d97e7bca6864ffc  ../../electronics/controlled-stencil/controller-F_Paste-U1-windowed.gbr

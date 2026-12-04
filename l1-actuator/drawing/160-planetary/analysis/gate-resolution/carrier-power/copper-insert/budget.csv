@@ -1,0 +1,4 @@
+phase,In1_fill_coverage_pct,largest_gap_within_one_segment_mm,L_mix_0p23_0p80_nH,L_mix_0p23_1p40_nH,available_to12_nH_using_1p40,available_to24_nH_using_1p40,forward_drop_at_11p432A_mV,forward_loss_at_11p432A_W,phase_branch_loss_at_11p432A_W,forward_drop_at_20A_mV
+U,58.727,8.847,8.588,10.561,1.439,13.439,63.551,0.7265,0.1188,111.181
+V,57.834,8.847,8.378,10.340,1.660,13.660,59.885,0.6846,0.1584,104.768
+W,73.473,3.240,6.499,7.622,4.378,16.378,52.876,0.6045,0.3782,92.505

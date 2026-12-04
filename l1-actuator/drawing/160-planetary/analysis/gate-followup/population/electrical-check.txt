@@ -1,0 +1,1 @@
+All 217 electrical decks have eleven expected RunMat measurements and a conduction-corrected switching proxy.

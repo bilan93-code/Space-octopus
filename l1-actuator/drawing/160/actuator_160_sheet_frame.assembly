@@ -1,0 +1,8 @@
+runmat 0.7
+std 1
+// View orientation only: the native sheet sees the equipment side of the baseplate.
+assembly actuator_160_sheet_frame {
+    use assembly actuator_160 as joint {
+        placement = { placement = offset, offset = { rotation = { rotation = axis_angle, axis = [1, 0, 0], angle = 90 deg } } }
+    }
+}

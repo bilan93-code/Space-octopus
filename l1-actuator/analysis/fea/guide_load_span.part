@@ -1,0 +1,12 @@
+runmat 0.7
+std 1
+part guide_load_span {
+    sketch cross_section on origin.xy {
+        od = circle(center = [0 mm, 0 mm], radius = 3.998 mm)
+        vent = circle(center = [0 mm, 0 mm], radius = 0.500 mm)
+    }
+    feature shank = extrude(profile = sketch.cross_section, distance = 21.50 mm, mode = new)
+    region seat_mouth : face = { select = [feature.shank.face.start], expect = exactly_one }
+    region span_end : face = { select = [feature.shank.face.end], expect = exactly_one }
+    output guide_load_span = { body = feature.shank.body }
+}

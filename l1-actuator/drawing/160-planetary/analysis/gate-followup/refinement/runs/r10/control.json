@@ -1,0 +1,105 @@
+[
+  {
+    "path": "/workspace/l1-actuator/drawing/160-planetary/analysis/gate-followup/refinement/runs/r10/cell.circuit",
+    "passed": true,
+    "errors": 0,
+    "warnings": 0,
+    "findings": [],
+    "measurements": [
+      {
+        "simulation": "switching",
+        "name": "avg_terminal_power",
+        "value": 37.89454236232816,
+        "unit": "V"
+      },
+      {
+        "simulation": "switching",
+        "name": "csa_peak",
+        "value": 2.2382863260863552,
+        "unit": "V",
+        "pass": true
+      },
+      {
+        "simulation": "switching",
+        "name": "drain_peak",
+        "value": 67.02172361374613,
+        "unit": "V",
+        "pass": true
+      },
+      {
+        "simulation": "switching",
+        "name": "four_us_VGS",
+        "value": 9.856229924861715,
+        "unit": "V"
+      },
+      {
+        "simulation": "switching",
+        "name": "lowgate_max",
+        "value": 10.599773170146813,
+        "unit": "V",
+        "pass": true
+      },
+      {
+        "simulation": "switching",
+        "name": "lowgate_min",
+        "value": -2.209557151036433,
+        "unit": "V",
+        "pass": true
+      },
+      {
+        "simulation": "switching",
+        "name": "offgate_max",
+        "value": -0.10095902578468952,
+        "unit": "V",
+        "pass": true
+      },
+      {
+        "simulation": "switching",
+        "name": "offgate_min",
+        "value": -2.6078776315585657,
+        "unit": "V",
+        "pass": true
+      },
+      {
+        "simulation": "switching",
+        "name": "on_gate",
+        "value": 10.297558564421777,
+        "unit": "V",
+        "pass": true
+      },
+      {
+        "simulation": "switching",
+        "name": "onstate",
+        "value": 0.03877077644003456,
+        "unit": "V",
+        "pass": true
+      },
+      {
+        "simulation": "switching",
+        "name": "rawpeak",
+        "value": 0.13123255524951952,
+        "unit": "V",
+        "pass": true
+      },
+      {
+        "simulation": "switching",
+        "name": "sampled_csa",
+        "value": 2.2199451792741463,
+        "unit": "V",
+        "pass": true
+      },
+      {
+        "simulation": "switching",
+        "name": "two_us_VGS",
+        "value": 5.940998725141383,
+        "unit": "V"
+      }
+    ],
+    "ran": [
+      "compile",
+      "erc",
+      "review",
+      "simulation:switching"
+    ]
+  }
+]

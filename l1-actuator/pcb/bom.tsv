@@ -1,0 +1,90 @@
+refdes	manufacturer	mpn	package	description
+U1	Texas Instruments	DRV8353SRTAT	WQFN40_RTA	100 V class three-phase gate driver with three CSAs
+Q1	Infineon	IRLB4030PbF	TO220_IRLB4030	100 V N-channel logic-level MOSFET; tab is drain
+Q2	Infineon	IRLB4030PbF	TO220_IRLB4030	100 V N-channel logic-level MOSFET; tab is drain
+Q3	Infineon	IRLB4030PbF	TO220_IRLB4030	100 V N-channel logic-level MOSFET; tab is drain
+Q4	Infineon	IRLB4030PbF	TO220_IRLB4030	100 V N-channel logic-level MOSFET; tab is drain
+Q5	Infineon	IRLB4030PbF	TO220_IRLB4030	100 V N-channel logic-level MOSFET; tab is drain
+Q6	Infineon	IRLB4030PbF	TO220_IRLB4030	100 V N-channel logic-level MOSFET; tab is drain
+J1	Wurth Elektronik	7460307	REDCUBE7460307	M4 REDCUBE press-fit, eight equipotential posts
+J2	Wurth Elektronik	7460307	REDCUBE7460307	M4 REDCUBE press-fit, eight equipotential posts
+J3	Wurth Elektronik	7460307	REDCUBE7460307	M4 REDCUBE press-fit, eight equipotential posts
+J4	Wurth Elektronik	7460307	REDCUBE7460307	M4 REDCUBE press-fit, eight equipotential posts
+J5	Wurth Elektronik	7460307	REDCUBE7460307	M4 REDCUBE press-fit, eight equipotential posts
+J6	Harwin	M20-9990245	PinHeader1x02	M20 unshrouded 2.54 mm header, 2 ways
+J7	Harwin	M20-9981545	PinHeader2x15	M20 unshrouded 2.54 mm header, 30 ways
+J8	Harwin	M20-9990645	PinHeader1x06	M20 unshrouded 2.54 mm header, 6 ways
+J9	Harwin	M20-9990245	PinHeader1x02	M20 unshrouded 2.54 mm header, 2 ways
+J10	Harwin	M20-9990245	PinHeader1x02	M20 unshrouded 2.54 mm header, 2 ways
+RS1	Vishay	WSLP2512R0100FEA	WSLP2512_10M	10 milliohm 1% metal strip; 2 terminals Kelvin routed
+RG1	Yageo	RC0805FR-074R7L	R0805	4.7 ohm 1% thick film resistor
+RGS1	Yageo	RC0805FR-0710KL	R0805	10 kohm 1% thick film resistor
+RG2	Yageo	RC0805FR-074R7L	R0805	4.7 ohm 1% thick film resistor
+RGS2	Yageo	RC0805FR-0710KL	R0805	10 kohm 1% thick film resistor
+RF1	Yageo	RC0805FR-07100RL	R0805	100 ohm 1% thick film resistor
+RS2	Vishay	WSLP2512R0100FEA	WSLP2512_10M	10 milliohm 1% metal strip; 2 terminals Kelvin routed
+RG3	Yageo	RC0805FR-074R7L	R0805	4.7 ohm 1% thick film resistor
+RGS3	Yageo	RC0805FR-0710KL	R0805	10 kohm 1% thick film resistor
+RG4	Yageo	RC0805FR-074R7L	R0805	4.7 ohm 1% thick film resistor
+RGS4	Yageo	RC0805FR-0710KL	R0805	10 kohm 1% thick film resistor
+RF2	Yageo	RC0805FR-07100RL	R0805	100 ohm 1% thick film resistor
+RS3	Vishay	WSLP2512R0100FEA	WSLP2512_10M	10 milliohm 1% metal strip; 2 terminals Kelvin routed
+RG5	Yageo	RC0805FR-074R7L	R0805	4.7 ohm 1% thick film resistor
+RGS5	Yageo	RC0805FR-0710KL	R0805	10 kohm 1% thick film resistor
+RG6	Yageo	RC0805FR-074R7L	R0805	4.7 ohm 1% thick film resistor
+RGS6	Yageo	RC0805FR-0710KL	R0805	10 kohm 1% thick film resistor
+RF3	Yageo	RC0805FR-07100RL	R0805	100 ohm 1% thick film resistor
+R1	Yageo	RC0805FR-074K7L	R0805	4.7 kohm 1% thick film resistor
+R2	Yageo	RC0805FR-072K2L	R0805	2.2 kohm 1% thick film resistor
+R3	Yageo	RC0805FR-0710KL	R0805	10 kohm 1% thick film resistor
+R4	Yageo	RC0805FR-0710KL	R0805	10 kohm 1% thick film resistor
+R5	Yageo	RC0805FR-0710KL	R0805	10 kohm 1% thick film resistor
+R6	Yageo	RC0805FR-07100KL	R0805	100 kohm 1% thick film resistor
+R7	Yageo	RC0805FR-07100KL	R0805	100 kohm 1% thick film resistor
+R8	Yageo	RC0805FR-0710KL	R0805	10 kohm 1% thick film resistor
+R9	Yageo	RC0805FR-0710KL	R0805	10 kohm 1% thick film resistor
+R10	Yageo	RC0805FR-073K32L	R0805	3.32 kohm 1% thick film resistor
+R11	Yageo	RC0805FR-07100RL	R0805	100 ohm 1% thick film resistor
+R12	Yageo	RC0805FR-0715KL	R0805	15 kohm 1% thick film resistor
+R13	Yageo	RC0805FR-0715KL	R0805	15 kohm 1% thick film resistor
+R14	Yageo	RC0805FR-0733RL	R0805	33 ohm 1% thick film resistor
+R15	Yageo	RC0805FR-0733RL	R0805	33 ohm 1% thick film resistor
+R16	Yageo	RC0805FR-0733RL	R0805	33 ohm 1% thick film resistor
+RT1	Murata	NCP21XH103F03RA	R0805	10 kohm at 25 C B25/50=3380 K NTC
+D1	Littelfuse	SMBJ54A	SMB_DO214AA	54 V unidirectional transient suppressor; stripe is cathode
+C1	KEMET	C0805C473K1RACTU	C0805	47 nF / 100 V X7R
+C2	KEMET	C0805C105K4RACTU	C0805	1 uF / 16 V X7R
+C3	KEMET	C0805C105K4RACTU	C0805	1 uF / 16 V X7R
+C4	KEMET	C0805C105K4RACTU	C0805	1 uF / 16 V X7R
+C5	KEMET	C0805C104K5RACTU	C0805	100 nF / 50 V X7R
+C6	KEMET	C0805C104K5RACTU	C0805	100 nF / 50 V X7R
+C7	KEMET	C1210C226M3RAC7800	C1210	22 uF / 25 V X7R; validate effective capacitance at 12 V
+C8	KEMET	C1210C226M3RAC7800	C1210	22 uF / 25 V X7R; validate effective capacitance at 12 V
+C9	KEMET	C0805C102J5GACTU	C0805	1 nF / 50 V C0G
+C10	KEMET	C0805C104K5RACTU	C0805	100 nF / 50 V X7R
+C11	KEMET	C0805C104K5RACTU	C0805	100 nF / 50 V X7R
+C12	KEMET	C0805C104K5RACTU	C0805	100 nF / 50 V X7R
+C13	TDK	C3225X7R2A105K250AB	C1210	1 uF / 100 V X7R
+C14	TDK	C3225X7R2A105K250AB	C1210	1 uF / 100 V X7R
+C15	TDK	C3225X7R2A105K250AB	C1210	1 uF / 100 V X7R
+CF1	KEMET	C0805C471J5GACTU	C0805	470 pF / 50 V C0G
+CF2	KEMET	C0805C471J5GACTU	C0805	470 pF / 50 V C0G
+CF3	KEMET	C0805C471J5GACTU	C0805	470 pF / 50 V C0G
+CB1	Nichicon	UPM2A471MHD	RADIAL16_P7_5	470 uF 100 V 16 x 40 mm radial electrolytic; positive pad 1
+CB2	Nichicon	UPM2A471MHD	RADIAL16_P7_5	470 uF 100 V 16 x 40 mm radial electrolytic; positive pad 1
+CB3	Nichicon	UPM2A471MHD	RADIAL16_P7_5	470 uF 100 V 16 x 40 mm radial electrolytic; positive pad 1
+U2	Texas Instruments	TLV1704AIPWR	TSSOP14	Open-collector quad rail-to-rail comparator
+U3	Texas Instruments	TLV1704AIPWR	TSSOP14	Open-collector quad rail-to-rail comparator
+R17	Yageo	RT0805BRD073K01L	R0805	3.01 kohm 0.1% precision thin film
+R18	Yageo	RT0805BRD0716K2L	R0805	16.2 kohm 0.1% precision thin film
+R19	Yageo	RT0805BRD073K01L	R0805	3.01 kohm 0.1% precision thin film
+C16	KEMET	C0805C104K5RACTU	C0805	100 nF / 50 V X7R
+C17	KEMET	C0805C104K5RACTU	C0805	100 nF / 50 V X7R
+C18	KEMET	C0805C102J5GACTU	C0805	1 nF / 50 V C0G
+C19	KEMET	C0805C102J5GACTU	C0805	1 nF / 50 V C0G
+RK1P	Yageo	RC0603JR-070RL	R0603	0 ohm Kelvin pickoff link
+RK1N	Yageo	RC0603JR-070RL	R0603	0 ohm Kelvin pickoff link
+RK2P	Yageo	RC0603JR-070RL	R0603	0 ohm Kelvin pickoff link
+RK2N	Yageo	RC0603JR-070RL	R0603	0 ohm Kelvin pickoff link
+RK3P	Yageo	RC0603JR-070RL	R0603	0 ohm Kelvin pickoff link
+RK3N	Yageo	RC0603JR-070RL	R0603	0 ohm Kelvin pickoff link

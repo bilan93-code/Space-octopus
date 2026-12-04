@@ -1,0 +1,105 @@
+runmat 0.7
+std 1
+
+use "./monitor_packages.circuit"
+circuit domain {
+ root=main
+ part "GRM1885C1H221JA01D"={params={capacitance="220 pF"},category=capacitor,prefix="C",package=S06,pins=[{name=A,pad="1",type=passive},{name=B,pad="2",type=passive}]}
+ part "GRM1885C1H331JA01D"={params={capacitance="330 pF"},category=capacitor,prefix="C",package=S06,pins=[{name=A,pad="1",type=passive},{name=B,pad="2",type=passive}]}
+ part "GRM188R71C105KA12D"={params={capacitance="1 uF"},category=capacitor,prefix="C",package=S06,pins=[{name=A,pad="1",type=passive},{name=B,pad="2",type=passive}]}
+ part "GRM188R71H104KA93D"={params={capacitance="100 nF"},category=capacitor,prefix="C",package=S06,pins=[{name=A,pad="1",type=passive},{name=B,pad="2",type=passive}]}
+ part "ISO7710FDR"={category=ic,prefix="U",package=SO8,pins=[{name=VCC1A,pad="1",type=power_in},{name=IN,pad="2",type=input},{name=VCC1B,pad="3",type=power_in},{name=GND1,pad="4",type=power_in},{name=GND2,pad="5",type=power_in},{name=OUT,pad="6",type=output},{name=NC,pad="7",type=no_connect},{name=VCC2,pad="8",type=power_in}]}
+ part "M20-9990245"={category=connector,prefix="J",package=H2,pins=[{name=P1,pad="1",type=passive},{name=P2,pad="2",type=passive}]}
+ part "M20-9990345"={category=connector,prefix="J",package=H3,pins=[{name=P1,pad="1",type=passive},{name=P2,pad="2",type=passive},{name=P3,pad="3",type=passive}]}
+ part "RC0603FR-074K7L"={params={resistance="4.7 kohm"},category=resistor,prefix="R",package=S06,pins=[{name=A,pad="1",type=passive},{name=B,pad="2",type=passive}]}
+ part "REF3425IDBVR"={category=ic,prefix="U",package=SOT6,pins=[{name=GND_F,pad="1",type=power_in},{name=GND_S,pad="2",type=power_in},{name=EN,pad="3",type=input},{name=IN,pad="4",type=power_in},{name=OUT_S,pad="5",type=input},{name=OUT_F,pad="6",type=output}]}
+ part "TLV1702AIDGKR"={category=ic,prefix="U",package=DGK8,pins=[{name=OUT1,pad="1",type=open_collector},{name=IN1N,pad="2",type=input},{name=IN1P,pad="3",type=input},{name=GND,pad="4",type=power_in},{name=IN2P,pad="5",type=input},{name=IN2N,pad="6",type=input},{name=OUT2,pad="7",type=open_collector},{name=VDD,pad="8",type=power_in}]}
+ part "TNPU060310K0HZEA00"={params={resistance="10000 ohm"},category=resistor,prefix="R",package=S06,pins=[{name=A,pad="1",type=passive},{name=B,pad="2",type=passive}]}
+ part "TNPU0603200RHZEA00"={params={resistance="200 ohm"},category=resistor,prefix="R",package=S06,pins=[{name=A,pad="1",type=passive},{name=B,pad="2",type=passive}]}
+ part "TNPU060331K6HZEA00"={params={resistance="31600 ohm"},category=resistor,prefix="R",package=S06,pins=[{name=A,pad="1",type=passive},{name=B,pad="2",type=passive}]}
+ part "TNPU060338K3HZEA00"={params={resistance="38300 ohm"},category=resistor,prefix="R",package=S06,pins=[{name=A,pad="1",type=passive},{name=B,pad="2",type=passive}]}
+ part "TNPU060339K2HZEA00"={params={resistance="39200 ohm"},category=resistor,prefix="R",package=S06,pins=[{name=A,pad="1",type=passive},{name=B,pad="2",type=passive}]}
+ part "TNPU0603422RHZEA00"={params={resistance="422 ohm"},category=resistor,prefix="R",package=S06,pins=[{name=A,pad="1",type=passive},{name=B,pad="2",type=passive}]}
+ part "TNPU060345K3HZEA00"={params={resistance="45300 ohm"},category=resistor,prefix="R",package=S06,pins=[{name=A,pad="1",type=passive},{name=B,pad="2",type=passive}]}
+ part "TNPU0603510RHZEA00"={params={resistance="510 ohm"},category=resistor,prefix="R",package=S06,pins=[{name=A,pad="1",type=passive},{name=B,pad="2",type=passive}]}
+ part "TNPU060353K6HZEA00"={params={resistance="53600 ohm"},category=resistor,prefix="R",package=S06,pins=[{name=A,pad="1",type=passive},{name=B,pad="2",type=passive}]}
+ part "TNPU060356K2HZEA00"={params={resistance="56200 ohm"},category=resistor,prefix="R",package=S06,pins=[{name=A,pad="1",type=passive},{name=B,pad="2",type=passive}]}
+ part "TNPU0603604RHZEA00"={params={resistance="604 ohm"},category=resistor,prefix="R",package=S06,pins=[{name=A,pad="1",type=passive},{name=B,pad="2",type=passive}]}
+ part "TPS3808G50DBVR"={category=ic,prefix="U",package=SOT6,pins=[{name=RESET_N,pad="1",type=open_collector},{name=GND,pad="2",type=power_in},{name=MR_N,pad="3",type=input},{name=CT_OPEN,pad="4",type=no_connect},{name=SENSE,pad="5",type=input},{name=VDD,pad="6",type=power_in}]}
+ sheet main {
+  component JGATE={part="M20-9990345"}
+  component JPWR={part="M20-9990245"}
+  component JLOG={part="M20-9990345"}
+  component U_P={part="TLV1702AIDGKR"}
+  component C_P={part="GRM188R71H104KA93D"}
+  component U_N={part="TLV1702AIDGKR"}
+  component C_N={part="GRM188R71H104KA93D"}
+  component U_S={part="TLV1702AIDGKR"}
+  component C_S={part="GRM188R71H104KA93D"}
+  component U_REF={part="REF3425IDBVR"}
+  component C_REF_IN={part="GRM188R71H104KA93D"}
+  component C_REF={part="GRM188R71C105KA12D"}
+  component U_UV={part="TPS3808G50DBVR"}
+  component C_UV={part="GRM188R71H104KA93D"}
+  component U_ISO={part="ISO7710FDR"}
+  component C_ISOF={part="GRM188R71H104KA93D"}
+  component C_ISOP={part="GRM188R71H104KA93D"}
+  component C_BULK={part="GRM188R71C105KA12D"}
+  component RPU={part="RC0603FR-074K7L"}
+  component RPL1={part="TNPU060338K3HZEA00"}
+  component RPL2={part="TNPU0603510RHZEA00"}
+  component RPL3={part="TNPU060310K0HZEA00"}
+  component C_PL={part="GRM1885C1H221JA01D"}
+  component RPH1={part="TNPU060339K2HZEA00"}
+  component RPH2={part="TNPU0603422RHZEA00"}
+  component RPH3={part="TNPU060310K0HZEA00"}
+  component C_PH={part="GRM1885C1H221JA01D"}
+  component RNV1={part="TNPU060310K0HZEA00"}
+  component RNV2={part="TNPU060310K0HZEA00"}
+  component C_NV={part="GRM1885C1H331JA01D"}
+  component RNLO1={part="TNPU060345K3HZEA00"}
+  component RNLO2={part="TNPU060310K0HZEA00"}
+  component RNHI1={part="TNPU060331K6HZEA00"}
+  component RNHI2={part="TNPU060310K0HZEA00"}
+  component RSLP1={part="TNPU060353K6HZEA00"}
+  component RSLP2={part="TNPU0603200RHZEA00"}
+  component RSLP3={part="TNPU060310K0HZEA00"}
+  component RSLN1={part="TNPU060353K6HZEA00"}
+  component RSLN2={part="TNPU0603200RHZEA00"}
+  component RSLN3={part="TNPU060310K0HZEA00"}
+  component RSHP1={part="TNPU060356K2HZEA00"}
+  component RSHP2={part="TNPU0603604RHZEA00"}
+  component RSHP3={part="TNPU060310K0HZEA00"}
+  component RSHN1={part="TNPU060356K2HZEA00"}
+  component RSHN2={part="TNPU0603604RHZEA00"}
+  component RSHN3={part="TNPU060310K0HZEA00"}
+  connect=[net.DOMAIN_OK,U_P.OUT1,U_P.OUT2,U_N.OUT1,U_N.OUT2,U_S.OUT1,U_S.OUT2,U_UV.RESET_N,U_ISO.IN,RPU.B]
+  net GND_KSOURCE={power_flag=true}
+  connect=[net.GND_KSOURCE,JGATE.P3,JPWR.P2,U_P.GND,C_P.B,U_N.GND,C_N.B,U_S.GND,C_S.B,U_REF.GND_F,U_REF.GND_S,C_REF_IN.B,C_REF.B,U_UV.GND,C_UV.B,U_ISO.GND1,C_ISOF.B,C_BULK.B,RPL3.B,C_PL.B,RPH3.B,C_PH.B,C_NV.B,RNLO2.B,RNHI2.B,RSLP3.B,RSHP3.B]
+  net GND_LOGIC={power_flag=true}
+  connect=[net.GND_LOGIC,JLOG.P2,U_ISO.GND2,C_ISOP.B]
+  connect=[net.GOOD_OUT,JLOG.P3,U_ISO.OUT]
+  net LOGIC3V3={power_flag=true}
+  connect=[net.LOGIC3V3,JLOG.P1,U_ISO.VCC2,C_ISOP.A]
+  net MON5={power_flag=true}
+  connect=[net.MON5,JPWR.P1,U_P.VDD,C_P.A,U_N.VDD,C_N.A,U_S.VDD,C_S.A,U_REF.EN,U_REF.IN,C_REF_IN.A,U_UV.MR_N,U_UV.SENSE,U_UV.VDD,C_UV.A,U_ISO.VCC1A,U_ISO.VCC1B,C_ISOF.A,C_BULK.A,RPU.A]
+  connect=[net.NAV,U_N.IN1P,U_N.IN2N,RNV1.B,RNV2.B,C_NV.A]
+  connect=[net.NHI,U_N.IN2P,RNHI1.B,RNHI2.A]
+  connect=[net.NLO,U_N.IN1N,RNLO1.B,RNLO2.A]
+  connect=[net.PH,U_P.IN2N,RPH2.B,RPH3.A,C_PH.A]
+  connect=[net.PH_MID,RPH1.B,RPH2.A]
+  connect=[net.PL,U_P.IN1P,RPL2.B,RPL3.A,C_PL.A]
+  connect=[net.PL_MID,RPL1.B,RPL2.A]
+  connect=[net.REF2V5,U_P.IN1N,U_P.IN2P,U_REF.OUT_S,U_REF.OUT_F,C_REF.A,RNV2.A,RNLO1.A,RNHI1.A,RSLN3.B,RSHN3.B]
+  connect=[net.SHN,U_S.IN2P,RSHN2.B,RSHN3.A]
+  connect=[net.SHN_MID,RSHN1.B,RSHN2.A]
+  connect=[net.SHP,U_S.IN2N,RSHP2.B,RSHP3.A]
+  connect=[net.SHP_MID,RSHP1.B,RSHP2.A]
+  connect=[net.SLN,U_S.IN1N,RSLN2.B,RSLN3.A]
+  connect=[net.SLN_MID,RSLN1.B,RSLN2.A]
+  connect=[net.SLP,U_S.IN1P,RSLP2.B,RSLP3.A]
+  connect=[net.SLP_MID,RSLP1.B,RSLP2.A]
+  connect=[net.VE,JGATE.P2,RNV1.A,RSLN1.A,RSHN1.A]
+  connect=[net.VP,JGATE.P1,RPL1.A,RPH1.A,RSLP1.A,RSHP1.A]
+ }
+}

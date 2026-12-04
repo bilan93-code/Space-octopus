@@ -1,0 +1,4 @@
+All-angle interval bound fs 12000 Hz, eta 0.75, cell 0±15 deg, constraint 290, Ipk 11.4317675, interval 1.2606020, publish 1.2353900, upper-bound spare after reserves 0.61624 K.
+All-angle interval bound fs 12000 Hz, eta 0.65, cell 30±15 deg, constraint 290, Ipk 13.1905009, interval 0.9426172, publish 0.9237648, upper-bound spare after reserves 0.53925 K.
+All-angle interval bound fs 20000 Hz, eta 0.75, cell 30±15 deg, constraint 290, Ipk 11.4317675, interval 0.7920133, publish 0.7761731, upper-bound spare after reserves 0.64214 K.
+All-angle interval bound fs 20000 Hz, eta 0.65, cell 30±15 deg, constraint 290, Ipk 13.1905009, interval 0.5955487, publish 0.5836378, upper-bound spare after reserves 0.56460 K.

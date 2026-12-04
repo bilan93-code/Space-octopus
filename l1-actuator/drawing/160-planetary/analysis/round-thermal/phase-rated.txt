@@ -1,0 +1,4 @@
+Actual pour map and thermal ECO, rated transfer, adverse trace/brake, remote 45C, 25% added to every turn-on+off event.
+coupon15 mode 1, I 8.083 Arms, peak switching max single 8.666 W / full-bridge max 17.232 W / mean 16.485 W, motor/brake/FET/shunt/driver/cap/PCB/plate 70.937 70.460 119.980 84.778 99.038 69.377 94.272 62.859 rejected 45.326 W, board 26.780 W, residual 2.91e-13 W.
+coupon15 mode 2, I 7.343 Arms, peak switching max single 7.859 W / full-bridge max 15.636 W / mean 14.954 W, motor/brake/FET/shunt/driver/cap/PCB/plate 64.391 70.636 82.765 72.919 97.058 74.952 76.408 60.609 rejected 46.031 W, board 24.065 W, residual 1.35e-13 W.
+Worst coupon terminal-event screen, rated transfer at lock: FET 164.702 PCB 122.271 cap 82.823 plate 76.210, heat 70.327 W.

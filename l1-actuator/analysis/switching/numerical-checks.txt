@@ -1,0 +1,2 @@
+Nominal switching-node proxy peak |delta VDS|/10 ns = 1.10481 V/ns.
+Exported 981 time rows. All non-wave measurements were present in every case.

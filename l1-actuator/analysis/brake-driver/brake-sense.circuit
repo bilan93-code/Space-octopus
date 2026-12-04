@@ -1,0 +1,102 @@
+runmat 0.7
+std 1
+
+// Isolated brake signal-network test. R1..4 and R26/27 use the board's values.
+// The four simulations force the discrete comparator/selector states.
+// U1 is an ideal differential-gain proxy, including no offset, delay or saturation.
+circuit brakesense {
+    root = main
+    part "R19K1" = { category = resistor, package = "R0805", prefix = "R", pins = [{ name = A, pad = "1", type = passive }, { name = B, pad = "2", type = passive }] }
+    part "R29K4" = { category = resistor, package = "R0805", prefix = "R", pins = [{ name = A, pad = "1", type = passive }, { name = B, pad = "2", type = passive }] }
+    part "R10K" = { category = resistor, package = "R0805", prefix = "R", pins = [{ name = A, pad = "1", type = passive }, { name = B, pad = "2", type = passive }] }
+    part "R634K" = { category = resistor, package = "R0805", prefix = "R", pins = [{ name = A, pad = "1", type = passive }, { name = B, pad = "2", type = passive }] }
+    part "R100K" = { category = resistor, package = "R0805", prefix = "R", pins = [{ name = A, pad = "1", type = passive }, { name = B, pad = "2", type = passive }] }
+    part "R100" = { category = resistor, package = "R0805", prefix = "R", pins = [{ name = A, pad = "1", type = passive }, { name = B, pad = "2", type = passive }] }
+    part "RSH" = { category = resistor, package = "R2512", prefix = "R", pins = [{ name = A, pad = "1", type = passive }, { name = B, pad = "2", type = passive }] }
+    part "C470" = { category = capacitor, package = "C0805", prefix = "C", pins = [{ name = A, pad = "1", type = passive }, { name = B, pad = "2", type = passive }] }
+    part "DIFF20" = { category = ic, package = "SOIC8", prefix = "U", pins = [{ name = PLUS, pad = "8", type = passive }, { name = MINUS, pad = "1", type = passive }, { name = OUT, pad = "5", type = passive }, { name = GND, pad = "2", type = passive }] }
+    sheet main {
+        component R1 = { part = "R19K1", value = 19.1 kohm }
+        component R2 = { part = "R29K4", value = 29.4 kohm }
+        component R3 = { part = "R10K", value = 10 kohm }
+        component R4 = { part = "R634K", value = 634 kohm }
+        component R26 = { part = "R10K", value = 10 kohm }
+        component R27 = { part = "R100K", value = 100 kohm }
+        component R20 = { part = "R100", value = 100 ohm }
+        component RS1 = { part = "RSH", value = 0.03 ohm }
+        component C13 = { part = "C470", value = 470 pF }
+        // Independent passive endpoint cases around the nominal R20/C13 path.
+        component R20MIN = { part = "R100", value = 99 ohm }
+        component R20MAX = { part = "R100", value = 101 ohm }
+        component C13MIN = { part = "C470", value = 446.5 pF }
+        component C13MAX = { part = "C470", value = 493.5 pF }
+        net SELECTOR = { power_flag = true }
+        net FEEDBACK = { power_flag = true }
+        component U1 = { part = "DIFF20" }
+        connect = [net.REF, R1.A, R26.A]
+        connect = [net.SELECTOR, R2.A]
+        connect = [net.FEEDBACK, R4.A]
+        connect = [net.THR, R1.B, R2.B, R3.A, R4.B]
+        connect = [net.TRIP, R26.B, R27.A]
+        connect = [net.GND, R3.B, R27.B, C13.B, C13MIN.B, C13MAX.B, U1.GND]
+        connect = [net.SUP24, RS1.A, U1.PLUS]
+        connect = [net.COIL, RS1.B, U1.MINUS]
+        connect = [net.SENSE, U1.OUT, R20.A, R20MIN.A, R20MAX.A]
+        connect = [net.ADC, R20.B, C13.A]
+        connect = [net.ADC_MIN, R20MIN.B, C13MIN.A]
+        connect = [net.ADC_MAX, R20MAX.B, C13MAX.A]
+    }
+    simulation hold_low {
+        sheet = main
+        source VREF = { p = net.REF, dc = 1.242 V }
+        source VSEL = { p = net.SELECTOR, dc = 0 V }
+        source VFB = { p = net.FEEDBACK, dc = 0 V }
+        source VB = { p = net.SUP24, dc = 24 V }
+        source IT = { p = net.COIL, current = true, pulse = { from = 0 A, to = 1.6 A, delay = 100 ns, rise = 1 ns, fall = 1 ns, width = 4 us, period = 10 us } }
+        model U1 = { library = "brake-sense.lib", subckt = "DIFF20", pins = [PLUS, MINUS, OUT, GND] }
+        analysis step = tran { stop = 1 us, step = 2 ns }
+        probe = [net.THR, net.TRIP, net.SENSE, net.ADC, net.ADC_MIN, net.ADC_MAX]
+        measure threshold = { of = step, final = net.THR, spec = { min = 0.3457 V, max = 0.3463 V } }
+        measure hardware_trip = { of = step, final = net.TRIP, spec = { min = 1.128 V, max = 1.130 V } }
+        measure adc = { of = step, final = net.ADC, spec = { min = 0.959 V, max = 0.961 V } }
+        measure output_rc = { of = step, rise_time = net.ADC, spec = { min = 98 ns, max = 110 ns } }
+        measure filter_low_corner = { of = step, rise_time = net.ADC_MIN, spec = { min = 95 ns, max = 99 ns } }
+        measure filter_high_corner = { of = step, rise_time = net.ADC_MAX, spec = { min = 107 ns, max = 111 ns } }
+    }
+    simulation hold_high {
+        sheet = main
+        source VREF = { p = net.REF, dc = 1.242 V }
+        source VSEL = { p = net.SELECTOR, dc = 0 V }
+        source VFB = { p = net.FEEDBACK, dc = 3.3 V }
+        source VB = { p = net.SUP24, dc = 24 V }
+        source IT = { p = net.COIL, current = true, pulse = { from = 0 A, to = 1.6 A, delay = 100 ns, rise = 1 ns, fall = 1 ns, width = 4 us, period = 10 us } }
+        model U1 = { library = "brake-sense.lib", subckt = "DIFF20", pins = [PLUS, MINUS, OUT, GND] }
+        analysis step = tran { stop = 1 us, step = 2 ns }
+        probe = [net.THR, net.TRIP, net.SENSE, net.ADC, net.ADC_MIN, net.ADC_MAX]
+        measure threshold = { of = step, final = net.THR, spec = { min = 0.3734 V, max = 0.3740 V } }
+    }
+    simulation pull_low {
+        sheet = main
+        source VREF = { p = net.REF, dc = 1.242 V }
+        source VSEL = { p = net.SELECTOR, dc = 3.3 V }
+        source VFB = { p = net.FEEDBACK, dc = 0 V }
+        source VB = { p = net.SUP24, dc = 24 V }
+        source IT = { p = net.COIL, current = true, pulse = { from = 0 A, to = 1.6 A, delay = 100 ns, rise = 1 ns, fall = 1 ns, width = 4 us, period = 10 us } }
+        model U1 = { library = "brake-sense.lib", subckt = "DIFF20", pins = [PLUS, MINUS, OUT, GND] }
+        analysis step = tran { stop = 1 us, step = 2 ns }
+        probe = [net.THR, net.TRIP, net.SENSE, net.ADC, net.ADC_MIN, net.ADC_MAX]
+        measure threshold = { of = step, final = net.THR, spec = { min = 0.9429 V, max = 0.9435 V } }
+    }
+    simulation pull_high {
+        sheet = main
+        source VREF = { p = net.REF, dc = 1.242 V }
+        source VSEL = { p = net.SELECTOR, dc = 3.3 V }
+        source VFB = { p = net.FEEDBACK, dc = 3.3 V }
+        source VB = { p = net.SUP24, dc = 24 V }
+        source IT = { p = net.COIL, current = true, pulse = { from = 0 A, to = 1.6 A, delay = 100 ns, rise = 1 ns, fall = 1 ns, width = 4 us, period = 10 us } }
+        model U1 = { library = "brake-sense.lib", subckt = "DIFF20", pins = [PLUS, MINUS, OUT, GND] }
+        analysis step = tran { stop = 1 us, step = 2 ns }
+        probe = [net.THR, net.TRIP, net.SENSE, net.ADC, net.ADC_MIN, net.ADC_MAX]
+        measure threshold = { of = step, final = net.THR, spec = { min = 0.9706 V, max = 0.9712 V } }
+    }
+}

@@ -1,0 +1,4 @@
+static54, VGS @2/4us 12.004/11.999 V; ON voltage 0.044 V at 11.432 A.
+slow, VGS @2/4us 4.223/11.968 V; ON voltage 0.044 V at 11.432 A.
+mild08, VGS @2/4us 3.425/11.733 V; ON voltage 0.044 V at 11.432 A.
+coupon15, VGS @2/4us 3.834/8.684 V; ON voltage 0.045 V at 11.432 A.

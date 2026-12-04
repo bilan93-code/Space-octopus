@@ -1,0 +1,34 @@
+Operating case 1, mesh 4, sink 45, mode 0: 45.311 45.311 48.275 52.624 48.364 51.038 69.976 46.598 3.111 3.000 45.311 45.311 47.259 ; residual 1.11e-14 W
+Operating case 1, mesh 4, sink 45, mode 1: 69.234 91.422 89.458 79.466 84.053 66.804 84.789 55.369 32.484 14.885 55.189 50.663 70.466 ; residual 2.91e-13 W
+Operating case 1, mesh 4, sink 45, mode 2: 62.895 91.793 72.561 69.876 83.247 65.312 82.162 54.832 34.762 13.729 55.524 53.467 63.806 ; residual 1.42e-13 W
+Operating case 5, mesh 4, sink 45, mode 0: 45.311 45.311 47.993 52.597 48.350 51.014 69.944 46.597 3.111 3.000 45.311 45.311 47.289 ; residual 1.11e-14 W
+Operating case 5, mesh 4, sink 45, mode 1: 77.368 72.231 117.440 92.624 100.163 83.646 97.801 61.574 46.843 24.526 58.514 52.756 91.494 ; residual 2.63e-13 W
+Operating case 5, mesh 4, sink 45, mode 2: 69.947 73.650 89.526 79.597 99.413 94.856 90.189 60.663 53.215 22.725 59.877 58.763 78.409 ; residual 2.13e-14 W
+Operating case 6, mesh 4, sink 45, mode 0: 45.311 45.311 46.865 48.766 47.707 47.187 55.834 46.762 3.111 3.000 45.311 45.311 46.627 ; residual 1.11e-14 W
+Operating case 6, mesh 4, sink 45, mode 1: 77.347 72.211 101.285 87.286 97.701 69.049 86.493 61.533 46.652 24.335 58.494 52.736 77.376 ; residual 7.11e-13 W
+Operating case 6, mesh 4, sink 45, mode 2: 69.932 73.635 79.694 75.160 96.948 79.666 75.645 60.511 53.075 22.586 59.863 58.749 69.776 ; residual 4.41e-13 W
+Operating case 6, mesh 4, sink -20, mode 0: -19.689 -19.689 -18.135 -16.234 -17.293 -17.813 -9.166 -18.238 3.111 3.000 -19.689 -19.689 -18.373 ; residual 4.66e-14 W
+Operating case 6, mesh 4, sink -20, mode 1: 5.326 1.852 33.111 20.553 31.367 2.270 18.150 -4.639 40.611 23.142 -9.101 -13.560 10.311 ; residual 5.9e-13 W
+Operating case 6, mesh 4, sink -20, mode 2: 0.288 3.581 12.816 8.760 30.766 13.189 8.164 -5.458 47.738 21.555 -7.439 -7.400 3.379 ; residual 4.12e-13 W
+Operating case 1, mesh 3, sink 45, mode 0: 45.311 45.311 48.245 52.783 48.231 51.434 70.690 46.615 3.111 3.000 45.311 45.311 47.247 ; residual 6e-14 W
+Operating case 1, mesh 3, sink 45, mode 1: 69.234 91.422 89.433 79.792 83.216 67.604 85.202 55.424 32.484 14.885 55.189 50.663 70.553 ; residual 3.55e-13 W
+Operating case 1, mesh 3, sink 45, mode 2: 62.895 91.793 72.520 70.125 82.379 66.015 82.728 54.830 34.763 13.730 55.524 53.467 63.844 ; residual 1.35e-13 W
+Operating case 5, mesh 3, sink 45, mode 0: 45.311 45.311 47.968 52.757 48.217 51.407 70.660 46.614 3.111 3.000 45.311 45.311 47.276 ; residual 6e-14 W
+Operating case 5, mesh 3, sink 45, mode 1: 77.368 72.232 117.513 92.842 99.344 84.242 97.451 61.755 46.847 24.528 58.515 52.756 91.708 ; residual 3.2e-13 W
+Operating case 5, mesh 3, sink 45, mode 2: 69.947 73.650 89.559 79.888 98.555 95.276 90.681 60.671 53.217 22.727 59.877 58.763 78.519 ; residual 2.06e-13 W
+Operating case 6, mesh 3, sink 45, mode 0: 45.311 45.311 46.856 48.886 47.592 47.214 55.688 46.760 3.111 3.000 45.311 45.311 46.626 ; residual 1.11e-14 W
+Operating case 6, mesh 3, sink 45, mode 1: 77.347 72.211 101.296 87.652 96.889 69.296 85.922 61.785 46.654 24.335 58.495 52.736 77.670 ; residual 1.92e-13 W
+ECO temperature map at 0.0 degrees electrical.
+Operating case 6, mesh 3, sink 45, mode 2: 69.932 73.635 79.799 75.370 96.091 79.853 75.482 60.545 53.076 22.587 59.863 58.749 69.943 ; residual 2.13e-14 W
+Bank 1.7543 Arms, hypothetical ESR 0.047 ohm, hottest can (40/50% share): 0.023/0.036 W.
+Bank 3.2061 Arms, hypothetical ESR 0.047 ohm, hottest can (40/50% share): 0.077/0.121 W.
+Bank 5.5246 Arms, hypothetical ESR 0.047 ohm, hottest can (40/50% share): 0.230/0.359 W.
+Bank 1.7543 Arms, hypothetical ESR 0.060 ohm, hottest can (40/50% share): 0.030/0.046 W.
+Bank 3.2061 Arms, hypothetical ESR 0.060 ohm, hottest can (40/50% share): 0.099/0.154 W.
+Bank 5.5246 Arms, hypothetical ESR 0.060 ohm, hottest can (40/50% share): 0.293/0.458 W.
+Bank 1.7543 Arms, hypothetical ESR 0.120 ohm, hottest can (40/50% share): 0.059/0.092 W.
+Bank 3.2061 Arms, hypothetical ESR 0.120 ohm, hottest can (40/50% share): 0.197/0.308 W.
+Bank 5.5246 Arms, hypothetical ESR 0.120 ohm, hottest can (40/50% share): 0.586/0.916 W.
+Bank 1.7543 Arms, hypothetical ESR 0.130 ohm, hottest can (40/50% share): 0.064/0.100 W.
+Bank 3.2061 Arms, hypothetical ESR 0.130 ohm, hottest can (40/50% share): 0.214/0.334 W.
+Bank 5.5246 Arms, hypothetical ESR 0.130 ohm, hottest can (40/50% share): 0.635/0.992 W.

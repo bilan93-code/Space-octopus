@@ -1,0 +1,8 @@
+Carrier 0: gate loop 0.00000, tile + external bias sensitivity 0.26245 W/channel, six 1.57468, CSA/protection placeholder 1.30000, combined allocation incl external bias 2.87468 W.
+Carrier 10000: gate loop 0.12196, tile + external bias sensitivity 0.43668 W/channel, six 2.62009, CSA/protection placeholder 1.30000, combined allocation incl external bias 3.92009 W.
+Carrier 12000: gate loop 0.14636, tile + external bias sensitivity 0.47153 W/channel, six 2.82918, CSA/protection placeholder 1.30000, combined allocation incl external bias 4.12918 W.
+Carrier 20000: gate loop 0.24393, tile + external bias sensitivity 0.61092 W/channel, six 3.66551, CSA/protection placeholder 1.70400, combined allocation incl external bias 5.36951 W.
+Mode 1 transfer 0.750000 current 8.0835 Arms, peak 11.4318 A, provisional command 11.8000 Apk, resulting high 12.1173 Apk, low torque 220.1163 Nm, 100C Cu 11.5863 W.
+Mode 1 transfer 0.650000 current 9.3271 Arms, peak 13.1905 A, provisional command 13.5700 Apk, resulting high 13.8962 Apk, low torque 220.0280 Nm, 100C Cu 15.4255 W.
+Mode 2 transfer 0.830584 current 7.3433 Arms, peak 10.3850 A, provisional command 10.7400 Apk, resulting high 11.0520 Apk, low torque 220.0462 Nm, 100C Cu 9.5616 W.
+Mode 2 transfer 0.704969 current 8.6439 Arms, peak 12.2243 A, provisional command 12.6000 Apk, resulting high 12.9213 Apk, low torque 220.1158 Nm, 100C Cu 13.2486 W.

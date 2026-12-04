@@ -1,0 +1,58 @@
+runmat 0.7
+std 1
+// Analysis-only ports expose differential waveforms at the transistor die and shunt.
+circuit switching_cell {
+    root = main
+    part "HALFBRIDGE_MODEL" = {
+        category = integrated_circuit, prefix = "U", package = "SOIC14",
+        manufacturer = "Project", description = "Simulation-only model of one drive leg",
+        spice = { library = "cell.lib", model = switchcell, nodes = [BUS,CMD,VDSLO,VGSLO,VGSHI,VSH,CSA,RET,POWER] },
+        pins = [
+            { name = BUS, pad = "1", type = passive }, { name = CMD, pad = "2", type = passive },
+            { name = VDSLO, pad = "3", type = passive }, { name = VGSLO, pad = "4", type = passive },
+            { name = VGSHI, pad = "5", type = passive }, { name = VSH, pad = "6", type = passive },
+            { name = CSA, pad = "7", type = passive }, { name = RET, pad = "8", type = passive }, { name = POWER, pad = "9", type = passive }
+        ]
+    }
+    sheet main {
+        component U1 = { part = "HALFBRIDGE_MODEL" }
+        net BUS = { power_flag = true }
+        net GND = { power_flag = true }
+        port CMD : passive
+        port VDSLO : passive
+        port VGSLO : passive
+        port VGSHI : passive
+        port VSH : passive
+        port CSA : passive
+        port POWER : passive
+        connect = [net.BUS, U1.BUS]
+        connect = [net.CMD, port.CMD, U1.CMD]
+        connect = [net.VDSLO, port.VDSLO, U1.VDSLO]
+        connect = [net.VGSLO, port.VGSLO, U1.VGSLO]
+        connect = [net.VGSHI, port.VGSHI, U1.VGSHI]
+        connect = [net.VSH, port.VSH, U1.VSH]
+        connect = [net.CSA, port.CSA, U1.CSA]
+        connect = [net.POWER, port.POWER, U1.POWER]
+        connect = [net.GND, U1.RET]
+    }
+    simulation switching {
+        sheet = main
+        source BUS = { p = net.BUS, dc = 54 V }
+        source DRIVER = { p = net.CMD, pulse = { from = -1.545 V, to = 12.4 V, delay = 0.2 us, rise = 8 ns, fall = 8 ns, width = 6 us, period = 12 us } }
+        analysis edge = tran { stop = 9.8 us, step = 0.5 ns, max_step = 0.5 ns }
+        probe = [net.CMD, net.VDSLO, net.VGSLO, net.VGSHI, net.VSH, net.CSA]
+        measure drain_peak = { of = edge, max = net.VDSLO, spec = { max = 80 V } }
+        measure lowgate_max = { of = edge, max = net.VGSLO, spec = { max = 14 V } }
+        measure offgate_min = { of = edge, min = net.VGSHI, spec = { min = -3 V } }
+        measure lowgate_min = { of = edge, min = net.VGSLO, spec = { min = -3 V } }
+        measure offgate_max = { of = edge, max = net.VGSHI, spec = { max = 0.5 V } }
+        measure csa_peak = { of = edge, max = net.CSA, spec = { max = 2.74 V } } 
+        measure rawpeak = { of = edge, max = net.VSH, spec = { max = 0.20 V } }
+        measure four_us_VGS = { of = edge, value = net.VGSLO, at = 4.208 us }
+        measure two_us_VGS = { of = edge, value = net.VGSLO, at = 2.208 us }
+        measure on_gate = { of = edge, average = net.VGSLO, from = 4.8 us, to = 5.2 us, spec = { min = 4.5 V } }
+        measure onstate = { of = edge, average = net.VDSLO, from = 4.8 us, to = 5.2 us, spec = { min = 0.001 V, max = 0.12 V } }
+        measure avg_terminal_power = { of = edge, average = net.POWER, from = 0 us, to = 9.8 us }
+        measure sampled_csa = { of = edge, value = net.CSA, at = 5 us, spec = { min = 1.625000 V, max = 1.675000 V } }
+    }
+}

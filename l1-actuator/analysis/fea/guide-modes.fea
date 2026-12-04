@@ -1,0 +1,25 @@
+// Vented portion of the individual pin outside its socket, without armature contact.
+geometry pin {
+    file = "./guide_free_span.part"
+    region steel : solid { select name "guide_free_span"; expect exactly_one }
+    region support : face { select name "seat_mouth"; expect exactly_one }
+    region distal : face { select name "span_end"; expect exactly_one }
+}
+mesh pin on geometry.pin {
+    tetrahedra { order = quadratic; target_size = 0.80 mm; maximum_deviation = 0.02 mm }
+}
+material guide_steel {
+    mass_density = 7800 kg/m^3
+    elastic { youngs_modulus = 195 GPa; poisson_ratio = 0.29 }
+}
+model seated_guide {
+    assign material.guide_steel to geometry.pin.region.steel
+    constraint seated { structural.fixed { target = geometry.pin.region.support } }
+}
+study guide_modes {
+    geometry = geometry.pin
+    mesh = mesh.pin
+    model = model.seated_guide
+    analysis eigenmodes { structural modal { modes = 4 } retain basis }
+    output shapes = analysis.eigenmodes.field.node.displacement
+}

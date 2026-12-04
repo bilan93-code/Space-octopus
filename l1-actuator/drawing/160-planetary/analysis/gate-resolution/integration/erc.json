@@ -1,0 +1,416 @@
+[
+  {
+    "path": "/workspace/l1-actuator/drawing/160-planetary/analysis/gate-resolution/integration/motor_gate_revision.circuit",
+    "passed": true,
+    "errors": 0,
+    "warnings": 40,
+    "findings": [
+      {
+        "check": "review",
+        "code": "decoupling.cap-per-power-pin",
+        "severity": "warning",
+        "message": "TR_US_U power pin VCC on /trip/FLOAT5 has no decoupling capacitor",
+        "items": [
+          "TR_US_U.VCC",
+          "/trip/FLOAT5"
+        ]
+      },
+      {
+        "check": "review",
+        "code": "decoupling.cap-per-power-pin",
+        "severity": "warning",
+        "message": "TR_US_V power pin VCC on /trip/FLOAT5 has no decoupling capacitor",
+        "items": [
+          "TR_US_V.VCC",
+          "/trip/FLOAT5"
+        ]
+      },
+      {
+        "check": "review",
+        "code": "decoupling.cap-per-power-pin",
+        "severity": "warning",
+        "message": "TR_US_W power pin VCC on /trip/FLOAT5 has no decoupling capacitor",
+        "items": [
+          "TR_US_W.VCC",
+          "/trip/FLOAT5"
+        ]
+      },
+      {
+        "check": "review",
+        "code": "decoupling.cap-per-power-pin",
+        "severity": "warning",
+        "message": "TR_U_ISO power pin VCC1A on /trip/FLOAT5 has no decoupling capacitor",
+        "items": [
+          "TR_U_ISO.VCC1A",
+          "/trip/FLOAT5"
+        ]
+      },
+      {
+        "check": "review",
+        "code": "decoupling.cap-per-power-pin",
+        "severity": "warning",
+        "message": "TR_U_OK power pin VCC on /trip/FLOAT5 has no decoupling capacitor",
+        "items": [
+          "TR_U_OK.VCC",
+          "/trip/FLOAT5"
+        ]
+      },
+      {
+        "check": "review",
+        "code": "decoupling.cap-per-power-pin",
+        "severity": "warning",
+        "message": "TR_U_UV power pin VDD on /trip/FLOAT5 has no decoupling capacitor",
+        "items": [
+          "TR_U_UV.VDD",
+          "/trip/FLOAT5"
+        ]
+      },
+      {
+        "check": "review",
+        "code": "schematic.text_overlap",
+        "severity": "warning",
+        "message": "the texts of label AGND and label VDDA3V3 overlap; move one of them (/currents)",
+        "items": [
+          "label AGND",
+          "label VDDA3V3"
+        ]
+      },
+      {
+        "check": "review",
+        "code": "schematic.text_overlap",
+        "severity": "warning",
+        "message": "the texts of label AGND and label VDDA3V3 overlap; move one of them (/currents)",
+        "items": [
+          "label AGND",
+          "label VDDA3V3"
+        ]
+      },
+      {
+        "check": "review",
+        "code": "schematic.text_overlap",
+        "severity": "warning",
+        "message": "the texts of label AGND and label VDDA3V3 overlap; move one of them (/currents)",
+        "items": [
+          "label AGND",
+          "label VDDA3V3"
+        ]
+      },
+      {
+        "check": "review",
+        "code": "schematic.text_overlap",
+        "severity": "warning",
+        "message": "the texts of label AGND and label VDDA3V3 overlap; move one of them (/currents)",
+        "items": [
+          "label AGND",
+          "label VDDA3V3"
+        ]
+      },
+      {
+        "check": "review",
+        "code": "schematic.text_overlap",
+        "severity": "warning",
+        "message": "the texts of label FLOAT5 and label LOGIC3V3 overlap; move one of them (/trip)",
+        "items": [
+          "label FLOAT5",
+          "label LOGIC3V3"
+        ]
+      },
+      {
+        "check": "review",
+        "code": "schematic.text_overlap",
+        "severity": "warning",
+        "message": "the texts of label GND and label V3V3 overlap; move one of them (/)",
+        "items": [
+          "label GND",
+          "label V3V3"
+        ]
+      },
+      {
+        "check": "review",
+        "code": "schematic.text_overlap",
+        "severity": "warning",
+        "message": "the texts of label GND_LOGIC and label GND_FLOAT_VBUS overlap; move one of them (/trip)",
+        "items": [
+          "label GND_LOGIC",
+          "label GND_FLOAT_VBUS"
+        ]
+      },
+      {
+        "check": "review",
+        "code": "schematic.text_overlap",
+        "severity": "warning",
+        "message": "the texts of label GND_LOGIC and label LOGIC3V3 overlap; move one of them (/trip)",
+        "items": [
+          "label GND_LOGIC",
+          "label LOGIC3V3"
+        ]
+      },
+      {
+        "check": "review",
+        "code": "schematic.text_overlap",
+        "severity": "warning",
+        "message": "the texts of label GND_LOGIC and label LOGIC3V3 overlap; move one of them (/trip)",
+        "items": [
+          "label GND_LOGIC",
+          "label LOGIC3V3"
+        ]
+      },
+      {
+        "check": "review",
+        "code": "schematic.text_overlap",
+        "severity": "warning",
+        "message": "the texts of label GND_LOGIC and label LOGIC3V3 overlap; move one of them (/trip)",
+        "items": [
+          "label GND_LOGIC",
+          "label LOGIC3V3"
+        ]
+      },
+      {
+        "check": "review",
+        "code": "schematic.text_overlap",
+        "severity": "warning",
+        "message": "the texts of label GND_LOGIC and label LOGIC3V3 overlap; move one of them (/trip)",
+        "items": [
+          "label GND_LOGIC",
+          "label LOGIC3V3"
+        ]
+      },
+      {
+        "check": "review",
+        "code": "schematic.text_overlap",
+        "severity": "warning",
+        "message": "the texts of label GND_LOGIC and label LOGIC3V3 overlap; move one of them (/trip)",
+        "items": [
+          "label GND_LOGIC",
+          "label LOGIC3V3"
+        ]
+      },
+      {
+        "check": "review",
+        "code": "schematic.text_overlap",
+        "severity": "warning",
+        "message": "the texts of label GND_LOGIC and label LOGIC3V3 overlap; move one of them (/trip)",
+        "items": [
+          "label GND_LOGIC",
+          "label LOGIC3V3"
+        ]
+      },
+      {
+        "check": "review",
+        "code": "schematic.text_overlap",
+        "severity": "warning",
+        "message": "the texts of label GND_LOGIC and label LOGIC3V3 overlap; move one of them (/trip)",
+        "items": [
+          "label GND_LOGIC",
+          "label LOGIC3V3"
+        ]
+      },
+      {
+        "check": "review",
+        "code": "schematic.text_overlap",
+        "severity": "warning",
+        "message": "the texts of label GND_LOGIC and label LOGIC3V3 overlap; move one of them (/trip)",
+        "items": [
+          "label GND_LOGIC",
+          "label LOGIC3V3"
+        ]
+      },
+      {
+        "check": "review",
+        "code": "schematic.text_overlap",
+        "severity": "warning",
+        "message": "the texts of label GND_LOGIC and label LOGIC3V3 overlap; move one of them (/trip)",
+        "items": [
+          "label GND_LOGIC",
+          "label LOGIC3V3"
+        ]
+      },
+      {
+        "check": "review",
+        "code": "schematic.text_overlap",
+        "severity": "warning",
+        "message": "the texts of label GND_LOGIC and label VPOS overlap; move one of them (/t1)",
+        "items": [
+          "label GND_LOGIC",
+          "label VPOS"
+        ]
+      },
+      {
+        "check": "review",
+        "code": "schematic.text_overlap",
+        "severity": "warning",
+        "message": "the texts of label GND_LOGIC and label VPOS overlap; move one of them (/t2)",
+        "items": [
+          "label GND_LOGIC",
+          "label VPOS"
+        ]
+      },
+      {
+        "check": "review",
+        "code": "schematic.text_overlap",
+        "severity": "warning",
+        "message": "the texts of label GND_LOGIC and label VPOS overlap; move one of them (/t3)",
+        "items": [
+          "label GND_LOGIC",
+          "label VPOS"
+        ]
+      },
+      {
+        "check": "review",
+        "code": "schematic.text_overlap",
+        "severity": "warning",
+        "message": "the texts of label GND_LOGIC and label VPOS overlap; move one of them (/t4)",
+        "items": [
+          "label GND_LOGIC",
+          "label VPOS"
+        ]
+      },
+      {
+        "check": "review",
+        "code": "schematic.text_overlap",
+        "severity": "warning",
+        "message": "the texts of label GND_LOGIC and label VPOS overlap; move one of them (/t5)",
+        "items": [
+          "label GND_LOGIC",
+          "label VPOS"
+        ]
+      },
+      {
+        "check": "review",
+        "code": "schematic.text_overlap",
+        "severity": "warning",
+        "message": "the texts of label GND_LOGIC and label VPOS overlap; move one of them (/t6)",
+        "items": [
+          "label GND_LOGIC",
+          "label VPOS"
+        ]
+      },
+      {
+        "check": "review",
+        "code": "schematic.text_overlap",
+        "severity": "warning",
+        "message": "the texts of label GND_VEE and label VPOS overlap; move one of them (/t1)",
+        "items": [
+          "label GND_VEE",
+          "label VPOS"
+        ]
+      },
+      {
+        "check": "review",
+        "code": "schematic.text_overlap",
+        "severity": "warning",
+        "message": "the texts of label GND_VEE and label VPOS overlap; move one of them (/t2)",
+        "items": [
+          "label GND_VEE",
+          "label VPOS"
+        ]
+      },
+      {
+        "check": "review",
+        "code": "schematic.text_overlap",
+        "severity": "warning",
+        "message": "the texts of label GND_VEE and label VPOS overlap; move one of them (/t3)",
+        "items": [
+          "label GND_VEE",
+          "label VPOS"
+        ]
+      },
+      {
+        "check": "review",
+        "code": "schematic.text_overlap",
+        "severity": "warning",
+        "message": "the texts of label GND_VEE and label VPOS overlap; move one of them (/t4)",
+        "items": [
+          "label GND_VEE",
+          "label VPOS"
+        ]
+      },
+      {
+        "check": "review",
+        "code": "schematic.text_overlap",
+        "severity": "warning",
+        "message": "the texts of label GND_VEE and label VPOS overlap; move one of them (/t5)",
+        "items": [
+          "label GND_VEE",
+          "label VPOS"
+        ]
+      },
+      {
+        "check": "review",
+        "code": "schematic.text_overlap",
+        "severity": "warning",
+        "message": "the texts of label GND_VEE and label VPOS overlap; move one of them (/t6)",
+        "items": [
+          "label GND_VEE",
+          "label VPOS"
+        ]
+      },
+      {
+        "check": "review",
+        "code": "schematic.text_overlap",
+        "severity": "warning",
+        "message": "the texts of label VCC1 and label GND_LOGIC overlap; move one of them (/t1)",
+        "items": [
+          "label VCC1",
+          "label GND_LOGIC"
+        ]
+      },
+      {
+        "check": "review",
+        "code": "schematic.text_overlap",
+        "severity": "warning",
+        "message": "the texts of label VCC1 and label GND_LOGIC overlap; move one of them (/t2)",
+        "items": [
+          "label VCC1",
+          "label GND_LOGIC"
+        ]
+      },
+      {
+        "check": "review",
+        "code": "schematic.text_overlap",
+        "severity": "warning",
+        "message": "the texts of label VCC1 and label GND_LOGIC overlap; move one of them (/t3)",
+        "items": [
+          "label VCC1",
+          "label GND_LOGIC"
+        ]
+      },
+      {
+        "check": "review",
+        "code": "schematic.text_overlap",
+        "severity": "warning",
+        "message": "the texts of label VCC1 and label GND_LOGIC overlap; move one of them (/t4)",
+        "items": [
+          "label VCC1",
+          "label GND_LOGIC"
+        ]
+      },
+      {
+        "check": "review",
+        "code": "schematic.text_overlap",
+        "severity": "warning",
+        "message": "the texts of label VCC1 and label GND_LOGIC overlap; move one of them (/t5)",
+        "items": [
+          "label VCC1",
+          "label GND_LOGIC"
+        ]
+      },
+      {
+        "check": "review",
+        "code": "schematic.text_overlap",
+        "severity": "warning",
+        "message": "the texts of label VCC1 and label GND_LOGIC overlap; move one of them (/t6)",
+        "items": [
+          "label VCC1",
+          "label GND_LOGIC"
+        ]
+      }
+    ],
+    "measurements": [],
+    "ran": [
+      "compile",
+      "erc",
+      "review"
+    ]
+  }
+]

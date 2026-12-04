@@ -1,0 +1,12 @@
+runmat 0.7
+std 1
+part mating_pin {
+    sketch plan on origin.xy {
+        outline_1 = line(start = [-0.32000 mm, -0.32000 mm], end = [0.32000 mm, -0.32000 mm])
+        outline_2 = line(start = [0.32000 mm, -0.32000 mm], end = [0.32000 mm, 0.32000 mm])
+        outline_3 = line(start = [0.32000 mm, 0.32000 mm], end = [-0.32000 mm, 0.32000 mm])
+        outline_4 = line(start = [-0.32000 mm, 0.32000 mm], end = [-0.32000 mm, -0.32000 mm])
+    }
+    feature body = extrude(profile = sketch.plan, distance = 5.500000 mm, mode = new)
+    output mating_pin = { body = feature.body.body, color = "#C29E62" }
+}

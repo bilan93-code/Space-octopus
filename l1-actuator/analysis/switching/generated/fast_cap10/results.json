@@ -1,0 +1,92 @@
+[
+  {
+    "path": "/workspace/l1-actuator/analysis/switching/generated/fast_cap10/cell.circuit",
+    "passed": false,
+    "errors": 2,
+    "warnings": 0,
+    "findings": [
+      {
+        "check": "simulation",
+        "code": "out_of_limits",
+        "severity": "error",
+        "message": "switching: offgate_max is outside its limits"
+      },
+      {
+        "check": "simulation",
+        "code": "out_of_limits",
+        "severity": "error",
+        "message": "switching: rawpeak is outside its limits"
+      }
+    ],
+    "measurements": [
+      {
+        "simulation": "switching",
+        "name": "avg_terminal_power",
+        "value": 18.436982684029836,
+        "unit": "V"
+      },
+      {
+        "simulation": "switching",
+        "name": "drain_peak",
+        "value": 59.83803572766643,
+        "unit": "V",
+        "pass": true
+      },
+      {
+        "simulation": "switching",
+        "name": "lowgate_max",
+        "value": 11.998013420606975,
+        "unit": "V",
+        "pass": true
+      },
+      {
+        "simulation": "switching",
+        "name": "lowgate_min",
+        "value": -0.031999205660036556,
+        "unit": "V",
+        "pass": true
+      },
+      {
+        "simulation": "switching",
+        "name": "offgate_max",
+        "value": 1.4137134545656451,
+        "unit": "V",
+        "pass": false
+      },
+      {
+        "simulation": "switching",
+        "name": "on_gate",
+        "value": 11.998007641436308,
+        "unit": "V",
+        "pass": true
+      },
+      {
+        "simulation": "switching",
+        "name": "onstate",
+        "value": 0.0588014001813334,
+        "unit": "V",
+        "pass": true
+      },
+      {
+        "simulation": "switching",
+        "name": "rawpeak",
+        "value": 0.20001252399716818,
+        "unit": "V",
+        "pass": false
+      },
+      {
+        "simulation": "switching",
+        "name": "sampled_csa",
+        "value": 2.4121000005932705,
+        "unit": "V",
+        "pass": true
+      }
+    ],
+    "ran": [
+      "compile",
+      "erc",
+      "review",
+      "simulation:switching"
+    ]
+  }
+]

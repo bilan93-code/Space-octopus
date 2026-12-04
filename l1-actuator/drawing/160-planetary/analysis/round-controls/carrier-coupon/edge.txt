@@ -1,0 +1,4 @@
+One unmatched 0.25-us pole edge: up to 0.0577 A phase and q current increment, equivalent joint impulse amplitude 0.962..1.110 Nm.
+One unmatched 0.50-us pole edge: up to 0.1154 A phase and q current increment, equivalent joint impulse amplitude 1.924..2.221 Nm.
+One unmatched 1.00-us pole edge: up to 0.2308 A phase and q current increment, equivalent joint impulse amplitude 3.849..4.441 Nm.
+One unmatched 2.00-us pole edge: up to 0.4615 A phase and q current increment, equivalent joint impulse amplitude 7.698..8.882 Nm.

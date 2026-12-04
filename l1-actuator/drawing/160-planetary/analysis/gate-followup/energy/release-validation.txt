@@ -1,0 +1,4 @@
+Delivered energy curve 12000 Hz eta 0.75 at 10 deg: PCB 91.2445 FET 110.5126 driver 96.7504 K extra headroom 1.7555, closure 9.24e-14 W.
+Delivered energy curve 12000 Hz eta 0.65 at 10 deg: PCB 91.1478 FET 106.7319 driver 96.9840 K extra headroom 1.8522, closure 1.28e-13 W.
+Delivered energy curve 20000 Hz eta 0.75 at 10 deg: PCB 91.2084 FET 112.2105 driver 109.8731 K extra headroom 1.7916, closure 2.84e-14 W.
+Delivered energy curve 20000 Hz eta 0.65 at 10 deg: PCB 91.1176 FET 108.4389 driver 110.1096 K extra headroom 1.8824, closure 1.78e-13 W.

@@ -1,0 +1,22 @@
+runmat 0.7
+std 1
+assembly tbm11526c {
+    use part tbm_stator_stack as stationary_laminations {
+        placement = { placement = offset, offset = { translation = [0 mm, 0 mm, 7.7000 mm] } }
+    }
+    use part tbm_rear_end_turns as stationary_brake_end_winding {
+        placement = { placement = offset, offset = { translation = [0 mm, 0 mm, 0.0000 mm] } }
+    }
+    use part tbm_front_end_turns as stationary_lead_end_winding {
+        placement = { placement = offset, offset = { translation = [0 mm, 0 mm, 34.0000 mm] } }
+    }
+    use part tbm_lead_board as stationary_termination_envelope {
+        placement = { placement = offset, offset = { translation = [0 mm, 0 mm, 42.7900 mm] } }
+    }
+    use part tbm_rotor_yoke as rotating_field_carrier {
+        placement = { placement = offset, offset = { translation = [0 mm, 0 mm, 7.0000 mm] } }
+    }
+    use part tbm_field_band as rotating_magnetic_envelope {
+        placement = { placement = offset, offset = { translation = [0 mm, 0 mm, 7.0000 mm] } }
+    }
+}

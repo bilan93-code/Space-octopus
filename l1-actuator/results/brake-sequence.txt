@@ -1,0 +1,3 @@
+PASS: late pull-in confirmed at 230 ms after a lost proof sample, 100 ms hold confirmation before motion, and pull de-energized on 250 ms timeout.
+PASS: stationary reduced-current proof can continue past 1 s, with hard 1.70 s deadline and independent software check for persistent pull-band current at 250 ms after downshift.
+PASS: supervised park/release and motor-to-brake load transfer, current-regulated pull-in/hold and measured coil off, dwell, contradictory feedback, unknown torque, emergency stop, slip, restraint loss, current faults, malformed input, and released-before-rearm latch.

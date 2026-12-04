@@ -1,0 +1,18 @@
+runmat 0.7
+std 1
+part plate {
+    sketch plan on origin.xy {
+        outline_1 = line(start = [-6.00000 mm, -6.00000 mm], end = [143.00000 mm, -6.00000 mm])
+        outline_2 = line(start = [143.00000 mm, -6.00000 mm], end = [143.00000 mm, 165.00000 mm])
+        outline_3 = line(start = [143.00000 mm, 165.00000 mm], end = [-6.00000 mm, 165.00000 mm])
+        outline_4 = line(start = [-6.00000 mm, 165.00000 mm], end = [-6.00000 mm, -6.00000 mm])
+        mount_1 = circle(center = [4.50000 mm, 4.50000 mm], radius = 1.60000 mm)
+        mount_2 = circle(center = [132.50000 mm, 4.50000 mm], radius = 1.60000 mm)
+        mount_3 = circle(center = [4.50000 mm, 82.50000 mm], radius = 1.60000 mm)
+        mount_4 = circle(center = [132.50000 mm, 82.50000 mm], radius = 1.60000 mm)
+        mount_5 = circle(center = [4.50000 mm, 153.50000 mm], radius = 1.60000 mm)
+        mount_6 = circle(center = [132.50000 mm, 153.50000 mm], radius = 1.60000 mm)
+    }
+    feature body = extrude(profile = sketch.plan, distance = 5.000000 mm, mode = new)
+    output plate = { body = feature.body.body, color = "#A7B7C2" }
+}

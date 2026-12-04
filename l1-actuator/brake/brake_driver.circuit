@@ -1,0 +1,195 @@
+runmat 0.7
+std 1
+use "./packages.circuit"
+
+// Earth-Moon L1 arm. Custom brake-coil chopper, dump and arm latch.
+circuit brake_driver {
+    root = main
+    part "26-60-4020" = { category = connector, prefix = "J", manufacturer = "Molex", description = "external regulated 24V, fuse upstream", package = KK2,
+        pins = [{ name = P1, pad = "1", type = passive }, { name = P2, pad = "2", type = passive }] }
+    part "M20-9990245" = { category = connector, prefix = "J", manufacturer = "Harwin", description = "normally open manual reset button", package = H2,
+        pins = [{ name = P1, pad = "1", type = passive }, { name = P2, pad = "2", type = passive }] }
+    part "M20-9990945" = { category = connector, prefix = "J", manufacturer = "Harwin", description = "dedicated Nucleo harness", package = H9,
+        pins = [{ name = P1, pad = "1", type = passive }, { name = P2, pad = "2", type = passive }, { name = P3, pad = "3", type = passive }, { name = P4, pad = "4", type = passive }, { name = P5, pad = "5", type = passive }, { name = P6, pad = "6", type = passive }, { name = P7, pad = "7", type = passive }, { name = P8, pad = "8", type = passive }, { name = P9, pad = "9", type = passive }] }
+    part "M20-9990345" = { category = connector, prefix = "J", manufacturer = "Harwin", description = "separate mechanically actuated travel contacts", package = H3,
+        pins = [{ name = P1, pad = "1", type = passive }, { name = P2, pad = "2", type = passive }, { name = P3, pad = "3", type = passive }] }
+    part "INA240A1D" = { manufacturer = "TI", description = "SOIC-8 package; 20 V/V; Kelvin sense pin1 load, pin8 supply", package = SO8,
+        pins = [{ name = P1, pad = "1", type = input }, { name = P2, pad = "2", type = power_in }, { name = P3, pad = "3", type = input }, { name = P4, pad = "4", type = passive }, { name = P5, pad = "5", type = output }, { name = P6, pad = "6", type = power_in }, { name = P7, pad = "7", type = input }, { name = P8, pad = "8", type = input }] }
+    part "TLV3011AIDBVR" = { manufacturer = "TI", description = "open-drain overcurrent latch reset; 1.242V reference", package = SOT6,
+        pins = [{ name = P1, pad = "1", type = open_collector }, { name = P2, pad = "2", type = power_in }, { name = P3, pad = "3", type = input }, { name = P4, pad = "4", type = input }, { name = P5, pad = "5", type = output }, { name = P6, pad = "6", type = power_in }] }
+    part "TLV803EA29RDBZR" = { manufacturer = "TI", description = "R-pinout open drain 2.93V power-on reset", package = SOT3,
+        pins = [{ name = P1, pad = "1", type = open_collector }, { name = P2, pad = "2", type = power_in }, { name = P3, pad = "3", type = power_in }] }
+    part "SN74HC74N" = { manufacturer = "TI", description = "manual-only edge arming; second DFF inputs fixed", package = DIP14,
+        pins = [{ name = P1, pad = "1", type = input }, { name = P2, pad = "2", type = input }, { name = P3, pad = "3", type = input }, { name = P4, pad = "4", type = input }, { name = P5, pad = "5", type = output }, { name = P6, pad = "6", type = passive }, { name = P7, pad = "7", type = power_in }, { name = P8, pad = "8", type = passive }, { name = P9, pad = "9", type = passive }, { name = P10, pad = "10", type = input }, { name = P11, pad = "11", type = input }, { name = P12, pad = "12", type = input }, { name = P13, pad = "13", type = input }, { name = P14, pad = "14", type = power_in }] }
+    part "SN74HC08N" = { manufacturer = "TI", description = "eligible command and chopper gating", package = DIP14,
+        pins = [{ name = P1, pad = "1", type = input }, { name = P2, pad = "2", type = input }, { name = P3, pad = "3", type = output }, { name = P4, pad = "4", type = input }, { name = P5, pad = "5", type = input }, { name = P6, pad = "6", type = output }, { name = P7, pad = "7", type = power_in }, { name = P8, pad = "8", type = passive }, { name = P9, pad = "9", type = input }, { name = P10, pad = "10", type = input }, { name = P11, pad = "11", type = passive }, { name = P12, pad = "12", type = input }, { name = P13, pad = "13", type = input }, { name = P14, pad = "14", type = power_in }] }
+    part "TLV3201AIDBVR" = { manufacturer = "TI", description = "push-pull rail-to-rail high speed chopper comparator", package = SOT5,
+        pins = [{ name = P1, pad = "1", type = output }, { name = P2, pad = "2", type = power_in }, { name = P3, pad = "3", type = input }, { name = P4, pad = "4", type = input }, { name = P5, pad = "5", type = power_in }] }
+    part "TC4427ACPA" = { manufacturer = "Microchip", description = "12V dual non-inverting MOSFET driver", package = DIP8,
+        pins = [{ name = P1, pad = "1", type = passive }, { name = P2, pad = "2", type = input }, { name = P3, pad = "3", type = power_in }, { name = P4, pad = "4", type = input }, { name = P5, pad = "5", type = output }, { name = P6, pad = "6", type = power_in }, { name = P7, pad = "7", type = output }, { name = P8, pad = "8", type = passive }] }
+    part "VOM1271T" = { manufacturer = "Vishay", description = "photovoltaic gate drive; pins 4 positive and 3 negative", package = VOM4,
+        pins = [{ name = P1, pad = "1", type = passive }, { name = P2, pad = "2", type = passive }, { name = P3, pad = "3", type = passive }, { name = P4, pad = "4", type = passive }] }
+    part "SN74LVC1G17DBVR" = { manufacturer = "TI", description = "Schmitt buffer for external manual arming", package = SOT5,
+        pins = [{ name = P1, pad = "1", type = passive }, { name = P2, pad = "2", type = input }, { name = P3, pad = "3", type = power_in }, { name = P4, pad = "4", type = output }, { name = P5, pad = "5", type = power_in }] }
+    part "IRFB4115PBF" = { manufacturer = "Infineon", description = "150V driven low-side switch; metal tab is drain", package = TO220,
+        pins = [{ name = P1, pad = "1", type = passive }, { name = P2, pad = "2", type = passive }, { name = P3, pad = "3", type = passive }] }
+    part "IRL540NPBF" = { manufacturer = "Infineon", description = "100V logic level floating bypass; positive drain in flyback", package = TO220,
+        pins = [{ name = P1, pad = "1", type = passive }, { name = P2, pad = "2", type = passive }, { name = P3, pad = "3", type = passive }] }
+    part "2N7002,215" = { manufacturer = "Nexperia", description = "inhibits manual arming with active release request", package = SOT3,
+        pins = [{ name = P1, pad = "1", type = passive }, { name = P2, pad = "2", type = passive }, { name = P3, pad = "3", type = passive }] }
+    part "SB5100-E3/54" = { manufacturer = "Vishay", description = "100V Schottky flywheel; pin1 stripe kathode at dump node", package = DO201,
+        pins = [{ name = P1, pad = "1", type = passive }, { name = P2, pad = "2", type = passive }] }
+    part "WSLP2512R0300FEA" = { category = resistor, prefix = "R", manufacturer = "Vishay", description = "30 milliohm 1% shunt; Kelvin sense traces", package = R2512,
+        pins = [{ name = P1, pad = "1", type = passive }, { name = P2, pad = "2", type = passive }] }
+    part "RC0805FR-0719K1L" = { category = resistor, prefix = "R", manufacturer = "Yageo", description = "regulation reference injection", package = BR0805,
+        pins = [{ name = P1, pad = "1", type = passive }, { name = P2, pad = "2", type = passive }] }
+    part "RC0805FR-0729K4L" = { category = resistor, prefix = "R", manufacturer = "Yageo", description = "pull request injection", package = BR0805,
+        pins = [{ name = P1, pad = "1", type = passive }, { name = P2, pad = "2", type = passive }] }
+    part "RC0805FR-0710KL" = { category = resistor, prefix = "R", manufacturer = "Yageo", description = "threshold pull-down", package = BR0805,
+        pins = [{ name = P1, pad = "1", type = passive }, { name = P2, pad = "2", type = passive }] }
+    part "RC0805FR-07634KL" = { category = resistor, prefix = "R", manufacturer = "Yageo", description = "positive feedback sets hysteresis", package = BR0805,
+        pins = [{ name = P1, pad = "1", type = passive }, { name = P2, pad = "2", type = passive }] }
+    part "RC0805FR-07150KL" = { category = resistor, prefix = "R", manufacturer = "Yageo", description = "24V UV divider high", package = BR0805,
+        pins = [{ name = P1, pad = "1", type = passive }, { name = P2, pad = "2", type = passive }] }
+    part "RC0805FR-0764K9L" = { category = resistor, prefix = "R", manufacturer = "Yageo", description = "12V UV divider high", package = BR0805,
+        pins = [{ name = P1, pad = "1", type = passive }, { name = P2, pad = "2", type = passive }] }
+    part "RC0805FR-071KL" = { category = resistor, prefix = "R", manufacturer = "Yageo", description = "energize stop comparator bus through NC loop", package = BR0805,
+        pins = [{ name = P1, pad = "1", type = passive }, { name = P2, pad = "2", type = passive }] }
+    part "RC0805FR-0722KL" = { category = resistor, prefix = "R", manufacturer = "Yageo", description = "loss of external NC loop clears latch", package = BR0805,
+        pins = [{ name = P1, pad = "1", type = passive }, { name = P2, pad = "2", type = passive }] }
+    part "RC0805FR-0747KL" = { category = resistor, prefix = "R", manufacturer = "Yageo", description = "fail low", package = BR0805,
+        pins = [{ name = P1, pad = "1", type = passive }, { name = P2, pad = "2", type = passive }] }
+    part "RC0805FR-0710RL" = { category = resistor, prefix = "R", manufacturer = "Yageo", description = "Q1 gate stopper", package = BR0805,
+        pins = [{ name = P1, pad = "1", type = passive }, { name = P2, pad = "2", type = passive }] }
+    part "RC0805FR-07100RL" = { category = resistor, prefix = "R", manufacturer = "Yageo", description = "isolate ADC acquisition", package = BR0805,
+        pins = [{ name = P1, pad = "1", type = passive }, { name = P2, pad = "2", type = passive }] }
+    part "RC0805FR-074K7L" = { category = resistor, prefix = "R", manufacturer = "Yageo", description = "active-low applied feedback pull-up", package = BR0805,
+        pins = [{ name = P1, pad = "1", type = passive }, { name = P2, pad = "2", type = passive }] }
+    part "RC0805FR-07330RL" = { category = resistor, prefix = "R", manufacturer = "Yageo", description = "contact input impedance", package = BR0805,
+        pins = [{ name = P1, pad = "1", type = passive }, { name = P2, pad = "2", type = passive }] }
+    part "RC0805FR-0710ML" = { category = resistor, prefix = "R", manufacturer = "Yageo", description = "weak floating pulldown; check actual Vgs at temperature", package = BR0805,
+        pins = [{ name = P1, pad = "1", type = passive }, { name = P2, pad = "2", type = passive }] }
+    part "C0805C104K5RACTU" = { category = capacitor, prefix = "C", manufacturer = "KEMET", description = "100 nF 50 V X7R", package = BR0805,
+        pins = [{ name = P1, pad = "1", type = passive }, { name = P2, pad = "2", type = passive }] }
+    part "C1210C106K4RACTU" = { category = capacitor, prefix = "C", manufacturer = "KEMET", description = "10 uF 16V gate driver local reservoir", package = C1210,
+        pins = [{ name = P1, pad = "1", type = passive }, { name = P2, pad = "2", type = passive }] }
+    part "C0805C471J5GACTU" = { category = capacitor, prefix = "C", manufacturer = "KEMET", description = "470 pF SAR filter", package = BR0805,
+        pins = [{ name = P1, pad = "1", type = passive }, { name = P2, pad = "2", type = passive }] }
+    part "C0805C105K4RACTU" = { category = capacitor, prefix = "C", manufacturer = "KEMET", description = "1 uF 16V logic reservoir", package = BR0805,
+        pins = [{ name = P1, pad = "1", type = passive }, { name = P2, pad = "2", type = passive }] }
+    part "RC0805FR-07100KL" = { category = resistor, prefix = "R", manufacturer = "Yageo", description = "overcurrent threshold divider", package = BR0805,
+        pins = [{ name = P1, pad = "1", type = passive }, { name = P2, pad = "2", type = passive }] }
+    part "RC0805FR-07910RL" = { category = resistor, prefix = "R", manufacturer = "Yageo", description = "910 ohm LED ballast", package = BR0805,
+        pins = [{ name = P1, pad = "1", type = passive }, { name = P2, pad = "2", type = passive }] }
+    sheet main {
+        component BR_R26 = { part = "RC0805FR-0710KL" }
+        component BR_R27 = { part = "RC0805FR-07100KL" }
+        component BR_J1 = { part = "26-60-4020" }
+        component BR_J2 = { part = "26-60-4020" }
+        component BR_J3 = { part = "26-60-4020" }
+        component BR_J4 = { part = "26-60-4020" }
+        component BR_J5 = { part = "M20-9990245" }
+        component BR_J6 = { part = "M20-9990945" }
+        component BR_J7 = { part = "M20-9990345" }
+        component BR_J8 = { part = "M20-9990245" }
+        component BR_J9 = { part = "M20-9990245" }
+        component BR_U1 = { part = "INA240A1D" }
+        component BR_U2 = { part = "TLV3011AIDBVR" }
+        component BR_U3 = { part = "TLV3011AIDBVR" }
+        component BR_U4 = { part = "TLV3011AIDBVR" }
+        component BR_U5 = { part = "TLV803EA29RDBZR" }
+        component BR_U6 = { part = "SN74HC74N" }
+        component BR_U7 = { part = "SN74HC08N" }
+        component BR_U8 = { part = "TLV3201AIDBVR" }
+        component BR_U9 = { part = "TC4427ACPA" }
+        component BR_U10 = { part = "VOM1271T" }
+        component BR_U11 = { part = "SN74LVC1G17DBVR" }
+        component BR_Q1 = { part = "IRFB4115PBF" }
+        component BR_Q2 = { part = "IRL540NPBF" }
+        component BR_Q3 = { part = "2N7002,215" }
+        component BR_D1 = { part = "SB5100-E3/54" }
+        component BR_RS1 = { part = "WSLP2512R0300FEA" }
+        component BR_R1 = { part = "RC0805FR-0719K1L" }
+        component BR_R2 = { part = "RC0805FR-0729K4L" }
+        component BR_R3 = { part = "RC0805FR-0710KL" }
+        component BR_R4 = { part = "RC0805FR-07634KL" }
+        component BR_R5 = { part = "RC0805FR-07150KL" }
+        component BR_R6 = { part = "RC0805FR-0710KL" }
+        component BR_R7 = { part = "RC0805FR-0764K9L" }
+        component BR_R8 = { part = "RC0805FR-0710KL" }
+        component BR_R9 = { part = "RC0805FR-071KL" }
+        component BR_R10 = { part = "RC0805FR-0722KL" }
+        component BR_R11 = { part = "RC0805FR-0747KL" }
+        component BR_R12 = { part = "RC0805FR-0747KL" }
+        component BR_R13 = { part = "RC0805FR-0710KL" }
+        component BR_R14 = { part = "RC0805FR-0747KL" }
+        component BR_R15 = { part = "RC0805FR-0710KL" }
+        component BR_R16 = { part = "RC0805FR-0710KL" }
+        component BR_R17 = { part = "RC0805FR-0710RL" }
+        component BR_R18 = { part = "RC0805FR-0710KL" }
+        component BR_R19 = { part = "RC0805FR-07910RL" }
+        component BR_R20 = { part = "RC0805FR-07100RL" }
+        component BR_R21 = { part = "RC0805FR-074K7L" }
+        component BR_R22 = { part = "RC0805FR-074K7L" }
+        component BR_R23 = { part = "RC0805FR-07330RL" }
+        component BR_R24 = { part = "RC0805FR-07330RL" }
+        component BR_R25 = { part = "RC0805FR-0710ML" }
+        component BR_C1 = { part = "C0805C104K5RACTU" }
+        component BR_C2 = { part = "C0805C104K5RACTU" }
+        component BR_C3 = { part = "C0805C104K5RACTU" }
+        component BR_C4 = { part = "C0805C104K5RACTU" }
+        component BR_C5 = { part = "C0805C104K5RACTU" }
+        component BR_C6 = { part = "C0805C104K5RACTU" }
+        component BR_C7 = { part = "C0805C104K5RACTU" }
+        component BR_C8 = { part = "C0805C104K5RACTU" }
+        component BR_C9 = { part = "C0805C104K5RACTU" }
+        component BR_C10 = { part = "C0805C104K5RACTU" }
+        component BR_C11 = { part = "C0805C104K5RACTU" }
+        component BR_C15 = { part = "C0805C104K5RACTU" }
+        component BR_C12 = { part = "C1210C106K4RACTU" }
+        component BR_C13 = { part = "C0805C471J5GACTU" }
+        component BR_C14 = { part = "C0805C105K4RACTU" }
+        net GND = { power_flag = true }
+        net BR_V3V3 = { power_flag = true }
+        net BR_SUP24 = { power_flag = true }
+        net BR_AUX12 = { power_flag = true }
+        connect = [net.BR_FUSED24, BR_J1.P1, BR_J4.P1]
+        connect = [net.GND, BR_R27.P2, BR_J1.P2, BR_J6.P2, BR_J6.P9, BR_J7.P2, BR_J8.P2, BR_U1.P2, BR_U1.P3, BR_U1.P7, BR_U2.P2, BR_U3.P2, BR_U4.P2, BR_U5.P2, BR_U6.P7, BR_U6.P11, BR_U6.P12, BR_U7.P7, BR_U7.P9, BR_U7.P10, BR_U7.P12, BR_U7.P13, BR_U8.P2, BR_U9.P3, BR_U10.P2, BR_U11.P3, BR_Q1.P3, BR_Q3.P2, BR_R3.P2, BR_R6.P2, BR_R8.P2, BR_R10.P2, BR_R11.P2, BR_R12.P2, BR_R14.P2, BR_R15.P2, BR_R16.P2, BR_R18.P2, BR_C1.P2, BR_C2.P2, BR_C3.P2, BR_C4.P2, BR_C5.P2, BR_C6.P2, BR_C7.P2, BR_C8.P2, BR_C9.P2, BR_C10.P2, BR_C11.P2, BR_C15.P2, BR_C12.P2, BR_C13.P2, BR_C14.P2]
+        connect = [net.BR_COIL_P, BR_J2.P1, BR_U1.P1, BR_RS1.P2]
+        connect = [net.BR_SW, BR_J2.P2, BR_Q1.P2, BR_D1.P2]
+        connect = [net.BR_DUMP, BR_J3.P1, BR_Q2.P2, BR_D1.P1]
+        connect = [net.BR_SUP24, BR_J3.P2, BR_J4.P2, BR_U1.P8, BR_U10.P3, BR_Q2.P3, BR_RS1.P1, BR_R5.P1, BR_R25.P2, BR_C15.P1]
+        connect = [net.BR_V3V3, BR_J5.P1, BR_J6.P1, BR_U1.P6, BR_U2.P6, BR_U3.P6, BR_U4.P6, BR_U5.P3, BR_U6.P4, BR_U6.P10, BR_U6.P13, BR_U6.P14, BR_U7.P14, BR_U8.P5, BR_U11.P5, BR_R9.P1, BR_R13.P2, BR_R21.P1, BR_R22.P1, BR_C1.P1, BR_C2.P1, BR_C3.P1, BR_C4.P1, BR_C5.P1, BR_C6.P1, BR_C7.P1, BR_C8.P1, BR_C10.P1, BR_C14.P1]
+        connect = [net.BR_ARM_BTN, BR_J5.P2, BR_U11.P2, BR_R14.P1, BR_C11.P1]
+        connect = [net.BR_REQUEST, BR_J6.P3, BR_U7.P2, BR_Q3.P1, BR_R11.P1]
+        connect = [net.BR_PULL, BR_J6.P4, BR_R2.P1, BR_R12.P1]
+        connect = [net.BR_ADC, BR_J6.P5, BR_R20.P2, BR_C13.P1]
+        connect = [net.BR_E, BR_J6.P6, BR_R21.P2, BR_R23.P1]
+        connect = [net.BR_R, BR_J6.P7, BR_R22.P2, BR_R24.P1]
+        connect = [net.BR_ARMED, BR_J6.P8, BR_U6.P5, BR_U7.P1]
+        connect = [net.BR_ESW, BR_J7.P1, BR_R23.P2]
+        connect = [net.BR_RSW, BR_J7.P3, BR_R24.P2]
+        connect = [net.BR_AUX12, BR_J8.P1, BR_U9.P6, BR_R7.P1, BR_C9.P1, BR_C12.P1]
+        connect = [net.BR_STOP_SRC, BR_J9.P1, BR_R9.P2]
+        connect = [net.BR_CLR_N, BR_J9.P2, BR_U2.P1, BR_U3.P1, BR_U4.P1, BR_U5.P1, BR_U6.P1, BR_R10.P1]
+        connect = [net.BR_CS, BR_U1.P5, BR_U2.P4, BR_U8.P4, BR_R20.P1]
+        connect = [net.BR_REF, BR_R26.P1, BR_U2.P5, BR_R1.P1]
+        connect = [net.BR_UV24, BR_U3.P3, BR_R5.P2, BR_R6.P1]
+        connect = [net.BR_REF24, BR_U3.P4, BR_U3.P5]
+        connect = [net.BR_UV12, BR_U4.P3, BR_R7.P2, BR_R8.P1]
+        connect = [net.BR_REF12, BR_U4.P4, BR_U4.P5]
+        connect = [net.BR_NREQ, BR_U6.P2, BR_Q3.P3, BR_R13.P1]
+        connect = [net.BR_CLK, BR_U6.P3, BR_U11.P4]
+        connect = [net.BR_PERMIT, BR_U7.P3, BR_U7.P4, BR_U9.P4, BR_R16.P1]
+        connect = [net.BR_CHOP, BR_U7.P5, BR_U8.P1, BR_R4.P1]
+        connect = [net.BR_RUN, BR_U7.P6, BR_U9.P2, BR_R15.P1]
+        connect = [net.BR_THR, BR_U8.P3, BR_R1.P2, BR_R2.P2, BR_R3.P1, BR_R4.P2]
+        connect = [net.BR_PVDR, BR_U9.P5, BR_R19.P1]
+        connect = [net.BR_GATE_DR, BR_U9.P7, BR_R17.P1]
+        connect = [net.BR_PVLED, BR_U10.P1, BR_R19.P2]
+        connect = [net.BR_Q2_GATE, BR_U10.P4, BR_Q2.P1, BR_R25.P1]
+        connect = [net.BR_Q1_GATE, BR_Q1.P1, BR_R17.P2, BR_R18.P1]
+        connect = [net.BR_TRIP, BR_U2.P3, BR_R26.P2, BR_R27.P1]
+        no_erc = [BR_U1.P4, BR_U6.P6, BR_U6.P8, BR_U6.P9, BR_U7.P8, BR_U7.P11, BR_U9.P1, BR_U9.P8, BR_U11.P1]
+    }
+}

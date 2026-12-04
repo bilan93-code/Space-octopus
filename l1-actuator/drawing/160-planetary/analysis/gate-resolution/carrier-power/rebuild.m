@@ -1,0 +1,1 @@
+a=char(strtrim(fileread('placed.layout')));cu=char(fileread('routed-copper.inc'));assert(a(end)=='}'&&contains(cu,'pour ')&&contains(cu,'track '));f=fopen('power_carrier.circuit.layout','w');fprintf(f,'%s\n%s}\n',strtrim(a(1:end-1)),cu);fclose(f);

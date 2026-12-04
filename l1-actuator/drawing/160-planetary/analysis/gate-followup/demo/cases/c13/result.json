@@ -1,0 +1,65 @@
+[
+  {
+    "path": "/workspace/l1-actuator/drawing/160-planetary/analysis/gate-followup/demo/cases/c13/cell.circuit",
+    "passed": true,
+    "errors": 0,
+    "warnings": 0,
+    "findings": [],
+    "measurements": [
+      {
+        "simulation": "switching",
+        "name": "active_VDS_max",
+        "value": 47.73057603126724,
+        "unit": "V"
+      },
+      {
+        "simulation": "switching",
+        "name": "active_pin_max",
+        "value": 12.015672083618654,
+        "unit": "V"
+      },
+      {
+        "simulation": "switching",
+        "name": "active_pin_min",
+        "value": -0.16729906818584242,
+        "unit": "V"
+      },
+      {
+        "simulation": "switching",
+        "name": "die_max",
+        "value": 0.5611376932618057,
+        "unit": "V"
+      },
+      {
+        "simulation": "switching",
+        "name": "die_min",
+        "value": -1.5809338376840572,
+        "unit": "V"
+      },
+      {
+        "simulation": "switching",
+        "name": "on_gate",
+        "value": 11.996144033631378,
+        "unit": "V"
+      },
+      {
+        "simulation": "switching",
+        "name": "pin_max",
+        "value": 0.2817236017629696,
+        "unit": "V"
+      },
+      {
+        "simulation": "switching",
+        "name": "pin_min",
+        "value": -1.102755164426405,
+        "unit": "V"
+      }
+    ],
+    "ran": [
+      "compile",
+      "erc",
+      "review",
+      "simulation:switching"
+    ]
+  }
+]

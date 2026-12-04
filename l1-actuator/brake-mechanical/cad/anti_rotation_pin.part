@@ -1,0 +1,14 @@
+runmat 0.7
+std 1
+part anti_rotation_pin {
+    sketch stem on origin.xy {
+        outer = circle(center = [0.000000 mm, 0.000000 mm], radius = 3.998000 mm)
+        inner = circle(center = [0.000000 mm, 0.000000 mm], radius = 0.500000 mm)
+    }
+    feature body = extrude(profile = sketch.stem, distance = 39.200000 mm, mode = new)
+    sketch tap_pilot on origin.xy {
+        tap_drill = circle(center = [0.000000 mm, 0.000000 mm], radius = 1.250000 mm)
+    }
+    feature socket = extrude(profile = sketch.tap_pilot, distance = 8.000000 mm, mode = cut)
+    output anti_rotation_pin = { body = feature.body.body }
+}

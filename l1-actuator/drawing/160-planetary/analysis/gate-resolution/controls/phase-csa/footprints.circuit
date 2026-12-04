@@ -1,0 +1,22 @@
+runmat 0.7
+std 1
+
+footprint BR0805 = {
+    pads = [
+        { number = "1", shape = rect, layers = smd, size = [1.050, 1.400], at = [-0.9500, 0.0000] },
+        { number = "2", shape = rect, layers = smd, size = [1.050, 1.400], at = [0.9500, 0.0000] }
+    ],
+    courtyard = rect([-1.65, -0.95], [1.65, 0.95])
+}
+
+footprint SOT5 = {
+    pads = [
+        { number = "1", shape = rect, layers = smd, size = [1.000, 0.600], at = [-1.2500, 0.9500] },
+        { number = "2", shape = rect, layers = smd, size = [1.000, 0.600], at = [-1.2500, 0.0000] },
+        { number = "3", shape = rect, layers = smd, size = [1.000, 0.600], at = [-1.2500, -0.9500] },
+        { number = "4", shape = rect, layers = smd, size = [1.000, 0.600], at = [1.2500, -0.9500] },
+        { number = "5", shape = rect, layers = smd, size = [1.000, 0.600], at = [1.2500, 0.9500] }
+    ],
+    courtyard = rect([-2.00, -1.70], [2.00, 1.70])
+}
+

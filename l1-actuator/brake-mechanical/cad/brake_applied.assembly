@@ -1,0 +1,223 @@
+runmat 0.7
+std 1
+assembly brake_applied {
+    use part pot_yoke as stator {
+        placement = { placement = offset, offset = { translation = [0.000000 mm, 0.000000 mm, 0.000000 mm] } }
+    }
+    use part winding_envelope as winding {
+        placement = { placement = offset, offset = { translation = [0.000000 mm, 0.000000 mm, 11.320000 mm] } }
+    }
+    use part winding_former as former {
+        placement = { placement = offset, offset = { translation = [0.000000 mm, 0.000000 mm, 10.400000 mm] } }
+    }
+    use part shaft_hub as hub {
+        placement = { placement = offset, offset = { translation = [0.000000 mm, 0.000000 mm, 31.980000 mm] } }
+    }
+    use part rotor_disc as disc {
+        placement = { placement = offset, offset = { translation = [0.000000 mm, 0.000000 mm, 52.380000 mm] } }
+    }
+    use part rotor_flexure as diaphragm {
+        placement = { placement = offset, offset = { translation = [0.000000 mm, 0.000000 mm, 51.980000 mm] } }
+    }
+    use part armature as moving_iron {
+        placement = { placement = offset, offset = { translation = [0.000000 mm, 0.000000 mm, 40.380000 mm] } }
+    }
+    use part liner_moving as moving_pad {
+        placement = { placement = offset, offset = { translation = [0.000000 mm, 0.000000 mm, 50.380000 mm] } }
+    }
+    use part keeper_moving as moving_retainer {
+        placement = { placement = offset, offset = { translation = [0.000000 mm, 0.000000 mm, 50.380000 mm] } }
+    }
+    use part liner_fixed as fixed_pad {
+        placement = { placement = offset, offset = { translation = [0.000000 mm, 0.000000 mm, 55.380000 mm] } }
+    }
+    use part keeper_fixed as fixed_retainer {
+        placement = { placement = offset, offset = { translation = [0.000000 mm, 0.000000 mm, 55.930000 mm] } }
+    }
+    use part reaction_plate as front_reaction {
+        placement = { placement = offset, offset = { translation = [0.000000 mm, 0.000000 mm, 57.380000 mm] } }
+    }
+    use part spring_set as spring1 {
+        placement = { placement = offset, offset = { translation = [61.000000 mm, 0.000000 mm, 23.880000 mm] } }
+    }
+    use part diaphragm_rivet as riveti1 {
+        placement = { placement = offset, offset = { translation = [17.000000 mm, 0.000000 mm, 48.380000 mm] } }
+    }
+    use part diaphragm_rivet as riveto1 {
+        placement = { placement = offset, offset = { translation = [22.083648 mm, 12.750000 mm, 51.380000 mm] } }
+    }
+    use part mount_screw_envelope as mount1 {
+        placement = { placement = offset, offset = { translation = [56.291651 mm, 32.500000 mm, -10.620000 mm] } }
+    }
+    use part tie_sleeve as sleeve1 {
+        placement = { placement = offset, offset = { translation = [56.291651 mm, 32.500000 mm, 23.880000 mm] } }
+    }
+    use part keeper_fastener as moving_screw1 {
+        placement = { placement = offset, offset = { translation = [44.860116 mm, 25.900000 mm, 47.380000 mm] } }
+    }
+    use part keeper_fastener_reverse as fixed_screw1 {
+        placement = { placement = offset, offset = { translation = [44.860116 mm, 25.900000 mm, 55.430000 mm] } }
+    }
+    use part spring_set as spring2 {
+        placement = { placement = offset, offset = { translation = [30.500000 mm, 52.827550 mm, 23.880000 mm] } }
+    }
+    use part diaphragm_rivet as riveti2 {
+        placement = { placement = offset, offset = { translation = [8.500000 mm, 14.722432 mm, 48.380000 mm] } }
+    }
+    use part diaphragm_rivet as riveto2 {
+        placement = { placement = offset, offset = { translation = [0.000000 mm, 25.500000 mm, 51.380000 mm] } }
+    }
+    use part mount_screw_envelope as mount2 {
+        placement = { placement = offset, offset = { translation = [0.000000 mm, 65.000000 mm, -10.620000 mm] } }
+    }
+    use part tie_sleeve as sleeve2 {
+        placement = { placement = offset, offset = { translation = [0.000000 mm, 65.000000 mm, 23.880000 mm] } }
+    }
+    use part keeper_fastener as moving_screw2 {
+        placement = { placement = offset, offset = { translation = [0.000000 mm, 51.800000 mm, 47.380000 mm] } }
+    }
+    use part keeper_fastener_reverse as fixed_screw2 {
+        placement = { placement = offset, offset = { translation = [0.000000 mm, 51.800000 mm, 55.430000 mm] } }
+    }
+    use part spring_set as spring3 {
+        placement = { placement = offset, offset = { translation = [-30.500000 mm, 52.827550 mm, 23.880000 mm] } }
+    }
+    use part diaphragm_rivet as riveti3 {
+        placement = { placement = offset, offset = { translation = [-8.500000 mm, 14.722432 mm, 48.380000 mm] } }
+    }
+    use part diaphragm_rivet as riveto3 {
+        placement = { placement = offset, offset = { translation = [-22.083648 mm, 12.750000 mm, 51.380000 mm] } }
+    }
+    use part mount_screw_envelope as mount3 {
+        placement = { placement = offset, offset = { translation = [-56.291651 mm, 32.500000 mm, -10.620000 mm] } }
+    }
+    use part tie_sleeve as sleeve3 {
+        placement = { placement = offset, offset = { translation = [-56.291651 mm, 32.500000 mm, 23.880000 mm] } }
+    }
+    use part keeper_fastener as moving_screw3 {
+        placement = { placement = offset, offset = { translation = [-44.860116 mm, 25.900000 mm, 47.380000 mm] } }
+    }
+    use part keeper_fastener_reverse as fixed_screw3 {
+        placement = { placement = offset, offset = { translation = [-44.860116 mm, 25.900000 mm, 55.430000 mm] } }
+    }
+    use part spring_set as spring4 {
+        placement = { placement = offset, offset = { translation = [-61.000000 mm, 0.000000 mm, 23.880000 mm] } }
+    }
+    use part diaphragm_rivet as riveti4 {
+        placement = { placement = offset, offset = { translation = [-17.000000 mm, 0.000000 mm, 48.380000 mm] } }
+    }
+    use part diaphragm_rivet as riveto4 {
+        placement = { placement = offset, offset = { translation = [-22.083648 mm, -12.750000 mm, 51.380000 mm] } }
+    }
+    use part mount_screw_envelope as mount4 {
+        placement = { placement = offset, offset = { translation = [-56.291651 mm, -32.500000 mm, -10.620000 mm] } }
+    }
+    use part tie_sleeve as sleeve4 {
+        placement = { placement = offset, offset = { translation = [-56.291651 mm, -32.500000 mm, 23.880000 mm] } }
+    }
+    use part keeper_fastener as moving_screw4 {
+        placement = { placement = offset, offset = { translation = [-44.860116 mm, -25.900000 mm, 47.380000 mm] } }
+    }
+    use part keeper_fastener_reverse as fixed_screw4 {
+        placement = { placement = offset, offset = { translation = [-44.860116 mm, -25.900000 mm, 55.430000 mm] } }
+    }
+    use part spring_set as spring5 {
+        placement = { placement = offset, offset = { translation = [-30.500000 mm, -52.827550 mm, 23.880000 mm] } }
+    }
+    use part diaphragm_rivet as riveti5 {
+        placement = { placement = offset, offset = { translation = [-8.500000 mm, -14.722432 mm, 48.380000 mm] } }
+    }
+    use part diaphragm_rivet as riveto5 {
+        placement = { placement = offset, offset = { translation = [-0.000000 mm, -25.500000 mm, 51.380000 mm] } }
+    }
+    use part mount_screw_envelope as mount5 {
+        placement = { placement = offset, offset = { translation = [-0.000000 mm, -65.000000 mm, -10.620000 mm] } }
+    }
+    use part tie_sleeve as sleeve5 {
+        placement = { placement = offset, offset = { translation = [-0.000000 mm, -65.000000 mm, 23.880000 mm] } }
+    }
+    use part keeper_fastener as moving_screw5 {
+        placement = { placement = offset, offset = { translation = [-0.000000 mm, -51.800000 mm, 47.380000 mm] } }
+    }
+    use part keeper_fastener_reverse as fixed_screw5 {
+        placement = { placement = offset, offset = { translation = [-0.000000 mm, -51.800000 mm, 55.430000 mm] } }
+    }
+    use part spring_set as spring6 {
+        placement = { placement = offset, offset = { translation = [30.500000 mm, -52.827550 mm, 23.880000 mm] } }
+    }
+    use part diaphragm_rivet as riveti6 {
+        placement = { placement = offset, offset = { translation = [8.500000 mm, -14.722432 mm, 48.380000 mm] } }
+    }
+    use part diaphragm_rivet as riveto6 {
+        placement = { placement = offset, offset = { translation = [22.083648 mm, -12.750000 mm, 51.380000 mm] } }
+    }
+    use part mount_screw_envelope as mount6 {
+        placement = { placement = offset, offset = { translation = [56.291651 mm, -32.500000 mm, -10.620000 mm] } }
+    }
+    use part tie_sleeve as sleeve6 {
+        placement = { placement = offset, offset = { translation = [56.291651 mm, -32.500000 mm, 23.880000 mm] } }
+    }
+    use part keeper_fastener as moving_screw6 {
+        placement = { placement = offset, offset = { translation = [44.860116 mm, -25.900000 mm, 47.380000 mm] } }
+    }
+    use part keeper_fastener_reverse as fixed_screw6 {
+        placement = { placement = offset, offset = { translation = [44.860116 mm, -25.900000 mm, 55.430000 mm] } }
+    }
+    use part probe_carrier as optic1 {
+        placement = { placement = offset, offset = { translation = [44.547727 mm, 44.547727 mm, 53.800000 mm] } }
+    }
+    use part probe_locknut as jam_back1 {
+        placement = { placement = offset, offset = { translation = [44.547727 mm, 44.547727 mm, 54.380000 mm] } }
+    }
+    use part probe_locknut as jam_front1 {
+        placement = { placement = offset, offset = { translation = [44.547727 mm, 44.547727 mm, 64.380000 mm] } }
+    }
+    use part probe_carrier as optic2 {
+        placement = { placement = offset, offset = { translation = [-44.547727 mm, -44.547727 mm, 53.800000 mm] } }
+    }
+    use part probe_locknut as jam_back2 {
+        placement = { placement = offset, offset = { translation = [-44.547727 mm, -44.547727 mm, 54.380000 mm] } }
+    }
+    use part probe_locknut as jam_front2 {
+        placement = { placement = offset, offset = { translation = [-44.547727 mm, -44.547727 mm, 64.380000 mm] } }
+    }
+    use part anti_rotation_pin as guide1 {
+        placement = { placement = offset, offset = { translation = [58.921475 mm, 15.787962 mm, 11.880000 mm] } }
+    }
+    use part guide_retention_screw as guide_screw1 {
+        placement = { placement = offset, offset = { translation = [58.921475 mm, 15.787962 mm, 0.200000 mm] } }
+    }
+    use part anti_rotation_pin as guide2 {
+        placement = { placement = offset, offset = { translation = [-58.921475 mm, -15.787962 mm, 11.880000 mm] } }
+    }
+    use part guide_retention_screw as guide_screw2 {
+        placement = { placement = offset, offset = { translation = [-58.921475 mm, -15.787962 mm, 0.200000 mm] } }
+    }
+    use part liner_key as movekey1 {
+        placement = { placement = offset, offset = { translation = [49.100000 mm, 0.000000 mm, 47.880000 mm] } }
+    }
+    use part liner_key as fixedkey1 {
+        placement = { placement = offset, offset = { translation = [49.100000 mm, 0.000000 mm, 56.830000 mm] } }
+    }
+    use part travel_stop as stop1 {
+        placement = { placement = offset, offset = { translation = [26.500000 mm, 45.899346 mm, 38.800000 mm] } }
+    }
+    use part liner_key as movekey2 {
+        placement = { placement = offset, offset = { translation = [-24.550000 mm, 42.521847 mm, 47.880000 mm] } }
+    }
+    use part liner_key as fixedkey2 {
+        placement = { placement = offset, offset = { translation = [-24.550000 mm, 42.521847 mm, 56.830000 mm] } }
+    }
+    use part travel_stop as stop2 {
+        placement = { placement = offset, offset = { translation = [-53.000000 mm, 0.000000 mm, 38.800000 mm] } }
+    }
+    use part liner_key as movekey3 {
+        placement = { placement = offset, offset = { translation = [-24.550000 mm, -42.521847 mm, 47.880000 mm] } }
+    }
+    use part liner_key as fixedkey3 {
+        placement = { placement = offset, offset = { translation = [-24.550000 mm, -42.521847 mm, 56.830000 mm] } }
+    }
+    use part travel_stop as stop3 {
+        placement = { placement = offset, offset = { translation = [26.500000 mm, -45.899346 mm, 38.800000 mm] } }
+    }
+}

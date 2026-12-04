@@ -1,0 +1,18 @@
+id,observed,uncertainty,min,max,label,unit
+1,,,11.4,12.6,Regulated 12V auxiliary bench supply verified including uncertainty,V
+2,,,,80.0,Highest repetitive FET VDS including bus and ringing,V
+3,,,-3.0,,Lowest FET VGS,V
+4,,,,14.0,Highest FET VGS,V
+5,,,,0.5,Highest off-state Miller rebound,V
+6,,,4.5,,Lowest settled on-state FET VGS,V
+7,,,1,,Smallest physical nonoverlap including timing uncertainty,ns
+8,,,,5.0,Highest absolute shunt-referred error during aperture,mV
+9,,,,20.0,Highest absolute operating phase current,A
+10,,,220.0,,Lowest directed moving output torque at 1rpm,Nm
+11,,,,100.0,Hottest observed winding across hold and motion,degC
+12,,,4.889,,Lowest direct brake shaft torque across both directions and proof corners,Nm
+13,,,,250.0,Longest time to confirmed brake full release at specified pickup,ms
+14,,,,2.0,Highest brake coil peak across applicable pickup or protected fault tests,A
+15,,,,100.0,Hottest brake winding including afterheat,degC
+16,,,,,Largest blackout stopping travel limit to be entered for the actual fixture,deg
+17,,,,,Largest mechanical brake stop energy limit to be entered for the actual fixture,J

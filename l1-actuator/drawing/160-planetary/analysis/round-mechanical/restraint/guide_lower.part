@@ -1,0 +1,10 @@
+runmat 0.7
+std 1
+part guide_lower {
+    sketch plan on origin.xy {
+        outer = circle(center = [0 mm, 0 mm], radius = 3.0 mm)
+        inner = circle(center = [0 mm, 0 mm], radius = 2.45 mm)
+    }
+    feature body = extrude(profile = sketch.plan, distance = 6.900000 mm, mode = new)
+    output guide_lower = { body = feature.body.body, material = "material.PEEK" }
+}

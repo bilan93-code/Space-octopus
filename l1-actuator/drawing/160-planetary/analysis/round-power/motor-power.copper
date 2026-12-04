@@ -1,0 +1,173 @@
+    pour GND = { name = motor_return, layers = [In1.Cu], outline = [[68.2000,0.0000],[68.1065,3.5693],[67.8264,7.1288],[67.3603,10.6688],[66.7097,14.1796],[65.8761,17.6515],[64.8621,21.0750],[63.6702,24.4407],[62.3038,27.7394],[60.7666,30.9622],[59.0629,34.1000],[57.1973,37.1444],[55.1750,40.0870],[53.0014,42.9197],[50.6825,45.6347],[48.2247,48.2247],[45.6347,50.6825],[42.9197,53.0014],[40.0870,55.1750],[37.1444,57.1973],[34.1000,59.0629],[30.9622,60.7666],[27.7394,62.3038],[24.4407,63.6702],[21.0750,64.8621],[17.6515,65.8761],[14.1796,66.7097],[10.6688,67.3603],[7.1288,67.8264],[3.5693,68.1065],[0.0000,68.2000],[-3.5693,68.1065],[-7.1288,67.8264],[-10.6688,67.3603],[-14.1796,66.7097],[-17.6515,65.8761],[-21.0750,64.8621],[-24.4407,63.6702],[-27.7394,62.3038],[-30.9622,60.7666],[-34.1000,59.0629],[-37.1444,57.1973],[-40.0870,55.1750],[-42.9197,53.0014],[-45.6347,50.6825],[-48.2247,48.2247],[-50.6825,45.6347],[-53.0014,42.9197],[-55.1750,40.0870],[-57.1973,37.1444],[-59.0629,34.1000],[-60.7666,30.9622],[-62.3038,27.7394],[-63.6702,24.4407],[-64.8621,21.0750],[-65.8761,17.6515],[-66.7097,14.1796],[-67.3603,10.6688],[-67.8264,7.1288],[-68.1065,3.5693],[-68.2000,0.0000],[-68.1065,-3.5693],[-67.8264,-7.1288],[-67.3603,-10.6688],[-66.7097,-14.1796],[-65.8761,-17.6515],[-64.8621,-21.0750],[-63.6702,-24.4407],[-62.3038,-27.7394],[-60.7666,-30.9622],[-59.0629,-34.1000],[-57.1973,-37.1444],[-55.1750,-40.0870],[-53.0014,-42.9197],[-50.6825,-45.6347],[-48.2247,-48.2247],[-45.6347,-50.6825],[-42.9197,-53.0014],[-40.0870,-55.1750],[-37.1444,-57.1973],[-34.1000,-59.0629],[-30.9622,-60.7666],[-27.7394,-62.3038],[-24.4407,-63.6702],[-21.0750,-64.8621],[-17.6515,-65.8761],[-14.1796,-66.7097],[-10.6688,-67.3603],[-7.1288,-67.8264],[-3.5693,-68.1065],[-0.0000,-68.2000],[3.5693,-68.1065],[7.1288,-67.8264],[10.6688,-67.3603],[14.1796,-66.7097],[17.6515,-65.8761],[21.0750,-64.8621],[24.4407,-63.6702],[27.7394,-62.3038],[30.9622,-60.7666],[34.1000,-59.0629],[37.1444,-57.1973],[40.0870,-55.1750],[42.9197,-53.0014],[45.6347,-50.6825],[48.2247,-48.2247],[50.6825,-45.6347],[53.0014,-42.9197],[55.1750,-40.0870],[57.1973,-37.1444],[59.0629,-34.1000],[60.7666,-30.9622],[62.3038,-27.7394],[63.6702,-24.4407],[64.8621,-21.0750],[65.8761,-17.6515],[66.7097,-14.1796],[67.3603,-10.6688],[67.8264,-7.1288],[68.1065,-3.5693]], priority = 1, connect = solid }
+    pour VBUS = { name = bus_distribution, layers = [In2.Cu], outline = [[-56.0000,-2.0000],[-53.0000,31.0000],[-36.0000,47.0000],[34.0000,47.0000],[52.0000,35.0000],[55.0000,10.0000],[27.0000,-16.0000],[-16.0000,-16.0000],[-44.0000,-10.0000]], priority = 2, connect = solid }
+    pour VBUS = { name = terminal_1, layers = [F.Cu, B.Cu], outline = [[-54.0000,10.0000],[-44.0000,10.0000],[-44.0000,20.0000],[-54.0000,20.0000]], priority = 4, connect = solid }
+    pour GND = { name = terminal_2, layers = [F.Cu, B.Cu], outline = [[-53.0000,-12.0000],[-43.0000,-12.0000],[-43.0000,-2.0000],[-53.0000,-2.0000]], priority = 4, connect = solid }
+    pour PH_U = { name = terminal_3, layers = [F.Cu, B.Cu], outline = [[-42.0000,35.0000],[-32.0000,35.0000],[-32.0000,45.0000],[-42.0000,45.0000]], priority = 4, connect = solid }
+    pour PH_V = { name = terminal_4, layers = [F.Cu, B.Cu], outline = [[-5.0000,46.0000],[5.0000,46.0000],[5.0000,56.0000],[-5.0000,56.0000]], priority = 4, connect = solid }
+    pour PH_W = { name = terminal_5, layers = [F.Cu, B.Cu], outline = [[32.0000,35.0000],[42.0000,35.0000],[42.0000,45.0000],[32.0000,45.0000]], priority = 4, connect = solid }
+    track VBUS = { layer = F.Cu, width = 1.550, from = [-24.000, 20.000], to = [-24.000, 18.000] }
+    track VBUS = { layer = F.Cu, width = 1.950, from = [-24.000, 18.000], to = [-24.000, 12.500] }
+    track VBUS = { layer = F.Cu, width = 1.800, from = [-24.000, 12.500], to = [-24.000, 11.425] }
+    via VBUS = { at = [-24.750, 12.075], size = 0.650, drill = 0.300 }
+    via VBUS = { at = [-24.000, 12.075], size = 0.650, drill = 0.300 }
+    via VBUS = { at = [-23.250, 12.075], size = 0.650, drill = 0.300 }
+    via VBUS = { at = [-24.750, 12.775], size = 0.650, drill = 0.300 }
+    via VBUS = { at = [-24.000, 12.775], size = 0.650, drill = 0.300 }
+    via VBUS = { at = [-23.250, 12.775], size = 0.650, drill = 0.300 }
+    track GND = { layer = F.Cu, width = 1.800, from = [-24.000, 8.575], to = [-24.000, 6.975] }
+    via GND = { at = [-24.750, 6.975], size = 0.650, drill = 0.300 }
+    via GND = { at = [-24.000, 6.975], size = 0.650, drill = 0.300 }
+    via GND = { at = [-23.250, 6.975], size = 0.650, drill = 0.300 }
+    via GND = { at = [-24.750, 7.675], size = 0.650, drill = 0.300 }
+    via GND = { at = [-24.000, 7.675], size = 0.650, drill = 0.300 }
+    via GND = { at = [-23.250, 7.675], size = 0.650, drill = 0.300 }
+    track LS_U = { layer = F.Cu, width = 1.550, from = [-9.460, 20.000], to = [-9.460, 18.200] }
+    track LS_U = { layer = F.Cu, width = 2.900, from = [-9.460, 18.200], to = [-9.460, 16.155] }
+    track GND = { layer = F.Cu, width = 2.900, from = [-9.460, 10.445], to = [-11.260, 9.645] }
+    track GND = { layer = F.Cu, width = 2.900, from = [-11.260, 9.645], to = [-11.860, 9.295] }
+    via GND = { at = [-12.730, 8.595], size = 0.680, drill = 0.350 }
+    via GND = { at = [-11.950, 8.595], size = 0.680, drill = 0.350 }
+    via GND = { at = [-11.170, 8.595], size = 0.680, drill = 0.350 }
+    via GND = { at = [-10.390, 8.595], size = 0.680, drill = 0.350 }
+    via GND = { at = [-12.730, 9.395], size = 0.680, drill = 0.350 }
+    via GND = { at = [-11.950, 9.395], size = 0.680, drill = 0.350 }
+    via GND = { at = [-11.170, 9.395], size = 0.680, drill = 0.350 }
+    via GND = { at = [-10.390, 9.395], size = 0.680, drill = 0.350 }
+    track PH_U = { layer = F.Cu, width = 1.600, from = [-21.460, 20.000], to = [-21.460, 22.770] }
+    track PH_U = { layer = F.Cu, width = 2.400, from = [-21.460, 22.770], to = [-12.000, 22.770] }
+    track PH_U = { layer = F.Cu, width = 1.600, from = [-12.000, 22.770], to = [-12.000, 20.000] }
+    track PH_U = { layer = In3.Cu, width = 1.600, from = [-21.460, 20.000], to = [-21.460, 22.770] }
+    track PH_U = { layer = In3.Cu, width = 2.400, from = [-21.460, 22.770], to = [-12.000, 22.770] }
+    track PH_U = { layer = In3.Cu, width = 1.600, from = [-12.000, 22.770], to = [-12.000, 20.000] }
+    track VBUS = { layer = F.Cu, width = 1.550, from = [12.000, 20.000], to = [12.000, 18.000] }
+    track VBUS = { layer = F.Cu, width = 1.800, from = [12.000, 12.500], to = [12.000, 11.425] }
+    via VBUS = { at = [11.250, 12.075], size = 0.650, drill = 0.300 }
+    via VBUS = { at = [12.000, 12.075], size = 0.650, drill = 0.300 }
+    via VBUS = { at = [12.750, 12.075], size = 0.650, drill = 0.300 }
+    via VBUS = { at = [11.250, 12.775], size = 0.650, drill = 0.300 }
+    via VBUS = { at = [12.000, 12.775], size = 0.650, drill = 0.300 }
+    via VBUS = { at = [12.750, 12.775], size = 0.650, drill = 0.300 }
+    track GND = { layer = F.Cu, width = 1.800, from = [12.000, 8.575], to = [12.000, 6.975] }
+    via GND = { at = [11.250, 6.975], size = 0.650, drill = 0.300 }
+    via GND = { at = [12.000, 6.975], size = 0.650, drill = 0.300 }
+    via GND = { at = [12.750, 6.975], size = 0.650, drill = 0.300 }
+    via GND = { at = [11.250, 7.675], size = 0.650, drill = 0.300 }
+    via GND = { at = [12.000, 7.675], size = 0.650, drill = 0.300 }
+    via GND = { at = [12.750, 7.675], size = 0.650, drill = 0.300 }
+    track LS_V = { layer = F.Cu, width = 1.550, from = [26.540, 20.000], to = [26.540, 18.200] }
+    track LS_V = { layer = F.Cu, width = 2.900, from = [26.540, 18.200], to = [26.540, 13.855] }
+    track GND = { layer = F.Cu, width = 3.000, from = [26.540, 8.145], to = [26.540, 5.945] }
+    via GND = { at = [25.370, 6.145], size = 0.680, drill = 0.350 }
+    via GND = { at = [26.150, 6.145], size = 0.680, drill = 0.350 }
+    via GND = { at = [26.930, 6.145], size = 0.680, drill = 0.350 }
+    via GND = { at = [27.710, 6.145], size = 0.680, drill = 0.350 }
+    via GND = { at = [25.370, 6.945], size = 0.680, drill = 0.350 }
+    via GND = { at = [26.150, 6.945], size = 0.680, drill = 0.350 }
+    via GND = { at = [26.930, 6.945], size = 0.680, drill = 0.350 }
+    via GND = { at = [27.710, 6.945], size = 0.680, drill = 0.350 }
+    track PH_V = { layer = F.Cu, width = 1.600, from = [14.540, 20.000], to = [14.540, 22.770] }
+    track PH_V = { layer = F.Cu, width = 2.400, from = [14.540, 22.770], to = [24.000, 22.770] }
+    track PH_V = { layer = F.Cu, width = 1.600, from = [24.000, 22.770], to = [24.000, 20.000] }
+    track PH_V = { layer = In3.Cu, width = 1.600, from = [14.540, 20.000], to = [14.540, 22.770] }
+    track PH_V = { layer = In3.Cu, width = 2.400, from = [14.540, 22.770], to = [24.000, 22.770] }
+    track PH_V = { layer = In3.Cu, width = 1.600, from = [24.000, 22.770], to = [24.000, 20.000] }
+    track VBUS = { layer = F.Cu, width = 1.550, from = [-6.000, -1.000], to = [-6.000, -3.000] }
+    track VBUS = { layer = F.Cu, width = 1.950, from = [-6.000, -3.000], to = [-6.000, -8.500] }
+    track VBUS = { layer = F.Cu, width = 1.800, from = [-6.000, -8.500], to = [-6.000, -9.575] }
+    via VBUS = { at = [-6.750, -8.925], size = 0.650, drill = 0.300 }
+    via VBUS = { at = [-6.000, -8.925], size = 0.650, drill = 0.300 }
+    via VBUS = { at = [-5.250, -8.925], size = 0.650, drill = 0.300 }
+    via VBUS = { at = [-6.750, -8.225], size = 0.650, drill = 0.300 }
+    via VBUS = { at = [-6.000, -8.225], size = 0.650, drill = 0.300 }
+    via VBUS = { at = [-5.250, -8.225], size = 0.650, drill = 0.300 }
+    track GND = { layer = F.Cu, width = 1.800, from = [-6.000, -12.425], to = [-6.000, -14.025] }
+    via GND = { at = [-6.750, -14.025], size = 0.650, drill = 0.300 }
+    via GND = { at = [-6.000, -14.025], size = 0.650, drill = 0.300 }
+    via GND = { at = [-5.250, -14.025], size = 0.650, drill = 0.300 }
+    via GND = { at = [-6.750, -13.325], size = 0.650, drill = 0.300 }
+    via GND = { at = [-6.000, -13.325], size = 0.650, drill = 0.300 }
+    via GND = { at = [-5.250, -13.325], size = 0.650, drill = 0.300 }
+    track LS_W = { layer = F.Cu, width = 1.550, from = [8.540, -1.000], to = [8.540, -2.800] }
+    track LS_W = { layer = F.Cu, width = 2.900, from = [8.540, -2.800], to = [8.540, -7.145] }
+    track GND = { layer = F.Cu, width = 3.000, from = [8.540, -12.855], to = [8.540, -15.055] }
+    via GND = { at = [7.370, -14.855], size = 0.680, drill = 0.350 }
+    via GND = { at = [8.150, -14.855], size = 0.680, drill = 0.350 }
+    via GND = { at = [8.930, -14.855], size = 0.680, drill = 0.350 }
+    via GND = { at = [9.710, -14.855], size = 0.680, drill = 0.350 }
+    via GND = { at = [7.370, -14.055], size = 0.680, drill = 0.350 }
+    via GND = { at = [8.150, -14.055], size = 0.680, drill = 0.350 }
+    via GND = { at = [8.930, -14.055], size = 0.680, drill = 0.350 }
+    via GND = { at = [9.710, -14.055], size = 0.680, drill = 0.350 }
+    track PH_W = { layer = F.Cu, width = 1.600, from = [-3.460, -1.000], to = [-3.460, 1.770] }
+    track PH_W = { layer = F.Cu, width = 2.400, from = [-3.460, 1.770], to = [6.000, 1.770] }
+    track PH_W = { layer = F.Cu, width = 1.600, from = [6.000, 1.770], to = [6.000, -1.000] }
+    track PH_W = { layer = In3.Cu, width = 1.600, from = [-3.460, -1.000], to = [-3.460, 1.770] }
+    track PH_W = { layer = In3.Cu, width = 2.400, from = [-3.460, 1.770], to = [6.000, 1.770] }
+    track PH_W = { layer = In3.Cu, width = 1.600, from = [6.000, 1.770], to = [6.000, -1.000] }
+    track VBUS = { layer = B.Cu, width = 4.000, from = [-49.000, 15.000], to = [-49.000, 25.000] }
+    track VBUS = { layer = B.Cu, width = 4.000, from = [-49.000, 25.000], to = [-43.000, 31.000] }
+    track VBUS = { layer = B.Cu, width = 4.000, from = [-43.000, 31.000], to = [-31.750, 31.000] }
+    track VBUS = { layer = B.Cu, width = 4.000, from = [-31.750, 31.000], to = [-22.750, 40.000] }
+    track VBUS = { layer = B.Cu, width = 4.000, from = [-22.750, 40.000], to = [-18.750, 36.000] }
+    track VBUS = { layer = B.Cu, width = 4.000, from = [-18.750, 36.000], to = [10.250, 36.000] }
+    track VBUS = { layer = B.Cu, width = 4.000, from = [10.250, 36.000], to = [14.250, 40.000] }
+    track VBUS = { layer = B.Cu, width = 4.000, from = [14.250, 40.000], to = [20.300, 33.950] }
+    track VBUS = { layer = B.Cu, width = 4.000, from = [20.300, 33.950], to = [26.000, 33.950] }
+    track VBUS = { layer = B.Cu, width = 4.000, from = [26.000, 33.950], to = [29.000, 31.000] }
+    track VBUS = { layer = B.Cu, width = 4.000, from = [29.000, 31.000], to = [32.250, 31.000] }
+    track VBUS = { layer = B.Cu, width = 4.000, from = [32.250, 31.000], to = [41.250, 22.000] }
+    track VBUS = { layer = F.Cu, width = 2.200, from = [-37.000, 19.450], to = [-41.500, 19.450] }
+    track VBUS = { layer = F.Cu, width = 2.200, from = [-41.500, 19.450], to = [-45.950, 15.000] }
+    track GND = { layer = F.Cu, width = 2.200, from = [-37.000, 14.550], to = [-39.000, 14.550] }
+    via GND = { at = [-40.200, 14.125], size = 0.680, drill = 0.350 }
+    via GND = { at = [-39.400, 14.125], size = 0.680, drill = 0.350 }
+    via GND = { at = [-38.600, 14.125], size = 0.680, drill = 0.350 }
+    via GND = { at = [-40.200, 14.975], size = 0.680, drill = 0.350 }
+    via GND = { at = [-39.400, 14.975], size = 0.680, drill = 0.350 }
+    via GND = { at = [-38.600, 14.975], size = 0.680, drill = 0.350 }
+    track VBUS = { layer = B.Cu, width = 1.550, from = [-24.000, 20.000], to = [-24.000, 16.900] }
+    track VBUS = { layer = B.Cu, width = 1.550, from = [12.000, 20.000], to = [12.000, 16.900] }
+    track VBUS = { layer = B.Cu, width = 1.550, from = [-6.000, -1.000], to = [-6.000, -4.100] }
+    track PH_W = { layer = B.Cu, width = 1.550, from = [6.000, -1.000], to = [6.000, -4.100] }
+    track PH_U = { layer = F.Cu, width = 3.2, from = [-18.5, 22.77], to = [-19, 29.5] }
+    track PH_U = { layer = F.Cu, width = 3.2, from = [-19, 29.5], to = [-21, 32] }
+    track PH_U = { layer = F.Cu, width = 3.2, from = [-21, 32], to = [-37, 40] }
+    track PH_V = { layer = F.Cu, width = 3.2, from = [17.5, 22.77], to = [17, 32] }
+    track PH_V = { layer = F.Cu, width = 3.2, from = [17, 32], to = [11, 38] }
+    track PH_V = { layer = F.Cu, width = 3.2, from = [11, 38], to = [0, 51] }
+    track PH_U = { layer = In3.Cu, width = 3.2, from = [-18.5, 22.77], to = [-19, 29.5] }
+    track PH_U = { layer = In3.Cu, width = 3.2, from = [-19, 29.5], to = [-21, 32] }
+    track PH_U = { layer = In3.Cu, width = 3.2, from = [-21, 32], to = [-37, 40] }
+    track PH_V = { layer = In3.Cu, width = 3.2, from = [17.5, 22.77], to = [17, 32] }
+    track PH_V = { layer = In3.Cu, width = 3.2, from = [17, 32], to = [11, 38] }
+    track PH_V = { layer = In3.Cu, width = 3.2, from = [11, 38], to = [0, 51] }
+    track PH_W = { layer = In3.Cu, width = 3.2, from = [-0.5, 1.77], to = [1, -3.5] }
+    track PH_W = { layer = In3.Cu, width = 3.2, from = [1, -3.5], to = [2.5, -4.5] }
+    track PH_W = { layer = In3.Cu, width = 3.2, from = [2.5, -4.5], to = [10, -4] }
+    track PH_W = { layer = In3.Cu, width = 3.2, from = [10, -4], to = [11.5, -2] }
+    track PH_W = { layer = In3.Cu, width = 3.2, from = [11.5, -2], to = [12, 1] }
+    track PH_W = { layer = In3.Cu, width = 3.2, from = [12, 1], to = [29.5, 18.5] }
+    track PH_W = { layer = In3.Cu, width = 3.2, from = [29.5, 18.5], to = [37, 40] }
+    track VBUS = { layer = B.Cu, width = 3.2, from = [-24, 16.9], to = [-38, 17] }
+    track VBUS = { layer = B.Cu, width = 3.2, from = [-38, 17], to = [-41, 17.5] }
+    track VBUS = { layer = B.Cu, width = 3.2, from = [-41, 17.5], to = [-49, 15] }
+    track VBUS = { layer = B.Cu, width = 3.2, from = [12, 16.9], to = [15, 16.5] }
+    track VBUS = { layer = B.Cu, width = 3.2, from = [15, 16.5], to = [17.5, 18.5] }
+    track VBUS = { layer = B.Cu, width = 3.2, from = [17.5, 18.5], to = [17, 37.5] }
+    track VBUS = { layer = B.Cu, width = 3.2, from = [17, 37.5], to = [14.25, 40] }
+    track VBUS = { layer = B.Cu, width = 3.2, from = [-6, -4.1], to = [-9.5, -4.5] }
+    track VBUS = { layer = B.Cu, width = 3.2, from = [-9.5, -4.5], to = [-11, -3.5] }
+    track VBUS = { layer = B.Cu, width = 3.2, from = [-11, -3.5], to = [-24, 16.9] }
+    track PH_W = { layer = B.Cu, width = 2.6, from = [6, -4.1], to = [9.5, -4] }
+    track PH_W = { layer = B.Cu, width = 2.6, from = [9.5, -4], to = [11, -2.5] }
+    track PH_W = { layer = B.Cu, width = 2.6, from = [11, -2.5], to = [12.5, 0] }
+    track PH_W = { layer = B.Cu, width = 2.6, from = [38.5, 18.5], to = [42.5, 18.5] }
+    track PH_W = { layer = B.Cu, width = 2.6, from = [42.5, 18.5], to = [44.5, 20] }
+    track PH_W = { layer = B.Cu, width = 2.6, from = [44.5, 20], to = [45, 24] }
+    track PH_W = { layer = B.Cu, width = 2.6, from = [45, 24], to = [37, 40] }
+    track PH_W = { layer = B.Cu, width = 2.6, from = [12.5, 0], to = [20.3, 9] }
+    track PH_W = { layer = B.Cu, width = 2.6, from = [20.3, 9], to = [25.1, 9] }
+    track PH_W = { layer = B.Cu, width = 2.6, from = [25.1, 9], to = [26.3, 9.8] }
+    track PH_W = { layer = B.Cu, width = 2.6, from = [26.3, 9.8], to = [38.5, 18.5] }
+    track VBUS = { layer = In3.Cu, width = 1.2, from = [12, 12.775], to = [16.25, 10.5] }
+    via VBUS = { at = [16.25, 10.5], size = 0.7, drill = 0.3 }

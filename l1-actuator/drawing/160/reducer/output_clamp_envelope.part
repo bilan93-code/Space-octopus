@@ -1,0 +1,18 @@
+runmat 0.7
+std 1
+part output_clamp_envelope {
+    sketch clamp on origin.xy {
+        outer = circle(center = [0.000000 mm, 0.000000 mm], radius = 34.000000 mm)
+        inner = circle(center = [0.000000 mm, 0.000000 mm], radius = 16.200000 mm)
+        bolt1 = circle(center = [25.000000 mm, 0.000000 mm], radius = 5.500000 mm)
+        bolt2 = circle(center = [17.677670 mm, 17.677670 mm], radius = 5.500000 mm)
+        bolt3 = circle(center = [0.000000 mm, 25.000000 mm], radius = 5.500000 mm)
+        bolt4 = circle(center = [-17.677670 mm, 17.677670 mm], radius = 5.500000 mm)
+        bolt5 = circle(center = [-25.000000 mm, 0.000000 mm], radius = 5.500000 mm)
+        bolt6 = circle(center = [-17.677670 mm, -17.677670 mm], radius = 5.500000 mm)
+        bolt7 = circle(center = [-0.000000 mm, -25.000000 mm], radius = 5.500000 mm)
+        bolt8 = circle(center = [17.677670 mm, -17.677670 mm], radius = 5.500000 mm)
+    }
+    feature body = extrude(profile = sketch.clamp, distance = 7.000000 mm, mode = new)
+    output output_clamp_envelope = { body = feature.body.body }
+}

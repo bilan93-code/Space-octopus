@@ -1,0 +1,5 @@
+Designator	Quantity	Manufacturer	Order code	Description and installation
+BR_TH1	1	Cantherm	F20A09005ACFA06E	NC 90 °C ±5 K, flexible leads, on winding; 50 mA minimum switching current; validate attachment and both thermal margins.
+BR_RWET	1	Vishay	CPF147R000FKE14	47 Ω 1% 1 W, mount away from winding and thermostat; HOT_OK to logic ground.
+BR_RLIM	1	Vishay	CPF11K0000FKE14	1 kΩ 1% series from HOT_OK through NC interlock pole to BR_J9-2; insulate BR_J9-1.
+BR_RDUMP1, BR_RDUMP2	2	Vishay	RH10068R00FE01	68 Ω 1% each, parallel across BR_J3; individually mounted to thermally rated chassis.

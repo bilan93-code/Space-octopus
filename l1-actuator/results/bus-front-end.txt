@@ -1,0 +1,3 @@
+bus-front-end.circuit: measure busstep.rise = 0.000021 s (pass)
+bus-front-end.circuit: measure busstep.settled = 2.571428 V (pass)
+bus-front-end.circuit: passed (0 errors, 0 warnings; ran compile, erc, review, simulation:busstep)

@@ -1,0 +1,15 @@
+[
+  {
+    "path": "/workspace/l1-actuator/drawing/160-planetary/analysis/gate-resolution/protection/trip_frontend.circuit",
+    "passed": true,
+    "errors": 0,
+    "warnings": 0,
+    "findings": [],
+    "measurements": [],
+    "ran": [
+      "compile",
+      "erc",
+      "review"
+    ]
+  }
+]

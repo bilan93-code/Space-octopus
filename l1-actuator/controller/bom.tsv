@@ -1,0 +1,157 @@
+Reference	Manufacturer	MPN	Package in source BOM	Description
+U1	Texas Instruments	DRV8353SRTAT	WQFN40_RTA	100 V class three-phase gate driver with three CSAs
+Q1	Infineon	IRLB4030PbF	TO220_IRLB4030	100 V N-channel logic-level MOSFET; tab is drain
+Q2	Infineon	IRLB4030PbF	TO220_IRLB4030	100 V N-channel logic-level MOSFET; tab is drain
+Q3	Infineon	IRLB4030PbF	TO220_IRLB4030	100 V N-channel logic-level MOSFET; tab is drain
+Q4	Infineon	IRLB4030PbF	TO220_IRLB4030	100 V N-channel logic-level MOSFET; tab is drain
+Q5	Infineon	IRLB4030PbF	TO220_IRLB4030	100 V N-channel logic-level MOSFET; tab is drain
+Q6	Infineon	IRLB4030PbF	TO220_IRLB4030	100 V N-channel logic-level MOSFET; tab is drain
+J1	Wurth Elektronik	7460307	REDCUBE7460307	M4 REDCUBE press-fit, eight equipotential posts
+J2	Wurth Elektronik	7460307	REDCUBE7460307	M4 REDCUBE press-fit, eight equipotential posts
+J3	Wurth Elektronik	7460307	REDCUBE7460307	M4 REDCUBE press-fit, eight equipotential posts
+J4	Wurth Elektronik	7460307	REDCUBE7460307	M4 REDCUBE press-fit, eight equipotential posts
+J5	Wurth Elektronik	7460307	REDCUBE7460307	M4 REDCUBE press-fit, eight equipotential posts
+J6	Harwin	M20-9990245	PinHeader1x02	M20 unshrouded 2.54 mm header, 2 ways
+J7	Harwin	M20-9981545	PinHeader2x15	M20 unshrouded 2.54 mm header, 30 ways
+J8	Harwin	M20-9990645	PinHeader1x06	M20 unshrouded 2.54 mm header, 6 ways
+J9	Harwin	M20-9990245	PinHeader1x02	M20 unshrouded 2.54 mm header, 2 ways
+J10	Harwin	M20-9990245	PinHeader1x02	M20 unshrouded 2.54 mm header, 2 ways
+RS1	Vishay	WSLP2512R0100FEA	WSLP2512_10M	10 milliohm 1% metal strip; 2 terminals Kelvin routed
+RG1	Yageo	RC0805FR-074R7L	R0805	4.7 ohm 1% thick film resistor
+RGS1	Yageo	RC0805FR-0710KL	R0805	10 kohm 1% thick film resistor
+RG2	Yageo	RC0805FR-074R7L	R0805	4.7 ohm 1% thick film resistor
+RGS2	Yageo	RC0805FR-0710KL	R0805	10 kohm 1% thick film resistor
+RF1	Yageo	RC0805FR-07100RL	R0805	100 ohm 1% thick film resistor
+RS2	Vishay	WSLP2512R0100FEA	WSLP2512_10M	10 milliohm 1% metal strip; 2 terminals Kelvin routed
+RG3	Yageo	RC0805FR-074R7L	R0805	4.7 ohm 1% thick film resistor
+RGS3	Yageo	RC0805FR-0710KL	R0805	10 kohm 1% thick film resistor
+RG4	Yageo	RC0805FR-074R7L	R0805	4.7 ohm 1% thick film resistor
+RGS4	Yageo	RC0805FR-0710KL	R0805	10 kohm 1% thick film resistor
+RF2	Yageo	RC0805FR-07100RL	R0805	100 ohm 1% thick film resistor
+RS3	Vishay	WSLP2512R0100FEA	WSLP2512_10M	10 milliohm 1% metal strip; 2 terminals Kelvin routed
+RG5	Yageo	RC0805FR-074R7L	R0805	4.7 ohm 1% thick film resistor
+RGS5	Yageo	RC0805FR-0710KL	R0805	10 kohm 1% thick film resistor
+RG6	Yageo	RC0805FR-074R7L	R0805	4.7 ohm 1% thick film resistor
+RGS6	Yageo	RC0805FR-0710KL	R0805	10 kohm 1% thick film resistor
+RF3	Yageo	RC0805FR-07100RL	R0805	100 ohm 1% thick film resistor
+R1	Yageo	RC0805FR-074K7L	R0805	4.7 kohm 1% thick film resistor
+R2	Yageo	RC0805FR-072K2L	R0805	2.2 kohm 1% thick film resistor
+R3	Yageo	RC0805FR-0710KL	R0805	10 kohm 1% thick film resistor
+R4	Yageo	RC0805FR-0710KL	R0805	10 kohm 1% thick film resistor
+R5	Yageo	RC0805FR-0710KL	R0805	10 kohm 1% thick film resistor
+R6	Yageo	RC0805FR-07100KL	R0805	100 kohm 1% thick film resistor
+R7	Yageo	RC0805FR-07100KL	R0805	100 kohm 1% thick film resistor
+R8	Yageo	RC0805FR-0710KL	R0805	10 kohm 1% thick film resistor
+R9	Yageo	RC0805FR-0710KL	R0805	10 kohm 1% thick film resistor
+R10	Yageo	RC0805FR-073K32L	R0805	3.32 kohm 1% thick film resistor
+R11	Yageo	RC0805FR-07100RL	R0805	100 ohm 1% thick film resistor
+R12	Yageo	RC0805FR-0715KL	R0805	15 kohm 1% thick film resistor
+R13	Yageo	RC0805FR-0715KL	R0805	15 kohm 1% thick film resistor
+R14	Yageo	RC0805FR-0733RL	R0805	33 ohm 1% thick film resistor
+R15	Yageo	RC0805FR-0733RL	R0805	33 ohm 1% thick film resistor
+R16	Yageo	RC0805FR-0733RL	R0805	33 ohm 1% thick film resistor
+RT1	Murata	NCP21XH103F03RA	R0805	10 kohm at 25 C B25/50=3380 K NTC
+D1	Littelfuse	SMBJ54A	SMB_DO214AA	54 V unidirectional transient suppressor; stripe is cathode
+C1	KEMET	C0805C473K1RACTU	C0805	47 nF / 100 V X7R
+C2	KEMET	C0805C105K4RACTU	C0805	1 uF / 16 V X7R
+C3	KEMET	C0805C105K4RACTU	C0805	1 uF / 16 V X7R
+C4	KEMET	C0805C105K4RACTU	C0805	1 uF / 16 V X7R
+C5	KEMET	C0805C104K5RACTU	C0805	100 nF / 50 V X7R
+C6	KEMET	C0805C104K5RACTU	C0805	100 nF / 50 V X7R
+C7	KEMET	C1210C226M3RAC7800	C1210	22 uF / 25 V X7R; validate effective capacitance at 12 V
+C8	KEMET	C1210C226M3RAC7800	C1210	22 uF / 25 V X7R; validate effective capacitance at 12 V
+C9	KEMET	C0805C102J5GACTU	C0805	1 nF / 50 V C0G
+C10	KEMET	C0805C104K5RACTU	C0805	100 nF / 50 V X7R
+C11	KEMET	C0805C104K5RACTU	C0805	100 nF / 50 V X7R
+C12	KEMET	C0805C104K5RACTU	C0805	100 nF / 50 V X7R
+C13	TDK	C3225X7R2A105K250AB	C1210	1 uF / 100 V X7R
+C14	TDK	C3225X7R2A105K250AB	C1210	1 uF / 100 V X7R
+C15	TDK	C3225X7R2A105K250AB	C1210	1 uF / 100 V X7R
+CF1	KEMET	C0805C471J5GACTU	C0805	470 pF / 50 V C0G
+CF2	KEMET	C0805C471J5GACTU	C0805	470 pF / 50 V C0G
+CF3	KEMET	C0805C471J5GACTU	C0805	470 pF / 50 V C0G
+CB1	Nichicon	UPM2A471MHD	RADIAL16_P7_5	470 uF 100 V 16 x 40 mm radial electrolytic; positive pad 1
+CB2	Nichicon	UPM2A471MHD	RADIAL16_P7_5	470 uF 100 V 16 x 40 mm radial electrolytic; positive pad 1
+CB3	Nichicon	UPM2A471MHD	RADIAL16_P7_5	470 uF 100 V 16 x 40 mm radial electrolytic; positive pad 1
+U2	Texas Instruments	TLV1704AIPWR	TSSOP14	Open-collector quad rail-to-rail comparator
+U3	Texas Instruments	TLV1704AIPWR	TSSOP14	Open-collector quad rail-to-rail comparator
+R17	Yageo	RT0805BRD073K01L	R0805	3.01 kohm 0.1% precision thin film
+R18	Yageo	RT0805BRD0716K2L	R0805	16.2 kohm 0.1% precision thin film
+R19	Yageo	RT0805BRD073K01L	R0805	3.01 kohm 0.1% precision thin film
+C16	KEMET	C0805C104K5RACTU	C0805	100 nF / 50 V X7R
+C17	KEMET	C0805C104K5RACTU	C0805	100 nF / 50 V X7R
+C18	KEMET	C0805C102J5GACTU	C0805	1 nF / 50 V C0G
+C19	KEMET	C0805C102J5GACTU	C0805	1 nF / 50 V C0G
+RK1P	Yageo	RC0603JR-070RL	R0603	0 ohm Kelvin pickoff link
+RK1N	Yageo	RC0603JR-070RL	R0603	0 ohm Kelvin pickoff link
+RK2P	Yageo	RC0603JR-070RL	R0603	0 ohm Kelvin pickoff link
+RK2N	Yageo	RC0603JR-070RL	R0603	0 ohm Kelvin pickoff link
+RK3P	Yageo	RC0603JR-070RL	R0603	0 ohm Kelvin pickoff link
+RK3N	Yageo	RC0603JR-070RL	R0603	0 ohm Kelvin pickoff link
+BR_J1	Molex	26-60-4020	KK2	external regulated 24V, fuse upstream
+BR_J2	Molex	26-60-4020	KK2	spring brake winding
+BR_J3	Molex	26-60-4020	KK2	two chassis resistors 68R 100W in parallel
+BR_J4	Molex	26-60-4020	KK2	hardware stop main NC pole; MC cable break removes coil supply
+BR_J5	Harwin	M20-9990245	H2	normally open manual reset button
+BR_J6	Harwin	M20-9990945	H9	dedicated Nucleo harness
+BR_J7	Harwin	M20-9990345	H3	separate mechanically actuated travel contacts
+BR_J8	Harwin	M20-9990245	H2	main board regulated auxiliary 12V
+BR_J9	Harwin	M20-9990245	H2	separate positive-opening NC guard/interlock pole
+BR_U1	TI	INA240A1D	SO8	SOIC-8 package; 20 V/V; Kelvin sense pin1 load, pin8 supply
+BR_U2	TI	TLV3011AIDBVR	SOT6	open-drain overcurrent latch reset; 1.242V reference
+BR_U3	TI	TLV3011AIDBVR	SOT6	supervise switched 24V; inhibit below ~19.9V
+BR_U4	TI	TLV3011AIDBVR	SOT6	supervise 12 V; inhibit below ~9.3V
+BR_U5	TI	TLV803EA29RDBZR	SOT3	R-pinout open drain 2.93V power-on reset
+BR_U6	TI	SN74HC74N	DIP14	manual-only edge arming; second DFF inputs fixed
+BR_U7	TI	SN74HC08N	DIP14	eligible command and chopper gating
+BR_U8	TI	TLV3201AIDBVR	SOT5	push-pull rail-to-rail high speed chopper comparator
+BR_U9	Microchip	TC4427ACPA	DIP8	12V dual non-inverting MOSFET driver
+BR_U10	Vishay	VOM1271T	VOM4	photovoltaic gate drive; pins 4 positive and 3 negative
+BR_U11	TI	SN74LVC1G17DBVR	SOT5	Schmitt buffer for external manual arming
+BR_Q1	Infineon	IRFB4115PBF	TO220	150V driven low-side switch; metal tab is drain
+BR_Q2	Infineon	IRL540NPBF	TO220	100V logic level floating bypass; positive drain in flyback
+BR_Q3	Nexperia	2N7002,215	SOT3	inhibits manual arming with active release request
+BR_D1	Vishay	SB5100-E3/54	DO201	100V Schottky flywheel; pin1 stripe kathode at dump node
+BR_RS1	Vishay	WSLP2512R0300FEA	R2512	30 milliohm 1% shunt; Kelvin sense traces
+BR_R1	Yageo	RC0805FR-0719K1L	BR0805	regulation reference injection
+BR_R2	Yageo	RC0805FR-0729K4L	BR0805	pull request injection
+BR_R3	Yageo	RC0805FR-0710KL	BR0805	threshold pull-down
+BR_R4	Yageo	RC0805FR-07634KL	BR0805	positive feedback sets hysteresis
+BR_R5	Yageo	RC0805FR-07150KL	BR0805	24V UV divider high
+BR_R6	Yageo	RC0805FR-0710KL	BR0805	24V UV divider low
+BR_R7	Yageo	RC0805FR-0764K9L	BR0805	12V UV divider high
+BR_R8	Yageo	RC0805FR-0710KL	BR0805	12V UV divider low
+BR_R9	Yageo	RC0805FR-071KL	BR0805	energize stop comparator bus through NC loop
+BR_R10	Yageo	RC0805FR-0722KL	BR0805	loss of external NC loop clears latch
+BR_R11	Yageo	RC0805FR-0747KL	BR0805	fail low
+BR_R12	Yageo	RC0805FR-0747KL	BR0805	default to hold setting
+BR_R13	Yageo	RC0805FR-0710KL	BR0805	inverter pull-up
+BR_R14	Yageo	RC0805FR-0747KL	BR0805	manual clock normally low
+BR_R15	Yageo	RC0805FR-0710KL	BR0805	keep FET off if logic absent
+BR_R16	Yageo	RC0805FR-0710KL	BR0805	drop bypass on logic loss
+BR_R17	Yageo	RC0805FR-0710RL	BR0805	Q1 gate stopper
+BR_R18	Yageo	RC0805FR-0710KL	BR0805	Q1 gate discharge
+BR_R19	Yageo	RC0805FR-07910RL	BR0805	~10mA photovoltaic LED drive
+BR_R20	Yageo	RC0805FR-07100RL	BR0805	isolate ADC acquisition
+BR_R21	Yageo	RC0805FR-074K7L	BR0805	active-low applied feedback pull-up
+BR_R22	Yageo	RC0805FR-074K7L	BR0805	active-low released feedback pull-up
+BR_R23	Yageo	RC0805FR-07330RL	BR0805	contact input impedance
+BR_R24	Yageo	RC0805FR-07330RL	BR0805	contact input impedance
+BR_R25	Yageo	RC0805FR-0710ML	BR0805	weak floating pulldown; check actual Vgs at temperature
+BR_C1	KEMET	C0805C104K5RACTU	BR0805	100 nF 50 V X7R
+BR_C2	KEMET	C0805C104K5RACTU	BR0805	100 nF 50 V X7R
+BR_C3	KEMET	C0805C104K5RACTU	BR0805	100 nF 50 V X7R
+BR_C4	KEMET	C0805C104K5RACTU	BR0805	100 nF 50 V X7R
+BR_C5	KEMET	C0805C104K5RACTU	BR0805	100 nF 50 V X7R
+BR_C6	KEMET	C0805C104K5RACTU	BR0805	100 nF 50 V X7R
+BR_C7	KEMET	C0805C104K5RACTU	BR0805	100 nF 50 V X7R
+BR_C8	KEMET	C0805C104K5RACTU	BR0805	100 nF 50 V X7R
+BR_C9	KEMET	C0805C104K5RACTU	BR0805	100 nF 50 V X7R
+BR_C10	KEMET	C0805C104K5RACTU	BR0805	100 nF 50 V X7R
+BR_C11	KEMET	C0805C104K5RACTU	BR0805	100 nF 50 V X7R
+BR_C15	KEMET	C0805C104K5RACTU	BR0805	100 nF 50 V X7R
+BR_C12	KEMET	C1210C106K4RACTU	C1210	10 uF 16V gate driver local reservoir
+BR_C13	KEMET	C0805C471J5GACTU	BR0805	470 pF SAR filter
+BR_C14	KEMET	C0805C105K4RACTU	BR0805	1 uF 16V logic reservoir
+BR_R26	Yageo	RC0805FR-0710KL	BR0805	Overcurrent divider top 10 kohm
+BR_R27	Yageo	RC0805FR-07100KL	BR0805	Overcurrent divider bottom 100 kohm

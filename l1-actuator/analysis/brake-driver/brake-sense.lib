@@ -1,0 +1,8 @@
+* Ideal regulated-region gain of INA240A1. No supply, common-mode, delay or headroom model.
+.subckt DIFF20 plus minus out gnd
+EGAIN out gnd plus minus 20
+.ends DIFF20
+* Ideal DRV8353 settled-region proxy. REF is the centered output offset.
+.subckt DIFF5MID plus minus out ref
+EGAIN out ref plus minus 5
+.ends DIFF5MID

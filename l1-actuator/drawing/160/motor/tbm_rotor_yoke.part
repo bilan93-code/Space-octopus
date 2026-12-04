@@ -1,0 +1,10 @@
+runmat 0.7
+std 1
+part tbm_rotor_yoke {
+    sketch ring on origin.xy {
+        outer = circle(center = [0 mm, 0 mm], radius = 32.7500 mm)
+        bore = circle(center = [0 mm, 0 mm], radius = 28.7675 mm)
+    }
+    feature body = extrude(profile = sketch.ring, distance = 35.3600 mm, mode = new)
+    output tbm_rotor_yoke = { body = feature.body.body }
+}

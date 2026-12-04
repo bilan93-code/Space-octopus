@@ -1,0 +1,56 @@
+[
+  {
+    "counts": {
+      "mates": 0,
+      "occurrences": 289,
+      "prototypes": 43
+    },
+    "diagnostics": [
+      {
+        "cause": "root",
+        "message": "289 item(s) of `/workspace/l1-actuator/drawing/160/controller/controller_module.assembly` have no lock entry; their ids are derived from their paths and change if they are renamed (run `lock.update`)",
+        "range": {
+          "column": 1,
+          "end": 0,
+          "line": 1,
+          "path": "/workspace/l1-actuator/drawing/160/controller/controller_module.assembly",
+          "start": 0
+        },
+        "severity": "info"
+      },
+      {
+        "cause": "root",
+        "code": "cad.asm.unlocked",
+        "id": 0,
+        "message": "289 item(s) of `/workspace/l1-actuator/drawing/160/controller/controller_module.assembly` have no lock entry; their ids are derived from their paths and change if they are renamed (run `lock.update`)",
+        "range": {
+          "column": 1,
+          "end": 46601,
+          "line": 3,
+          "path": "/workspace/l1-actuator/drawing/160/controller/controller_module.assembly",
+          "start": 17
+        },
+        "severity": "info",
+        "subject": "document"
+      }
+    ],
+    "errors": 0,
+    "fileState": "written",
+    "interference": {
+      "problems": [],
+      "result": {
+        "candidates": 89,
+        "clearance": 0.0,
+        "errors": [],
+        "overlaps": [],
+        "parts": 288
+      },
+      "summary": "288 parts checked · 0 overlapping pairs"
+    },
+    "kind": "assembly",
+    "ok": true,
+    "path": "/workspace/l1-actuator/drawing/160/controller/controller_module.assembly",
+    "summary": "/workspace/l1-actuator/drawing/160/controller/controller_module.assembly: 0 error(s), 0 warning(s); 289 occurrences, 43 prototypes",
+    "warnings": 0
+  }
+]

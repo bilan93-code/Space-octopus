@@ -1,0 +1,8 @@
+Phase  pickup P/N mm  routed signal copper P/N mm  vias P/N  signal layers P/N
+U      1.597/1.825        18.57/63.04                   2/5       F.Cu,In4.Cu / F.Cu,In2.Cu,B.Cu
+       XY worst nearest-centerline separation 14.555 to 14.605 mm (source N at 17.880,12.850); length difference 44.47 mm.
+V      1.603/1.542        34.07/29.15                   2/3       F.Cu,B.Cu / F.Cu,In4.Cu,B.Cu
+       XY worst nearest-centerline separation 7.882 to 7.932 mm (source P at 1.350,24.280); length difference 4.92 mm.
+W      1.699/1.520        60.70/63.24                   5/4       F.Cu,In2.Cu,In3.Cu,In4.Cu / F.Cu,In3.Cu,In4.Cu
+       XY worst nearest-centerline separation 14.245 to 14.295 mm (source P at 4.355,3.279); length difference 2.54 mm.
+Copper length sums include fanout and any branches, exclude vertical via barrels and the 0 ohm component. Switching common-mode pickup and sampled current error require measurement on the built controller.

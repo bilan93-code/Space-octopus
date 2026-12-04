@@ -1,0 +1,9 @@
+S1 planet1 direct absolute CAD edge separation, sun 0.054544 mm, ring 0.042666 mm; crossing counts 0/0.
+S1 planet2 direct absolute CAD edge separation, sun 0.054544 mm, ring 0.042666 mm; crossing counts 0/0.
+S1 planet3 direct absolute CAD edge separation, sun 0.054544 mm, ring 0.042666 mm; crossing counts 0/0.
+S2 planet1 direct absolute CAD edge separation, sun 0.054544 mm, ring 0.042666 mm; crossing counts 0/0.
+S2 planet2 direct absolute CAD edge separation, sun 0.054544 mm, ring 0.042666 mm; crossing counts 0/0.
+S2 planet3 direct absolute CAD edge separation, sun 0.054544 mm, ring 0.042666 mm; crossing counts 0/0.
+S3 planet1 direct absolute CAD edge separation, sun 0.035031 mm, ring 0.028749 mm; crossing counts 0/0.
+S3 planet2 direct absolute CAD edge separation, sun 0.035031 mm, ring 0.028749 mm; crossing counts 0/0.
+S3 planet3 direct absolute CAD edge separation, sun 0.035031 mm, ring 0.028749 mm; crossing counts 0/0.

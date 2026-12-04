@@ -1,0 +1,58 @@
+[
+  {
+    "path": "/workspace/l1-actuator/drawing/160-planetary/analysis/gate-resolution/controls/phase-csa/verify.circuit",
+    "passed": true,
+    "errors": 0,
+    "warnings": 0,
+    "findings": [],
+    "measurements": [
+      {
+        "simulation": "dc_pwm",
+        "name": "falling_settled",
+        "value": 0.6503350371346814,
+        "unit": "V",
+        "pass": true
+      },
+      {
+        "simulation": "dc_pwm",
+        "name": "kick_min",
+        "value": 2.624214546585336,
+        "unit": "V"
+      },
+      {
+        "simulation": "dc_pwm",
+        "name": "kick_recovered",
+        "value": 2.6496628738128645,
+        "unit": "V",
+        "pass": true
+      },
+      {
+        "simulation": "dc_pwm",
+        "name": "negative",
+        "value": 0.6499609988523022,
+        "unit": "V",
+        "pass": true
+      },
+      {
+        "simulation": "dc_pwm",
+        "name": "positive",
+        "value": 2.649840996089539,
+        "unit": "V",
+        "pass": true
+      },
+      {
+        "simulation": "dc_pwm",
+        "name": "rising_settled",
+        "value": 2.649502692159472,
+        "unit": "V",
+        "pass": true
+      }
+    ],
+    "ran": [
+      "compile",
+      "erc",
+      "review",
+      "simulation:dc_pwm"
+    ]
+  }
+]

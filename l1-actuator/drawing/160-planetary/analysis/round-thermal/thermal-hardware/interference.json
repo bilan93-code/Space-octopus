@@ -1,0 +1,110 @@
+[
+  {
+    "counts": {
+      "mates": 0,
+      "occurrences": 314,
+      "prototypes": 53
+    },
+    "diagnostics": [
+      {
+        "cause": "root",
+        "message": "12 item(s) of `/workspace/l1-actuator/drawing/160-planetary/analysis/round-thermal/thermal-hardware/additional_shoes.assembly` have no lock entry; their ids are derived from their paths and change if they are renamed (run `lock.update`)",
+        "range": {
+          "column": 1,
+          "end": 0,
+          "line": 1,
+          "path": "/workspace/l1-actuator/drawing/160-planetary/analysis/round-thermal/thermal-hardware/board_with_shoes.assembly",
+          "start": 0
+        },
+        "severity": "info"
+      },
+      {
+        "cause": "root",
+        "message": "3 item(s) of `/workspace/l1-actuator/drawing/160-planetary/analysis/round-thermal/thermal-hardware/board_with_shoes.assembly` have no lock entry; their ids are derived from their paths and change if they are renamed (run `lock.update`)",
+        "range": {
+          "column": 1,
+          "end": 0,
+          "line": 1,
+          "path": "/workspace/l1-actuator/drawing/160-planetary/analysis/round-thermal/thermal-hardware/board_with_shoes.assembly",
+          "start": 0
+        },
+        "severity": "info"
+      },
+      {
+        "cause": "root",
+        "message": "299 item(s) of `/workspace/l1-actuator/drawing/160-planetary/electronics/round_controller.assembly` have no lock entry; their ids are derived from their paths and change if they are renamed (run `lock.update`)",
+        "range": {
+          "column": 1,
+          "end": 0,
+          "line": 1,
+          "path": "/workspace/l1-actuator/drawing/160-planetary/analysis/round-thermal/thermal-hardware/board_with_shoes.assembly",
+          "start": 0
+        },
+        "severity": "info"
+      },
+      {
+        "cause": "root",
+        "code": "cad.asm.unlocked",
+        "id": 0,
+        "message": "12 item(s) of `/workspace/l1-actuator/drawing/160-planetary/analysis/round-thermal/thermal-hardware/additional_shoes.assembly` have no lock entry; their ids are derived from their paths and change if they are renamed (run `lock.update`)",
+        "range": {
+          "column": 1,
+          "end": 369,
+          "line": 3,
+          "path": "/workspace/l1-actuator/drawing/160-planetary/analysis/round-thermal/thermal-hardware/board_with_shoes.assembly",
+          "start": 17
+        },
+        "severity": "info",
+        "subject": "document"
+      },
+      {
+        "cause": "root",
+        "code": "cad.asm.unlocked",
+        "id": 1,
+        "message": "3 item(s) of `/workspace/l1-actuator/drawing/160-planetary/analysis/round-thermal/thermal-hardware/board_with_shoes.assembly` have no lock entry; their ids are derived from their paths and change if they are renamed (run `lock.update`)",
+        "range": {
+          "column": 1,
+          "end": 369,
+          "line": 3,
+          "path": "/workspace/l1-actuator/drawing/160-planetary/analysis/round-thermal/thermal-hardware/board_with_shoes.assembly",
+          "start": 17
+        },
+        "severity": "info",
+        "subject": "document"
+      },
+      {
+        "cause": "root",
+        "code": "cad.asm.unlocked",
+        "id": 2,
+        "message": "299 item(s) of `/workspace/l1-actuator/drawing/160-planetary/electronics/round_controller.assembly` have no lock entry; their ids are derived from their paths and change if they are renamed (run `lock.update`)",
+        "range": {
+          "column": 1,
+          "end": 369,
+          "line": 3,
+          "path": "/workspace/l1-actuator/drawing/160-planetary/analysis/round-thermal/thermal-hardware/board_with_shoes.assembly",
+          "start": 17
+        },
+        "severity": "info",
+        "subject": "document"
+      }
+    ],
+    "errors": 0,
+    "fileState": "written",
+    "interference": {
+      "problems": [],
+      "result": {
+        "candidates": 116,
+        "clearance": 0.0,
+        "errors": [],
+        "overlaps": [],
+        "parts": 311
+      },
+      "summary": "311 parts checked · 0 overlapping pairs"
+    },
+    "kind": "assembly",
+    "ok": true,
+    "path": "/workspace/l1-actuator/drawing/160-planetary/analysis/round-thermal/thermal-hardware/board_with_shoes.assembly",
+    "summary": "/workspace/l1-actuator/drawing/160-planetary/analysis/round-thermal/thermal-hardware/board_with_shoes.assembly: 0 error(s), 0 warning(s); 314 occurrences, 53 prototypes",
+    "warnings": 0
+  }
+]

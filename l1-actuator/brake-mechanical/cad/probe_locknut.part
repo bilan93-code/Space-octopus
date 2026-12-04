@@ -1,0 +1,15 @@
+runmat 0.7
+std 1
+part probe_locknut {
+    sketch nut on origin.xy {
+        side0 = line(start = [6.928203 mm, 0.000000 mm], end = [3.464102 mm, 6.000000 mm])
+        side1 = line(start = [3.464102 mm, 6.000000 mm], end = [-3.464102 mm, 6.000000 mm])
+        side2 = line(start = [-3.464102 mm, 6.000000 mm], end = [-6.928203 mm, 0.000000 mm])
+        side3 = line(start = [-6.928203 mm, 0.000000 mm], end = [-3.464102 mm, -6.000000 mm])
+        side4 = line(start = [-3.464102 mm, -6.000000 mm], end = [3.464102 mm, -6.000000 mm])
+        side5 = line(start = [3.464102 mm, -6.000000 mm], end = [6.928203 mm, -0.000000 mm])
+        bore = circle(center = [0.000000 mm, 0.000000 mm], radius = 4.000000 mm)
+    }
+    feature body = extrude(profile = sketch.nut, distance = 3.000000 mm, mode = new)
+    output probe_locknut = { body = feature.body.body }
+}

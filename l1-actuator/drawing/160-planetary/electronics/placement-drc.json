@@ -1,0 +1,1433 @@
+[
+  {
+    "path": "/workspace/l1-actuator/drawing/160-planetary/electronics/controller.circuit.layout",
+    "passed": false,
+    "errors": 102,
+    "warnings": 0,
+    "findings": [
+      {
+        "check": "drc",
+        "code": "unrouted",
+        "severity": "error",
+        "message": "net `PUMP_HI` has 2 unconnected islands",
+        "items": [
+          "PUMP_HI",
+          "C1.1",
+          "U1.2"
+        ]
+      },
+      {
+        "check": "drc",
+        "code": "unrouted",
+        "severity": "error",
+        "message": "net `PUMP_LO` has 2 unconnected islands",
+        "items": [
+          "PUMP_LO",
+          "C1.2",
+          "U1.1"
+        ]
+      },
+      {
+        "check": "drc",
+        "code": "unrouted",
+        "severity": "error",
+        "message": "net `VCP` has 2 unconnected islands",
+        "items": [
+          "VCP",
+          "C2.1",
+          "U1.5"
+        ]
+      },
+      {
+        "check": "drc",
+        "code": "unrouted",
+        "severity": "error",
+        "message": "net `VBUS` has 22 unconnected islands",
+        "items": [
+          "VBUS",
+          "C2.2",
+          "C13.1",
+          "C14.1",
+          "C15.1",
+          "CB1.1",
+          "CB2.1",
+          "CB3.1",
+          "D1.1",
+          "J1.1",
+          "J1.2",
+          "J1.3",
+          "J1.4",
+          "J1.5",
+          "J1.6",
+          "J1.7",
+          "J1.8",
+          "Q1.2",
+          "Q3.2",
+          "Q5.2",
+          "R6.1",
+          "R12.1",
+          "U1.4"
+        ]
+      },
+      {
+        "check": "drc",
+        "code": "unrouted",
+        "severity": "error",
+        "message": "net `VGLS` has 2 unconnected islands",
+        "items": [
+          "VGLS",
+          "C3.1",
+          "U1.40"
+        ]
+      },
+      {
+        "check": "drc",
+        "code": "unrouted",
+        "severity": "error",
+        "message": "net `GND` has 62 unconnected islands",
+        "items": [
+          "GND",
+          "C3.2",
+          "C4.2",
+          "C5.2",
+          "C6.2",
+          "C7.2",
+          "C8.2",
+          "C9.2",
+          "C10.2",
+          "C11.2",
+          "C12.2",
+          "C13.2",
+          "C14.2",
+          "C15.2",
+          "C16.2",
+          "C17.2",
+          "C18.2",
+          "C19.2",
+          "CB1.2",
+          "CB2.2",
+          "CB3.2",
+          "CF1.2",
+          "CF2.2",
+          "CF3.2",
+          "D1.2",
+          "J2.1",
+          "J2.2",
+          "J2.3",
+          "J2.4",
+          "J2.5",
+          "J2.6",
+          "J2.7",
+          "J2.8",
+          "J6.2",
+          "J7.1",
+          "J7.9",
+          "J7.12",
+          "J7.18",
+          "J7.20",
+          "J7.22",
+          "J7.24",
+          "J7.26",
+          "J7.28",
+          "J7.30",
+          "J8.2",
+          "J9.2",
+          "R5.2",
+          "R8.2",
+          "R13.2",
+          "R19.2",
+          "RK1N.1",
+          "RK2N.1",
+          "RK3N.1",
+          "RS1.2",
+          "RS2.2",
+          "RS3.2",
+          "RT1.2",
+          "U1.25",
+          "U1.39",
+          "U1.41",
+          "U2.12",
+          "U3.10",
+          "U3.12"
+        ]
+      },
+      {
+        "check": "drc",
+        "code": "unrouted",
+        "severity": "error",
+        "message": "net `DVDD` has 2 unconnected islands",
+        "items": [
+          "DVDD",
+          "C4.1",
+          "U1.38"
+        ]
+      },
+      {
+        "check": "drc",
+        "code": "unrouted",
+        "severity": "error",
+        "message": "net `V3V3` has 17 unconnected islands",
+        "items": [
+          "V3V3",
+          "C5.1",
+          "C12.1",
+          "C16.1",
+          "C17.1",
+          "J7.2",
+          "J8.1",
+          "R1.1",
+          "R2.1",
+          "R3.1",
+          "R4.1",
+          "R9.1",
+          "R10.1",
+          "R17.1",
+          "U1.24",
+          "U2.3",
+          "U3.3",
+          "U3.11"
+        ]
+      },
+      {
+        "check": "drc",
+        "code": "unrouted",
+        "severity": "error",
+        "message": "net `AUX12` has 5 unconnected islands",
+        "items": [
+          "AUX12",
+          "C6.1",
+          "C7.1",
+          "C8.1",
+          "J6.1",
+          "U1.3"
+        ]
+      },
+      {
+        "check": "drc",
+        "code": "unrouted",
+        "severity": "error",
+        "message": "net `ADC_BUS` has 5 unconnected islands",
+        "items": [
+          "ADC_BUS",
+          "C9.1",
+          "J7.25",
+          "R7.2",
+          "R8.1",
+          "U3.8"
+        ]
+      },
+      {
+        "check": "drc",
+        "code": "unrouted",
+        "severity": "error",
+        "message": "net `ADC_TPCB` has 4 unconnected islands",
+        "items": [
+          "ADC_TPCB",
+          "C10.1",
+          "J7.27",
+          "R9.2",
+          "RT1.1"
+        ]
+      },
+      {
+        "check": "drc",
+        "code": "unrouted",
+        "severity": "error",
+        "message": "net `ADC_TMOTOR` has 3 unconnected islands",
+        "items": [
+          "ADC_TMOTOR",
+          "C11.1",
+          "J7.29",
+          "R11.2"
+        ]
+      },
+      {
+        "check": "drc",
+        "code": "unrouted",
+        "severity": "error",
+        "message": "net `OC_HI` has 7 unconnected islands",
+        "items": [
+          "OC_HI",
+          "C18.1",
+          "R17.2",
+          "R18.1",
+          "U2.5",
+          "U2.9",
+          "U3.5",
+          "U3.9"
+        ]
+      },
+      {
+        "check": "drc",
+        "code": "unrouted",
+        "severity": "error",
+        "message": "net `OC_LO` has 6 unconnected islands",
+        "items": [
+          "OC_LO",
+          "C19.1",
+          "R18.2",
+          "R19.1",
+          "U2.6",
+          "U2.10",
+          "U3.6"
+        ]
+      },
+      {
+        "check": "drc",
+        "code": "unrouted",
+        "severity": "error",
+        "message": "net `ADC_U` has 3 unconnected islands",
+        "items": [
+          "ADC_U",
+          "CF1.1",
+          "J7.19",
+          "RF1.2"
+        ]
+      },
+      {
+        "check": "drc",
+        "code": "unrouted",
+        "severity": "error",
+        "message": "net `ADC_V` has 3 unconnected islands",
+        "items": [
+          "ADC_V",
+          "CF2.1",
+          "J7.21",
+          "RF2.2"
+        ]
+      },
+      {
+        "check": "drc",
+        "code": "unrouted",
+        "severity": "error",
+        "message": "net `ADC_W` has 3 unconnected islands",
+        "items": [
+          "ADC_W",
+          "CF3.1",
+          "J7.23",
+          "RF3.2"
+        ]
+      },
+      {
+        "check": "drc",
+        "code": "unrouted",
+        "severity": "error",
+        "message": "net `PH_U` has 12 unconnected islands",
+        "items": [
+          "PH_U",
+          "J3.1",
+          "J3.2",
+          "J3.3",
+          "J3.4",
+          "J3.5",
+          "J3.6",
+          "J3.7",
+          "J3.8",
+          "Q1.3",
+          "Q2.2",
+          "RGS1.2",
+          "U1.7"
+        ]
+      },
+      {
+        "check": "drc",
+        "code": "unrouted",
+        "severity": "error",
+        "message": "net `PH_V` has 12 unconnected islands",
+        "items": [
+          "PH_V",
+          "J4.1",
+          "J4.2",
+          "J4.3",
+          "J4.4",
+          "J4.5",
+          "J4.6",
+          "J4.7",
+          "J4.8",
+          "Q3.3",
+          "Q4.2",
+          "RGS3.2",
+          "U1.14"
+        ]
+      },
+      {
+        "check": "drc",
+        "code": "unrouted",
+        "severity": "error",
+        "message": "net `PH_W` has 12 unconnected islands",
+        "items": [
+          "PH_W",
+          "J5.1",
+          "J5.2",
+          "J5.3",
+          "J5.4",
+          "J5.5",
+          "J5.6",
+          "J5.7",
+          "J5.8",
+          "Q5.3",
+          "Q6.2",
+          "RGS5.2",
+          "U1.17"
+        ]
+      },
+      {
+        "check": "drc",
+        "code": "unrouted",
+        "severity": "error",
+        "message": "net `nFAULT` has 10 unconnected islands",
+        "items": [
+          "nFAULT",
+          "J7.10",
+          "R1.2",
+          "U1.26",
+          "U2.1",
+          "U2.2",
+          "U2.13",
+          "U2.14",
+          "U3.1",
+          "U3.2",
+          "U3.14"
+        ]
+      },
+      {
+        "check": "drc",
+        "code": "unrouted",
+        "severity": "error",
+        "message": "net `SPI_CLK` has 3 unconnected islands",
+        "items": [
+          "SPI_CLK",
+          "J7.11",
+          "R14.1",
+          "U1.29"
+        ]
+      },
+      {
+        "check": "drc",
+        "code": "unrouted",
+        "severity": "error",
+        "message": "net `SPI_MISO` has 4 unconnected islands",
+        "items": [
+          "SPI_MISO",
+          "J7.13",
+          "R2.2",
+          "R16.2",
+          "U1.27"
+        ]
+      },
+      {
+        "check": "drc",
+        "code": "unrouted",
+        "severity": "error",
+        "message": "net `SPI_MOSI` has 3 unconnected islands",
+        "items": [
+          "SPI_MOSI",
+          "J7.14",
+          "R15.1",
+          "U1.28"
+        ]
+      },
+      {
+        "check": "drc",
+        "code": "unrouted",
+        "severity": "error",
+        "message": "net `DRV_nCS` has 3 unconnected islands",
+        "items": [
+          "DRV_nCS",
+          "J7.15",
+          "R3.2",
+          "U1.30"
+        ]
+      },
+      {
+        "check": "drc",
+        "code": "unrouted",
+        "severity": "error",
+        "message": "net `ENC_nCS` has 3 unconnected islands",
+        "items": [
+          "ENC_nCS",
+          "J7.16",
+          "J8.6",
+          "R4.2"
+        ]
+      },
+      {
+        "check": "drc",
+        "code": "unrouted",
+        "severity": "error",
+        "message": "net `ARM_CMD` has 2 unconnected islands",
+        "items": [
+          "ARM_CMD",
+          "J7.17",
+          "J10.1"
+        ]
+      },
+      {
+        "check": "drc",
+        "code": "unrouted",
+        "severity": "error",
+        "message": "net `PWM_UH` has 2 unconnected islands",
+        "items": [
+          "PWM_UH",
+          "J7.3",
+          "U1.32"
+        ]
+      },
+      {
+        "check": "drc",
+        "code": "unrouted",
+        "severity": "error",
+        "message": "net `PWM_UL` has 2 unconnected islands",
+        "items": [
+          "PWM_UL",
+          "J7.4",
+          "U1.33"
+        ]
+      },
+      {
+        "check": "drc",
+        "code": "unrouted",
+        "severity": "error",
+        "message": "net `PWM_VH` has 2 unconnected islands",
+        "items": [
+          "PWM_VH",
+          "J7.5",
+          "U1.34"
+        ]
+      },
+      {
+        "check": "drc",
+        "code": "unrouted",
+        "severity": "error",
+        "message": "net `PWM_VL` has 2 unconnected islands",
+        "items": [
+          "PWM_VL",
+          "J7.6",
+          "U1.35"
+        ]
+      },
+      {
+        "check": "drc",
+        "code": "unrouted",
+        "severity": "error",
+        "message": "net `PWM_WH` has 2 unconnected islands",
+        "items": [
+          "PWM_WH",
+          "J7.7",
+          "U1.36"
+        ]
+      },
+      {
+        "check": "drc",
+        "code": "unrouted",
+        "severity": "error",
+        "message": "net `PWM_WL` has 2 unconnected islands",
+        "items": [
+          "PWM_WL",
+          "J7.8",
+          "U1.37"
+        ]
+      },
+      {
+        "check": "drc",
+        "code": "unrouted",
+        "severity": "error",
+        "message": "net `ENC_CLK` has 2 unconnected islands",
+        "items": [
+          "ENC_CLK",
+          "J8.3",
+          "R14.2"
+        ]
+      },
+      {
+        "check": "drc",
+        "code": "unrouted",
+        "severity": "error",
+        "message": "net `ENC_MOSI` has 2 unconnected islands",
+        "items": [
+          "ENC_MOSI",
+          "J8.4",
+          "R15.2"
+        ]
+      },
+      {
+        "check": "drc",
+        "code": "unrouted",
+        "severity": "error",
+        "message": "net `ENC_MISO` has 2 unconnected islands",
+        "items": [
+          "ENC_MISO",
+          "J8.5",
+          "R16.1"
+        ]
+      },
+      {
+        "check": "drc",
+        "code": "unrouted",
+        "severity": "error",
+        "message": "net `MOTOR_T` has 3 unconnected islands",
+        "items": [
+          "MOTOR_T",
+          "J9.1",
+          "R10.2",
+          "R11.1"
+        ]
+      },
+      {
+        "check": "drc",
+        "code": "unrouted",
+        "severity": "error",
+        "message": "net `DRV_ENABLE` has 3 unconnected islands",
+        "items": [
+          "DRV_ENABLE",
+          "J10.2",
+          "R5.1",
+          "U1.31"
+        ]
+      },
+      {
+        "check": "drc",
+        "code": "unrouted",
+        "severity": "error",
+        "message": "net `G_UH` has 3 unconnected islands",
+        "items": [
+          "G_UH",
+          "Q1.1",
+          "RG1.2",
+          "RGS1.1"
+        ]
+      },
+      {
+        "check": "drc",
+        "code": "unrouted",
+        "severity": "error",
+        "message": "net `G_UL` has 3 unconnected islands",
+        "items": [
+          "G_UL",
+          "Q2.1",
+          "RG2.2",
+          "RGS2.1"
+        ]
+      },
+      {
+        "check": "drc",
+        "code": "unrouted",
+        "severity": "error",
+        "message": "net `LS_U` has 4 unconnected islands",
+        "items": [
+          "LS_U",
+          "Q2.3",
+          "RGS2.2",
+          "RK1P.1",
+          "RS1.1"
+        ]
+      },
+      {
+        "check": "drc",
+        "code": "unrouted",
+        "severity": "error",
+        "message": "net `G_VH` has 3 unconnected islands",
+        "items": [
+          "G_VH",
+          "Q3.1",
+          "RG3.2",
+          "RGS3.1"
+        ]
+      },
+      {
+        "check": "drc",
+        "code": "unrouted",
+        "severity": "error",
+        "message": "net `G_VL` has 3 unconnected islands",
+        "items": [
+          "G_VL",
+          "Q4.1",
+          "RG4.2",
+          "RGS4.1"
+        ]
+      },
+      {
+        "check": "drc",
+        "code": "unrouted",
+        "severity": "error",
+        "message": "net `LS_V` has 4 unconnected islands",
+        "items": [
+          "LS_V",
+          "Q4.3",
+          "RGS4.2",
+          "RK2P.1",
+          "RS2.1"
+        ]
+      },
+      {
+        "check": "drc",
+        "code": "unrouted",
+        "severity": "error",
+        "message": "net `G_WH` has 3 unconnected islands",
+        "items": [
+          "G_WH",
+          "Q5.1",
+          "RG5.2",
+          "RGS5.1"
+        ]
+      },
+      {
+        "check": "drc",
+        "code": "unrouted",
+        "severity": "error",
+        "message": "net `G_WL` has 3 unconnected islands",
+        "items": [
+          "G_WL",
+          "Q6.1",
+          "RG6.2",
+          "RGS6.1"
+        ]
+      },
+      {
+        "check": "drc",
+        "code": "unrouted",
+        "severity": "error",
+        "message": "net `LS_W` has 4 unconnected islands",
+        "items": [
+          "LS_W",
+          "Q6.3",
+          "RGS6.2",
+          "RK3P.1",
+          "RS3.1"
+        ]
+      },
+      {
+        "check": "drc",
+        "code": "unrouted",
+        "severity": "error",
+        "message": "net `DIVMID` has 2 unconnected islands",
+        "items": [
+          "DIVMID",
+          "R6.2",
+          "R7.1"
+        ]
+      },
+      {
+        "check": "drc",
+        "code": "unrouted",
+        "severity": "error",
+        "message": "net `BLEEDMID` has 2 unconnected islands",
+        "items": [
+          "BLEEDMID",
+          "R12.2",
+          "R13.1"
+        ]
+      },
+      {
+        "check": "drc",
+        "code": "unrouted",
+        "severity": "error",
+        "message": "net `SENSE_U` has 4 unconnected islands",
+        "items": [
+          "SENSE_U",
+          "RF1.1",
+          "U1.23",
+          "U2.4",
+          "U2.7"
+        ]
+      },
+      {
+        "check": "drc",
+        "code": "unrouted",
+        "severity": "error",
+        "message": "net `SENSE_V` has 4 unconnected islands",
+        "items": [
+          "SENSE_V",
+          "RF2.1",
+          "U1.22",
+          "U2.8",
+          "U2.11"
+        ]
+      },
+      {
+        "check": "drc",
+        "code": "unrouted",
+        "severity": "error",
+        "message": "net `SENSE_W` has 4 unconnected islands",
+        "items": [
+          "SENSE_W",
+          "RF3.1",
+          "U1.21",
+          "U3.4",
+          "U3.7"
+        ]
+      },
+      {
+        "check": "drc",
+        "code": "unrouted",
+        "severity": "error",
+        "message": "net `DRV_UH` has 2 unconnected islands",
+        "items": [
+          "DRV_UH",
+          "RG1.1",
+          "U1.6"
+        ]
+      },
+      {
+        "check": "drc",
+        "code": "unrouted",
+        "severity": "error",
+        "message": "net `DRV_UL` has 2 unconnected islands",
+        "items": [
+          "DRV_UL",
+          "RG2.1",
+          "U1.8"
+        ]
+      },
+      {
+        "check": "drc",
+        "code": "unrouted",
+        "severity": "error",
+        "message": "net `DRV_VH` has 2 unconnected islands",
+        "items": [
+          "DRV_VH",
+          "RG3.1",
+          "U1.15"
+        ]
+      },
+      {
+        "check": "drc",
+        "code": "unrouted",
+        "severity": "error",
+        "message": "net `DRV_VL` has 2 unconnected islands",
+        "items": [
+          "DRV_VL",
+          "RG4.1",
+          "U1.13"
+        ]
+      },
+      {
+        "check": "drc",
+        "code": "unrouted",
+        "severity": "error",
+        "message": "net `DRV_WH` has 2 unconnected islands",
+        "items": [
+          "DRV_WH",
+          "RG5.1",
+          "U1.16"
+        ]
+      },
+      {
+        "check": "drc",
+        "code": "unrouted",
+        "severity": "error",
+        "message": "net `DRV_WL` has 2 unconnected islands",
+        "items": [
+          "DRV_WL",
+          "RG6.1",
+          "U1.18"
+        ]
+      },
+      {
+        "check": "drc",
+        "code": "unrouted",
+        "severity": "error",
+        "message": "net `KS_U_N` has 2 unconnected islands",
+        "items": [
+          "KS_U_N",
+          "RK1N.2",
+          "U1.10"
+        ]
+      },
+      {
+        "check": "drc",
+        "code": "unrouted",
+        "severity": "error",
+        "message": "net `KS_U_P` has 2 unconnected islands",
+        "items": [
+          "KS_U_P",
+          "RK1P.2",
+          "U1.9"
+        ]
+      },
+      {
+        "check": "drc",
+        "code": "unrouted",
+        "severity": "error",
+        "message": "net `KS_V_N` has 2 unconnected islands",
+        "items": [
+          "KS_V_N",
+          "RK2N.2",
+          "U1.11"
+        ]
+      },
+      {
+        "check": "drc",
+        "code": "unrouted",
+        "severity": "error",
+        "message": "net `KS_V_P` has 2 unconnected islands",
+        "items": [
+          "KS_V_P",
+          "RK2P.2",
+          "U1.12"
+        ]
+      },
+      {
+        "check": "drc",
+        "code": "unrouted",
+        "severity": "error",
+        "message": "net `KS_W_N` has 2 unconnected islands",
+        "items": [
+          "KS_W_N",
+          "RK3N.2",
+          "U1.20"
+        ]
+      },
+      {
+        "check": "drc",
+        "code": "unrouted",
+        "severity": "error",
+        "message": "net `KS_W_P` has 2 unconnected islands",
+        "items": [
+          "KS_W_P",
+          "RK3P.2",
+          "U1.19"
+        ]
+      },
+      {
+        "check": "drc",
+        "code": "unrouted",
+        "severity": "error",
+        "message": "net `BR_V3V3` has 28 unconnected islands",
+        "items": [
+          "BR_V3V3",
+          "BR_C1.1",
+          "BR_C2.1",
+          "BR_C3.1",
+          "BR_C4.1",
+          "BR_C5.1",
+          "BR_C6.1",
+          "BR_C7.1",
+          "BR_C8.1",
+          "BR_C10.1",
+          "BR_C14.1",
+          "BR_J5.1",
+          "BR_J6.1",
+          "BR_R9.1",
+          "BR_R13.2",
+          "BR_R21.1",
+          "BR_R22.1",
+          "BR_U1.6",
+          "BR_U2.6",
+          "BR_U3.6",
+          "BR_U4.6",
+          "BR_U5.3",
+          "BR_U6.4",
+          "BR_U6.10",
+          "BR_U6.13",
+          "BR_U6.14",
+          "BR_U7.14",
+          "BR_U8.5",
+          "BR_U11.5"
+        ]
+      },
+      {
+        "check": "drc",
+        "code": "unrouted",
+        "severity": "error",
+        "message": "net `GND_BRAKE` has 52 unconnected islands",
+        "items": [
+          "GND_BRAKE",
+          "BR_C1.2",
+          "BR_C2.2",
+          "BR_C3.2",
+          "BR_C4.2",
+          "BR_C5.2",
+          "BR_C6.2",
+          "BR_C7.2",
+          "BR_C8.2",
+          "BR_C9.2",
+          "BR_C10.2",
+          "BR_C11.2",
+          "BR_C12.2",
+          "BR_C13.2",
+          "BR_C14.2",
+          "BR_C15.2",
+          "BR_J1.2",
+          "BR_J6.2",
+          "BR_J6.9",
+          "BR_J7.2",
+          "BR_J8.2",
+          "BR_Q1.3",
+          "BR_Q3.2",
+          "BR_R3.2",
+          "BR_R6.2",
+          "BR_R8.2",
+          "BR_R10.2",
+          "BR_R11.2",
+          "BR_R12.2",
+          "BR_R14.2",
+          "BR_R15.2",
+          "BR_R16.2",
+          "BR_R18.2",
+          "BR_R27.2",
+          "BR_U1.2",
+          "BR_U1.3",
+          "BR_U1.7",
+          "BR_U2.2",
+          "BR_U3.2",
+          "BR_U4.2",
+          "BR_U5.2",
+          "BR_U6.7",
+          "BR_U6.11",
+          "BR_U6.12",
+          "BR_U7.7",
+          "BR_U7.9",
+          "BR_U7.10",
+          "BR_U7.12",
+          "BR_U7.13",
+          "BR_U8.2",
+          "BR_U9.3",
+          "BR_U10.2",
+          "BR_U11.3"
+        ]
+      },
+      {
+        "check": "drc",
+        "code": "unrouted",
+        "severity": "error",
+        "message": "net `BR_AUX12` has 5 unconnected islands",
+        "items": [
+          "BR_AUX12",
+          "BR_C9.1",
+          "BR_C12.1",
+          "BR_J8.1",
+          "BR_R7.1",
+          "BR_U9.6"
+        ]
+      },
+      {
+        "check": "drc",
+        "code": "unrouted",
+        "severity": "error",
+        "message": "net `BR_ARM_BTN` has 4 unconnected islands",
+        "items": [
+          "BR_ARM_BTN",
+          "BR_C11.1",
+          "BR_J5.2",
+          "BR_R14.1",
+          "BR_U11.2"
+        ]
+      },
+      {
+        "check": "drc",
+        "code": "unrouted",
+        "severity": "error",
+        "message": "net `BR_ADC` has 3 unconnected islands",
+        "items": [
+          "BR_ADC",
+          "BR_C13.1",
+          "BR_J6.5",
+          "BR_R20.2"
+        ]
+      },
+      {
+        "check": "drc",
+        "code": "unrouted",
+        "severity": "error",
+        "message": "net `BR_SUP24` has 9 unconnected islands",
+        "items": [
+          "BR_SUP24",
+          "BR_C15.1",
+          "BR_J3.2",
+          "BR_J4.2",
+          "BR_Q2.3",
+          "BR_R5.1",
+          "BR_R25.2",
+          "BR_RS1.1",
+          "BR_U1.8",
+          "BR_U10.3"
+        ]
+      },
+      {
+        "check": "drc",
+        "code": "unrouted",
+        "severity": "error",
+        "message": "net `BR_DUMP` has 3 unconnected islands",
+        "items": [
+          "BR_DUMP",
+          "BR_D1.1",
+          "BR_J3.1",
+          "BR_Q2.2"
+        ]
+      },
+      {
+        "check": "drc",
+        "code": "unrouted",
+        "severity": "error",
+        "message": "net `BR_SW` has 3 unconnected islands",
+        "items": [
+          "BR_SW",
+          "BR_D1.2",
+          "BR_J2.2",
+          "BR_Q1.2"
+        ]
+      },
+      {
+        "check": "drc",
+        "code": "unrouted",
+        "severity": "error",
+        "message": "net `BR_FUSED24` has 2 unconnected islands",
+        "items": [
+          "BR_FUSED24",
+          "BR_J1.1",
+          "BR_J4.1"
+        ]
+      },
+      {
+        "check": "drc",
+        "code": "unrouted",
+        "severity": "error",
+        "message": "net `BR_COIL_P` has 3 unconnected islands",
+        "items": [
+          "BR_COIL_P",
+          "BR_J2.1",
+          "BR_RS1.2",
+          "BR_U1.1"
+        ]
+      },
+      {
+        "check": "drc",
+        "code": "unrouted",
+        "severity": "error",
+        "message": "net `BR_REQUEST` has 4 unconnected islands",
+        "items": [
+          "BR_REQUEST",
+          "BR_J6.3",
+          "BR_Q3.1",
+          "BR_R11.1",
+          "BR_U7.2"
+        ]
+      },
+      {
+        "check": "drc",
+        "code": "unrouted",
+        "severity": "error",
+        "message": "net `BR_PULL` has 3 unconnected islands",
+        "items": [
+          "BR_PULL",
+          "BR_J6.4",
+          "BR_R2.1",
+          "BR_R12.1"
+        ]
+      },
+      {
+        "check": "drc",
+        "code": "unrouted",
+        "severity": "error",
+        "message": "net `BR_E` has 3 unconnected islands",
+        "items": [
+          "BR_E",
+          "BR_J6.6",
+          "BR_R21.2",
+          "BR_R23.1"
+        ]
+      },
+      {
+        "check": "drc",
+        "code": "unrouted",
+        "severity": "error",
+        "message": "net `BR_R` has 3 unconnected islands",
+        "items": [
+          "BR_R",
+          "BR_J6.7",
+          "BR_R22.2",
+          "BR_R24.1"
+        ]
+      },
+      {
+        "check": "drc",
+        "code": "unrouted",
+        "severity": "error",
+        "message": "net `BR_ARMED` has 3 unconnected islands",
+        "items": [
+          "BR_ARMED",
+          "BR_J6.8",
+          "BR_U6.5",
+          "BR_U7.1"
+        ]
+      },
+      {
+        "check": "drc",
+        "code": "unrouted",
+        "severity": "error",
+        "message": "net `BR_ESW` has 2 unconnected islands",
+        "items": [
+          "BR_ESW",
+          "BR_J7.1",
+          "BR_R23.2"
+        ]
+      },
+      {
+        "check": "drc",
+        "code": "unrouted",
+        "severity": "error",
+        "message": "net `BR_RSW` has 2 unconnected islands",
+        "items": [
+          "BR_RSW",
+          "BR_J7.3",
+          "BR_R24.2"
+        ]
+      },
+      {
+        "check": "drc",
+        "code": "unrouted",
+        "severity": "error",
+        "message": "net `BR_STOP_SRC` has 2 unconnected islands",
+        "items": [
+          "BR_STOP_SRC",
+          "BR_J9.1",
+          "BR_R9.2"
+        ]
+      },
+      {
+        "check": "drc",
+        "code": "unrouted",
+        "severity": "error",
+        "message": "net `BR_CLR_N` has 7 unconnected islands",
+        "items": [
+          "BR_CLR_N",
+          "BR_J9.2",
+          "BR_R10.1",
+          "BR_U2.1",
+          "BR_U3.1",
+          "BR_U4.1",
+          "BR_U5.1",
+          "BR_U6.1"
+        ]
+      },
+      {
+        "check": "drc",
+        "code": "unrouted",
+        "severity": "error",
+        "message": "net `BR_Q1_GATE` has 3 unconnected islands",
+        "items": [
+          "BR_Q1_GATE",
+          "BR_Q1.1",
+          "BR_R17.2",
+          "BR_R18.1"
+        ]
+      },
+      {
+        "check": "drc",
+        "code": "unrouted",
+        "severity": "error",
+        "message": "net `BR_Q2_GATE` has 3 unconnected islands",
+        "items": [
+          "BR_Q2_GATE",
+          "BR_Q2.1",
+          "BR_R25.1",
+          "BR_U10.4"
+        ]
+      },
+      {
+        "check": "drc",
+        "code": "unrouted",
+        "severity": "error",
+        "message": "net `BR_NREQ` has 3 unconnected islands",
+        "items": [
+          "BR_NREQ",
+          "BR_Q3.3",
+          "BR_R13.1",
+          "BR_U6.2"
+        ]
+      },
+      {
+        "check": "drc",
+        "code": "unrouted",
+        "severity": "error",
+        "message": "net `BR_REF` has 3 unconnected islands",
+        "items": [
+          "BR_REF",
+          "BR_R1.1",
+          "BR_R26.1",
+          "BR_U2.5"
+        ]
+      },
+      {
+        "check": "drc",
+        "code": "unrouted",
+        "severity": "error",
+        "message": "net `BR_THR` has 5 unconnected islands",
+        "items": [
+          "BR_THR",
+          "BR_R1.2",
+          "BR_R2.2",
+          "BR_R3.1",
+          "BR_R4.2",
+          "BR_U8.3"
+        ]
+      },
+      {
+        "check": "drc",
+        "code": "unrouted",
+        "severity": "error",
+        "message": "net `BR_CHOP` has 3 unconnected islands",
+        "items": [
+          "BR_CHOP",
+          "BR_R4.1",
+          "BR_U7.5",
+          "BR_U8.1"
+        ]
+      },
+      {
+        "check": "drc",
+        "code": "unrouted",
+        "severity": "error",
+        "message": "net `BR_UV24` has 3 unconnected islands",
+        "items": [
+          "BR_UV24",
+          "BR_R5.2",
+          "BR_R6.1",
+          "BR_U3.3"
+        ]
+      },
+      {
+        "check": "drc",
+        "code": "unrouted",
+        "severity": "error",
+        "message": "net `BR_UV12` has 3 unconnected islands",
+        "items": [
+          "BR_UV12",
+          "BR_R7.2",
+          "BR_R8.1",
+          "BR_U4.3"
+        ]
+      },
+      {
+        "check": "drc",
+        "code": "unrouted",
+        "severity": "error",
+        "message": "net `BR_RUN` has 3 unconnected islands",
+        "items": [
+          "BR_RUN",
+          "BR_R15.1",
+          "BR_U7.6",
+          "BR_U9.2"
+        ]
+      },
+      {
+        "check": "drc",
+        "code": "unrouted",
+        "severity": "error",
+        "message": "net `BR_PERMIT` has 4 unconnected islands",
+        "items": [
+          "BR_PERMIT",
+          "BR_R16.1",
+          "BR_U7.3",
+          "BR_U7.4",
+          "BR_U9.4"
+        ]
+      },
+      {
+        "check": "drc",
+        "code": "unrouted",
+        "severity": "error",
+        "message": "net `BR_GATE_DR` has 2 unconnected islands",
+        "items": [
+          "BR_GATE_DR",
+          "BR_R17.1",
+          "BR_U9.7"
+        ]
+      },
+      {
+        "check": "drc",
+        "code": "unrouted",
+        "severity": "error",
+        "message": "net `BR_PVDR` has 2 unconnected islands",
+        "items": [
+          "BR_PVDR",
+          "BR_R19.1",
+          "BR_U9.5"
+        ]
+      },
+      {
+        "check": "drc",
+        "code": "unrouted",
+        "severity": "error",
+        "message": "net `BR_PVLED` has 2 unconnected islands",
+        "items": [
+          "BR_PVLED",
+          "BR_R19.2",
+          "BR_U10.1"
+        ]
+      },
+      {
+        "check": "drc",
+        "code": "unrouted",
+        "severity": "error",
+        "message": "net `BR_CS` has 4 unconnected islands",
+        "items": [
+          "BR_CS",
+          "BR_R20.1",
+          "BR_U1.5",
+          "BR_U2.4",
+          "BR_U8.4"
+        ]
+      },
+      {
+        "check": "drc",
+        "code": "unrouted",
+        "severity": "error",
+        "message": "net `BR_TRIP` has 3 unconnected islands",
+        "items": [
+          "BR_TRIP",
+          "BR_R26.2",
+          "BR_R27.1",
+          "BR_U2.3"
+        ]
+      },
+      {
+        "check": "drc",
+        "code": "unrouted",
+        "severity": "error",
+        "message": "net `BR_REF24` has 2 unconnected islands",
+        "items": [
+          "BR_REF24",
+          "BR_U3.4",
+          "BR_U3.5"
+        ]
+      },
+      {
+        "check": "drc",
+        "code": "unrouted",
+        "severity": "error",
+        "message": "net `BR_REF12` has 2 unconnected islands",
+        "items": [
+          "BR_REF12",
+          "BR_U4.4",
+          "BR_U4.5"
+        ]
+      },
+      {
+        "check": "drc",
+        "code": "unrouted",
+        "severity": "error",
+        "message": "net `BR_CLK` has 2 unconnected islands",
+        "items": [
+          "BR_CLK",
+          "BR_U6.3",
+          "BR_U11.4"
+        ]
+      },
+      {
+        "check": "unrouted",
+        "code": "unrouted",
+        "severity": "error",
+        "message": "400 connections are not routed"
+      }
+    ],
+    "measurements": [],
+    "ran": [
+      "compile",
+      "erc",
+      "review",
+      "drc"
+    ]
+  }
+]

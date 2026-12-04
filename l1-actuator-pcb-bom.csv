@@ -1,0 +1,122 @@
+Assembly section,Item type,Qty per actuator,Manufacturer or project,Part number or feature ID,Description,RunMat footprint,Reference designators
+Motor and interfaces,Component,5,Wurth Elektronik,7460307,"M4 REDCUBE press-fit, eight equipotential posts",REDCUBE7460307,"J1, J2, J3, J4, J5"
+Motor and interfaces,Component,3,KEMET,C0805C102J5GACTU,1 nF C0G capacitor,C0805,"C9, C18, C19"
+Motor and interfaces,Component,7,KEMET,C0805C104K5RACTU,100 nF X7R capacitor,C0805,"C5, C10, C11, C12, C16, C17, CINV"
+Motor and interfaces,Component,3,TDK,C3225X7R2A105K250AB,1 µF / 100 V X7R,C1210,"C13, C14, C15"
+Motor and interfaces,Component,6,Infineon,IRLB4030PbF,100 V N-channel logic-level MOSFET,TO220_IRLB4030,"Q1, Q2, Q3, Q4, Q5, Q6"
+Motor and interfaces,Component,1,Harwin,M20-9981545,"M20 unshrouded 2.54 mm header, 30 ways",PinHeader2x15,J7
+Motor and interfaces,Component,4,Harwin,M20-9990245,2-position signal header,PinHeader1x02,"J9, J10, JARM, JHOLD"
+Motor and interfaces,Component,1,Harwin,M20-9990345,3-position signal header,H3,JMON
+Motor and interfaces,Component,1,Harwin,M20-9990645,"M20 unshrouded 2.54 mm header, 6 ways",PinHeader1x06,J8
+Motor and interfaces,Component,3,Harwin,M20-9990945,9-position signal header,H9,"JCMD, JH, JP"
+Motor and interfaces,Component,1,Murata,NCP21XH103F03RA,10 kΩ at 25 C B25/50=3380 K NTC,R0805,RT1
+Motor and interfaces,Component,6,Yageo,RC0603JR-070RL,0 Ω resistor,R0603,"RK1N, RK1P, RK2N, RK2P, RK3N, RK3P"
+Motor and interfaces,Component,2,Yageo,RC0805FR-07100KL,100 kΩ resistor,R0805,"R6, R7"
+Motor and interfaces,Component,1,Yageo,RC0805FR-07100RL,100 Ω resistor,R0805,R11
+Motor and interfaces,Component,4,Yageo,RC0805FR-0710KL,10 kΩ resistor,R0805,"R4, R5, R8, R9"
+Motor and interfaces,Component,2,Yageo,RC0805FR-0715KL,15 kΩ resistor,R0805,"R12, R13"
+Motor and interfaces,Component,1,Yageo,RC0805FR-072K2L,2.2 kΩ resistor,R0805,R2
+Motor and interfaces,Component,3,Yageo,RC0805FR-0733RL,33 Ω resistor,R0805,"R14, R15, R16"
+Motor and interfaces,Component,1,Yageo,RC0805FR-073K32L,3.32 kΩ resistor,R0805,R10
+Motor and interfaces,Component,1,Yageo,RC0805FR-074K7L,4.7 kΩ resistor,R0805,R1
+Motor and interfaces,Component,1,Yageo,RT0805BRD0716K2L,16.2 kΩ 0.1% precision thin film,R0805,R18
+Motor and interfaces,Component,2,Yageo,RT0805BRD073K01L,3.01 kΩ 0.1% precision thin film,R0805,"R17, R19"
+Motor and interfaces,Component,1,Littelfuse,SMBJ54A,54 V unidirectional transient suppressor,SMB_DO214AA,D1
+Motor and interfaces,Component,1,Texas Instruments,SN74LVC1G14DBVR,Schmitt-trigger inverter,SOT5,UINV
+Motor and interfaces,Component,2,Texas Instruments,TLV1704AIPWR,Open-collector quad rail-to-rail comparator,TSSOP14,"U2, U3"
+Motor and interfaces,Component,3,Nichicon,UPM2A471MHD,470 µF 100 V 16 x 40 mm radial electrolytic,RADIAL16_P7_5,"CB1, CB2, CB3"
+Motor and interfaces,Component,3,Vishay,WSK25125L000DEA,"5 mΩ shunt, current I1-I2, sense E1-E2",WSK2512_5M,"RHU, RHV, RHW"
+Motor and interfaces,Component,3,Vishay,WSLP2512R0100FEA,10 milliohm 1% metal strip,WSLP2512_10M,"RS1, RS2, RS3"
+Brake control,Component,4,Molex,26-60-4020,2-position KK power header,KK2,"BR_J1, BR_J2, BR_J3, BR_J4"
+Brake control,Component,1,Nexperia,"2N7002,215",N-channel MOSFET for arm inhibit,SOT3,BR_Q3
+Brake control,Component,12,KEMET,C0805C104K5RACTU,100 nF X7R capacitor,BR0805,"BR_C1, BR_C2, BR_C3, BR_C4, BR_C5, BR_C6, BR_C7, BR_C8, BR_C9, BR_C10, BR_C11, BR_C15"
+Brake control,Component,1,KEMET,C0805C105K4RACTU,1 µF 16V logic reservoir,BR0805,BR_C14
+Brake control,Component,1,KEMET,C0805C471J5GACTU,470 pF SAR filter,BR0805,BR_C13
+Brake control,Component,1,KEMET,C1210C106K4RACTU,10 µF 16V gate driver local reservoir,C1210,BR_C12
+Brake control,Component,1,Texas Instruments,INA240A1D,"Current-sense amplifier, gain 20 V/V",SO8,BR_U1
+Brake control,Component,1,Infineon,IRFB4115PBF,150 V brake coil MOSFET,TO220,BR_Q1
+Brake control,Component,1,Infineon,IRL540NPBF,100 V flyback bypass MOSFET,TO220,BR_Q2
+Brake control,Component,3,Harwin,M20-9990245,2-position signal header,H2,"BR_J5, BR_J8, BR_J9"
+Brake control,Component,1,Harwin,M20-9990345,3-position signal header,H3,BR_J7
+Brake control,Component,1,Harwin,M20-9990945,9-position signal header,H9,BR_J6
+Brake control,Component,1,Yageo,RC0805FR-07100KL,100 kΩ resistor,BR0805,BR_R27
+Brake control,Component,1,Yageo,RC0805FR-07100RL,100 Ω resistor,BR0805,BR_R20
+Brake control,Component,7,Yageo,RC0805FR-0710KL,10 kΩ resistor,BR0805,"BR_R3, BR_R6, BR_R8, BR_R13, BR_R15, BR_R16, BR_R18"
+Brake control,Component,1,Yageo,RC0805FR-0710ML,10 MΩ resistor,BR0805,BR_R25
+Brake control,Component,1,Yageo,RC0805FR-0710RL,10 Ω resistor,BR0805,BR_R17
+Brake control,Component,1,Yageo,RC0805FR-0713K3L,13.3 kΩ resistor,BR0805,BR_R26
+Brake control,Component,1,Yageo,RC0805FR-07150KL,150 kΩ resistor,BR0805,BR_R5
+Brake control,Component,1,Yageo,RC0805FR-0719K1L,19.1 kΩ resistor,BR0805,BR_R1
+Brake control,Component,1,Yageo,RC0805FR-071KL,1 kΩ resistor,BR0805,BR_R9
+Brake control,Component,1,Yageo,RC0805FR-0722KL,22 kΩ resistor,BR0805,BR_R10
+Brake control,Component,1,Yageo,RC0805FR-0729K4L,29.4 kΩ resistor,BR0805,BR_R2
+Brake control,Component,2,Yageo,RC0805FR-07330RL,330 Ω resistor,BR0805,"BR_R23, BR_R24"
+Brake control,Component,3,Yageo,RC0805FR-0747KL,47 kΩ resistor,BR0805,"BR_R11, BR_R12, BR_R14"
+Brake control,Component,2,Yageo,RC0805FR-074K7L,4.7 kΩ resistor,BR0805,"BR_R21, BR_R22"
+Brake control,Component,1,Yageo,RC0805FR-07634KL,634 kΩ resistor,BR0805,BR_R4
+Brake control,Component,1,Yageo,RC0805FR-0764K9L,64.9 kΩ resistor,BR0805,BR_R7
+Brake control,Component,1,Yageo,RC0805FR-07910RL,910 Ω resistor,BR0805,BR_R19
+Brake control,Component,1,Vishay,SB5100-E3/54,100 V Schottky flywheel diode,DO201,BR_D1
+Brake control,Component,1,Texas Instruments,SN74HC08N,Quad 2-input AND gate,DIP14,BR_U7
+Brake control,Component,1,Texas Instruments,SN74HC74N,Dual D flip-flop,DIP14,BR_U6
+Brake control,Component,1,Texas Instruments,SN74LVC1G17DBVR,Schmitt-trigger buffer,SOT5,BR_U11
+Brake control,Component,1,Microchip,TC4427ACPA,12V dual non-inverting MOSFET driver,DIP8,BR_U9
+Brake control,Component,2,Texas Instruments,TLV3011AIDBVR,Open-drain comparator with reference,SOT6,"BR_U3, BR_U4"
+Brake control,Component,1,Texas Instruments,TLV3011BIDBVR,Open-drain comparator with reference,SOT6,BR_U2
+Brake control,Component,1,Texas Instruments,TLV3201AIDBVR,push-pull rail-to-rail high speed chopper comparator,SOT5,BR_U8
+Brake control,Component,1,Texas Instruments,TLV803EA29RDBZR,2.93 V reset supervisor,SOT3,BR_U5
+Brake control,Component,1,Vishay,VOM1271T,Photovoltaic MOSFET gate driver,VOM4,BR_U10
+Brake control,Component,1,Vishay,WSLP2512R0300FEA,30 milliohm 1% shunt,R2512,BR_RS1
+Gate drivers,Component,6,KEMET,C1206C333J5GACTU,33 nF C0G capacitor,TILE_C1206,"T1_C7, T2_C7, T3_C7, T4_C7, T5_C7, T6_C7"
+Gate drivers,Component,6,Murata,GRM1885C1H102JA01D,1 nF C0G capacitor,TILE_C0603,"T1_C8, T2_C8, T3_C8, T4_C8, T5_C8, T6_C8"
+Gate drivers,Component,6,Murata,GRM21BR71E225KA73L,2.2 µF X7R capacitor,TILE_S08,"T1_C3, T2_C3, T3_C3, T4_C3, T5_C3, T6_C3"
+Gate drivers,Component,18,Murata,GRM21BR71H104KA01L,100 nF X7R capacitor,TILE_S08,"T1_C1, T1_C2, T1_C4, T2_C1, T2_C2, T2_C4, T3_C1, T3_C2, T3_C4, T4_C1, T4_C2, T4_C4, T5_C1, T5_C2, T5_C4, T6_C1, T6_C2, T6_C4"
+Gate drivers,Component,6,Murata,GRM31CR71A226KE15L,22 µF X7R capacitor,TILE_C1206,"T1_C5, T2_C5, T3_C5, T4_C5, T5_C5, T6_C5"
+Gate drivers,Component,6,Murata,GRM32ER71E226KE15L,22 µF X7R capacitor,TILE_C1210,"T1_C6, T2_C6, T3_C6, T4_C6, T5_C6, T6_C6"
+Gate drivers,Component,12,Yageo,RC0805FR-0710KL,10 kΩ resistor,TILE_S08,"T1_R1, T1_R2, T2_R1, T2_R2, T3_R1, T3_R2, T4_R1, T4_R2, T5_R1, T5_R2, T6_R1, T6_R2"
+Gate drivers,Component,6,Yageo,RC0805FR-0747KL,47 kΩ resistor,TILE_S08,"T1_RGS, T2_RGS, T3_RGS, T4_RGS, T5_RGS, T6_RGS"
+Gate drivers,Component,6,Yageo,RC0805FR-076R8L,6.8 Ω resistor,TILE_S08,"T1_ROFF, T2_ROFF, T3_ROFF, T4_ROFF, T5_ROFF, T6_ROFF"
+Gate drivers,Component,6,Yageo,RC1206FR-0775RL,75 Ω resistor,TILE_R12,"T1_RON, T2_RON, T3_RON, T4_RON, T5_RON, T6_RON"
+Gate drivers,Component,12,Vishay,SS14-E3/61T,Schottky diode,TILE_SMA,"T1_D1, T1_D2, T2_D1, T2_D2, T3_D1, T3_D2, T4_D1, T4_D2, T5_D1, T5_D2, T6_D1, T6_D2"
+Gate drivers,Component,6,Texas Instruments,UCC5350MCDR,Isolated gate driver with Miller clamp,TILE_TID,"T1_U1, T2_U1, T3_U1, T4_U1, T5_U1, T6_U1"
+Gate drivers,Solder interface,6,Project,IRLB4030_GATE_SOURCE_PICKOFF,MOSFET gate and source pickup,TILE_LEADS,"T1_J3, T2_J3, T3_J3, T4_J3, T5_J3, T6_J3"
+Gate drivers,Solder interface,6,Project,ISOLATED_SOLDER_TAILS,Isolated bias solder tails,TILE_BIAS3,"T1_J2, T2_J2, T3_J2, T4_J2, T5_J2, T6_J2"
+Gate drivers,Solder interface,6,Project,PRIMARY_SOLDER_TAILS,Logic-side solder tails,TILE_LOGIC4,"T1_J1, T2_J1, T3_J1, T4_J1, T5_J1, T6_J1"
+Rail adapters,Component,12,Murata,GRM21BR71E105KA99L,1 µF 25 V X7R,CAP08,"B1_CN, B1_CP, B2_CN, B2_CP, B3_CN, B3_CP, B4_CN, B4_CP, B5_CN, B5_CP, B6_CN, B6_CP"
+Rail adapters,Component,6,Murata,GRM21BR71H104KA01L,100 nF X7R capacitor,CAP08,"B1_CH, B2_CH, B3_CH, B4_CH, B5_CH, B6_CH"
+Rail adapters,Solder interface,12,Project,SOLDER3_3P30,Three-position solder interface,WIRE3,"B1_JF, B1_JX, B2_JF, B2_JX, B3_JF, B3_JX, B4_JF, B4_JX, B5_JF, B5_JX, B6_JF, B6_JX"
+Phase current sensing,Component,3,KEMET,C0805C102J5GACTU,1 nF C0G capacitor,BR0805,"CU1, CV1, CW1"
+Phase current sensing,Component,5,KEMET,C0805C104K5RACTU,100 nF X7R capacitor,BR0805,"CR1, CR2, CU2, CV2, CW2"
+Phase current sensing,Component,1,KEMET,C0805C105K8RACTU,1 µF ceramic capacitor,BR0805,CR3
+Phase current sensing,Component,4,Texas Instruments,OPA320AIDBVR,Precision operational amplifier,SOT5,"AR, AU, AV, AW"
+Phase current sensing,Component,3,Yageo,RC0805FR-07100RL,100 Ω resistor,BR0805,"RU5, RV5, RW5"
+Phase current sensing,Component,8,Vishay,TNPW080510K0BEEA,10 kΩ precision resistor,BR0805,"RR1, RR2, RU2, RU4, RV2, RV4, RW2, RW4"
+Phase current sensing,Component,6,Vishay,TNPW08052K00BEEA,2 kΩ precision resistor,BR0805,"RU1, RU3, RV1, RV3, RW1, RW3"
+Fault protection,Component,1,Texas Instruments,CD74HC30M96,8-input NAND gate,TRIP_SO14,TR_U_OK
+Fault protection,Component,3,Murata,GRM1885C1H821JA01D,820 pF C0G capacitor,TRIP_S06,"TR_CEQ_U, TR_CEQ_V, TR_CEQ_W"
+Fault protection,Component,2,Murata,GRM188R71C105KA12D,1 µF X7R capacitor,TRIP_S06,"TR_CB4, TR_C_MAN"
+Fault protection,Component,20,Murata,GRM188R71H104KA93D,100 nF X7R capacitor,TRIP_S06,"TR_CB1, TR_CB2, TR_CB3, TR_CB5, TR_CB6, TR_CB7, TR_CB_U, TR_CB_V, TR_CB_W, TR_C_A1, TR_C_A2, TR_C_A3, TR_C_POR, TR_C_PR1, TR_C_PR2, TR_C_PR3, TR_C_PR4, TR_C_PR5, TR_C_PR6, TR_C_PR7"
+Fault protection,Component,1,Texas Instruments,ISO7710D,Single-channel digital isolator,TRIP_SO8,TR_U_ISO
+Fault protection,Component,2,Harwin,M20-9990245,2-position signal header,TRIP_H2,"TR_JPWR, TR_JTEST"
+Fault protection,Component,3,Harwin,M20-9990945,9-position signal header,TRIP_H9,"TR_JCMD, TR_JH, TR_JP"
+Fault protection,Component,6,Yageo,RC0603FR-07100KL,100 kΩ resistor,TRIP_S06,"TR_ROP1, TR_ROP2, TR_ROP3, TR_ROP4, TR_ROP5, TR_ROP6"
+Fault protection,Component,10,Yageo,RC0603FR-0710KL,10 kΩ resistor,TRIP_S06,"TR_RPD1, TR_RPD2, TR_RPD3, TR_RPD4, TR_RPU1, TR_RPU2, TR_RPU3, TR_RPU4, TR_R_MAN, TR_R_POR"
+Fault protection,Component,1,Texas Instruments,SN74LVC00ADR,Quad 2-input NAND gate,TRIP_SO14,TR_U_READY
+Fault protection,Component,1,Texas Instruments,SN74LVC08ADR,Quad 2-input AND gate,TRIP_SO14,TR_U_COLL
+Fault protection,Component,1,Texas Instruments,SN74LVC14ADR,Hex Schmitt-trigger inverter,TRIP_SO14,TR_U_POL
+Fault protection,Component,1,Texas Instruments,SN74LVC1G02DBVR,Single 2-input NOR gate,TRIP_SOT5,TR_U_CLEAR
+Fault protection,Component,2,Texas Instruments,SN74LVC1G14DBVR,Schmitt-trigger inverter,TRIP_SOT5,"TR_U_BUTTON, TR_U_D"
+Fault protection,Component,2,Texas Instruments,SN74LVC1G332DBVR,Single 3-input OR gate,TRIP_SOT6,"TR_U_ORA, TR_U_ORC"
+Fault protection,Component,1,Texas Instruments,SN74LVC1G74DCUR,Single D flip-flop,TRIP_DCU8,TR_U_ARM
+Fault protection,Component,2,Texas Instruments,SN74LVC32ADR,Quad 2-input OR gate,TRIP_SO14,"TR_U_ANY, TR_U_FAULT"
+Fault protection,Component,3,Texas Instruments,TLV3602DGKR,Dual high-speed comparator,TRIP_DGK8,"TR_US_U, TR_US_V, TR_US_W"
+Fault protection,Component,6,Vishay,TNPU060334R0AZEA00,34 Ω precision resistor,TRIP_S06,"TR_RHX_U, TR_RHX_V, TR_RHX_W, TR_RLX_U, TR_RLX_V, TR_RLX_W"
+Fault protection,Component,18,Vishay,TNPU0603499RAZEA00,499 Ω precision resistor,TRIP_S06,"TR_RB_U, TR_RB_V, TR_RB_W, TR_RHB_U, TR_RHB_V, TR_RHB_W, TR_RHT_U, TR_RHT_V, TR_RHT_W, TR_RLB_U, TR_RLB_V, TR_RLB_W, TR_RLT_U, TR_RLT_V, TR_RLT_W, TR_RT_U, TR_RT_V, TR_RT_W"
+Fault protection,Component,1,Texas Instruments,TPS3808G33DBVR,3.3 V rail supervisor,TRIP_SOT6,TR_U_POR
+Fault protection,Component,1,Texas Instruments,TPS3808G50DBVR,5 V rail supervisor,TRIP_SOT6,TR_U_UV
+Carrier layout features,Carrier feature,6,Project,DRAIN_COLD_FACE,Drain insert cold-side contact,PRESS8,"THQ1, THQ2, THQ3, THQ4, THQ5, THQ6"
+Carrier layout features,Carrier feature,6,Project,DRAIN_INSERT_COLLECTOR,Drain insert collector surface,COIN_SURFACE,"FC1, FC2, FC3, FC4, FC5, FC6"
+Carrier layout features,Carrier feature,6,Project,GATE_WITNESS,Gate test point,LINK1,"TG1, TG2, TG3, TG4, TG5, TG6"
+Carrier layout features,Carrier feature,3,Project,HIGH_SENSE_TAIL3,Three-contact high-side sense tail,LINK3,"JHU, JHV, JHW"
+Carrier layout features,Carrier feature,3,Project,LOW_SENSE_TAIL2,Two-contact low-side sense tail,LINK2,"JLU, JLV, JLW"
+Carrier layout features,Carrier feature,3,Project,SHUNT_SPLIT_COLD_FACE,Split shunt cold-side contact,SPLIT_CONTACT,"THRU, THRV, THRW"

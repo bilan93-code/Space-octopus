@@ -1,0 +1,12 @@
+runmat 0.7
+std 1
+part c1210 {
+    sketch plan on origin.xy {
+        outline_1 = line(start = [-1.60000 mm, -1.25000 mm], end = [1.60000 mm, -1.25000 mm])
+        outline_2 = line(start = [1.60000 mm, -1.25000 mm], end = [1.60000 mm, 1.25000 mm])
+        outline_3 = line(start = [1.60000 mm, 1.25000 mm], end = [-1.60000 mm, 1.25000 mm])
+        outline_4 = line(start = [-1.60000 mm, 1.25000 mm], end = [-1.60000 mm, -1.25000 mm])
+    }
+    feature body = extrude(profile = sketch.plan, distance = 2.500000 mm, mode = new)
+    output c1210 = { body = feature.body.body, color = "#BFAA88" }
+}

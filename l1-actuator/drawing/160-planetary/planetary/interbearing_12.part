@@ -1,0 +1,10 @@
+runmat 0.7
+std 1
+part interbearing_12 {
+    sketch profile on origin.xy {
+        outer = circle(center = [0.0000000 mm, 0.0000000 mm], radius = 20.0000000 mm)
+        bore = circle(center = [0.0000000 mm, 0.0000000 mm], radius = 12.0200000 mm)
+    }
+    feature body = extrude(profile = sketch.profile, distance = 3.0000000 mm, mode = new)
+    output interbearing_12 = { body = feature.body.body, material = "material.steel", color = "#74889B" }
+}

@@ -1,0 +1,11 @@
+[package]
+name = "runmat-local-tile-readout"
+version = "0.1.0"
+edition = "2021"
+publish = false
+[[bin]]
+name = "runmat-local-tile-readout"
+path = "readout.rs"
+[dependencies]
+runmat-circuit = { path = "/workspace/runmat/crates/runmat-circuit", version = "=0.7.2" }
+runmat-circuit-spice = { path = "/workspace/runmat/crates/runmat-circuit-spice", version = "=0.7.2" }

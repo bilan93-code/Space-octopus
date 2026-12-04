@@ -1,0 +1,68 @@
+Designator	MPN	Manufacturer	Package	Purpose
+BR_J1	26-60-4020	Molex	KK2	external regulated 24V, fuse upstream
+BR_J2	26-60-4020	Molex	KK2	spring brake winding
+BR_J3	26-60-4020	Molex	KK2	two chassis resistors 68R 100W in parallel
+BR_J4	26-60-4020	Molex	KK2	hardware stop main NC pole; MC cable break removes coil supply
+BR_J5	M20-9990245	Harwin	H2	normally open manual reset button
+BR_J6	M20-9990945	Harwin	H9	dedicated Nucleo harness
+BR_J7	M20-9990345	Harwin	H3	separate mechanically actuated travel contacts
+BR_J8	M20-9990245	Harwin	H2	main board regulated auxiliary 12V
+BR_J9	M20-9990245	Harwin	H2	separate positive-opening NC guard/interlock pole
+BR_U1	INA240A1D	TI	SO8	SOIC-8 package; 20 V/V; Kelvin sense pin1 load, pin8 supply
+BR_U2	TLV3011AIDBVR	TI	SOT6	open-drain overcurrent latch reset; 1.242V reference
+BR_U3	TLV3011AIDBVR	TI	SOT6	supervise switched 24V; inhibit below ~19.9V
+BR_U4	TLV3011AIDBVR	TI	SOT6	supervise 12 V; inhibit below ~9.3V
+BR_U5	TLV803EA29RDBZR	TI	SOT3	R-pinout open drain 2.93V power-on reset
+BR_U6	SN74HC74N	TI	DIP14	manual-only edge arming; second DFF inputs fixed
+BR_U7	SN74HC08N	TI	DIP14	eligible command and chopper gating
+BR_U8	TLV3201AIDBVR	TI	SOT5	push-pull rail-to-rail high speed chopper comparator
+BR_U9	TC4427ACPA	Microchip	DIP8	12V dual non-inverting MOSFET driver
+BR_U10	VOM1271T	Vishay	VOM4	photovoltaic gate drive; pins 4 positive and 3 negative
+BR_U11	SN74LVC1G17DBVR	TI	SOT5	Schmitt buffer for external manual arming
+BR_Q1	IRFB4115PBF	Infineon	TO220	150V driven low-side switch; metal tab is drain
+BR_Q2	IRL540NPBF	Infineon	TO220	100V logic level floating bypass; positive drain in flyback
+BR_Q3	2N7002,215	Nexperia	SOT3	inhibits manual arming with active release request
+BR_D1	SB5100-E3/54	Vishay	DO201	100V Schottky flywheel; pin1 stripe kathode at dump node
+BR_RS1	WSLP2512R0300FEA	Vishay	R2512	30 milliohm 1% shunt; Kelvin sense traces
+BR_R1	RC0805FR-0719K1L	Yageo	BR0805	regulation reference injection
+BR_R2	RC0805FR-0729K4L	Yageo	BR0805	pull request injection
+BR_R3	RC0805FR-0710KL	Yageo	BR0805	threshold pull-down
+BR_R4	RC0805FR-07634KL	Yageo	BR0805	positive feedback sets hysteresis
+BR_R5	RC0805FR-07150KL	Yageo	BR0805	24V UV divider high
+BR_R6	RC0805FR-0710KL	Yageo	BR0805	24V UV divider low
+BR_R7	RC0805FR-0764K9L	Yageo	BR0805	12V UV divider high
+BR_R8	RC0805FR-0710KL	Yageo	BR0805	12V UV divider low
+BR_R9	RC0805FR-071KL	Yageo	BR0805	energize stop comparator bus through NC loop
+BR_R10	RC0805FR-0722KL	Yageo	BR0805	loss of external NC loop clears latch
+BR_R11	RC0805FR-0747KL	Yageo	BR0805	fail low
+BR_R12	RC0805FR-0747KL	Yageo	BR0805	default to hold setting
+BR_R13	RC0805FR-0710KL	Yageo	BR0805	inverter pull-up
+BR_R14	RC0805FR-0747KL	Yageo	BR0805	manual clock normally low
+BR_R15	RC0805FR-0710KL	Yageo	BR0805	keep FET off if logic absent
+BR_R16	RC0805FR-0710KL	Yageo	BR0805	drop bypass on logic loss
+BR_R17	RC0805FR-0710RL	Yageo	BR0805	Q1 gate stopper
+BR_R18	RC0805FR-0710KL	Yageo	BR0805	Q1 gate discharge
+BR_R19	RC0805FR-07910RL	Yageo	BR0805	~10mA photovoltaic LED drive
+BR_R20	RC0805FR-07100RL	Yageo	BR0805	isolate ADC acquisition
+BR_R21	RC0805FR-074K7L	Yageo	BR0805	active-low applied feedback pull-up
+BR_R22	RC0805FR-074K7L	Yageo	BR0805	active-low released feedback pull-up
+BR_R23	RC0805FR-07330RL	Yageo	BR0805	contact input impedance
+BR_R24	RC0805FR-07330RL	Yageo	BR0805	contact input impedance
+BR_R25	RC0805FR-0710ML	Yageo	BR0805	weak floating pulldown; check actual Vgs at temperature
+BR_C1	C0805C104K5RACTU	KEMET	BR0805	100 nF 50 V X7R
+BR_C2	C0805C104K5RACTU	KEMET	BR0805	100 nF 50 V X7R
+BR_C3	C0805C104K5RACTU	KEMET	BR0805	100 nF 50 V X7R
+BR_C4	C0805C104K5RACTU	KEMET	BR0805	100 nF 50 V X7R
+BR_C5	C0805C104K5RACTU	KEMET	BR0805	100 nF 50 V X7R
+BR_C6	C0805C104K5RACTU	KEMET	BR0805	100 nF 50 V X7R
+BR_C7	C0805C104K5RACTU	KEMET	BR0805	100 nF 50 V X7R
+BR_C8	C0805C104K5RACTU	KEMET	BR0805	100 nF 50 V X7R
+BR_C9	C0805C104K5RACTU	KEMET	BR0805	100 nF 50 V X7R
+BR_C10	C0805C104K5RACTU	KEMET	BR0805	100 nF 50 V X7R
+BR_C11	C0805C104K5RACTU	KEMET	BR0805	100 nF 50 V X7R
+BR_C15	C0805C104K5RACTU	KEMET	BR0805	100 nF 50 V X7R
+BR_C12	C1210C106K4RACTU	KEMET	C1210	10 uF 16V gate driver local reservoir
+BR_C13	C0805C471J5GACTU	KEMET	BR0805	470 pF SAR filter
+BR_C14	C0805C105K4RACTU	KEMET	BR0805	1 uF 16V logic reservoir
+BR_R26	RC0805FR-0710KL	Yageo	BR0805	Overcurrent divider top 10 kohm
+BR_R27	RC0805FR-07100KL	Yageo	BR0805	Overcurrent divider bottom 100 kohm

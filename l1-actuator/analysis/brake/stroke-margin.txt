@@ -1,0 +1,50 @@
+CAD applied gap 0.34...0.52 mm, released residual 0.06...0.10 mm; two pole faces in series.
+N/mm per spring 36.307, minimum quasi-static clamp 475.41 N.
+Friction proof at 440 Nm output: required mu 0.1390, sliding torque at 330 Nm requires mu 0.1042 with assumed transmission.
+Static output torque (Nm) for friction and aged/minimum spring count, omits tilt with failed spring
+springs 5, mu 0.10, torque 263.0, 440 Nm margin 0.598
+springs 5, mu 0.14, torque 368.1, 440 Nm margin 0.837
+springs 5, mu 0.20, torque 525.9, 440 Nm margin 1.195
+springs 5, mu 0.25, torque 657.4, 440 Nm margin 1.494
+springs 6, mu 0.10, torque 316.6, 440 Nm margin 0.720
+springs 6, mu 0.14, torque 443.3, 440 Nm margin 1.007
+springs 6, mu 0.20, torque 633.2, 440 Nm margin 1.439
+springs 6, mu 0.25, torque 791.6, 440 Nm margin 1.799
+Rows report required whole-steel-path mmf budget at 1.25x present spring force.
+applied 0.34 I 0.57, min force/opposition 2.188, min available iron At 196.6, peak required steel B 0.983 T
+applied 0.34 I 1.52, min force/opposition 2.188, min available iron At 478.4, peak required steel B 0.983 T
+applied 0.38 I 0.57, min force/opposition 2.162, min available iron At 195.7, peak required steel B 0.989 T
+applied 0.38 I 1.52, min force/opposition 2.162, min available iron At 428.2, peak required steel B 0.989 T
+applied 0.42 I 0.57, min force/opposition 2.137, min available iron At 194.8, peak required steel B 0.994 T
+applied 0.42 I 1.52, min force/opposition 2.137, min available iron At 377.9, peak required steel B 0.994 T
+applied 0.52 I 0.57, min force/opposition 2.076, min available iron At 192.5, peak required steel B 1.009 T
+applied 0.52 I 1.52, min force/opposition 1.881, min available iron At 252.4, peak required steel B 1.009 T
+EOL pickup at 1.52 A, g=0.52 mm; boundaries assume uniform pole gaps.
+parasitic 0.015 mm leak 1.05 iron 60 At; force 1486.2 N, allocated margin 1.655
+parasitic 0.015 mm leak 1.05 iron 100 At; force 1351.8 N, allocated margin 1.505
+parasitic 0.015 mm leak 1.05 iron 180 At; force 1102.1 N, allocated margin 1.227
+parasitic 0.015 mm leak 1.15 iron 60 At; force 1486.2 N, allocated margin 1.655
+parasitic 0.015 mm leak 1.15 iron 100 At; force 1351.8 N, allocated margin 1.505
+parasitic 0.015 mm leak 1.15 iron 180 At; force 1102.1 N, allocated margin 1.227
+parasitic 0.015 mm leak 1.30 iron 60 At; force 1342.9 N, allocated margin 1.495
+parasitic 0.015 mm leak 1.30 iron 100 At; force 1342.9 N, allocated margin 1.495
+parasitic 0.015 mm leak 1.30 iron 180 At; force 1102.1 N, allocated margin 1.227
+parasitic 0.035 mm leak 1.05 iron 60 At; force 1381.0 N, allocated margin 1.538
+parasitic 0.035 mm leak 1.05 iron 100 At; force 1256.1 N, allocated margin 1.399
+parasitic 0.035 mm leak 1.05 iron 180 At; force 1024.1 N, allocated margin 1.140
+parasitic 0.035 mm leak 1.15 iron 60 At; force 1381.0 N, allocated margin 1.538
+parasitic 0.035 mm leak 1.15 iron 100 At; force 1256.1 N, allocated margin 1.399
+parasitic 0.035 mm leak 1.15 iron 180 At; force 1024.1 N, allocated margin 1.140
+parasitic 0.035 mm leak 1.30 iron 60 At; force 1342.9 N, allocated margin 1.495
+parasitic 0.035 mm leak 1.30 iron 100 At; force 1256.1 N, allocated margin 1.399
+parasitic 0.035 mm leak 1.30 iron 180 At; force 1024.1 N, allocated margin 1.140
+Model threshold current by residual pole gap and remanent/drag allowance
+gap 0.06 mm residual 0 N: current 0.0942 A, min spring return 518.7 N
+gap 0.06 mm residual 80 N: current 0.0866 A, min spring return 518.7 N
+gap 0.06 mm residual 240 N: current 0.0690 A, min spring return 518.7 N
+gap 0.08 mm residual 0 N: current 0.1256 A, min spring return 518.7 N
+gap 0.08 mm residual 80 N: current 0.1155 A, min spring return 518.7 N
+gap 0.08 mm residual 240 N: current 0.0920 A, min spring return 518.7 N
+gap 0.10 mm residual 0 N: current 0.1569 A, min spring return 518.7 N
+gap 0.10 mm residual 80 N: current 0.1443 A, min spring return 518.7 N
+gap 0.10 mm residual 240 N: current 0.1150 A, min spring return 518.7 N

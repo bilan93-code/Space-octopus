@@ -1,0 +1,838 @@
+{
+  "contract": "assessments_v1",
+  "diagnostics": [],
+  "geometryPreviews": [
+    {
+      "geometryId": "pin",
+      "modulePath": "guide-load.fea",
+      "sourcePath": "guide_load_span.part"
+    }
+  ],
+  "kind": "fea",
+  "program": {
+    "executionBindings": [],
+    "executionPolicies": [],
+    "geometries": [
+      {
+        "cad_parameters": [],
+        "geometry_id": "pin",
+        "module_path": "guide-load.fea",
+        "parameters": [],
+        "regions": [
+          {
+            "cardinality": "exactly_one",
+            "region_id": "steel",
+            "role": "solid",
+            "selector": {
+              "kind": "name",
+              "value": "guide_load_span"
+            }
+          },
+          {
+            "cardinality": "exactly_one",
+            "region_id": "support",
+            "role": "face",
+            "selector": {
+              "kind": "name",
+              "value": "seat_mouth"
+            }
+          },
+          {
+            "cardinality": "exactly_one",
+            "region_id": "distal",
+            "role": "face",
+            "selector": {
+              "kind": "name",
+              "value": "span_end"
+            }
+          }
+        ],
+        "source": {
+          "authored_units": null,
+          "capabilities": {
+            "engineering_properties": false,
+            "material_candidates": false,
+            "parameters": false,
+            "persistent_ids": true,
+            "regeneration": false,
+            "topology": true
+          },
+          "content_digest": [
+            187,
+            82,
+            87,
+            64,
+            123,
+            215,
+            171,
+            109,
+            52,
+            164,
+            223,
+            181,
+            245,
+            74,
+            182,
+            98,
+            84,
+            221,
+            157,
+            47,
+            47,
+            185,
+            121,
+            144,
+            79,
+            130,
+            155,
+            197,
+            92,
+            177,
+            4,
+            169
+          ],
+          "exchange": {
+            "associations": [],
+            "capabilities": [
+              {
+                "capability": "product_structure",
+                "detail": "STEP exchange product structure inventory",
+                "disposition": "absent",
+                "evidence_entity_ids": []
+              },
+              {
+                "capability": "persistent_ids",
+                "detail": "STEP exchange persistent ids inventory",
+                "disposition": "absent",
+                "evidence_entity_ids": []
+              },
+              {
+                "capability": "parameters",
+                "detail": "STEP exchange shape parameters inventory",
+                "disposition": "absent",
+                "evidence_entity_ids": []
+              },
+              {
+                "capability": "materials",
+                "detail": "STEP exchange physical materials inventory",
+                "disposition": "absent",
+                "evidence_entity_ids": []
+              },
+              {
+                "capability": "engineering_properties",
+                "detail": "STEP exchange engineering properties inventory",
+                "disposition": "absent",
+                "evidence_entity_ids": []
+              }
+            ],
+            "engineering_properties": [],
+            "materials": [],
+            "parameters": [],
+            "persistent_ids": [],
+            "schemas": [
+              "AP242_MANAGED_MODEL_BASED_3D_ENGINEERING_MIM_LF. {1 0 10303 442 1 1 4 \n}"
+            ],
+            "unsupported": []
+          },
+          "format": "step",
+          "kind": "imported",
+          "logical_path": "guide_load_span.part",
+          "topology_digest": [
+            202,
+            29,
+            71,
+            96,
+            139,
+            246,
+            39,
+            105,
+            64,
+            240,
+            15,
+            205,
+            89,
+            33,
+            222,
+            119,
+            89,
+            4,
+            15,
+            197,
+            59,
+            235,
+            20,
+            119,
+            159,
+            13,
+            147,
+            224,
+            205,
+            43,
+            71,
+            46
+          ],
+          "unit_evidence": {
+            "contexts": [
+              {
+                "context": "STEP representation #197",
+                "source_symbol": "mm",
+                "unit": {
+                  "dimension": {
+                    "amount": 0,
+                    "current": 0,
+                    "information": 0,
+                    "length": 1,
+                    "luminous_intensity": 0,
+                    "mass": 0,
+                    "temperature": 0,
+                    "time": 0
+                  },
+                  "offset": 0.0,
+                  "scale": 0.001
+                }
+              }
+            ],
+            "status": "declared"
+          }
+        }
+      }
+    ],
+    "materials": [
+      {
+        "material": {
+          "acoustic": null,
+          "damping": null,
+          "elasticity": {
+            "kind": "isotropic_linear",
+            "properties": {
+              "poisson_ratio": 0.29,
+              "youngs_modulus_pa": 195000000000.0
+            }
+          },
+          "electrical": null,
+          "fluid": null,
+          "mass_density_kg_per_m3": 7800.0,
+          "material_id": "guide_steel",
+          "name": "guide_steel",
+          "plastic": null,
+          "provenance": {
+            "kind": "authored"
+          },
+          "thermal": null
+        },
+        "modulePath": "guide-load.fea"
+      }
+    ],
+    "meshes": [
+      {
+        "geometry": {
+          "geometry_id": "pin",
+          "module_path": "guide-load.fea"
+        },
+        "mesh_id": "pin",
+        "module_path": "guide-load.fea",
+        "settings": {
+          "cancellation": {
+            "maximum_checkpoint_latency_ms": 1000,
+            "maximum_work_units_between_checks": 100000
+          },
+          "deterministic_seed": 0,
+          "element_order": "tet10",
+          "limits": {
+            "maximum_elements": 10000000,
+            "maximum_nodes": 10000000,
+            "maximum_recursion_depth": 256
+          },
+          "maximum_chordal_deviation_m": 2e-05,
+          "maximum_grading_ratio": 1.3,
+          "target_edge_length_m": 0.0008
+        }
+      }
+    ],
+    "models": [
+      {
+        "boundaries": [],
+        "connectors": [],
+        "constraints": [
+          {
+            "constraint_id": "seated",
+            "kind": {
+              "kind": "structural_fixed",
+              "target": {
+                "cardinality": "one_or_more",
+                "region": {
+                  "geometry_id": "pin",
+                  "module_path": "guide-load.fea",
+                  "region_id": "support",
+                  "role": "face",
+                  "source": "geometry"
+                }
+              }
+            }
+          }
+        ],
+        "electromagnetic": null,
+        "excitation_cases": [
+          {
+            "activation": "always",
+            "case_id": "load_case.default",
+            "excitation_ids": [
+              "load.armature_reaction"
+            ]
+          }
+        ],
+        "excitations": [
+          {
+            "active_step_ids": [],
+            "combination_group": null,
+            "direction": null,
+            "distribution": "preserve_resultant",
+            "excitation_id": "load.armature_reaction",
+            "frame": "global",
+            "kind": "force",
+            "kinematics": "fixed_frame",
+            "projection": {
+              "preserve_moment": false,
+              "preserve_resultant": true,
+              "relative_tolerance": 1e-10
+            },
+            "signal_id": "load.armature_reaction.value",
+            "target": {
+              "region": {
+                "geometry_id": "pin",
+                "module_path": "guide-load.fea",
+                "region_id": "distal",
+                "role": "face",
+                "source": "geometry"
+              }
+            }
+          }
+        ],
+        "includes": [],
+        "initial_conditions": [],
+        "inputs": [],
+        "interfaces": [],
+        "layups": [],
+        "material_assignments": [
+          {
+            "material": {
+              "material_id": "guide_steel",
+              "module_path": "guide-load.fea",
+              "source": "declaration"
+            },
+            "target": {
+              "region": {
+                "geometry_id": "pin",
+                "module_path": "guide-load.fea",
+                "region_id": "steel",
+                "role": "solid",
+                "source": "geometry"
+              },
+              "role": "solid"
+            }
+          }
+        ],
+        "model_id": "proof_guide",
+        "module_path": "guide-load.fea",
+        "orientations": [],
+        "parameterized_signals": [],
+        "property_assignments": [],
+        "random_excitations": [],
+        "response_spectra": [],
+        "sections": [],
+        "signals": [
+          {
+            "force": {
+              "evidence": {
+                "derivative_max_absolute_error": null,
+                "max_absolute_error": 0.0,
+                "max_relative_error": 0.0,
+                "sample_count": 1
+              },
+              "frame": "global",
+              "precision": "real64",
+              "provenance": "authored",
+              "representation": {
+                "constant": {
+                  "vector3": [
+                    {
+                      "newtons": 80.147541
+                    },
+                    {
+                      "newtons": 0.0
+                    },
+                    {
+                      "newtons": 0.0
+                    }
+                  ]
+                }
+              },
+              "shape": "vector3",
+              "signal_id": "load.armature_reaction.value"
+            }
+          }
+        ],
+        "thermal": null,
+        "thermo_mechanical": null
+      }
+    ],
+    "studies": [
+      {
+        "geometry": {
+          "arguments": [],
+          "definition": {
+            "geometry_id": "pin",
+            "module_path": "guide-load.fea"
+          }
+        },
+        "inputs": [],
+        "mesh": {
+          "mesh_id": "pin",
+          "module_path": "guide-load.fea"
+        },
+        "model": {
+          "arguments": [],
+          "model": {
+            "model_id": "proof_guide",
+            "module_path": "guide-load.fea"
+          }
+        },
+        "module_path": "guide-load.fea",
+        "outputs": [
+          {
+            "expression": {
+              "kind": "analysis_field",
+              "location": "node",
+              "quantity": "displacement",
+              "step_id": "response"
+            },
+            "output_id": "translation",
+            "policy": {
+              "compression": "lossless",
+              "partial_access": "manifest_and_chunks",
+              "precision": null,
+              "purpose": "publication",
+              "retention": "canonical"
+            }
+          },
+          {
+            "expression": {
+              "kind": "analysis_field",
+              "location": "element",
+              "quantity": "von_mises_stress",
+              "step_id": "response"
+            },
+            "output_id": "von_mises",
+            "policy": {
+              "compression": "lossless",
+              "partial_access": "manifest_and_chunks",
+              "precision": null,
+              "purpose": "publication",
+              "retention": "canonical"
+            }
+          },
+          {
+            "expression": {
+              "kind": "spatial_reduction",
+              "reduction": "maximum",
+              "source": {
+                "kind": "projection",
+                "projection": "magnitude",
+                "source": {
+                  "kind": "analysis_field",
+                  "location": "node",
+                  "quantity": "displacement",
+                  "step_id": "response"
+                }
+              },
+              "target": {
+                "geometry_id": "pin",
+                "module_path": "guide-load.fea",
+                "region_id": "distal",
+                "role": "face",
+                "source": "geometry"
+              },
+              "ties": "first_canonical"
+            },
+            "output_id": "distal_displacement",
+            "policy": {
+              "compression": "lossless",
+              "partial_access": "manifest_and_chunks",
+              "precision": null,
+              "purpose": "publication",
+              "retention": "canonical"
+            }
+          }
+        ],
+        "sequence": {
+          "branches": [],
+          "dependencies": [],
+          "sequence_id": "guide_proof.sequence",
+          "steps": [
+            {
+              "accuracy": {
+                "accuracy_plan_id": "response.accuracy",
+                "criteria": [
+                  {
+                    "contribution": "algebraic",
+                    "criterion_id": "algebraic_residual",
+                    "evidence": "residual_bound",
+                    "mandatory": true,
+                    "target": "global_equilibrium",
+                    "tolerance": {
+                      "relative": 1e-08
+                    }
+                  }
+                ],
+                "equivalence": {
+                  "relative_tolerance": 1e-10
+                },
+                "exceeded_limit": "fail",
+                "resources": {
+                  "maximum_refinement_cycles": 0,
+                  "maximum_resident_bytes": null,
+                  "maximum_samples": 1000000,
+                  "maximum_solver_tightenings": 0,
+                  "maximum_wall_time_milliseconds": 3600000
+                },
+                "unavailable_evidence": "fail"
+              },
+              "activations": [],
+              "excitation_case_selection": "all",
+              "family": "structural",
+              "independent_domain": "static",
+              "observations": [
+                {
+                  "field": {
+                    "complex_representation": "real",
+                    "component": "all",
+                    "cost": {
+                      "mode": "automatic"
+                    },
+                    "frame": "global",
+                    "observation_id": "translation",
+                    "output_location": "node",
+                    "purpose": "publication",
+                    "quantity": "displacement",
+                    "recovery": "native",
+                    "reduction": null,
+                    "sampling": "final",
+                    "sign_convention": "native",
+                    "source_location": "node",
+                    "storage": {
+                      "compression": "lossless",
+                      "partial_access": "manifest_and_chunks",
+                      "precision": "real64",
+                      "retention": "canonical"
+                    },
+                    "target": "whole_model",
+                    "value_shape": "vector3"
+                  }
+                },
+                {
+                  "field": {
+                    "complex_representation": "real",
+                    "component": "all",
+                    "cost": {
+                      "mode": "automatic"
+                    },
+                    "frame": "global",
+                    "observation_id": "von_mises",
+                    "output_location": "element",
+                    "purpose": "publication",
+                    "quantity": "von_mises_stress",
+                    "recovery": "native",
+                    "reduction": null,
+                    "sampling": "final",
+                    "sign_convention": "native",
+                    "source_location": "element",
+                    "storage": {
+                      "compression": "lossless",
+                      "partial_access": "manifest_and_chunks",
+                      "precision": "real64",
+                      "retention": "canonical"
+                    },
+                    "target": "whole_model",
+                    "value_shape": "scalar"
+                  }
+                },
+                {
+                  "reduction": {
+                    "complex_representation": "real",
+                    "component": "magnitude",
+                    "cost": {
+                      "mode": "automatic"
+                    },
+                    "frame": "global",
+                    "observation_id": "distal_displacement",
+                    "output_location": "node",
+                    "purpose": "publication",
+                    "quantity": "displacement",
+                    "recovery": "native",
+                    "reduction": {
+                      "extrema_ties": "first_canonical",
+                      "series": "none",
+                      "spatial": "maximum"
+                    },
+                    "sampling": "final",
+                    "sign_convention": "native",
+                    "source_location": "node",
+                    "storage": {
+                      "compression": "lossless",
+                      "partial_access": "manifest_and_chunks",
+                      "precision": "real64",
+                      "retention": "canonical"
+                    },
+                    "target": {
+                      "spatial": {
+                        "region": {
+                          "cardinality": "one_or_more",
+                          "entity_dimension": "face",
+                          "expected_topology": "boundary_face",
+                          "region_id": "distal"
+                        }
+                      }
+                    },
+                    "value_shape": "vector3"
+                  }
+                }
+              ],
+              "procedure": "static",
+              "restart": "fresh",
+              "settings": "none",
+              "solution_space": "direct",
+              "state_inputs": [],
+              "state_outputs": [
+                {
+                  "completeness": "complete",
+                  "kind": "structural_primary",
+                  "persistence": "until_dependents_complete",
+                  "state_id": "structural_primary"
+                }
+              ],
+              "step_id": "response"
+            }
+          ],
+          "transitions": []
+        },
+        "study_id": "guide_proof"
+      }
+    ],
+    "sweeps": []
+  },
+  "revision": [
+    204,
+    194,
+    209,
+    198,
+    170,
+    141,
+    182,
+    170,
+    115,
+    118,
+    99,
+    207,
+    185,
+    139,
+    223,
+    239,
+    217,
+    194,
+    236,
+    215,
+    142,
+    65,
+    8,
+    81,
+    176,
+    139,
+    21,
+    20,
+    58,
+    177,
+    68,
+    10
+  ],
+  "rootModule": "guide-load.fea",
+  "roots": [
+    {
+      "id": "guide_proof",
+      "kind": "study"
+    }
+  ],
+  "selected": null,
+  "selection_error": null,
+  "sourceIndex": {
+    "entries": [
+      {
+        "identity": {
+          "kind": "declaration",
+          "module_path": "guide-load.fea",
+          "symbol": {
+            "kind": "geometry",
+            "name": "pin"
+          }
+        },
+        "location": {
+          "path": "guide-load.fea",
+          "span": {
+            "end": 366,
+            "start": 88
+          }
+        }
+      },
+      {
+        "identity": {
+          "kind": "declaration",
+          "module_path": "guide-load.fea",
+          "symbol": {
+            "kind": "material",
+            "name": "guide_steel"
+          }
+        },
+        "location": {
+          "path": "guide-load.fea",
+          "span": {
+            "end": 603,
+            "start": 485
+          }
+        }
+      },
+      {
+        "identity": {
+          "kind": "declaration",
+          "module_path": "guide-load.fea",
+          "symbol": {
+            "kind": "mesh",
+            "name": "pin"
+          }
+        },
+        "location": {
+          "path": "guide-load.fea",
+          "span": {
+            "end": 484,
+            "start": 367
+          }
+        }
+      },
+      {
+        "identity": {
+          "kind": "declaration",
+          "module_path": "guide-load.fea",
+          "symbol": {
+            "kind": "model",
+            "name": "proof_guide"
+          }
+        },
+        "location": {
+          "path": "guide-load.fea",
+          "span": {
+            "end": 859,
+            "start": 604
+          }
+        }
+      },
+      {
+        "identity": {
+          "kind": "declaration",
+          "module_path": "guide-load.fea",
+          "symbol": {
+            "kind": "study",
+            "name": "guide_proof"
+          }
+        },
+        "location": {
+          "path": "guide-load.fea",
+          "span": {
+            "end": 1271,
+            "start": 860
+          }
+        }
+      },
+      {
+        "identity": {
+          "kind": "model_member",
+          "member_id": "seated",
+          "member_kind": "constraint",
+          "model_id": "proof_guide",
+          "module_path": "guide-load.fea"
+        },
+        "location": {
+          "path": "guide-load.fea",
+          "span": {
+            "end": 768,
+            "start": 689
+          }
+        }
+      },
+      {
+        "identity": {
+          "kind": "model_member",
+          "member_id": "armature_reaction",
+          "member_kind": "load",
+          "model_id": "proof_guide",
+          "module_path": "guide-load.fea"
+        },
+        "location": {
+          "path": "guide-load.fea",
+          "span": {
+            "end": 857,
+            "start": 773
+          }
+        }
+      },
+      {
+        "identity": {
+          "kind": "study_member",
+          "member_id": "distal_displacement",
+          "member_kind": "output",
+          "module_path": "guide-load.fea",
+          "study_id": "guide_proof"
+        },
+        "location": {
+          "path": "guide-load.fea",
+          "span": {
+            "end": 1269,
+            "start": 1148
+          }
+        }
+      },
+      {
+        "identity": {
+          "kind": "study_member",
+          "member_id": "translation",
+          "member_kind": "output",
+          "module_path": "guide-load.fea",
+          "study_id": "guide_proof"
+        },
+        "location": {
+          "path": "guide-load.fea",
+          "span": {
+            "end": 1071,
+            "start": 1009
+          }
+        }
+      },
+      {
+        "identity": {
+          "kind": "study_member",
+          "member_id": "von_mises",
+          "member_kind": "output",
+          "module_path": "guide-load.fea",
+          "study_id": "guide_proof"
+        },
+        "location": {
+          "path": "guide-load.fea",
+          "span": {
+            "end": 1143,
+            "start": 1076
+          }
+        }
+      }
+    ]
+  },
+  "status": "valid",
+  "studies": 1,
+  "sweeps": 0
+}

@@ -1,0 +1,11 @@
+[package]
+name = "runmat-coupon-waveform"
+version = "0.1.0"
+edition = "2021"
+publish = false
+[[bin]]
+name = "runmat-coupon-waveform"
+path = "trace.rs"
+[dependencies]
+runmat-circuit = { path = "/workspace/runmat/crates/runmat-circuit", version = "=0.7.2" }
+runmat-circuit-spice = { path = "/workspace/runmat/crates/runmat-circuit-spice", version = "=0.7.2" }

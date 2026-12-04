@@ -1,0 +1,16 @@
+Drive target 8.083 Arms / 11.432 A dq peak. Speed 26.67 electrical Hz.
+Worst modeled steady phase voltage 3.165 Vpeak; available modulation 13.094 Vpeak at 42V.
+PWM kHz   dIpp A   rated pk A   PCB loss W   gate mA/side
+ 16.0     7.212     20.576     13.006     14.400
+ 20.0     5.769     19.855     14.393     18.000
+ 24.0     4.808     19.374     15.900     21.600
+ 32.0     3.606     18.773     19.057     28.800
+20kHz loss components W: FET 1.79, shunt 1.25, trace/contact 1.10, Miller 5.56, deadtime 0.48, Coss/Qrr 0.81, gate 1.40, auxiliary 2.00
+Model budget: hold 27.45 W (winding DC 11.59 and generic ripple allowance 1.48); moving 58.17 W in/23.04 W out, efficiency 39.6%; weighted mean 28.51 W.
+First-order fixed-angle single FET conduction 1.32 W; single shunt 1.63 W at 12 Arms, max modeled steady LS duty 0.565. Add switching/ripple and check package/board temperatures.
+Start 150/300mA: 450 ns estimated Miller sum. Trial 300/600mA: 225 ns; potential 2.78 W active / 2.22 W duty average saving if scope and thermal tests pass.
+Ideal steady SVPWM, 0 rpm, 360 angle samples: max phase ripple 0.106 A p-p, corresponding upper copper addition 0.001 W.
+Ideal steady SVPWM, 1 rpm, 360 angle samples: max phase ripple 0.463 A p-p, corresponding upper copper addition 0.009 W.
+Current loop Kp 0.6126 V/A, Ki 150.87 V/(A s). 48 corners, delayed averaged plant, 200 A/s command slew.
+Worst final-window iq error 0.0000 A, transient vector peak 11.462 A, max |id| 0.009 A, strongest saturation 0.0%.
+Drive model checks passed.

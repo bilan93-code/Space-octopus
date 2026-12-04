@@ -1,0 +1,42 @@
+runmat 0.7
+std 1
+footprint TID = {
+ pads=[{number="1",shape=rect,size=[1.550,0.600],at=[-2.700,1.905],layers=smd},{number="2",shape=rect,size=[1.550,0.600],at=[-2.700,0.635],layers=smd},{number="3",shape=rect,size=[1.550,0.600],at=[-2.700,-0.635],layers=smd},{number="4",shape=rect,size=[1.550,0.600],at=[-2.700,-1.905],layers=smd},{number="5",shape=rect,size=[1.550,0.600],at=[2.700,-1.905],layers=smd},{number="6",shape=rect,size=[1.550,0.600],at=[2.700,-0.635],layers=smd},{number="7",shape=rect,size=[1.550,0.600],at=[2.700,0.635],layers=smd},{number="8",shape=rect,size=[1.550,0.600],at=[2.700,1.905],layers=smd}],
+ courtyard=rect([-3.720,-2.750],[3.720,2.750]), fab=[rect([-1.950,-2.450],[1.950,2.450])], body={height=1.750,size=[3.900,4.900]}, silk=[circle([-2.7,2.60],0.12,fill=true)]
+}
+footprint R12 = {
+ pads=[{number="1",shape=rect,size=[1.300,1.800],at=[-1.400,0.000],layers=smd},{number="2",shape=rect,size=[1.300,1.800],at=[1.400,0.000],layers=smd}],
+ courtyard=rect([-2.300,-1.100],[2.300,1.100]), fab=[rect([-1.600,-0.800],[1.600,0.800])], body={height=0.610,size=[3.200,1.600]}
+}
+footprint C1206 = {
+ pads=[{number="1",shape=rect,size=[1.300,1.800],at=[-1.400,0.000],layers=smd},{number="2",shape=rect,size=[1.300,1.800],at=[1.400,0.000],layers=smd}],
+ courtyard=rect([-2.300,-1.100],[2.300,1.100]), fab=[rect([-1.600,-0.800],[1.600,0.800])], body={height=1.800,size=[3.200,1.600]}
+}
+footprint C1210 = {
+ pads=[{number="1",shape=rect,size=[1.300,2.710],at=[-1.400,0.000],layers=smd},{number="2",shape=rect,size=[1.300,2.710],at=[1.400,0.000],layers=smd}],
+ courtyard=rect([-2.250,-1.600],[2.250,1.600]), fab=[rect([-1.600,-1.250],[1.600,1.250])], body={height=2.500,size=[3.200,2.500]}
+}
+footprint C0603 = {
+ pads=[{number="1",shape=rect,size=[0.800,0.950],at=[-0.750,0.000],layers=smd},{number="2",shape=rect,size=[0.800,0.950],at=[0.750,0.000],layers=smd}],
+ courtyard=rect([-1.400,-0.700],[1.400,0.700]), fab=[rect([-0.800,-0.400],[0.800,0.400])], body={height=0.900,size=[1.600,0.800]}
+}
+footprint S08 = {
+ pads=[{number="1",shape=rect,size=[1.050,1.400],at=[-0.825,0.000],layers=smd},{number="2",shape=rect,size=[1.050,1.400],at=[0.825,0.000],layers=smd}],
+ courtyard=rect([-1.570,-0.900],[1.570,0.900]), fab=[rect([-1.000,-0.625],[1.000,0.625])], body={height=1.250,size=[2.000,1.250]}
+}
+footprint SMA = {
+ pads=[{number="1",shape=rect,size=[1.750,1.800],at=[-1.765,0.000],layers=smd},{number="2",shape=rect,size=[1.750,1.800],at=[1.765,0.000],layers=smd}],
+ courtyard=rect([-2.940,-1.700],[2.940,1.700]), fab=[rect([-2.250,-1.395],[2.250,1.395])], body={height=2.290,size=[4.500,2.790]}, silk=[line([-.58,-.83],[-.58,.83])]
+}
+footprint LOGIC4 = {
+ pads=[{number="1",shape=rect,size=[1.700,2.600],at=[4.500,0.000],layers=smd},{number="2",shape=rect,size=[1.700,2.600],at=[1.500,0.000],layers=smd},{number="3",shape=rect,size=[1.700,2.600],at=[-1.500,0.000],layers=smd},{number="4",shape=rect,size=[1.700,2.600],at=[-4.500,0.000],layers=smd}],
+ courtyard=rect([-5.500,-1.480],[5.500,1.480]), silk=[circle([4.5,1.77],0.13,fill=true)]
+}
+footprint BIAS3 = {
+ pads=[{number="1",shape=rect,size=[1.800,2.600],at=[-3.300,0.000],layers=smd},{number="2",shape=rect,size=[1.800,2.600],at=[0.000,0.000],layers=smd},{number="3",shape=rect,size=[1.800,2.600],at=[3.300,0.000],layers=smd}],
+ courtyard=rect([-4.450,-1.500],[4.450,1.500]), silk=[circle([-4.65,0],0.13,fill=true)]
+}
+footprint LEADS = {
+ pads=[{number="1",shape=rect,size=[1.850,2.400],at=[0.000,0.000],layers=through,drill=1.40},{number="2",shape=rect,size=[1.850,2.400],at=[5.080,0.000],layers=through,drill=1.40}],
+ courtyard=rect([-1.100,-1.270],[6.180,1.270]), silk=[circle([-.95,-1.62],0.12,fill=true)]
+}

@@ -1,0 +1,19 @@
+runmat 0.7
+std 1
+part guide_retention_screw {
+    sketch head on origin.xy {
+        od = circle(center = [0.000000 mm, 0.000000 mm], radius = 2.850000 mm)
+    }
+    feature body = extrude(profile = sketch.head, distance = 2.600000 mm, mode = new)
+    feature shankbase = plane.offset(base = origin.xy, distance = 2.600000 mm)
+    sketch shoulder on plane.shankbase {
+        od = circle(center = [0.000000 mm, 0.000000 mm], radius = 1.480000 mm)
+    }
+    feature plain_shank = extrude(profile = sketch.shoulder, distance = 9.080000 mm, mode = add)
+    feature threadbase = plane.offset(base = origin.xy, distance = 11.680000 mm)
+    sketch thread on plane.threadbase {
+        root = circle(center = [0.000000 mm, 0.000000 mm], radius = 1.225000 mm)
+    }
+    feature thread_envelope = extrude(profile = sketch.thread, distance = 6.920000 mm, mode = add)
+    output guide_retention_screw = { body = feature.body.body }
+}

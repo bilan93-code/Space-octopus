@@ -1,0 +1,8 @@
+runmat 0.7
+std 1
+// WSK2512 document 30108, pp.2–3, 5 mOhm land-pattern row.
+// Project pin numbers: I1, E1, E2, I2. Right end is I1/E1 in this view.
+footprint WSK2512_5M = {
+ pads=[{number="1",shape=rect,layers=smd,at=[2.985,-.635],size=[2.29,2.03]},{number="2",shape=rect,layers=smd,at=[3.28,1.27],size=[1.70,.76]},{number="3",shape=rect,layers=smd,at=[-3.28,-1.27],size=[1.70,.76]},{number="4",shape=rect,layers=smd,at=[-2.985,.635],size=[2.29,2.03]}],
+ courtyard=rect([-4.4,-1.9],[4.4,1.9]),body={size=[6.35,3.18],height=.89}
+}

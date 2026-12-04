@@ -1,0 +1,13 @@
+runmat 0.7
+std 1
+assembly planetary_stages {
+    use assembly stage1_mesh as s1_gearset {
+        placement = { placement = offset, offset = { translation = [0.0000000 mm, 0.0000000 mm, 5.0000000 mm] } }
+    }
+    use assembly stage2_mesh as s2_gearset {
+        placement = { placement = offset, offset = { translation = [0.0000000 mm, 0.0000000 mm, 75.0000000 mm] } }
+    }
+    use assembly stage3_mesh as s3_gearset {
+        placement = { placement = offset, offset = { translation = [0.0000000 mm, 0.0000000 mm, 156.0000000 mm] } }
+    }
+}

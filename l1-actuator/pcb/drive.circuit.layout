@@ -1,0 +1,1895 @@
+runmat 0.7
+std 1
+use circuit drive
+layout drive {
+    stackup rigid {
+        finish = ENIG
+        layer "F.Mask" = { kind = mask, thickness = 0.02, material = solder_mask }
+        layer "F.Cu" = { kind = copper, thickness = 0.07, weight = 2, material = copper }
+        layer pp1 = { kind = prepreg, thickness = 0.16, material = fr4 }
+        layer "In1.Cu" = { kind = copper, thickness = 0.035, weight = 1, material = copper }
+        layer core = { kind = core, thickness = 0.23, material = fr4 }
+        layer "In2.Cu" = { kind = copper, thickness = 0.035, weight = 1, material = copper }
+        layer pp23 = { kind = prepreg, thickness = 0.70, material = fr4 }
+        layer "In3.Cu" = { kind = copper, thickness = 0.035, weight = 1, material = copper }
+        layer core34 = { kind = core, thickness = 0.23, material = fr4 }
+        layer "In4.Cu" = { kind = copper, thickness = 0.035, weight = 1, material = copper }
+        layer pp2 = { kind = prepreg, thickness = 0.16, material = fr4 }
+        layer "B.Cu" = { kind = copper, thickness = 0.07, weight = 2, material = copper }
+        layer "B.Mask" = { kind = mask, thickness = 0.02, material = solder_mask }
+    }
+    outline = [[0, 0], [137, 0], [137, 80], [0, 80]]
+    limits = { clearance = 0.15, track = 0.15, via_diameter = 0.55, drill = 0.25, annular = 0.125, hole_to_hole = 0.3, copper_to_edge = 0.5, silk_to_pad = 0.12 }
+    net PUMP_HI
+    net PUMP_LO
+    net VCP
+    net VBUS
+    net VGLS
+    net GND
+    net DVDD
+    net V3V3
+    net AUX12
+    net ADC_BUS
+    net ADC_TPCB
+    net ADC_TMOTOR
+    net OC_HI
+    net OC_LO
+    net ADC_U
+    net ADC_V
+    net ADC_W
+    net PH_U
+    net PH_V
+    net PH_W
+    net nFAULT
+    net SPI_CLK
+    net SPI_MISO
+    net SPI_MOSI
+    net DRV_nCS
+    net ENC_nCS
+    net ARM_CMD
+    net PWM_UH
+    net PWM_UL
+    net PWM_VH
+    net PWM_VL
+    net PWM_WH
+    net PWM_WL
+    net ENC_CLK
+    net ENC_MOSI
+    net ENC_MISO
+    net MOTOR_T
+    net DRV_ENABLE
+    net G_UH
+    net G_UL
+    net LS_U
+    net G_VH
+    net G_VL
+    net LS_V
+    net G_WH
+    net G_WL
+    net LS_W
+    net DIVMID
+    net BLEEDMID
+    net SENSE_U
+    net SENSE_V
+    net SENSE_W
+    net DRV_UH
+    net DRV_UL
+    net DRV_VH
+    net DRV_VL
+    net DRV_WH
+    net DRV_WL
+    net KS_U_N
+    net KS_U_P
+    net KS_V_N
+    net KS_V_P
+    net KS_W_N
+    net KS_W_P
+    footprint C1 = { package = C_0805_2012Metric_IPCN, at = [79.7000, 37.5000], rotation = -90, value = "47 nF", pads = { "1" = PUMP_HI, "2" = PUMP_LO }, properties = { "param:capacitance" = "47 nF" } }
+    footprint C2 = { package = C_0805_2012Metric_IPCN, at = [79.7000, 41.4500], rotation = -90, value = "1 µF", pads = { "1" = VCP, "2" = VBUS }, properties = { "param:capacitance" = "1 µF" } }
+    footprint C3 = { package = C_0805_2012Metric_IPCN, at = [77.2500, 34.7000], rotation = 90, value = "1 µF", pads = { "1" = VGLS, "2" = GND }, properties = { "param:capacitance" = "1 µF" } }
+    footprint C4 = { package = C_0805_2012Metric_IPCN, at = [74.6000, 33.65], rotation = 90, value = "1 µF", pads = { "1" = DVDD, "2" = GND }, properties = { "param:capacitance" = "1 µF" } }
+    footprint C5 = { package = C_0805_2012Metric_IPCN, at = [68.7000, 39.2000], rotation = 90, value = "100 nF", pads = { "1" = V3V3, "2" = GND }, properties = { "param:capacitance" = "100 nF" } }
+    footprint C6 = { package = C_0805_2012Metric_IPCN, at = [82.2500, 37.8000], rotation = 90, value = "100 nF", pads = { "1" = AUX12, "2" = GND }, properties = { "param:capacitance" = "100 nF" } }
+    footprint C7 = { package = C_1210_3225Metric_IPCN, at = [86.4000, 40.0000], rotation = 0, value = "22 µF", pads = { "1" = AUX12, "2" = GND }, properties = { "param:capacitance" = "22 µF" } }
+    footprint C8 = { package = C_1210_3225Metric_IPCN, at = [86.4000, 35.0000], rotation = 0, value = "22 µF", pads = { "1" = AUX12, "2" = GND }, properties = { "param:capacitance" = "22 µF" } }
+    footprint C9 = { package = C_0805_2012Metric_IPCN, at = [43.2000, 35.0000], rotation = 0, value = "1 nF", pads = { "1" = ADC_BUS, "2" = GND }, properties = { "param:capacitance" = "1 nF" } }
+    footprint C10 = { package = C_0805_2012Metric_IPCN, at = [111.4000, 34.0000], rotation = 90, value = "100 nF", pads = { "1" = ADC_TPCB, "2" = GND }, properties = { "param:capacitance" = "100 nF" } }
+    footprint C11 = { package = C_0805_2012Metric_IPCN, at = [119.0000, 23.0000], rotation = 0, value = "100 nF", pads = { "1" = ADC_TMOTOR, "2" = GND }, properties = { "param:capacitance" = "100 nF" } }
+    footprint C12 = { package = C_0805_2012Metric_IPCN, at = [103.0000, 12.0000], rotation = 0, value = "100 nF", pads = { "1" = V3V3, "2" = GND }, properties = { "param:capacitance" = "100 nF" } }
+    footprint C13 = { package = C_1210_3225Metric_IPCN, at = [42.0000, 66.0000], rotation = -90, value = "1 µF", pads = { "1" = VBUS, "2" = GND }, properties = { "param:capacitance" = "1 µF" } }
+    footprint C14 = { package = C_1210_3225Metric_IPCN, at = [68.0000, 66.0000], rotation = -90, value = "1 µF", pads = { "1" = VBUS, "2" = GND }, properties = { "param:capacitance" = "1 µF" } }
+    footprint C15 = { package = C_1210_3225Metric_IPCN, at = [94.0000, 66.0000], rotation = -90, value = "1 µF", pads = { "1" = VBUS, "2" = GND }, properties = { "param:capacitance" = "1 µF" } }
+    footprint C16 = { package = C_0805_2012Metric_IPCN, at = [91.0000, 23.2000], rotation = 0, value = "100 nF", pads = { "1" = V3V3, "2" = GND }, properties = { "param:capacitance" = "100 nF" } }
+    footprint C17 = { package = C_0805_2012Metric_IPCN, at = [103.0000, 23.2000], rotation = 0, value = "100 nF", pads = { "1" = V3V3, "2" = GND }, properties = { "param:capacitance" = "100 nF" } }
+    footprint C18 = { package = C_0805_2012Metric_IPCN, at = [94.8000, 38.2000], rotation = 90, value = "1 nF", pads = { "1" = OC_HI, "2" = GND }, properties = { "param:capacitance" = "1 nF" } }
+    footprint C19 = { package = C_0805_2012Metric_IPCN, at = [99.5000, 38.2000], rotation = 90, value = "1 nF", pads = { "1" = OC_LO, "2" = GND }, properties = { "param:capacitance" = "1 nF" } }
+    footprint CB1 = { package = RADIAL16_P7_5, at = [28.0000, 63.0000], rotation = 0, value = "470 µF", pads = { "1" = VBUS, "2" = GND }, properties = { "param:capacitance" = "470 µF" } }
+    footprint CB2 = { package = RADIAL16_P7_5, at = [54.0000, 37.0000], rotation = 0, value = "470 µF", pads = { "1" = VBUS, "2" = GND }, properties = { "param:capacitance" = "470 µF" } }
+    footprint CB3 = { package = RADIAL16_P7_5, at = [123.0000, 62.0000], rotation = 0, value = "470 µF", pads = { "1" = VBUS, "2" = GND }, properties = { "param:capacitance" = "470 µF" } }
+    footprint CF1 = { package = C_0805_2012Metric_IPCN, at = [72.8000, 24.0000], rotation = 0, value = "470 pF", pads = { "1" = ADC_U, "2" = GND }, properties = { "param:capacitance" = "470 pF" } }
+    footprint CF2 = { package = C_0805_2012Metric_IPCN, at = [72.8000, 26.8000], rotation = 0, value = "470 pF", pads = { "1" = ADC_V, "2" = GND }, properties = { "param:capacitance" = "470 pF" } }
+    footprint CF3 = { package = C_0805_2012Metric_IPCN, at = [72.8000, 29.6000], rotation = 0, value = "470 pF", pads = { "1" = ADC_W, "2" = GND }, properties = { "param:capacitance" = "470 pF" } }
+    footprint D1 = { package = SMB_DO214AA, at = [20.0000, 52.0000], rotation = -90, pads = { "1" = VBUS, "2" = GND } }
+    footprint J1 = { package = REDCUBE7460307, at = [10.0000, 64.0000], rotation = 0, pads = { "1" = VBUS, "2" = VBUS, "3" = VBUS, "4" = VBUS, "5" = VBUS, "6" = VBUS, "7" = VBUS, "8" = VBUS } }
+    footprint J2 = { package = REDCUBE7460307, at = [10.0000, 42.0000], rotation = 0, pads = { "1" = GND, "2" = GND, "3" = GND, "4" = GND, "5" = GND, "6" = GND, "7" = GND, "8" = GND } }
+    footprint J3 = { package = REDCUBE7460307, at = [47.5000, 54.0000], rotation = 0, pads = { "1" = PH_U, "2" = PH_U, "3" = PH_U, "4" = PH_U, "5" = PH_U, "6" = PH_U, "7" = PH_U, "8" = PH_U } }
+    footprint J4 = { package = REDCUBE7460307, at = [73.5000, 54.0000], rotation = 0, pads = { "1" = PH_V, "2" = PH_V, "3" = PH_V, "4" = PH_V, "5" = PH_V, "6" = PH_V, "7" = PH_V, "8" = PH_V } }
+    footprint J5 = { package = REDCUBE7460307, at = [99.5000, 54.0000], rotation = 0, pads = { "1" = PH_W, "2" = PH_W, "3" = PH_W, "4" = PH_W, "5" = PH_W, "6" = PH_W, "7" = PH_W, "8" = PH_W } }
+    footprint J6 = { package = "PinHeader_1x02_P2.54mm_Vertical", at = [39.0000, 9.0000], rotation = 90, pads = { "1" = AUX12, "2" = GND } }
+    footprint J7 = { package = "PinHeader_2x15_P2.54mm_Vertical", at = [74.0000, 8.0000], rotation = 90, pads = { "1" = GND, "10" = nFAULT, "11" = SPI_CLK, "12" = GND, "13" = SPI_MISO, "14" = SPI_MOSI, "15" = DRV_nCS, "16" = ENC_nCS, "17" = ARM_CMD, "18" = GND, "19" = ADC_U, "2" = V3V3, "20" = GND, "21" = ADC_V, "22" = GND, "23" = ADC_W, "24" = GND, "25" = ADC_BUS, "26" = GND, "27" = ADC_TPCB, "28" = GND, "29" = ADC_TMOTOR, "3" = PWM_UH, "30" = GND, "4" = PWM_UL, "5" = PWM_VH, "6" = PWM_VL, "7" = PWM_WH, "8" = PWM_WL, "9" = GND } }
+    footprint J8 = { package = "PinHeader_1x06_P2.54mm_Vertical", at = [107.5000, 8.0000], rotation = 90, pads = { "1" = V3V3, "2" = GND, "3" = ENC_CLK, "4" = ENC_MOSI, "5" = ENC_MISO, "6" = ENC_nCS } }
+    footprint J9 = { package = "PinHeader_1x02_P2.54mm_Vertical", at = [123.0000, 8.0000], rotation = 90, pads = { "1" = MOTOR_T, "2" = GND } }
+    footprint J10 = { package = "PinHeader_1x02_P2.54mm_Vertical", at = [49.0000, 8.0000], rotation = 90, pads = { "1" = ARM_CMD, "2" = DRV_ENABLE } }
+    footprint Q1 = { package = TO220_IRLB4030, at = [42.0000, 75.0000], rotation = 0, pads = { "1" = G_UH, "2" = VBUS, "3" = PH_U } }
+    footprint Q2 = { package = TO220_IRLB4030, at = [54.0000, 75.0000], rotation = 0, pads = { "1" = G_UL, "2" = PH_U, "3" = LS_U } }
+    footprint Q3 = { package = TO220_IRLB4030, at = [68.0000, 75.0000], rotation = 0, pads = { "1" = G_VH, "2" = VBUS, "3" = PH_V } }
+    footprint Q4 = { package = TO220_IRLB4030, at = [80.0000, 75.0000], rotation = 0, pads = { "1" = G_VL, "2" = PH_V, "3" = LS_V } }
+    footprint Q5 = { package = TO220_IRLB4030, at = [94.0000, 75.0000], rotation = 0, pads = { "1" = G_WH, "2" = VBUS, "3" = PH_W } }
+    footprint Q6 = { package = TO220_IRLB4030, at = [106.0000, 75.0000], rotation = 0, pads = { "1" = G_WL, "2" = PH_W, "3" = LS_W } }
+    footprint R1 = { package = R_0805_2012Metric_IPCN, at = [82.0000, 27.0000], rotation = 0, value = "4.7 kΩ", pads = { "1" = V3V3, "2" = nFAULT }, properties = { "param:resistance" = "4.7 kΩ" } }
+    footprint R2 = { package = R_0805_2012Metric_IPCN, at = [85.0000, 24.0000], rotation = 0, value = "2.2 kΩ", pads = { "1" = V3V3, "2" = SPI_MISO }, properties = { "param:resistance" = "2.2 kΩ" } }
+    footprint R3 = { package = R_0805_2012Metric_IPCN, at = [82.0000, 21.0000], rotation = 0, value = "10 kΩ", pads = { "1" = V3V3, "2" = DRV_nCS }, properties = { "param:resistance" = "10 kΩ" } }
+    footprint R4 = { package = R_0805_2012Metric_IPCN, at = [112.0000, 15.0000], rotation = 0, value = "10 kΩ", pads = { "1" = V3V3, "2" = ENC_nCS }, properties = { "param:resistance" = "10 kΩ" } }
+    footprint R5 = { package = R_0805_2012Metric_IPCN, at = [49.0000, 12.0000], rotation = 0, value = "10 kΩ", pads = { "1" = DRV_ENABLE, "2" = GND }, properties = { "param:resistance" = "10 kΩ" } }
+    footprint R6 = { package = R_0805_2012Metric_IPCN, at = [39.0000, 44.0000], rotation = 0, value = "100 kΩ", pads = { "1" = VBUS, "2" = DIVMID }, properties = { "param:resistance" = "100 kΩ" } }
+    footprint R7 = { package = R_0805_2012Metric_IPCN, at = [39.0000, 40.0000], rotation = 0, value = "100 kΩ", pads = { "1" = DIVMID, "2" = ADC_BUS }, properties = { "param:resistance" = "100 kΩ" } }
+    footprint R8 = { package = R_0805_2012Metric_IPCN, at = [39.0000, 36.0000], rotation = 0, value = "10 kΩ", pads = { "1" = ADC_BUS, "2" = GND }, properties = { "param:resistance" = "10 kΩ" } }
+    footprint R9 = { package = R_0805_2012Metric_IPCN, at = [112.0000, 37.0000], rotation = 0, value = "10 kΩ", pads = { "1" = V3V3, "2" = ADC_TPCB }, properties = { "param:resistance" = "10 kΩ" } }
+    footprint R10 = { package = R_0805_2012Metric_IPCN, at = [120.0000, 16.0000], rotation = 0, value = "3.32 kΩ", pads = { "1" = V3V3, "2" = MOTOR_T }, properties = { "param:resistance" = "3.32 kΩ" } }
+    footprint R11 = { package = R_0805_2012Metric_IPCN, at = [119.0000, 20.0000], rotation = 0, value = "100 Ω", pads = { "1" = MOTOR_T, "2" = ADC_TMOTOR }, properties = { "param:resistance" = "100 Ω" } }
+    footprint R12 = { package = R_0805_2012Metric_IPCN, at = [26.0000, 46.0000], rotation = 0, value = "15 kΩ", pads = { "1" = VBUS, "2" = BLEEDMID }, properties = { "param:resistance" = "15 kΩ" } }
+    footprint R13 = { package = R_0805_2012Metric_IPCN, at = [23.0000, 42.0000], rotation = 0, value = "15 kΩ", pads = { "1" = BLEEDMID, "2" = GND }, properties = { "param:resistance" = "15 kΩ" } }
+    footprint R14 = { package = R_0805_2012Metric_IPCN, at = [103.0000, 16.0000], rotation = 0, value = "33 Ω", pads = { "1" = SPI_CLK, "2" = ENC_CLK }, properties = { "param:resistance" = "33 Ω" } }
+    footprint R15 = { package = R_0805_2012Metric_IPCN, at = [106.0000, 19.0000], rotation = 0, value = "33 Ω", pads = { "1" = SPI_MOSI, "2" = ENC_MOSI }, properties = { "param:resistance" = "33 Ω" } }
+    footprint R16 = { package = R_0805_2012Metric_IPCN, at = [109.0000, 22.0000], rotation = 0, value = "33 Ω", pads = { "1" = ENC_MISO, "2" = SPI_MISO }, properties = { "param:resistance" = "33 Ω" } }
+    footprint R17 = { package = R_0805_2012Metric_IPCN, at = [95.0000, 35.0000], rotation = 0, value = "3.01 kΩ", pads = { "1" = V3V3, "2" = OC_HI }, properties = { "param:resistance" = "3.01 kΩ" } }
+    footprint R18 = { package = R_0805_2012Metric_IPCN, at = [99.0000, 35.0000], rotation = 0, value = "16.2 kΩ", pads = { "1" = OC_HI, "2" = OC_LO }, properties = { "param:resistance" = "16.2 kΩ" } }
+    footprint R19 = { package = R_0805_2012Metric_IPCN, at = [103.0000, 35.0000], rotation = 0, value = "3.01 kΩ", pads = { "1" = OC_LO, "2" = GND }, properties = { "param:resistance" = "3.01 kΩ" } }
+    footprint RF1 = { package = R_0805_2012Metric_IPCN, at = [69.0000, 24.0000], rotation = 0, value = "100 Ω", pads = { "1" = SENSE_U, "2" = ADC_U }, properties = { "param:resistance" = "100 Ω" } }
+    footprint RF2 = { package = R_0805_2012Metric_IPCN, at = [69.0000, 26.8000], rotation = 0, value = "100 Ω", pads = { "1" = SENSE_V, "2" = ADC_V }, properties = { "param:resistance" = "100 Ω" } }
+    footprint RF3 = { package = R_0805_2012Metric_IPCN, at = [69.0000, 29.6000], rotation = 0, value = "100 Ω", pads = { "1" = SENSE_W, "2" = ADC_W }, properties = { "param:resistance" = "100 Ω" } }
+    footprint RG1 = { package = R_0805_2012Metric_IPCN, at = [39.4600, 70.8000], rotation = 90, value = "4.7 Ω", pads = { "1" = DRV_UH, "2" = G_UH }, properties = { "param:resistance" = "4.7 Ω" } }
+    footprint RG2 = { package = R_0805_2012Metric_IPCN, at = [51.4600, 70.8000], rotation = 90, value = "4.7 Ω", pads = { "1" = DRV_UL, "2" = G_UL }, properties = { "param:resistance" = "4.7 Ω" } }
+    footprint RG3 = { package = R_0805_2012Metric_IPCN, at = [65.4600, 70.8000], rotation = 90, value = "4.7 Ω", pads = { "1" = DRV_VH, "2" = G_VH }, properties = { "param:resistance" = "4.7 Ω" } }
+    footprint RG4 = { package = R_0805_2012Metric_IPCN, at = [77.4600, 70.8000], rotation = 90, value = "4.7 Ω", pads = { "1" = DRV_VL, "2" = G_VL }, properties = { "param:resistance" = "4.7 Ω" } }
+    footprint RG5 = { package = R_0805_2012Metric_IPCN, at = [91.4600, 70.8000], rotation = 90, value = "4.7 Ω", pads = { "1" = DRV_WH, "2" = G_WH }, properties = { "param:resistance" = "4.7 Ω" } }
+    footprint RG6 = { package = R_0805_2012Metric_IPCN, at = [103.4600, 70.8000], rotation = 90, value = "4.7 Ω", pads = { "1" = DRV_WL, "2" = G_WL }, properties = { "param:resistance" = "4.7 Ω" } }
+    footprint RGS1 = { package = R_0805_2012Metric_IPCN, at = [42.0000, 78.1000], rotation = 180, side = bottom, value = "10 kΩ", pads = { "1" = G_UH, "2" = PH_U }, properties = { "param:resistance" = "10 kΩ" } }
+    footprint RGS2 = { package = R_0805_2012Metric_IPCN, at = [54.0000, 78.1000], rotation = 180, side = bottom, value = "10 kΩ", pads = { "1" = G_UL, "2" = LS_U }, properties = { "param:resistance" = "10 kΩ" } }
+    footprint RGS3 = { package = R_0805_2012Metric_IPCN, at = [68.0000, 78.1000], rotation = 180, side = bottom, value = "10 kΩ", pads = { "1" = G_VH, "2" = PH_V }, properties = { "param:resistance" = "10 kΩ" } }
+    footprint RGS4 = { package = R_0805_2012Metric_IPCN, at = [80.0000, 78.1000], rotation = 180, side = bottom, value = "10 kΩ", pads = { "1" = G_VL, "2" = LS_V }, properties = { "param:resistance" = "10 kΩ" } }
+    footprint RGS5 = { package = R_0805_2012Metric_IPCN, at = [94.0000, 78.1000], rotation = 180, side = bottom, value = "10 kΩ", pads = { "1" = G_WH, "2" = PH_W }, properties = { "param:resistance" = "10 kΩ" } }
+    footprint RGS6 = { package = R_0805_2012Metric_IPCN, at = [106.0000, 78.1000], rotation = 180, side = bottom, value = "10 kΩ", pads = { "1" = G_WL, "2" = LS_W }, properties = { "param:resistance" = "10 kΩ" } }
+    footprint RK1N = { package = R_0603_1608Metric_IPCN, at = [60.3000, 63.9000], rotation = 0, value = "0 Ω", pads = { "1" = GND, "2" = KS_U_N }, properties = { "param:resistance" = "0 Ω" } }
+    footprint RK1P = { package = R_0603_1608Metric_IPCN, at = [60.3000, 68.1000], rotation = 0, value = "0 Ω", pads = { "1" = LS_U, "2" = KS_U_P }, properties = { "param:resistance" = "0 Ω" } }
+    footprint RK2N = { package = R_0603_1608Metric_IPCN, at = [86.3000, 63.9000], rotation = 0, value = "0 Ω", pads = { "1" = GND, "2" = KS_V_N }, properties = { "param:resistance" = "0 Ω" } }
+    footprint RK2P = { package = R_0603_1608Metric_IPCN, at = [86.3000, 68.1000], rotation = 0, value = "0 Ω", pads = { "1" = LS_V, "2" = KS_V_P }, properties = { "param:resistance" = "0 Ω" } }
+    footprint RK3N = { package = R_0603_1608Metric_IPCN, at = [112.3000, 63.9000], rotation = 0, value = "0 Ω", pads = { "1" = GND, "2" = KS_W_N }, properties = { "param:resistance" = "0 Ω" } }
+    footprint RK3P = { package = R_0603_1608Metric_IPCN, at = [112.3000, 68.1000], rotation = 0, value = "0 Ω", pads = { "1" = LS_W, "2" = KS_W_P }, properties = { "param:resistance" = "0 Ω" } }
+    footprint RS1 = { package = WSLP2512_10M, at = [56.5400, 66.0000], rotation = -90, value = "10 mΩ", pads = { "1" = LS_U, "2" = GND }, properties = { "param:resistance" = "10 mΩ" } }
+    footprint RS2 = { package = WSLP2512_10M, at = [82.5400, 66.0000], rotation = -90, value = "10 mΩ", pads = { "1" = LS_V, "2" = GND }, properties = { "param:resistance" = "10 mΩ" } }
+    footprint RS3 = { package = WSLP2512_10M, at = [108.5400, 66.0000], rotation = -90, value = "10 mΩ", pads = { "1" = LS_W, "2" = GND }, properties = { "param:resistance" = "10 mΩ" } }
+    footprint RT1 = { package = R_0805_2012Metric_IPCN, at = [114.8000, 72.0000], rotation = 0, value = "10 kΩ", pads = { "1" = ADC_TPCB, "2" = GND }, properties = { "param:resistance" = "10 kΩ" } }
+    footprint U1 = { package = WQFN40_RTA, at = [74.0000, 40.0000], rotation = 180, pads = { "1" = PUMP_LO, "10" = KS_U_N, "11" = KS_V_N, "12" = KS_V_P, "13" = DRV_VL, "14" = PH_V, "15" = DRV_VH, "16" = DRV_WH, "17" = PH_W, "18" = DRV_WL, "19" = KS_W_P, "2" = PUMP_HI, "20" = KS_W_N, "21" = SENSE_W, "22" = SENSE_V, "23" = SENSE_U, "24" = V3V3, "25" = GND, "26" = nFAULT, "27" = SPI_MISO, "28" = SPI_MOSI, "29" = SPI_CLK, "3" = AUX12, "30" = DRV_nCS, "31" = DRV_ENABLE, "32" = PWM_UH, "33" = PWM_UL, "34" = PWM_VH, "35" = PWM_VL, "36" = PWM_WH, "37" = PWM_WL, "38" = DVDD, "39" = GND, "4" = VBUS, "40" = VGLS, "41" = GND, "5" = VCP, "6" = DRV_UH, "7" = PH_U, "8" = DRV_UL, "9" = KS_U_P } }
+    footprint U2 = { package = "TSSOP-14_4.4x4.85mm_P0.65mm_IPCN", at = [91.0000, 28.0000], rotation = 0, pads = { "1" = nFAULT, "10" = OC_LO, "11" = SENSE_V, "12" = GND, "13" = nFAULT, "14" = nFAULT, "2" = nFAULT, "3" = V3V3, "4" = SENSE_U, "5" = OC_HI, "6" = OC_LO, "7" = SENSE_U, "8" = SENSE_V, "9" = OC_HI } }
+    footprint U3 = { package = "TSSOP-14_4.4x4.85mm_P0.65mm_IPCN", at = [103.0000, 28.0000], rotation = 0, pads = { "1" = nFAULT, "10" = GND, "11" = V3V3, "12" = GND, "14" = nFAULT, "2" = nFAULT, "3" = V3V3, "4" = SENSE_W, "5" = OC_HI, "6" = OC_LO, "7" = SENSE_W, "8" = ADC_BUS, "9" = OC_HI } }
+    cutout = [[6.1000, 4.5000], [6.0693, 4.8121], [5.9782, 5.1123], [5.8304, 5.3889], [5.6314, 5.6314], [5.3889, 5.8304], [5.1123, 5.9782], [4.8121, 6.0693], [4.5000, 6.1000], [4.1879, 6.0693], [3.8877, 5.9782], [3.6111, 5.8304], [3.3686, 5.6314], [3.1696, 5.3889], [3.0218, 5.1123], [2.9307, 4.8121], [2.9000, 4.5000], [2.9307, 4.1879], [3.0218, 3.8877], [3.1696, 3.6111], [3.3686, 3.3686], [3.6111, 3.1696], [3.8877, 3.0218], [4.1879, 2.9307], [4.5000, 2.9000], [4.8121, 2.9307], [5.1123, 3.0218], [5.3889, 3.1696], [5.6314, 3.3686], [5.8304, 3.6111], [5.9782, 3.8877], [6.0693, 4.1879]]
+    keepout M3_1 = { layers = [F.Cu, In1.Cu, In2.Cu, In3.Cu, In4.Cu, B.Cu], tracks = true, vias = true, pours = true, outline = [[8.8500, 4.5000], [8.7664, 5.3486], [8.5189, 6.1647], [8.1169, 6.9167], [7.5759, 7.5759], [6.9167, 8.1169], [6.1647, 8.5189], [5.3486, 8.7664], [4.5000, 8.8500], [3.6514, 8.7664], [2.8353, 8.5189], [2.0833, 8.1169], [1.4241, 7.5759], [0.8831, 6.9167], [0.4811, 6.1647], [0.2336, 5.3486], [0.1500, 4.5000], [0.2336, 3.6514], [0.4811, 2.8353], [0.8831, 2.0833], [1.4241, 1.4241], [2.0833, 0.8831], [2.8353, 0.4811], [3.6514, 0.2336], [4.5000, 0.1500], [5.3486, 0.2336], [6.1647, 0.4811], [6.9167, 0.8831], [7.5759, 1.4241], [8.1169, 2.0833], [8.5189, 2.8353], [8.7664, 3.6514]] }
+    cutout = [[134.1000, 4.5000], [134.0693, 4.8121], [133.9782, 5.1123], [133.8304, 5.3889], [133.6314, 5.6314], [133.3889, 5.8304], [133.1123, 5.9782], [132.8121, 6.0693], [132.5000, 6.1000], [132.1879, 6.0693], [131.8877, 5.9782], [131.6111, 5.8304], [131.3686, 5.6314], [131.1696, 5.3889], [131.0218, 5.1123], [130.9307, 4.8121], [130.9000, 4.5000], [130.9307, 4.1879], [131.0218, 3.8877], [131.1696, 3.6111], [131.3686, 3.3686], [131.6111, 3.1696], [131.8877, 3.0218], [132.1879, 2.9307], [132.5000, 2.9000], [132.8121, 2.9307], [133.1123, 3.0218], [133.3889, 3.1696], [133.6314, 3.3686], [133.8304, 3.6111], [133.9782, 3.8877], [134.0693, 4.1879]]
+    keepout M3_2 = { layers = [F.Cu, In1.Cu, In2.Cu, In3.Cu, In4.Cu, B.Cu], tracks = true, vias = true, pours = true, outline = [[136.8500, 4.5000], [136.7664, 5.3486], [136.5189, 6.1647], [136.1169, 6.9167], [135.5759, 7.5759], [134.9167, 8.1169], [134.1647, 8.5189], [133.3486, 8.7664], [132.5000, 8.8500], [131.6514, 8.7664], [130.8353, 8.5189], [130.0833, 8.1169], [129.4241, 7.5759], [128.8831, 6.9167], [128.4811, 6.1647], [128.2336, 5.3486], [128.1500, 4.5000], [128.2336, 3.6514], [128.4811, 2.8353], [128.8831, 2.0833], [129.4241, 1.4241], [130.0833, 0.8831], [130.8353, 0.4811], [131.6514, 0.2336], [132.5000, 0.1500], [133.3486, 0.2336], [134.1647, 0.4811], [134.9167, 0.8831], [135.5759, 1.4241], [136.1169, 2.0833], [136.5189, 2.8353], [136.7664, 3.6514]] }
+    cutout = [[6.1000, 75.5000], [6.0693, 75.8121], [5.9782, 76.1123], [5.8304, 76.3889], [5.6314, 76.6314], [5.3889, 76.8304], [5.1123, 76.9782], [4.8121, 77.0693], [4.5000, 77.1000], [4.1879, 77.0693], [3.8877, 76.9782], [3.6111, 76.8304], [3.3686, 76.6314], [3.1696, 76.3889], [3.0218, 76.1123], [2.9307, 75.8121], [2.9000, 75.5000], [2.9307, 75.1879], [3.0218, 74.8877], [3.1696, 74.6111], [3.3686, 74.3686], [3.6111, 74.1696], [3.8877, 74.0218], [4.1879, 73.9307], [4.5000, 73.9000], [4.8121, 73.9307], [5.1123, 74.0218], [5.3889, 74.1696], [5.6314, 74.3686], [5.8304, 74.6111], [5.9782, 74.8877], [6.0693, 75.1879]]
+    keepout M3_3 = { layers = [F.Cu, In1.Cu, In2.Cu, In3.Cu, In4.Cu, B.Cu], tracks = true, vias = true, pours = true, outline = [[8.8500, 75.5000], [8.7664, 76.3486], [8.5189, 77.1647], [8.1169, 77.9167], [7.5759, 78.5759], [6.9167, 79.1169], [6.1647, 79.5189], [5.3486, 79.7664], [4.5000, 79.8500], [3.6514, 79.7664], [2.8353, 79.5189], [2.0833, 79.1169], [1.4241, 78.5759], [0.8831, 77.9167], [0.4811, 77.1647], [0.2336, 76.3486], [0.1500, 75.5000], [0.2336, 74.6514], [0.4811, 73.8353], [0.8831, 73.0833], [1.4241, 72.4241], [2.0833, 71.8831], [2.8353, 71.4811], [3.6514, 71.2336], [4.5000, 71.1500], [5.3486, 71.2336], [6.1647, 71.4811], [6.9167, 71.8831], [7.5759, 72.4241], [8.1169, 73.0833], [8.5189, 73.8353], [8.7664, 74.6514]] }
+    cutout = [[134.1000, 75.5000], [134.0693, 75.8121], [133.9782, 76.1123], [133.8304, 76.3889], [133.6314, 76.6314], [133.3889, 76.8304], [133.1123, 76.9782], [132.8121, 77.0693], [132.5000, 77.1000], [132.1879, 77.0693], [131.8877, 76.9782], [131.6111, 76.8304], [131.3686, 76.6314], [131.1696, 76.3889], [131.0218, 76.1123], [130.9307, 75.8121], [130.9000, 75.5000], [130.9307, 75.1879], [131.0218, 74.8877], [131.1696, 74.6111], [131.3686, 74.3686], [131.6111, 74.1696], [131.8877, 74.0218], [132.1879, 73.9307], [132.5000, 73.9000], [132.8121, 73.9307], [133.1123, 74.0218], [133.3889, 74.1696], [133.6314, 74.3686], [133.8304, 74.6111], [133.9782, 74.8877], [134.0693, 75.1879]]
+    keepout M3_4 = { layers = [F.Cu, In1.Cu, In2.Cu, In3.Cu, In4.Cu, B.Cu], tracks = true, vias = true, pours = true, outline = [[136.8500, 75.5000], [136.7664, 76.3486], [136.5189, 77.1647], [136.1169, 77.9167], [135.5759, 78.5759], [134.9167, 79.1169], [134.1647, 79.5189], [133.3486, 79.7664], [132.5000, 79.8500], [131.6514, 79.7664], [130.8353, 79.5189], [130.0833, 79.1169], [129.4241, 78.5759], [128.8831, 77.9167], [128.4811, 77.1647], [128.2336, 76.3486], [128.1500, 75.5000], [128.2336, 74.6514], [128.4811, 73.8353], [128.8831, 73.0833], [129.4241, 72.4241], [130.0833, 71.8831], [130.8353, 71.4811], [131.6514, 71.2336], [132.5000, 71.1500], [133.3486, 71.2336], [134.1647, 71.4811], [134.9167, 71.8831], [135.5759, 72.4241], [136.1169, 73.0833], [136.5189, 73.8353], [136.7664, 74.6514]] }
+    package C_0805_2012Metric_IPCN = {
+        description = "C chip 0805 (2012 metric), IPC-7351B density B",
+        pads = [
+            { number = "1", shape = roundrect, size = [1.26, 1.46], at = [-0.825, 0], layers = smd },
+            { number = "2", shape = roundrect, size = [1.26, 1.46], at = [0.825, 0], layers = smd }
+        ],
+        courtyard = rect([-1.71, -0.98], [1.71, 0.98]),
+        fab = [rect([-1, -0.625], [1, 0.625]), text([0, 0], "${REFERENCE}", size = 0.5)],
+        body = {
+            height = 0.6,
+            material = "material.ceramic_x7r_mlcc",
+            model = "${RUNMAT_3DMODELS}/C_0805_2012Metric_IPCN.step"
+        }
+    }
+    package C_1210_3225Metric_IPCN = {
+        description = "C chip 1210 (3225 metric), IPC-7351B density B",
+        pads = [
+            { number = "1", shape = roundrect, size = [1.26, 2.71], at = [-1.425, 0], layers = smd },
+            { number = "2", shape = roundrect, size = [1.26, 2.71], at = [1.425, 0], layers = smd }
+        ],
+        courtyard = rect([-2.31, -1.61], [2.31, 1.61]),
+        silk = [line([-0.535, -1.36], [0.535, -1.36]), line([-0.535, 1.36], [0.535, 1.36])],
+        fab = [rect([-1.6, -1.25], [1.6, 1.25]), text([0, 0], "${REFERENCE}")],
+        body = {
+            height = 0.6,
+            material = "material.ceramic_x7r_mlcc",
+            model = "${RUNMAT_3DMODELS}/C_1210_3225Metric_IPCN.step"
+        }
+    }
+    package RADIAL16_P7_5 = {
+        pads = [
+            { number = "1", shape = rect, size = [2.4, 2.4], at = [-3.75, 0], layers = through, drill = 1.1 },
+            { number = "2", shape = circle, size = [2.4, 2.4], at = [3.75, 0], layers = through, drill = 1.1 }
+        ],
+        courtyard = polygon([[8.55, 0], [8.385714, 1.668022], [7.89917, 3.271943], [7.109065, 4.750125], [6.045763, 6.045763], [4.750125, 7.109065], [3.271943, 7.89917], [1.668022, 8.385714], [0, 8.55], [-1.668022, 8.385714], [-3.271943, 7.89917], [-4.750125, 7.109065], [-6.045763, 6.045763], [-7.109065, 4.750125], [-7.89917, 3.271943], [-8.385714, 1.668022], [-8.55, 0], [-8.385714, -1.668022], [-7.89917, -3.271943], [-7.109065, -4.750125], [-6.045763, -6.045763], [-4.750125, -7.109065], [-3.271943, -7.89917], [-1.668022, -8.385714], [0, -8.55], [1.668022, -8.385714], [3.271943, -7.89917], [4.750125, -7.109065], [6.045763, -6.045763], [7.109065, -4.750125], [7.89917, -3.271943], [8.385714, -1.668022]]),
+        silk = [circle([-5.8, 2.5], 0.15, fill = true)],
+        fab = [circle([0, 0], 8)],
+        body = { size = [16.5, 16.5], height = 42 }
+    }
+    package SMB_DO214AA = {
+        pads = [
+            { number = "1", shape = rect, size = [2.16, 2.26], at = [-2.45, 0], layers = smd },
+            { number = "2", shape = rect, size = [2.16, 2.26], at = [2.45, 0], layers = smd }
+        ],
+        courtyard = rect([-3.82, -2.25], [3.82, 2.25]),
+        silk = [circle([-2.65, 1.7], 0.13, fill = true)],
+        fab = [rect([-2.8, -1.97], [2.8, 1.97])],
+        body = { height = 2.61 }
+    }
+    package REDCUBE7460307 = {
+        pads = [
+            { number = "1", shape = circle, size = [2.2, 2.2], at = [-3.81, 3.81], layers = through, drill = 1.475 },
+            { number = "2", shape = circle, size = [2.2, 2.2], at = [-1.27, 3.81], layers = through, drill = 1.475 },
+            { number = "3", shape = circle, size = [2.2, 2.2], at = [1.27, 3.81], layers = through, drill = 1.475 },
+            { number = "4", shape = circle, size = [2.2, 2.2], at = [3.81, 3.81], layers = through, drill = 1.475 },
+            { number = "5", shape = circle, size = [2.2, 2.2], at = [-3.81, -3.81], layers = through, drill = 1.475 },
+            { number = "6", shape = circle, size = [2.2, 2.2], at = [-1.27, -3.81], layers = through, drill = 1.475 },
+            { number = "7", shape = circle, size = [2.2, 2.2], at = [1.27, -3.81], layers = through, drill = 1.475 },
+            { number = "8", shape = circle, size = [2.2, 2.2], at = [3.81, -3.81], layers = through, drill = 1.475 }
+        ],
+        courtyard = rect([-7.55, -7.55], [7.55, 7.55]),
+        fab = [rect([-4.5, -4.5], [4.5, 4.5])],
+        body = { height = 10.5 }
+    }
+    package "PinHeader_1x02_P2.54mm_Vertical" = {
+        description = "Pin header 1x2, pitch 2.54 mm",
+        pads = [
+            { number = "1", shape = rect, size = [1.7, 1.7], at = [0, 1.27], layers = through, drill = 1 },
+            { number = "2", shape = oval, size = [1.7, 1.7], at = [0, -1.27], layers = through, drill = 1 }
+        ],
+        courtyard = rect([-1.77, -3.04], [1.77, 3.04]),
+        silk = [
+            line([-1.38, -2.65], [1.38, -2.65]),
+            line([1.38, -2.65], [1.38, 2.65]),
+            line([-1.38, 2.65], [1.38, 2.65]),
+            line([-1.38, -2.65], [-1.38, 2.65])
+        ],
+        fab = [rect([-1.27, -2.54], [1.27, 2.54]), text([0, 0], "${REFERENCE}")],
+        body = {
+            height = 8.5,
+            material = "material.pa66_gf30",
+            model = "${RUNMAT_3DMODELS}/PinHeader_1x02_P2.54mm_Vertical.step"
+        }
+    }
+    package "PinHeader_2x15_P2.54mm_Vertical" = {
+        description = "Pin header 2x15, pitch 2.54 mm",
+        pads = [
+            { number = "1", shape = rect, size = [1.7, 1.7], at = [-1.27, 17.78], layers = through, drill = 1 },
+            { number = "2", shape = oval, size = [1.7, 1.7], at = [1.27, 17.78], layers = through, drill = 1 },
+            { number = "3", shape = oval, size = [1.7, 1.7], at = [-1.27, 15.24], layers = through, drill = 1 },
+            { number = "4", shape = oval, size = [1.7, 1.7], at = [1.27, 15.24], layers = through, drill = 1 },
+            { number = "5", shape = oval, size = [1.7, 1.7], at = [-1.27, 12.7], layers = through, drill = 1 },
+            { number = "6", shape = oval, size = [1.7, 1.7], at = [1.27, 12.7], layers = through, drill = 1 },
+            { number = "7", shape = oval, size = [1.7, 1.7], at = [-1.27, 10.16], layers = through, drill = 1 },
+            { number = "8", shape = oval, size = [1.7, 1.7], at = [1.27, 10.16], layers = through, drill = 1 },
+            { number = "9", shape = oval, size = [1.7, 1.7], at = [-1.27, 7.62], layers = through, drill = 1 },
+            { number = "10", shape = oval, size = [1.7, 1.7], at = [1.27, 7.62], layers = through, drill = 1 },
+            { number = "11", shape = oval, size = [1.7, 1.7], at = [-1.27, 5.08], layers = through, drill = 1 },
+            { number = "12", shape = oval, size = [1.7, 1.7], at = [1.27, 5.08], layers = through, drill = 1 },
+            { number = "13", shape = oval, size = [1.7, 1.7], at = [-1.27, 2.54], layers = through, drill = 1 },
+            { number = "14", shape = oval, size = [1.7, 1.7], at = [1.27, 2.54], layers = through, drill = 1 },
+            { number = "15", shape = oval, size = [1.7, 1.7], at = [-1.27, 0], layers = through, drill = 1 },
+            { number = "16", shape = oval, size = [1.7, 1.7], at = [1.27, 0], layers = through, drill = 1 },
+            { number = "17", shape = oval, size = [1.7, 1.7], at = [-1.27, -2.54], layers = through, drill = 1 },
+            { number = "18", shape = oval, size = [1.7, 1.7], at = [1.27, -2.54], layers = through, drill = 1 },
+            { number = "19", shape = oval, size = [1.7, 1.7], at = [-1.27, -5.08], layers = through, drill = 1 },
+            { number = "20", shape = oval, size = [1.7, 1.7], at = [1.27, -5.08], layers = through, drill = 1 },
+            { number = "21", shape = oval, size = [1.7, 1.7], at = [-1.27, -7.62], layers = through, drill = 1 },
+            { number = "22", shape = oval, size = [1.7, 1.7], at = [1.27, -7.62], layers = through, drill = 1 },
+            { number = "23", shape = oval, size = [1.7, 1.7], at = [-1.27, -10.16], layers = through, drill = 1 },
+            { number = "24", shape = oval, size = [1.7, 1.7], at = [1.27, -10.16], layers = through, drill = 1 },
+            { number = "25", shape = oval, size = [1.7, 1.7], at = [-1.27, -12.7], layers = through, drill = 1 },
+            { number = "26", shape = oval, size = [1.7, 1.7], at = [1.27, -12.7], layers = through, drill = 1 },
+            { number = "27", shape = oval, size = [1.7, 1.7], at = [-1.27, -15.24], layers = through, drill = 1 },
+            { number = "28", shape = oval, size = [1.7, 1.7], at = [1.27, -15.24], layers = through, drill = 1 },
+            { number = "29", shape = oval, size = [1.7, 1.7], at = [-1.27, -17.78], layers = through, drill = 1 },
+            { number = "30", shape = oval, size = [1.7, 1.7], at = [1.27, -17.78], layers = through, drill = 1 }
+        ],
+        courtyard = rect([-3.04, -19.55], [3.04, 19.55]),
+        silk = [
+            line([-2.65, -19.16], [2.65, -19.16]),
+            line([2.65, -19.16], [2.65, 19.16]),
+            line([-2.65, 19.16], [2.65, 19.16]),
+            line([-2.65, -19.16], [-2.65, 19.16])
+        ],
+        fab = [rect([-2.54, -19.05], [2.54, 19.05]), text([0, 0], "${REFERENCE}")],
+        body = {
+            height = 8.5,
+            material = "material.pa66_gf30",
+            model = "${RUNMAT_3DMODELS}/PinHeader_2x15_P2.54mm_Vertical.step"
+        }
+    }
+    package "PinHeader_1x06_P2.54mm_Vertical" = {
+        description = "Pin header 1x6, pitch 2.54 mm",
+        pads = [
+            { number = "1", shape = rect, size = [1.7, 1.7], at = [0, 6.35], layers = through, drill = 1 },
+            { number = "2", shape = oval, size = [1.7, 1.7], at = [0, 3.81], layers = through, drill = 1 },
+            { number = "3", shape = oval, size = [1.7, 1.7], at = [0, 1.27], layers = through, drill = 1 },
+            { number = "4", shape = oval, size = [1.7, 1.7], at = [0, -1.27], layers = through, drill = 1 },
+            { number = "5", shape = oval, size = [1.7, 1.7], at = [0, -3.81], layers = through, drill = 1 },
+            { number = "6", shape = oval, size = [1.7, 1.7], at = [0, -6.35], layers = through, drill = 1 }
+        ],
+        courtyard = rect([-1.77, -8.12], [1.77, 8.12]),
+        silk = [
+            line([-1.38, -7.73], [1.38, -7.73]),
+            line([1.38, -7.73], [1.38, 7.73]),
+            line([-1.38, 7.73], [1.38, 7.73]),
+            line([-1.38, -7.73], [-1.38, 7.73])
+        ],
+        fab = [rect([-1.27, -7.62], [1.27, 7.62]), text([0, 0], "${REFERENCE}")],
+        body = {
+            height = 8.5,
+            material = "material.pa66_gf30",
+            model = "${RUNMAT_3DMODELS}/PinHeader_1x06_P2.54mm_Vertical.step"
+        }
+    }
+    package TO220_IRLB4030 = {
+        pads = [
+            { number = "1", shape = rect, size = [1.95, 2.6], at = [-2.54, 0], layers = through, drill = 1.4 },
+            { number = "2", shape = oval, size = [1.95, 2.6], at = [0, 0], layers = through, drill = 1.4 },
+            { number = "3", shape = oval, size = [1.95, 2.6], at = [2.54, 0], layers = through, drill = 1.4 }
+        ],
+        courtyard = rect([-5.65, -2.45], [5.65, 3.3]),
+        silk = [circle([-4.6, -1.6], 0.13, fill = true)],
+        fab = [rect([-5.335, -1.91], [5.335, 2.92])],
+        body = { height = 20.7 }
+    }
+    package R_0805_2012Metric_IPCN = {
+        description = "R chip 0805 (2012 metric), IPC-7351B density B",
+        pads = [
+            { number = "1", shape = roundrect, size = [1.26, 1.46], at = [-0.825, 0], layers = smd },
+            { number = "2", shape = roundrect, size = [1.26, 1.46], at = [0.825, 0], layers = smd }
+        ],
+        courtyard = rect([-1.71, -0.98], [1.71, 0.98]),
+        fab = [rect([-1, -0.625], [1, 0.625]), text([0, 0], "${REFERENCE}", size = 0.5)],
+        body = {
+            height = 0.6,
+            material = "material.ceramic_alumina_96",
+            model = "${RUNMAT_3DMODELS}/R_0805_2012Metric_IPCN.step"
+        }
+    }
+    package R_0603_1608Metric_IPCN = {
+        description = "R chip 0603 (1608 metric), IPC-7351B density B",
+        pads = [
+            { number = "1", shape = roundrect, size = [0.96, 0.96], at = [-0.75, 0], layers = smd },
+            { number = "2", shape = roundrect, size = [0.96, 0.96], at = [0.75, 0], layers = smd }
+        ],
+        courtyard = rect([-1.48, -0.73], [1.48, 0.73]),
+        fab = [rect([-0.8, -0.4], [0.8, 0.4]), text([0, 0], "${REFERENCE}", size = 0.32)],
+        body = {
+            height = 0.45,
+            material = "material.ceramic_alumina_96",
+            model = "${RUNMAT_3DMODELS}/R_0603_1608Metric_IPCN.step"
+        }
+    }
+    package WSLP2512_10M = {
+        pads = [
+            { number = "1", shape = rect, size = [1.65, 3.68], at = [-2.855, 0], layers = smd },
+            { number = "2", shape = rect, size = [1.65, 3.68], at = [2.855, 0], layers = smd }
+        ],
+        courtyard = rect([-3.94, -2.1], [3.94, 2.1]),
+        fab = [rect([-3.175, -1.59], [3.175, 1.59])],
+        body = { height = 0.89 }
+    }
+    package WQFN40_RTA = {
+        pads = [
+            { number = "1", shape = roundrect, size = [0.6, 0.22], ratio = 0.08, at = [-2.9, 2.25], layers = smd },
+            { number = "2", shape = roundrect, size = [0.6, 0.22], ratio = 0.08, at = [-2.9, 1.75], layers = smd },
+            { number = "3", shape = roundrect, size = [0.6, 0.22], ratio = 0.08, at = [-2.9, 1.25], layers = smd },
+            { number = "4", shape = roundrect, size = [0.6, 0.22], ratio = 0.08, at = [-2.9, 0.75], layers = smd },
+            { number = "5", shape = roundrect, size = [0.6, 0.22], ratio = 0.08, at = [-2.9, 0.25], layers = smd },
+            { number = "6", shape = roundrect, size = [0.6, 0.22], ratio = 0.08, at = [-2.9, -0.25], layers = smd },
+            { number = "7", shape = roundrect, size = [0.6, 0.22], ratio = 0.08, at = [-2.9, -0.75], layers = smd },
+            { number = "8", shape = roundrect, size = [0.6, 0.22], ratio = 0.08, at = [-2.9, -1.25], layers = smd },
+            { number = "9", shape = roundrect, size = [0.6, 0.22], ratio = 0.08, at = [-2.9, -1.75], layers = smd },
+            { number = "10", shape = roundrect, size = [0.6, 0.22], ratio = 0.08, at = [-2.9, -2.25], layers = smd },
+            { number = "11", shape = roundrect, size = [0.22, 0.6], ratio = 0.08, at = [-2.25, -2.9], layers = smd },
+            { number = "12", shape = roundrect, size = [0.22, 0.6], ratio = 0.08, at = [-1.75, -2.9], layers = smd },
+            { number = "13", shape = roundrect, size = [0.22, 0.6], ratio = 0.08, at = [-1.25, -2.9], layers = smd },
+            { number = "14", shape = roundrect, size = [0.22, 0.6], ratio = 0.08, at = [-0.75, -2.9], layers = smd },
+            { number = "15", shape = roundrect, size = [0.22, 0.6], ratio = 0.08, at = [-0.25, -2.9], layers = smd },
+            { number = "16", shape = roundrect, size = [0.22, 0.6], ratio = 0.08, at = [0.25, -2.9], layers = smd },
+            { number = "17", shape = roundrect, size = [0.22, 0.6], ratio = 0.08, at = [0.75, -2.9], layers = smd },
+            { number = "18", shape = roundrect, size = [0.22, 0.6], ratio = 0.08, at = [1.25, -2.9], layers = smd },
+            { number = "19", shape = roundrect, size = [0.22, 0.6], ratio = 0.08, at = [1.75, -2.9], layers = smd },
+            { number = "20", shape = roundrect, size = [0.22, 0.6], ratio = 0.08, at = [2.25, -2.9], layers = smd },
+            { number = "21", shape = roundrect, size = [0.6, 0.22], ratio = 0.08, at = [2.9, -2.25], layers = smd },
+            { number = "22", shape = roundrect, size = [0.6, 0.22], ratio = 0.08, at = [2.9, -1.75], layers = smd },
+            { number = "23", shape = roundrect, size = [0.6, 0.22], ratio = 0.08, at = [2.9, -1.25], layers = smd },
+            { number = "24", shape = roundrect, size = [0.6, 0.22], ratio = 0.08, at = [2.9, -0.75], layers = smd },
+            { number = "25", shape = roundrect, size = [0.6, 0.22], ratio = 0.08, at = [2.9, -0.25], layers = smd },
+            { number = "26", shape = roundrect, size = [0.6, 0.22], ratio = 0.08, at = [2.9, 0.25], layers = smd },
+            { number = "27", shape = roundrect, size = [0.6, 0.22], ratio = 0.08, at = [2.9, 0.75], layers = smd },
+            { number = "28", shape = roundrect, size = [0.6, 0.22], ratio = 0.08, at = [2.9, 1.25], layers = smd },
+            { number = "29", shape = roundrect, size = [0.6, 0.22], ratio = 0.08, at = [2.9, 1.75], layers = smd },
+            { number = "30", shape = roundrect, size = [0.6, 0.22], ratio = 0.08, at = [2.9, 2.25], layers = smd },
+            { number = "31", shape = roundrect, size = [0.22, 0.6], ratio = 0.08, at = [2.25, 2.9], layers = smd },
+            { number = "32", shape = roundrect, size = [0.22, 0.6], ratio = 0.08, at = [1.75, 2.9], layers = smd },
+            { number = "33", shape = roundrect, size = [0.22, 0.6], ratio = 0.08, at = [1.25, 2.9], layers = smd },
+            { number = "34", shape = roundrect, size = [0.22, 0.6], ratio = 0.08, at = [0.75, 2.9], layers = smd },
+            { number = "35", shape = roundrect, size = [0.22, 0.6], ratio = 0.08, at = [0.25, 2.9], layers = smd },
+            { number = "36", shape = roundrect, size = [0.22, 0.6], ratio = 0.08, at = [-0.25, 2.9], layers = smd },
+            { number = "37", shape = roundrect, size = [0.22, 0.6], ratio = 0.08, at = [-0.75, 2.9], layers = smd },
+            { number = "38", shape = roundrect, size = [0.22, 0.6], ratio = 0.08, at = [-1.25, 2.9], layers = smd },
+            { number = "39", shape = roundrect, size = [0.22, 0.6], ratio = 0.08, at = [-1.75, 2.9], layers = smd },
+            { number = "40", shape = roundrect, size = [0.22, 0.6], ratio = 0.08, at = [-2.25, 2.9], layers = smd },
+            { number = "41", shape = rect, size = [4.15, 4.15], at = [0, 0], layers = smd, paste_expand = -0.275, thermal = true }
+        ],
+        courtyard = rect([-3.48, -3.48], [3.48, 3.48]),
+        silk = [circle([-3.15, 3.15], 0.13, fill = true)],
+        fab = [rect([-3, -3], [3, 3])],
+        body = { height = 0.8 }
+    }
+    package "TSSOP-14_4.4x4.85mm_P0.65mm_IPCN" = {
+        description = "TSSOP 14 pins, pitch 0.65 mm, IPC-7351B density B",
+        pads = [
+            { number = "1", shape = roundrect, size = [1.66, 0.38], at = [-2.825, 1.95], layers = smd },
+            { number = "2", shape = roundrect, size = [1.66, 0.38], at = [-2.825, 1.3], layers = smd },
+            { number = "3", shape = roundrect, size = [1.66, 0.38], at = [-2.825, 0.65], layers = smd },
+            { number = "4", shape = roundrect, size = [1.66, 0.38], at = [-2.825, 0], layers = smd },
+            { number = "5", shape = roundrect, size = [1.66, 0.38], at = [-2.825, -0.65], layers = smd },
+            { number = "6", shape = roundrect, size = [1.66, 0.38], at = [-2.825, -1.3], layers = smd },
+            { number = "7", shape = roundrect, size = [1.66, 0.38], at = [-2.825, -1.95], layers = smd },
+            { number = "8", shape = roundrect, size = [1.66, 0.38], at = [2.825, -1.95], layers = smd },
+            { number = "9", shape = roundrect, size = [1.66, 0.38], at = [2.825, -1.3], layers = smd },
+            { number = "10", shape = roundrect, size = [1.66, 0.38], at = [2.825, -0.65], layers = smd },
+            { number = "11", shape = roundrect, size = [1.66, 0.38], at = [2.825, 0], layers = smd },
+            { number = "12", shape = roundrect, size = [1.66, 0.38], at = [2.825, 0.65], layers = smd },
+            { number = "13", shape = roundrect, size = [1.66, 0.38], at = [2.825, 1.3], layers = smd },
+            { number = "14", shape = roundrect, size = [1.66, 0.38], at = [2.825, 1.95], layers = smd }
+        ],
+        courtyard = rect([-3.91, -2.68], [3.91, 2.68]),
+        silk = [
+            line([-2.31, -2.535], [2.31, -2.535]),
+            line([2.31, -2.535], [2.31, -2.4]),
+            line([2.31, 2.4], [2.31, 2.535]),
+            line([-2.31, 2.535], [2.31, 2.535]),
+            line([-2.31, -2.535], [-2.31, -2.4]),
+            line([-2.31, 2.4], [-2.31, 2.535]),
+            circle([-3.955, 1.95], 0.1, fill = true)
+        ],
+        fab = [rect([-2.2, -2.425], [2.2, 2.425]), text([0, 0], "${REFERENCE}")],
+        body = {
+            height = 1.2,
+            material = "material.mold_compound_epoxy",
+            model = "${RUNMAT_3DMODELS}/TSSOP-14_4.4x4.85mm_P0.65mm_IPCN.step"
+        }
+    }
+    sync {
+        version = 1
+        compare = {
+            ignore = [],
+            ignored_parameters = [],
+            remove_unlinked_footprints = true,
+            relink_by_designator = true,
+            rooms_per_channel = true,
+            classes_per_channel = true
+        }
+        footprint C1 = "/C1"
+        footprint C10 = "/C10"
+        footprint C11 = "/C11"
+        footprint C12 = "/C12"
+        footprint C13 = "/C13"
+        footprint C14 = "/C14"
+        footprint C15 = "/C15"
+        footprint C16 = "/C16"
+        footprint C17 = "/C17"
+        footprint C18 = "/C18"
+        footprint C19 = "/C19"
+        footprint C2 = "/C2"
+        footprint C3 = "/C3"
+        footprint C4 = "/C4"
+        footprint C5 = "/C5"
+        footprint C6 = "/C6"
+        footprint C7 = "/C7"
+        footprint C8 = "/C8"
+        footprint C9 = "/C9"
+        footprint CB1 = "/CB1"
+        footprint CB2 = "/CB2"
+        footprint CB3 = "/CB3"
+        footprint CF1 = "/CF1"
+        footprint CF2 = "/CF2"
+        footprint CF3 = "/CF3"
+        footprint D1 = "/D1"
+        footprint J1 = "/J1"
+        footprint J10 = "/J10"
+        footprint J2 = "/J2"
+        footprint J3 = "/J3"
+        footprint J4 = "/J4"
+        footprint J5 = "/J5"
+        footprint J6 = "/J6"
+        footprint J7 = "/J7"
+        footprint J8 = "/J8"
+        footprint J9 = "/J9"
+        footprint Q1 = "/Q1"
+        footprint Q2 = "/Q2"
+        footprint Q3 = "/Q3"
+        footprint Q4 = "/Q4"
+        footprint Q5 = "/Q5"
+        footprint Q6 = "/Q6"
+        footprint R1 = "/R1"
+        footprint R10 = "/R10"
+        footprint R11 = "/R11"
+        footprint R12 = "/R12"
+        footprint R13 = "/R13"
+        footprint R14 = "/R14"
+        footprint R15 = "/R15"
+        footprint R16 = "/R16"
+        footprint R17 = "/R17"
+        footprint R18 = "/R18"
+        footprint R19 = "/R19"
+        footprint R2 = "/R2"
+        footprint R3 = "/R3"
+        footprint R4 = "/R4"
+        footprint R5 = "/R5"
+        footprint R6 = "/R6"
+        footprint R7 = "/R7"
+        footprint R8 = "/R8"
+        footprint R9 = "/R9"
+        footprint RF1 = "/RF1"
+        footprint RF2 = "/RF2"
+        footprint RF3 = "/RF3"
+        footprint RG1 = "/RG1"
+        footprint RG2 = "/RG2"
+        footprint RG3 = "/RG3"
+        footprint RG4 = "/RG4"
+        footprint RG5 = "/RG5"
+        footprint RG6 = "/RG6"
+        footprint RGS1 = "/RGS1"
+        footprint RGS2 = "/RGS2"
+        footprint RGS3 = "/RGS3"
+        footprint RGS4 = "/RGS4"
+        footprint RGS5 = "/RGS5"
+        footprint RGS6 = "/RGS6"
+        footprint RK1N = "/RK1N"
+        footprint RK1P = "/RK1P"
+        footprint RK2N = "/RK2N"
+        footprint RK2P = "/RK2P"
+        footprint RK3N = "/RK3N"
+        footprint RK3P = "/RK3P"
+        footprint RS1 = "/RS1"
+        footprint RS2 = "/RS2"
+        footprint RS3 = "/RS3"
+        footprint RT1 = "/RT1"
+        footprint U1 = "/U1"
+        footprint U2 = "/U2"
+        footprint U3 = "/U3"
+        component "/C1" = {
+            designator = C1,
+            package = C_0805_2012Metric_IPCN,
+            pads = { "1" = PUMP_HI, "2" = PUMP_LO }
+        }
+        component "/C10" = {
+            designator = C10,
+            package = C_0805_2012Metric_IPCN,
+            pads = { "1" = ADC_TPCB, "2" = GND }
+        }
+        component "/C11" = {
+            designator = C11,
+            package = C_0805_2012Metric_IPCN,
+            pads = { "1" = ADC_TMOTOR, "2" = GND }
+        }
+        component "/C12" = {
+            designator = C12,
+            package = C_0805_2012Metric_IPCN,
+            pads = { "1" = V3V3, "2" = GND }
+        }
+        component "/C13" = {
+            designator = C13,
+            package = C_1210_3225Metric_IPCN,
+            pads = { "1" = VBUS, "2" = GND }
+        }
+        component "/C14" = {
+            designator = C14,
+            package = C_1210_3225Metric_IPCN,
+            pads = { "1" = VBUS, "2" = GND }
+        }
+        component "/C15" = {
+            designator = C15,
+            package = C_1210_3225Metric_IPCN,
+            pads = { "1" = VBUS, "2" = GND }
+        }
+        component "/C16" = {
+            designator = C16,
+            package = C_0805_2012Metric_IPCN,
+            pads = { "1" = V3V3, "2" = GND }
+        }
+        component "/C17" = {
+            designator = C17,
+            package = C_0805_2012Metric_IPCN,
+            pads = { "1" = V3V3, "2" = GND }
+        }
+        component "/C18" = {
+            designator = C18,
+            package = C_0805_2012Metric_IPCN,
+            pads = { "1" = OC_HI, "2" = GND }
+        }
+        component "/C19" = {
+            designator = C19,
+            package = C_0805_2012Metric_IPCN,
+            pads = { "1" = OC_LO, "2" = GND }
+        }
+        component "/C2" = {
+            designator = C2,
+            package = C_0805_2012Metric_IPCN,
+            pads = { "1" = VCP, "2" = VBUS }
+        }
+        component "/C3" = {
+            designator = C3,
+            package = C_0805_2012Metric_IPCN,
+            pads = { "1" = VGLS, "2" = GND }
+        }
+        component "/C4" = {
+            designator = C4,
+            package = C_0805_2012Metric_IPCN,
+            pads = { "1" = DVDD, "2" = GND }
+        }
+        component "/C5" = {
+            designator = C5,
+            package = C_0805_2012Metric_IPCN,
+            pads = { "1" = V3V3, "2" = GND }
+        }
+        component "/C6" = {
+            designator = C6,
+            package = C_0805_2012Metric_IPCN,
+            pads = { "1" = AUX12, "2" = GND }
+        }
+        component "/C7" = {
+            designator = C7,
+            package = C_1210_3225Metric_IPCN,
+            pads = { "1" = AUX12, "2" = GND }
+        }
+        component "/C8" = {
+            designator = C8,
+            package = C_1210_3225Metric_IPCN,
+            pads = { "1" = AUX12, "2" = GND }
+        }
+        component "/C9" = {
+            designator = C9,
+            package = C_0805_2012Metric_IPCN,
+            pads = { "1" = ADC_BUS, "2" = GND }
+        }
+        component "/CB1" = { designator = CB1, package = RADIAL16_P7_5, pads = { "1" = VBUS, "2" = GND } }
+        component "/CB2" = { designator = CB2, package = RADIAL16_P7_5, pads = { "1" = VBUS, "2" = GND } }
+        component "/CB3" = { designator = CB3, package = RADIAL16_P7_5, pads = { "1" = VBUS, "2" = GND } }
+        component "/CF1" = {
+            designator = CF1,
+            package = C_0805_2012Metric_IPCN,
+            pads = { "1" = ADC_U, "2" = GND }
+        }
+        component "/CF2" = {
+            designator = CF2,
+            package = C_0805_2012Metric_IPCN,
+            pads = { "1" = ADC_V, "2" = GND }
+        }
+        component "/CF3" = {
+            designator = CF3,
+            package = C_0805_2012Metric_IPCN,
+            pads = { "1" = ADC_W, "2" = GND }
+        }
+        component "/D1" = { designator = D1, package = SMB_DO214AA, pads = { "1" = VBUS, "2" = GND } }
+        component "/J1" = {
+            designator = J1,
+            package = REDCUBE7460307,
+            pads = {
+                "1" = VBUS,
+                "2" = VBUS,
+                "3" = VBUS,
+                "4" = VBUS,
+                "5" = VBUS,
+                "6" = VBUS,
+                "7" = VBUS,
+                "8" = VBUS
+            }
+        }
+        component "/J10" = {
+            designator = J10,
+            package = "PinHeader_1x02_P2.54mm_Vertical",
+            pads = { "1" = ARM_CMD, "2" = DRV_ENABLE }
+        }
+        component "/J2" = {
+            designator = J2,
+            package = REDCUBE7460307,
+            pads = {
+                "1" = GND,
+                "2" = GND,
+                "3" = GND,
+                "4" = GND,
+                "5" = GND,
+                "6" = GND,
+                "7" = GND,
+                "8" = GND
+            }
+        }
+        component "/J3" = {
+            designator = J3,
+            package = REDCUBE7460307,
+            pads = {
+                "1" = PH_U,
+                "2" = PH_U,
+                "3" = PH_U,
+                "4" = PH_U,
+                "5" = PH_U,
+                "6" = PH_U,
+                "7" = PH_U,
+                "8" = PH_U
+            }
+        }
+        component "/J4" = {
+            designator = J4,
+            package = REDCUBE7460307,
+            pads = {
+                "1" = PH_V,
+                "2" = PH_V,
+                "3" = PH_V,
+                "4" = PH_V,
+                "5" = PH_V,
+                "6" = PH_V,
+                "7" = PH_V,
+                "8" = PH_V
+            }
+        }
+        component "/J5" = {
+            designator = J5,
+            package = REDCUBE7460307,
+            pads = {
+                "1" = PH_W,
+                "2" = PH_W,
+                "3" = PH_W,
+                "4" = PH_W,
+                "5" = PH_W,
+                "6" = PH_W,
+                "7" = PH_W,
+                "8" = PH_W
+            }
+        }
+        component "/J6" = {
+            designator = J6,
+            package = "PinHeader_1x02_P2.54mm_Vertical",
+            pads = { "1" = AUX12, "2" = GND }
+        }
+        component "/J7" = {
+            designator = J7,
+            package = "PinHeader_2x15_P2.54mm_Vertical",
+            pads = {
+                "1" = GND,
+                "10" = nFAULT,
+                "11" = SPI_CLK,
+                "12" = GND,
+                "13" = SPI_MISO,
+                "14" = SPI_MOSI,
+                "15" = DRV_nCS,
+                "16" = ENC_nCS,
+                "17" = ARM_CMD,
+                "18" = GND,
+                "19" = ADC_U,
+                "2" = V3V3,
+                "20" = GND,
+                "21" = ADC_V,
+                "22" = GND,
+                "23" = ADC_W,
+                "24" = GND,
+                "25" = ADC_BUS,
+                "26" = GND,
+                "27" = ADC_TPCB,
+                "28" = GND,
+                "29" = ADC_TMOTOR,
+                "3" = PWM_UH,
+                "30" = GND,
+                "4" = PWM_UL,
+                "5" = PWM_VH,
+                "6" = PWM_VL,
+                "7" = PWM_WH,
+                "8" = PWM_WL,
+                "9" = GND
+            }
+        }
+        component "/J8" = {
+            designator = J8,
+            package = "PinHeader_1x06_P2.54mm_Vertical",
+            pads = {
+                "1" = V3V3,
+                "2" = GND,
+                "3" = ENC_CLK,
+                "4" = ENC_MOSI,
+                "5" = ENC_MISO,
+                "6" = ENC_nCS
+            }
+        }
+        component "/J9" = {
+            designator = J9,
+            package = "PinHeader_1x02_P2.54mm_Vertical",
+            pads = { "1" = MOTOR_T, "2" = GND }
+        }
+        component "/Q1" = {
+            designator = Q1,
+            package = TO220_IRLB4030,
+            pads = { "1" = G_UH, "2" = VBUS, "3" = PH_U }
+        }
+        component "/Q2" = {
+            designator = Q2,
+            package = TO220_IRLB4030,
+            pads = { "1" = G_UL, "2" = PH_U, "3" = LS_U }
+        }
+        component "/Q3" = {
+            designator = Q3,
+            package = TO220_IRLB4030,
+            pads = { "1" = G_VH, "2" = VBUS, "3" = PH_V }
+        }
+        component "/Q4" = {
+            designator = Q4,
+            package = TO220_IRLB4030,
+            pads = { "1" = G_VL, "2" = PH_V, "3" = LS_V }
+        }
+        component "/Q5" = {
+            designator = Q5,
+            package = TO220_IRLB4030,
+            pads = { "1" = G_WH, "2" = VBUS, "3" = PH_W }
+        }
+        component "/Q6" = {
+            designator = Q6,
+            package = TO220_IRLB4030,
+            pads = { "1" = G_WL, "2" = PH_W, "3" = LS_W }
+        }
+        component "/R1" = {
+            designator = R1,
+            package = R_0805_2012Metric_IPCN,
+            pads = { "1" = V3V3, "2" = nFAULT }
+        }
+        component "/R10" = {
+            designator = R10,
+            package = R_0805_2012Metric_IPCN,
+            pads = { "1" = V3V3, "2" = MOTOR_T }
+        }
+        component "/R11" = {
+            designator = R11,
+            package = R_0805_2012Metric_IPCN,
+            pads = { "1" = MOTOR_T, "2" = ADC_TMOTOR }
+        }
+        component "/R12" = {
+            designator = R12,
+            package = R_0805_2012Metric_IPCN,
+            pads = { "1" = VBUS, "2" = BLEEDMID }
+        }
+        component "/R13" = {
+            designator = R13,
+            package = R_0805_2012Metric_IPCN,
+            pads = { "1" = BLEEDMID, "2" = GND }
+        }
+        component "/R14" = {
+            designator = R14,
+            package = R_0805_2012Metric_IPCN,
+            pads = { "1" = SPI_CLK, "2" = ENC_CLK }
+        }
+        component "/R15" = {
+            designator = R15,
+            package = R_0805_2012Metric_IPCN,
+            pads = { "1" = SPI_MOSI, "2" = ENC_MOSI }
+        }
+        component "/R16" = {
+            designator = R16,
+            package = R_0805_2012Metric_IPCN,
+            pads = { "1" = ENC_MISO, "2" = SPI_MISO }
+        }
+        component "/R17" = {
+            designator = R17,
+            package = R_0805_2012Metric_IPCN,
+            pads = { "1" = V3V3, "2" = OC_HI }
+        }
+        component "/R18" = {
+            designator = R18,
+            package = R_0805_2012Metric_IPCN,
+            pads = { "1" = OC_HI, "2" = OC_LO }
+        }
+        component "/R19" = {
+            designator = R19,
+            package = R_0805_2012Metric_IPCN,
+            pads = { "1" = OC_LO, "2" = GND }
+        }
+        component "/R2" = {
+            designator = R2,
+            package = R_0805_2012Metric_IPCN,
+            pads = { "1" = V3V3, "2" = SPI_MISO }
+        }
+        component "/R3" = {
+            designator = R3,
+            package = R_0805_2012Metric_IPCN,
+            pads = { "1" = V3V3, "2" = DRV_nCS }
+        }
+        component "/R4" = {
+            designator = R4,
+            package = R_0805_2012Metric_IPCN,
+            pads = { "1" = V3V3, "2" = ENC_nCS }
+        }
+        component "/R5" = {
+            designator = R5,
+            package = R_0805_2012Metric_IPCN,
+            pads = { "1" = DRV_ENABLE, "2" = GND }
+        }
+        component "/R6" = {
+            designator = R6,
+            package = R_0805_2012Metric_IPCN,
+            pads = { "1" = VBUS, "2" = DIVMID }
+        }
+        component "/R7" = {
+            designator = R7,
+            package = R_0805_2012Metric_IPCN,
+            pads = { "1" = DIVMID, "2" = ADC_BUS }
+        }
+        component "/R8" = {
+            designator = R8,
+            package = R_0805_2012Metric_IPCN,
+            pads = { "1" = ADC_BUS, "2" = GND }
+        }
+        component "/R9" = {
+            designator = R9,
+            package = R_0805_2012Metric_IPCN,
+            pads = { "1" = V3V3, "2" = ADC_TPCB }
+        }
+        component "/RF1" = {
+            designator = RF1,
+            package = R_0805_2012Metric_IPCN,
+            pads = { "1" = SENSE_U, "2" = ADC_U }
+        }
+        component "/RF2" = {
+            designator = RF2,
+            package = R_0805_2012Metric_IPCN,
+            pads = { "1" = SENSE_V, "2" = ADC_V }
+        }
+        component "/RF3" = {
+            designator = RF3,
+            package = R_0805_2012Metric_IPCN,
+            pads = { "1" = SENSE_W, "2" = ADC_W }
+        }
+        component "/RG1" = {
+            designator = RG1,
+            package = R_0805_2012Metric_IPCN,
+            pads = { "1" = DRV_UH, "2" = G_UH }
+        }
+        component "/RG2" = {
+            designator = RG2,
+            package = R_0805_2012Metric_IPCN,
+            pads = { "1" = DRV_UL, "2" = G_UL }
+        }
+        component "/RG3" = {
+            designator = RG3,
+            package = R_0805_2012Metric_IPCN,
+            pads = { "1" = DRV_VH, "2" = G_VH }
+        }
+        component "/RG4" = {
+            designator = RG4,
+            package = R_0805_2012Metric_IPCN,
+            pads = { "1" = DRV_VL, "2" = G_VL }
+        }
+        component "/RG5" = {
+            designator = RG5,
+            package = R_0805_2012Metric_IPCN,
+            pads = { "1" = DRV_WH, "2" = G_WH }
+        }
+        component "/RG6" = {
+            designator = RG6,
+            package = R_0805_2012Metric_IPCN,
+            pads = { "1" = DRV_WL, "2" = G_WL }
+        }
+        component "/RGS1" = {
+            designator = RGS1,
+            package = R_0805_2012Metric_IPCN,
+            pads = { "1" = G_UH, "2" = PH_U }
+        }
+        component "/RGS2" = {
+            designator = RGS2,
+            package = R_0805_2012Metric_IPCN,
+            pads = { "1" = G_UL, "2" = LS_U }
+        }
+        component "/RGS3" = {
+            designator = RGS3,
+            package = R_0805_2012Metric_IPCN,
+            pads = { "1" = G_VH, "2" = PH_V }
+        }
+        component "/RGS4" = {
+            designator = RGS4,
+            package = R_0805_2012Metric_IPCN,
+            pads = { "1" = G_VL, "2" = LS_V }
+        }
+        component "/RGS5" = {
+            designator = RGS5,
+            package = R_0805_2012Metric_IPCN,
+            pads = { "1" = G_WH, "2" = PH_W }
+        }
+        component "/RGS6" = {
+            designator = RGS6,
+            package = R_0805_2012Metric_IPCN,
+            pads = { "1" = G_WL, "2" = LS_W }
+        }
+        component "/RK1N" = {
+            designator = RK1N,
+            package = R_0603_1608Metric_IPCN,
+            pads = { "1" = GND, "2" = KS_U_N }
+        }
+        component "/RK1P" = {
+            designator = RK1P,
+            package = R_0603_1608Metric_IPCN,
+            pads = { "1" = LS_U, "2" = KS_U_P }
+        }
+        component "/RK2N" = {
+            designator = RK2N,
+            package = R_0603_1608Metric_IPCN,
+            pads = { "1" = GND, "2" = KS_V_N }
+        }
+        component "/RK2P" = {
+            designator = RK2P,
+            package = R_0603_1608Metric_IPCN,
+            pads = { "1" = LS_V, "2" = KS_V_P }
+        }
+        component "/RK3N" = {
+            designator = RK3N,
+            package = R_0603_1608Metric_IPCN,
+            pads = { "1" = GND, "2" = KS_W_N }
+        }
+        component "/RK3P" = {
+            designator = RK3P,
+            package = R_0603_1608Metric_IPCN,
+            pads = { "1" = LS_W, "2" = KS_W_P }
+        }
+        component "/RS1" = { designator = RS1, package = WSLP2512_10M, pads = { "1" = LS_U, "2" = GND } }
+        component "/RS2" = { designator = RS2, package = WSLP2512_10M, pads = { "1" = LS_V, "2" = GND } }
+        component "/RS3" = { designator = RS3, package = WSLP2512_10M, pads = { "1" = LS_W, "2" = GND } }
+        component "/RT1" = {
+            designator = RT1,
+            package = R_0805_2012Metric_IPCN,
+            pads = { "1" = ADC_TPCB, "2" = GND }
+        }
+        component "/U1" = {
+            designator = U1,
+            package = WQFN40_RTA,
+            pads = {
+                "1" = PUMP_LO,
+                "10" = KS_U_N,
+                "11" = KS_V_N,
+                "12" = KS_V_P,
+                "13" = DRV_VL,
+                "14" = PH_V,
+                "15" = DRV_VH,
+                "16" = DRV_WH,
+                "17" = PH_W,
+                "18" = DRV_WL,
+                "19" = KS_W_P,
+                "2" = PUMP_HI,
+                "20" = KS_W_N,
+                "21" = SENSE_W,
+                "22" = SENSE_V,
+                "23" = SENSE_U,
+                "24" = V3V3,
+                "25" = GND,
+                "26" = nFAULT,
+                "27" = SPI_MISO,
+                "28" = SPI_MOSI,
+                "29" = SPI_CLK,
+                "3" = AUX12,
+                "30" = DRV_nCS,
+                "31" = DRV_ENABLE,
+                "32" = PWM_UH,
+                "33" = PWM_UL,
+                "34" = PWM_VH,
+                "35" = PWM_VL,
+                "36" = PWM_WH,
+                "37" = PWM_WL,
+                "38" = DVDD,
+                "39" = GND,
+                "4" = VBUS,
+                "40" = VGLS,
+                "41" = GND,
+                "5" = VCP,
+                "6" = DRV_UH,
+                "7" = PH_U,
+                "8" = DRV_UL,
+                "9" = KS_U_P
+            }
+        }
+        component "/U2" = {
+            designator = U2,
+            package = "TSSOP-14_4.4x4.85mm_P0.65mm_IPCN",
+            pads = {
+                "1" = nFAULT,
+                "10" = OC_LO,
+                "11" = SENSE_V,
+                "12" = GND,
+                "13" = nFAULT,
+                "14" = nFAULT,
+                "2" = nFAULT,
+                "3" = V3V3,
+                "4" = SENSE_U,
+                "5" = OC_HI,
+                "6" = OC_LO,
+                "7" = SENSE_U,
+                "8" = SENSE_V,
+                "9" = OC_HI
+            }
+        }
+        component "/U3" = {
+            designator = U3,
+            package = "TSSOP-14_4.4x4.85mm_P0.65mm_IPCN",
+            pads = {
+                "1" = nFAULT,
+                "10" = GND,
+                "11" = V3V3,
+                "12" = GND,
+                "14" = nFAULT,
+                "2" = nFAULT,
+                "3" = V3V3,
+                "4" = SENSE_W,
+                "5" = OC_HI,
+                "6" = OC_LO,
+                "7" = SENSE_W,
+                "8" = ADC_BUS,
+                "9" = OC_HI
+            }
+        }
+    }
+    pour VBUS = { name = terminal1, layers = [F.Cu, B.Cu], outline = [[5.000,59.000],[15.000,59.000],[15.000,69.000],[5.000,69.000]], priority = 3, connect = solid }
+    pour GND = { name = terminal2, layers = [F.Cu, B.Cu], outline = [[5.000,37.000],[15.000,37.000],[15.000,47.000],[5.000,47.000]], priority = 3, connect = solid }
+    pour PH_U = { name = terminal3, layers = [F.Cu, B.Cu], outline = [[42.500,49.000],[52.500,49.000],[52.500,59.000],[42.500,59.000]], priority = 3, connect = solid }
+    pour PH_V = { name = terminal4, layers = [F.Cu, B.Cu], outline = [[68.500,49.000],[78.500,49.000],[78.500,59.000],[68.500,59.000]], priority = 3, connect = solid }
+    pour PH_W = { name = terminal5, layers = [F.Cu, B.Cu], outline = [[94.500,49.000],[104.500,49.000],[104.500,59.000],[94.500,59.000]], priority = 3, connect = solid }
+    track VBUS = { layer = F.Cu, width = 2.400, from = [20.000, 54.100], to = [14.100, 60.000] }
+    track VBUS = { layer = F.Cu, width = 2.400, from = [14.100, 60.000], to = [12.000, 62.100] }
+    track GND = { layer = F.Cu, width = 2.400, from = [20.000, 49.900], to = [14.300, 44.200] }
+    track VBUS = { layer = B.Cu, width = 5.000, from = [10.000, 64.000], to = [10.000, 69.700] }
+    track VBUS = { layer = B.Cu, width = 5.000, from = [10.000, 69.700], to = [94.000, 69.700] }
+    track VBUS = { layer = B.Cu, width = 1.800, from = [42.000, 75.000], to = [42.000, 72.700] }
+    track VBUS = { layer = B.Cu, width = 3.000, from = [42.000, 72.700], to = [42.000, 69.700] }
+    track VBUS = { layer = B.Cu, width = 1.800, from = [68.000, 75.000], to = [68.000, 72.700] }
+    track VBUS = { layer = B.Cu, width = 3.000, from = [68.000, 72.700], to = [68.000, 69.700] }
+    track VBUS = { layer = B.Cu, width = 1.800, from = [94.000, 75.000], to = [94.000, 72.700] }
+    track VBUS = { layer = B.Cu, width = 3.000, from = [94.000, 72.700], to = [94.000, 69.700] }
+    track VBUS = { layer = In2.Cu, width = 5.000, from = [10.000, 64.000], to = [10.000, 69.700] }
+    track VBUS = { layer = In2.Cu, width = 5.000, from = [10.000, 69.700], to = [94.000, 69.700] }
+    track VBUS = { layer = In2.Cu, width = 1.800, from = [42.000, 75.000], to = [42.000, 72.700] }
+    track VBUS = { layer = In2.Cu, width = 3.000, from = [42.000, 72.700], to = [42.000, 69.700] }
+    track VBUS = { layer = In2.Cu, width = 1.800, from = [68.000, 75.000], to = [68.000, 72.700] }
+    track VBUS = { layer = In2.Cu, width = 3.000, from = [68.000, 72.700], to = [68.000, 69.700] }
+    track VBUS = { layer = In2.Cu, width = 1.800, from = [94.000, 75.000], to = [94.000, 72.700] }
+    track VBUS = { layer = In2.Cu, width = 3.000, from = [94.000, 72.700], to = [94.000, 69.700] }
+    track VBUS = { layer = B.Cu, width = 3.000, from = [24.250, 63.000], to = [24.250, 69.700] }
+    track VBUS = { layer = B.Cu, width = 3.000, from = [50.250, 37.000], to = [60.600, 47.350] }
+    track VBUS = { layer = B.Cu, width = 3.000, from = [60.600, 47.350], to = [60.600, 69.700] }
+    track VBUS = { layer = B.Cu, width = 3.000, from = [119.250, 62.000], to = [119.250, 69.700] }
+    track VBUS = { layer = B.Cu, width = 3.000, from = [119.250, 69.700], to = [94.000, 69.700] }
+    track PH_U = { layer = F.Cu, width = 1.800, from = [44.540, 75.000], to = [44.540, 72.500] }
+    track PH_U = { layer = F.Cu, width = 3.200, from = [44.540, 72.500], to = [47.500, 69.540] }
+    track PH_U = { layer = F.Cu, width = 3.200, from = [47.500, 69.540], to = [47.500, 54.000] }
+    track PH_U = { layer = F.Cu, width = 1.800, from = [54.000, 75.000], to = [54.000, 78.000] }
+    track PH_U = { layer = F.Cu, width = 2.400, from = [54.000, 78.000], to = [44.540, 78.000] }
+    track PH_U = { layer = F.Cu, width = 1.800, from = [44.540, 78.000], to = [44.540, 75.000] }
+    track LS_U = { layer = F.Cu, width = 1.800, from = [56.540, 75.000], to = [56.540, 72.500] }
+    track LS_U = { layer = F.Cu, width = 3.200, from = [56.540, 72.500], to = [56.540, 68.855] }
+    track GND = { layer = F.Cu, width = 3.200, from = [56.540, 63.145], to = [56.540, 60.800] }
+    pour GND = { name = return1, layers = [F.Cu], outline = [[54.940,60.200],[58.140,60.200],[58.140,63.100],[54.940,63.100]], priority = 4, connect = solid }
+    via GND = { at = [55.190, 60.800], size = 0.750, drill = 0.350 }
+    via GND = { at = [56.090, 60.800], size = 0.750, drill = 0.350 }
+    via GND = { at = [56.990, 60.800], size = 0.750, drill = 0.350 }
+    via GND = { at = [57.890, 60.800], size = 0.750, drill = 0.350 }
+    via GND = { at = [55.190, 61.700], size = 0.750, drill = 0.350 }
+    via GND = { at = [56.090, 61.700], size = 0.750, drill = 0.350 }
+    via GND = { at = [56.990, 61.700], size = 0.750, drill = 0.350 }
+    via GND = { at = [57.890, 61.700], size = 0.750, drill = 0.350 }
+    track LS_U = { layer = F.Cu, width = 0.350, from = [56.920, 68.200], to = [57.340, 68.100] }
+    track LS_U = { layer = F.Cu, width = 0.350, from = [57.340, 68.100], to = [59.590, 68.100] }
+    track GND = { layer = F.Cu, width = 0.350, from = [56.920, 63.800], to = [57.340, 63.900] }
+    track GND = { layer = F.Cu, width = 0.350, from = [57.340, 63.900], to = [59.590, 63.900] }
+    track VBUS = { layer = F.Cu, width = 1.400, from = [42.000, 67.500], to = [42.000, 69.600] }
+    pour VBUS = { name = cap_pos1, layers = [F.Cu], outline = [[40.650,68.400],[43.350,68.400],[43.350,70.000],[40.650,70.000]], priority = 4, connect = solid }
+    via VBUS = { at = [41.200, 68.850], size = 0.650, drill = 0.300 }
+    via VBUS = { at = [42.000, 68.850], size = 0.650, drill = 0.300 }
+    via VBUS = { at = [42.800, 68.850], size = 0.650, drill = 0.300 }
+    via VBUS = { at = [41.200, 69.650], size = 0.650, drill = 0.300 }
+    via VBUS = { at = [42.000, 69.650], size = 0.650, drill = 0.300 }
+    via VBUS = { at = [42.800, 69.650], size = 0.650, drill = 0.300 }
+    track GND = { layer = F.Cu, width = 1.400, from = [42.000, 64.500], to = [42.000, 62.800] }
+    pour GND = { name = cap_neg1, layers = [F.Cu], outline = [[40.650,62.300],[43.350,62.300],[43.350,63.800],[40.650,63.800]], priority = 4, connect = solid }
+    via GND = { at = [41.200, 62.750], size = 0.650, drill = 0.300 }
+    via GND = { at = [42.000, 62.750], size = 0.650, drill = 0.300 }
+    via GND = { at = [42.800, 62.750], size = 0.650, drill = 0.300 }
+    via GND = { at = [41.200, 63.550], size = 0.650, drill = 0.300 }
+    via GND = { at = [42.000, 63.550], size = 0.650, drill = 0.300 }
+    via GND = { at = [42.800, 63.550], size = 0.650, drill = 0.300 }
+    track PH_V = { layer = F.Cu, width = 1.800, from = [70.540, 75.000], to = [70.540, 72.500] }
+    track PH_V = { layer = F.Cu, width = 3.200, from = [70.540, 72.500], to = [73.500, 69.540] }
+    track PH_V = { layer = F.Cu, width = 3.200, from = [73.500, 69.540], to = [73.500, 54.000] }
+    track PH_V = { layer = F.Cu, width = 1.800, from = [80.000, 75.000], to = [80.000, 78.000] }
+    track PH_V = { layer = F.Cu, width = 2.400, from = [80.000, 78.000], to = [70.540, 78.000] }
+    track PH_V = { layer = F.Cu, width = 1.800, from = [70.540, 78.000], to = [70.540, 75.000] }
+    track LS_V = { layer = F.Cu, width = 1.800, from = [82.540, 75.000], to = [82.540, 72.500] }
+    track LS_V = { layer = F.Cu, width = 3.200, from = [82.540, 72.500], to = [82.540, 68.855] }
+    track GND = { layer = F.Cu, width = 3.200, from = [82.540, 63.145], to = [82.540, 60.800] }
+    pour GND = { name = return2, layers = [F.Cu], outline = [[80.940,60.200],[84.140,60.200],[84.140,63.100],[80.940,63.100]], priority = 4, connect = solid }
+    via GND = { at = [81.190, 60.800], size = 0.750, drill = 0.350 }
+    via GND = { at = [82.090, 60.800], size = 0.750, drill = 0.350 }
+    via GND = { at = [82.990, 60.800], size = 0.750, drill = 0.350 }
+    via GND = { at = [83.890, 60.800], size = 0.750, drill = 0.350 }
+    via GND = { at = [81.190, 61.700], size = 0.750, drill = 0.350 }
+    via GND = { at = [82.090, 61.700], size = 0.750, drill = 0.350 }
+    via GND = { at = [82.990, 61.700], size = 0.750, drill = 0.350 }
+    via GND = { at = [83.890, 61.700], size = 0.750, drill = 0.350 }
+    track LS_V = { layer = F.Cu, width = 0.350, from = [82.920, 68.200], to = [83.340, 68.100] }
+    track LS_V = { layer = F.Cu, width = 0.350, from = [83.340, 68.100], to = [85.590, 68.100] }
+    track GND = { layer = F.Cu, width = 0.350, from = [82.920, 63.800], to = [83.340, 63.900] }
+    track GND = { layer = F.Cu, width = 0.350, from = [83.340, 63.900], to = [85.590, 63.900] }
+    track VBUS = { layer = F.Cu, width = 1.400, from = [68.000, 67.500], to = [68.000, 69.600] }
+    pour VBUS = { name = cap_pos2, layers = [F.Cu], outline = [[66.650,68.400],[69.350,68.400],[69.350,70.000],[66.650,70.000]], priority = 4, connect = solid }
+    via VBUS = { at = [67.200, 68.850], size = 0.650, drill = 0.300 }
+    via VBUS = { at = [68.000, 68.850], size = 0.650, drill = 0.300 }
+    via VBUS = { at = [68.800, 68.850], size = 0.650, drill = 0.300 }
+    via VBUS = { at = [67.200, 69.650], size = 0.650, drill = 0.300 }
+    via VBUS = { at = [68.000, 69.650], size = 0.650, drill = 0.300 }
+    via VBUS = { at = [68.800, 69.650], size = 0.650, drill = 0.300 }
+    track GND = { layer = F.Cu, width = 1.400, from = [68.000, 64.500], to = [68.000, 62.800] }
+    pour GND = { name = cap_neg2, layers = [F.Cu], outline = [[66.650,62.300],[69.350,62.300],[69.350,63.800],[66.650,63.800]], priority = 4, connect = solid }
+    via GND = { at = [67.200, 62.750], size = 0.650, drill = 0.300 }
+    via GND = { at = [68.000, 62.750], size = 0.650, drill = 0.300 }
+    via GND = { at = [68.800, 62.750], size = 0.650, drill = 0.300 }
+    via GND = { at = [67.200, 63.550], size = 0.650, drill = 0.300 }
+    via GND = { at = [68.000, 63.550], size = 0.650, drill = 0.300 }
+    via GND = { at = [68.800, 63.550], size = 0.650, drill = 0.300 }
+    track PH_W = { layer = F.Cu, width = 1.800, from = [96.540, 75.000], to = [96.540, 72.500] }
+    track PH_W = { layer = F.Cu, width = 3.200, from = [96.540, 72.500], to = [99.500, 69.540] }
+    track PH_W = { layer = F.Cu, width = 3.200, from = [99.500, 69.540], to = [99.500, 54.000] }
+    track PH_W = { layer = F.Cu, width = 1.800, from = [106.000, 75.000], to = [106.000, 78.000] }
+    track PH_W = { layer = F.Cu, width = 2.400, from = [106.000, 78.000], to = [96.540, 78.000] }
+    track PH_W = { layer = F.Cu, width = 1.800, from = [96.540, 78.000], to = [96.540, 75.000] }
+    track LS_W = { layer = F.Cu, width = 1.800, from = [108.540, 75.000], to = [108.540, 72.500] }
+    track LS_W = { layer = F.Cu, width = 3.200, from = [108.540, 72.500], to = [108.540, 68.855] }
+    track GND = { layer = F.Cu, width = 3.200, from = [108.540, 63.145], to = [108.540, 60.800] }
+    pour GND = { name = return3, layers = [F.Cu], outline = [[106.940,60.200],[110.140,60.200],[110.140,63.100],[106.940,63.100]], priority = 4, connect = solid }
+    via GND = { at = [107.190, 60.800], size = 0.750, drill = 0.350 }
+    via GND = { at = [108.090, 60.800], size = 0.750, drill = 0.350 }
+    via GND = { at = [108.990, 60.800], size = 0.750, drill = 0.350 }
+    via GND = { at = [109.890, 60.800], size = 0.750, drill = 0.350 }
+    via GND = { at = [107.190, 61.700], size = 0.750, drill = 0.350 }
+    via GND = { at = [108.090, 61.700], size = 0.750, drill = 0.350 }
+    via GND = { at = [108.990, 61.700], size = 0.750, drill = 0.350 }
+    via GND = { at = [109.890, 61.700], size = 0.750, drill = 0.350 }
+    track LS_W = { layer = F.Cu, width = 0.350, from = [108.920, 68.200], to = [109.340, 68.100] }
+    track LS_W = { layer = F.Cu, width = 0.350, from = [109.340, 68.100], to = [111.590, 68.100] }
+    track GND = { layer = F.Cu, width = 0.350, from = [108.920, 63.800], to = [109.340, 63.900] }
+    track GND = { layer = F.Cu, width = 0.350, from = [109.340, 63.900], to = [111.590, 63.900] }
+    track VBUS = { layer = F.Cu, width = 1.400, from = [94.000, 67.500], to = [94.000, 69.600] }
+    pour VBUS = { name = cap_pos3, layers = [F.Cu], outline = [[92.650,68.400],[95.350,68.400],[95.350,70.000],[92.650,70.000]], priority = 4, connect = solid }
+    via VBUS = { at = [93.200, 68.850], size = 0.650, drill = 0.300 }
+    via VBUS = { at = [94.000, 68.850], size = 0.650, drill = 0.300 }
+    via VBUS = { at = [94.800, 68.850], size = 0.650, drill = 0.300 }
+    via VBUS = { at = [93.200, 69.650], size = 0.650, drill = 0.300 }
+    via VBUS = { at = [94.000, 69.650], size = 0.650, drill = 0.300 }
+    via VBUS = { at = [94.800, 69.650], size = 0.650, drill = 0.300 }
+    track GND = { layer = F.Cu, width = 1.400, from = [94.000, 64.500], to = [94.000, 62.800] }
+    pour GND = { name = cap_neg3, layers = [F.Cu], outline = [[92.650,62.300],[95.350,62.300],[95.350,63.800],[92.650,63.800]], priority = 4, connect = solid }
+    via GND = { at = [93.200, 62.750], size = 0.650, drill = 0.300 }
+    via GND = { at = [94.000, 62.750], size = 0.650, drill = 0.300 }
+    via GND = { at = [94.800, 62.750], size = 0.650, drill = 0.300 }
+    via GND = { at = [93.200, 63.550], size = 0.650, drill = 0.300 }
+    via GND = { at = [94.000, 63.550], size = 0.650, drill = 0.300 }
+    via GND = { at = [94.800, 63.550], size = 0.650, drill = 0.300 }
+    via GND = { at = [77.25, 36.58], size = 0.65, drill = 0.3 }
+    via GND = { at = [68.7, 41.08], size = 0.65, drill = 0.3 }
+    via GND = { at = [82.25, 39.68], size = 0.65, drill = 0.3 }
+    via GND = { at = [88.88, 40], size = 0.65, drill = 0.3 }
+    via GND = { at = [88.88, 35], size = 0.65, drill = 0.3 }
+    via GND = { at = [45.08, 35], size = 0.65, drill = 0.3 }
+    via GND = { at = [112.555, 34.825], size = 0.65, drill = 0.3 }
+    via GND = { at = [120.88, 23], size = 0.65, drill = 0.3 }
+    via GND = { at = [104.88, 12], size = 0.65, drill = 0.3 }
+    via GND = { at = [92.88, 23.2], size = 0.65, drill = 0.3 }
+    via GND = { at = [104.88, 23.2], size = 0.65, drill = 0.3 }
+    via GND = { at = [94.8, 40.08], size = 0.65, drill = 0.3 }
+    via GND = { at = [99.5, 40.08], size = 0.65, drill = 0.3 }
+    via GND = { at = [74.68, 24], size = 0.65, drill = 0.3 }
+    via GND = { at = [74.68, 26.8], size = 0.65, drill = 0.3 }
+    via GND = { at = [74.68, 29.6], size = 0.65, drill = 0.3 }
+    via GND = { at = [50.88, 12], size = 0.65, drill = 0.3 }
+    via GND = { at = [40.88, 36], size = 0.65, drill = 0.3 }
+    via GND = { at = [24.88, 42], size = 0.65, drill = 0.3 }
+    via GND = { at = [104.88, 35], size = 0.65, drill = 0.3 }
+    via GND = { at = [116.68, 72], size = 0.65, drill = 0.3 }
+    via GND = { at = [95.08, 28.65], size = 0.65, drill = 0.3 }
+    via GND = { at = [107.08, 27.35], size = 0.65, drill = 0.3 }
+    via GND = { at = [107.08, 28.65], size = 0.65, drill = 0.3 }
+    pour GND = { name = return_plane, layers = [In1.Cu], outline = [[0.500,0.500],[136.500,0.500],[136.500,79.500],[0.500,79.500]], priority = 1, connect = solid }
+    track G_UH = { layer = F.Cu, width = 0.55, from = [39.46, 75], to = [39.46, 71.625] }
+    track G_UL = { layer = F.Cu, width = 0.55, from = [51.46, 75], to = [51.46, 71.625] }
+    track G_VH = { layer = F.Cu, width = 0.55, from = [65.46, 75], to = [65.46, 71.625] }
+    track G_VL = { layer = F.Cu, width = 0.55, from = [77.46, 75], to = [77.46, 71.625] }
+    track G_WH = { layer = F.Cu, width = 0.55, from = [91.46, 75], to = [91.46, 71.625] }
+    track G_WL = { layer = F.Cu, width = 0.55, from = [103.46, 75], to = [103.46, 71.625] }
+    track G_UH = { layer = B.Cu, width = 0.55, from = [39.46, 75], to = [40.41, 76.2] }
+    track G_UH = { layer = B.Cu, width = 0.55, from = [40.41, 76.2], to = [40.76, 76.55] }
+    track G_UH = { layer = B.Cu, width = 0.55, from = [40.76, 76.55], to = [40.76, 77.4] }
+    track G_UH = { layer = B.Cu, width = 0.55, from = [40.76, 77.4], to = [41.175, 78.1] }
+    track G_UL = { layer = B.Cu, width = 0.55, from = [51.46, 75], to = [52.41, 76.2] }
+    track G_UL = { layer = B.Cu, width = 0.55, from = [52.41, 76.2], to = [52.76, 76.55] }
+    track G_UL = { layer = B.Cu, width = 0.55, from = [52.76, 76.55], to = [52.76, 77.4] }
+    track G_UL = { layer = B.Cu, width = 0.55, from = [52.76, 77.4], to = [53.175, 78.1] }
+    track G_VH = { layer = B.Cu, width = 0.55, from = [65.46, 75], to = [66.41, 76.2] }
+    track G_VH = { layer = B.Cu, width = 0.55, from = [66.41, 76.2], to = [66.76, 76.55] }
+    track G_VH = { layer = B.Cu, width = 0.55, from = [66.76, 76.55], to = [66.76, 77.4] }
+    track G_VH = { layer = B.Cu, width = 0.55, from = [66.76, 77.4], to = [67.175, 78.1] }
+    track G_VL = { layer = B.Cu, width = 0.55, from = [77.46, 75], to = [78.41, 76.2] }
+    track G_VL = { layer = B.Cu, width = 0.55, from = [78.41, 76.2], to = [78.76, 76.55] }
+    track G_VL = { layer = B.Cu, width = 0.55, from = [78.76, 76.55], to = [78.76, 77.4] }
+    track G_VL = { layer = B.Cu, width = 0.55, from = [78.76, 77.4], to = [79.175, 78.1] }
+    track G_WH = { layer = B.Cu, width = 0.55, from = [91.46, 75], to = [92.41, 76.2] }
+    track G_WH = { layer = B.Cu, width = 0.55, from = [92.41, 76.2], to = [92.76, 76.55] }
+    track G_WH = { layer = B.Cu, width = 0.55, from = [92.76, 76.55], to = [92.76, 77.4] }
+    track G_WH = { layer = B.Cu, width = 0.55, from = [92.76, 77.4], to = [93.175, 78.1] }
+    track G_WL = { layer = B.Cu, width = 0.55, from = [103.46, 75], to = [104.41, 76.2] }
+    track G_WL = { layer = B.Cu, width = 0.55, from = [104.41, 76.2], to = [104.76, 76.55] }
+    track G_WL = { layer = B.Cu, width = 0.55, from = [104.76, 76.55], to = [104.76, 77.4] }
+    track G_WL = { layer = B.Cu, width = 0.55, from = [104.76, 77.4], to = [105.175, 78.1] }
+    track GND = { layer = F.Cu, width = 0.25, from = [77.25, 35.525], to = [77.25, 36.58] }
+    track GND = { layer = F.Cu, width = 0.25, from = [68.7, 40.025], to = [68.7, 41.08] }
+    track GND = { layer = F.Cu, width = 0.25, from = [82.25, 38.625], to = [82.25, 39.68] }
+    track GND = { layer = F.Cu, width = 0.25, from = [87.825, 40], to = [88.88, 40] }
+    track GND = { layer = F.Cu, width = 0.25, from = [87.825, 35], to = [88.88, 35] }
+    track GND = { layer = F.Cu, width = 0.25, from = [44.025, 35], to = [45.08, 35] }
+    track GND = { layer = F.Cu, width = 0.25, from = [111.4, 34.825], to = [112.555, 34.825] }
+    track GND = { layer = F.Cu, width = 0.25, from = [119.825, 23], to = [120.88, 23] }
+    track GND = { layer = F.Cu, width = 0.25, from = [103.825, 12], to = [104.88, 12] }
+    track GND = { layer = F.Cu, width = 0.25, from = [91.825, 23.2], to = [92.88, 23.2] }
+    track GND = { layer = F.Cu, width = 0.25, from = [103.825, 23.2], to = [104.88, 23.2] }
+    track GND = { layer = F.Cu, width = 0.25, from = [94.8, 39.025], to = [94.8, 40.08] }
+    track GND = { layer = F.Cu, width = 0.25, from = [99.5, 39.025], to = [99.5, 40.08] }
+    track GND = { layer = F.Cu, width = 0.25, from = [73.625, 24], to = [74.68, 24] }
+    track GND = { layer = F.Cu, width = 0.25, from = [73.625, 26.8], to = [74.68, 26.8] }
+    track GND = { layer = F.Cu, width = 0.25, from = [73.625, 29.6], to = [74.68, 29.6] }
+    track GND = { layer = F.Cu, width = 0.25, from = [49.825, 12], to = [50.88, 12] }
+    track GND = { layer = F.Cu, width = 0.25, from = [39.825, 36], to = [40.88, 36] }
+    track GND = { layer = F.Cu, width = 0.25, from = [23.825, 42], to = [24.88, 42] }
+    track GND = { layer = F.Cu, width = 0.25, from = [103.825, 35], to = [104.88, 35] }
+    track GND = { layer = F.Cu, width = 0.25, from = [115.625, 72], to = [116.68, 72] }
+    track GND = { layer = F.Cu, width = 0.22, from = [75.75, 37.1], to = [75.75, 38.025] }
+    track GND = { layer = F.Cu, width = 0.22, from = [71.1, 40.25], to = [72.025, 40.25] }
+    track GND = { layer = F.Cu, width = 0.25, from = [93.825, 28.65], to = [95.08, 28.65] }
+    track GND = { layer = F.Cu, width = 0.25, from = [105.825, 27.35], to = [107.08, 27.35] }
+    track GND = { layer = F.Cu, width = 0.25, from = [105.825, 28.65], to = [107.08, 28.65] }
+    via GND = { at = [72.65,39.00], size = 0.55, drill = 0.25 }
+    via GND = { at = [73.55,39.00], size = 0.55, drill = 0.25 }
+    via GND = { at = [74.45,39.00], size = 0.55, drill = 0.25 }
+    via GND = { at = [75.35,39.00], size = 0.55, drill = 0.25 }
+    via GND = { at = [72.65,40.00], size = 0.55, drill = 0.25 }
+    via GND = { at = [73.55,40.00], size = 0.55, drill = 0.25 }
+    via GND = { at = [74.45,40.00], size = 0.55, drill = 0.25 }
+    via GND = { at = [75.35,40.00], size = 0.55, drill = 0.25 }
+    via GND = { at = [72.65,41.00], size = 0.55, drill = 0.25 }
+    via GND = { at = [73.55,41.00], size = 0.55, drill = 0.25 }
+    via GND = { at = [74.45,41.00], size = 0.55, drill = 0.25 }
+    via GND = { at = [75.35,41.00], size = 0.55, drill = 0.25 }
+    track PUMP_LO = { layer = F.Cu, width = 0.15, from = [76.9000, 37.7500], to = [77.5200, 37.7500] }
+    via PUMP_LO = { at = [77.5200, 37.7500], size = 0.55, drill = 0.25 }
+    track PUMP_HI = { layer = F.Cu, width = 0.15, from = [76.9000, 38.2500], to = [78.1000, 38.2500] }
+    via PUMP_HI = { at = [78.1000, 38.2500], size = 0.55, drill = 0.25 }
+    track AUX12 = { layer = F.Cu, width = 0.15, from = [76.9000, 38.7500], to = [77.5200, 38.7500] }
+    via AUX12 = { at = [77.5200, 38.7500], size = 0.55, drill = 0.25 }
+    track VBUS = { layer = F.Cu, width = 0.15, from = [76.9000, 39.2500], to = [78.1000, 39.2500] }
+    via VBUS = { at = [78.1000, 39.2500], size = 0.55, drill = 0.25 }
+    track VCP = { layer = F.Cu, width = 0.15, from = [76.9000, 39.7500], to = [77.5200, 39.7500] }
+    via VCP = { at = [77.5200, 39.7500], size = 0.55, drill = 0.25 }
+    track DRV_UH = { layer = F.Cu, width = 0.15, from = [76.9000, 40.2500], to = [78.1000, 40.2500] }
+    via DRV_UH = { at = [78.1000, 40.2500], size = 0.55, drill = 0.25 }
+    track PH_U = { layer = F.Cu, width = 0.15, from = [76.9000, 40.7500], to = [77.5200, 40.7500] }
+    via PH_U = { at = [77.5200, 40.7500], size = 0.55, drill = 0.25 }
+    track DRV_UL = { layer = F.Cu, width = 0.15, from = [76.9000, 41.2500], to = [78.1000, 41.2500] }
+    via DRV_UL = { at = [78.1000, 41.2500], size = 0.55, drill = 0.25 }
+    track KS_U_P = { layer = F.Cu, width = 0.15, from = [76.9000, 41.7500], to = [77.5200, 41.7500] }
+    via KS_U_P = { at = [77.5200, 41.7500], size = 0.55, drill = 0.25 }
+    track KS_U_N = { layer = F.Cu, width = 0.15, from = [76.9000, 42.2500], to = [78.1000, 42.2500] }
+    via KS_U_N = { at = [78.1000, 42.2500], size = 0.55, drill = 0.25 }
+    track KS_V_N = { layer = F.Cu, width = 0.15, from = [76.2500, 42.9000], to = [76.2500, 43.5200] }
+    via KS_V_N = { at = [76.2500, 43.5200], size = 0.55, drill = 0.25 }
+    track KS_V_P = { layer = F.Cu, width = 0.15, from = [75.7500, 42.9000], to = [75.7500, 44.1000] }
+    via KS_V_P = { at = [75.7500, 44.1000], size = 0.55, drill = 0.25 }
+    track DRV_VL = { layer = F.Cu, width = 0.15, from = [75.2500, 42.9000], to = [75.2500, 43.5200] }
+    via DRV_VL = { at = [75.2500, 43.5200], size = 0.55, drill = 0.25 }
+    track PH_V = { layer = F.Cu, width = 0.15, from = [74.7500, 42.9000], to = [74.7500, 44.1000] }
+    via PH_V = { at = [74.7500, 44.1000], size = 0.55, drill = 0.25 }
+    track DRV_VH = { layer = F.Cu, width = 0.15, from = [74.2500, 42.9000], to = [74.2500, 43.5200] }
+    via DRV_VH = { at = [74.2500, 43.5200], size = 0.55, drill = 0.25 }
+    track DRV_WH = { layer = F.Cu, width = 0.15, from = [73.7500, 42.9000], to = [73.7500, 44.1000] }
+    via DRV_WH = { at = [73.7500, 44.1000], size = 0.55, drill = 0.25 }
+    track PH_W = { layer = F.Cu, width = 0.15, from = [73.2500, 42.9000], to = [73.2500, 43.5200] }
+    via PH_W = { at = [73.2500, 43.5200], size = 0.55, drill = 0.25 }
+    track DRV_WL = { layer = F.Cu, width = 0.15, from = [72.7500, 42.9000], to = [72.7500, 44.1000] }
+    via DRV_WL = { at = [72.7500, 44.1000], size = 0.55, drill = 0.25 }
+    track KS_W_P = { layer = F.Cu, width = 0.15, from = [72.2500, 42.9000], to = [72.2500, 43.5200] }
+    via KS_W_P = { at = [72.2500, 43.5200], size = 0.55, drill = 0.25 }
+    track KS_W_N = { layer = F.Cu, width = 0.15, from = [71.7500, 42.9000], to = [71.7500, 44.1000] }
+    via KS_W_N = { at = [71.7500, 44.1000], size = 0.55, drill = 0.25 }
+    track SENSE_W = { layer = F.Cu, width = 0.15, from = [71.1000, 42.2500], to = [70.4800, 42.2500] }
+    via SENSE_W = { at = [70.4800, 42.2500], size = 0.55, drill = 0.25 }
+    track SENSE_V = { layer = F.Cu, width = 0.15, from = [71.1000, 41.7500], to = [69.9000, 41.7500] }
+    via SENSE_V = { at = [69.9000, 41.7500], size = 0.55, drill = 0.25 }
+    track SENSE_U = { layer = F.Cu, width = 0.15, from = [71.1000, 41.2500], to = [70.4800, 41.2500] }
+    via SENSE_U = { at = [70.4800, 41.2500], size = 0.55, drill = 0.25 }
+    track V3V3 = { layer = F.Cu, width = 0.15, from = [71.1000, 40.7500], to = [69.9000, 40.7500] }
+    via V3V3 = { at = [69.9000, 40.7500], size = 0.55, drill = 0.25 }
+    track nFAULT = { layer = F.Cu, width = 0.15, from = [71.1000, 39.7500], to = [69.9000, 39.7500] }
+    via nFAULT = { at = [69.9000, 39.7500], size = 0.55, drill = 0.25 }
+    track SPI_MISO = { layer = F.Cu, width = 0.15, from = [71.1000, 39.2500], to = [70.4800, 39.2500] }
+    via SPI_MISO = { at = [70.4800, 39.2500], size = 0.55, drill = 0.25 }
+    track SPI_MOSI = { layer = F.Cu, width = 0.15, from = [71.1000, 38.7500], to = [69.9000, 38.7500] }
+    via SPI_MOSI = { at = [69.9000, 38.7500], size = 0.55, drill = 0.25 }
+    track SPI_CLK = { layer = F.Cu, width = 0.15, from = [71.1000, 38.2500], to = [70.4800, 38.2500] }
+    via SPI_CLK = { at = [70.4800, 38.2500], size = 0.55, drill = 0.25 }
+    track DRV_nCS = { layer = F.Cu, width = 0.15, from = [71.1000, 37.7500], to = [69.9000, 37.7500] }
+    via DRV_nCS = { at = [69.9000, 37.7500], size = 0.55, drill = 0.25 }
+    track DRV_ENABLE = { layer = F.Cu, width = 0.15, from = [71.7500, 37.1000], to = [71.7500, 36.4800] }
+    via DRV_ENABLE = { at = [71.7500, 36.4800], size = 0.55, drill = 0.25 }
+    track PWM_UH = { layer = F.Cu, width = 0.15, from = [72.2500, 37.1000], to = [72.2500, 35.9000] }
+    via PWM_UH = { at = [72.2500, 35.9000], size = 0.55, drill = 0.25 }
+    track PWM_UL = { layer = F.Cu, width = 0.15, from = [72.7500, 37.1000], to = [72.7500, 36.4800] }
+    via PWM_UL = { at = [72.7500, 36.4800], size = 0.55, drill = 0.25 }
+    track PWM_VH = { layer = F.Cu, width = 0.15, from = [73.2500, 37.1000], to = [73.2500, 35.9000] }
+    via PWM_VH = { at = [73.2500, 35.9000], size = 0.55, drill = 0.25 }
+    track PWM_VL = { layer = F.Cu, width = 0.15, from = [73.7500, 37.1000], to = [73.7500, 36.4800] }
+    via PWM_VL = { at = [73.7500, 36.4800], size = 0.55, drill = 0.25 }
+    track PWM_WH = { layer = F.Cu, width = 0.15, from = [74.2500, 37.1000], to = [74.2500, 35.9000] }
+    via PWM_WH = { at = [74.2500, 35.9000], size = 0.55, drill = 0.25 }
+    track PWM_WL = { layer = F.Cu, width = 0.15, from = [74.7500, 37.1000], to = [74.7500, 36.4800] }
+    via PWM_WL = { at = [74.7500, 36.4800], size = 0.55, drill = 0.25 }
+    track DVDD = { layer = F.Cu, width = 0.15, from = [75.2500, 37.1000], to = [75.2500, 35.9000] }
+    via DVDD = { at = [75.2500, 35.9000], size = 0.55, drill = 0.25 }
+    track VGLS = { layer = F.Cu, width = 0.15, from = [76.2500, 37.1000], to = [76.4000, 36.6700] }
+    track PUMP_HI = { layer = F.Cu, width = 0.22, from = [78.1, 38.25], to = [79.625, 38.25] }
+    track PUMP_HI = { layer = F.Cu, width = 0.22, from = [79.625, 38.25], to = [79.7, 38.325] }
+    track PUMP_LO = { layer = F.Cu, width = 0.22, from = [77.52, 37.75], to = [78.595, 36.675] }
+    track PUMP_LO = { layer = F.Cu, width = 0.22, from = [78.595, 36.675], to = [79.7, 36.675] }
+    track VBUS = { layer = F.Cu, width = 0.22, from = [78.1, 39.25], to = [78.325, 39.25] }
+    track VBUS = { layer = F.Cu, width = 0.22, from = [78.325, 39.25], to = [79.7, 40.625] }
+    track VGLS = { layer = F.Cu, width = 0.22, from = [76.25, 37.1], to = [76.25, 34.875] }
+    track VGLS = { layer = F.Cu, width = 0.22, from = [76.25, 34.875], to = [77.25, 33.875] }
+    track GND = { layer = F.Cu, width = 0.22, from = [57.75, 37], to = [60.275, 34.475] }
+    track GND = { layer = F.Cu, width = 0.22, from = [60.275, 34.475], to = [74.6, 34.475] }
+    track V3V3 = { layer = F.Cu, width = 0.22, from = [101.15, 8], to = [101.15, 10.975] }
+    track V3V3 = { layer = F.Cu, width = 0.22, from = [101.15, 10.975], to = [102.175, 12] }
+    track AUX12 = { layer = F.Cu, width = 0.22, from = [84.975, 35], to = [84.225, 35] }
+    track AUX12 = { layer = F.Cu, width = 0.22, from = [84.225, 35], to = [82.25, 36.975] }
+    track ADC_BUS = { layer = F.Cu, width = 0.22, from = [38.175, 36], to = [39.175, 35] }
+    track ADC_BUS = { layer = F.Cu, width = 0.22, from = [39.175, 35], to = [42.375, 35] }
+    track ADC_TPCB = { layer = F.Cu, width = 0.22, from = [113.975, 72], to = [113.975, 38.15] }
+    track ADC_TPCB = { layer = F.Cu, width = 0.22, from = [113.975, 38.15], to = [112.825, 37] }
+    track ADC_TMOTOR = { layer = F.Cu, width = 0.22, from = [119.825, 20], to = [119.825, 21.35] }
+    track ADC_TMOTOR = { layer = F.Cu, width = 0.22, from = [119.825, 21.35], to = [118.175, 23] }
+    track OC_HI = { layer = F.Cu, width = 0.22, from = [98.175, 35], to = [95.825, 35] }
+    track OC_LO = { layer = F.Cu, width = 0.22, from = [102.175, 35], to = [99.825, 35] }
+    track ADC_U = { layer = F.Cu, width = 0.22, from = [69.825, 24], to = [71.975, 24] }
+    track ADC_V = { layer = F.Cu, width = 0.22, from = [69.825, 26.8], to = [71.975, 26.8] }
+    track ADC_W = { layer = F.Cu, width = 0.22, from = [69.825, 29.6], to = [71.975, 29.6] }
+    track PH_U = { layer = B.Cu, width = 0.22, from = [42.825, 78.1], to = [42.825, 76.715] }
+    track PH_U = { layer = B.Cu, width = 0.22, from = [42.825, 76.715], to = [44.54, 75] }
+    track PH_V = { layer = B.Cu, width = 0.22, from = [68.825, 78.1], to = [68.825, 76.715] }
+    track PH_V = { layer = B.Cu, width = 0.22, from = [68.825, 76.715], to = [70.54, 75] }
+    track PH_W = { layer = B.Cu, width = 0.22, from = [94.825, 78.1], to = [94.825, 76.715] }
+    track PH_W = { layer = B.Cu, width = 0.22, from = [94.825, 76.715], to = [96.54, 75] }
+    track nFAULT = { layer = F.Cu, width = 0.22, from = [88.175, 29.3], to = [88.175, 29.95] }
+    track SPI_MOSI = { layer = F.Cu, width = 0.22, from = [105.175, 19], to = [81.19, 19] }
+    track SPI_MOSI = { layer = F.Cu, width = 0.22, from = [81.19, 19], to = [71.46, 9.27] }
+    track ENC_nCS = { layer = F.Cu, width = 0.22, from = [112.825, 15], to = [112.825, 9.025] }
+    track ENC_nCS = { layer = F.Cu, width = 0.22, from = [112.825, 9.025], to = [113.85, 8] }
+    track ENC_CLK = { layer = F.Cu, width = 0.22, from = [103.825, 16], to = [106.23, 13.595] }
+    track ENC_CLK = { layer = F.Cu, width = 0.22, from = [106.23, 13.595], to = [106.23, 8] }
+    track ENC_MOSI = { layer = F.Cu, width = 0.22, from = [106.825, 19], to = [106.825, 9.945] }
+    track ENC_MOSI = { layer = F.Cu, width = 0.22, from = [106.825, 9.945], to = [108.77, 8] }
+    track ENC_MISO = { layer = F.Cu, width = 0.22, from = [108.175, 22], to = [108.175, 11.135] }
+    track ENC_MISO = { layer = F.Cu, width = 0.22, from = [108.175, 11.135], to = [111.31, 8] }
+    track MOTOR_T = { layer = F.Cu, width = 0.22, from = [118.175, 20], to = [118.175, 18.65] }
+    track MOTOR_T = { layer = F.Cu, width = 0.22, from = [118.175, 18.65], to = [120.825, 16] }
+    track DRV_ENABLE = { layer = F.Cu, width = 0.22, from = [48.175, 12], to = [48.175, 10.095] }
+    track DRV_ENABLE = { layer = F.Cu, width = 0.22, from = [48.175, 10.095], to = [50.27, 8] }
+    track LS_U = { layer = B.Cu, width = 0.22, from = [54.825, 78.1], to = [54.825, 76.715] }
+    track LS_U = { layer = B.Cu, width = 0.22, from = [54.825, 76.715], to = [56.54, 75] }
+    track LS_V = { layer = B.Cu, width = 0.22, from = [80.825, 78.1], to = [80.825, 76.715] }
+    track LS_V = { layer = B.Cu, width = 0.22, from = [80.825, 76.715], to = [82.54, 75] }
+    track LS_W = { layer = B.Cu, width = 0.22, from = [106.825, 78.1], to = [106.825, 76.715] }
+    track LS_W = { layer = B.Cu, width = 0.22, from = [106.825, 76.715], to = [108.54, 75] }
+    track DIVMID = { layer = F.Cu, width = 0.22, from = [38.175, 40], to = [38.175, 42.35] }
+    track DIVMID = { layer = F.Cu, width = 0.22, from = [38.175, 42.35], to = [39.825, 44] }
+    track DRV_WH = { layer = F.Cu, width = 0.22, from = [73.75, 44.1], to = [91.46, 61.81] }
+    track DRV_WH = { layer = F.Cu, width = 0.22, from = [91.46, 61.81], to = [91.46, 69.975] }
+    track VBUS = { layer = F.Cu, width = 0.22, from = [20, 54.1], to = [25.175, 48.925] }
+    track VBUS = { layer = F.Cu, width = 0.22, from = [25.175, 48.925], to = [25.175, 46] }
+    track V3V3 = { layer = F.Cu, width = 0.22, from = [84.175, 24], to = [81.175, 27] }
+    track AUX12 = { layer = F.Cu, width = 0.22, from = [84.975, 40], to = [84.975, 39.7] }
+    track AUX12 = { layer = F.Cu, width = 0.22, from = [84.975, 39.7], to = [82.25, 36.975] }
+    track ADC_BUS = { layer = F.Cu, width = 0.22, from = [38.175, 36], to = [38.175, 38.35] }
+    track ADC_BUS = { layer = F.Cu, width = 0.22, from = [38.175, 38.35], to = [39.825, 40] }
+    track ADC_TPCB = { layer = F.Cu, width = 0.22, from = [113.975, 38.15], to = [113.975, 33.175] }
+    track ADC_TPCB = { layer = F.Cu, width = 0.22, from = [113.975, 33.175], to = [111.4, 33.175] }
+    track OC_HI = { layer = F.Cu, width = 0.22, from = [95.825, 35], to = [95.825, 36.35] }
+    track OC_HI = { layer = F.Cu, width = 0.22, from = [95.825, 36.35], to = [94.8, 37.375] }
+    track OC_LO = { layer = F.Cu, width = 0.22, from = [99.825, 35], to = [99.825, 37.05] }
+    track OC_LO = { layer = F.Cu, width = 0.22, from = [99.825, 37.05], to = [99.5, 37.375] }
+    track PH_V = { layer = In2.Cu, width = 0.22, from = [74.75, 44.1], to = [74.75, 50.17] }
+    track PH_V = { layer = In2.Cu, width = 0.22, from = [74.75, 50.17], to = [74.77, 50.19] }
+    track nFAULT = { layer = F.Cu, width = 0.22, from = [93.825, 29.95], to = [93.825, 29.3] }
+    track MOTOR_T = { layer = F.Cu, width = 0.22, from = [120.825, 16], to = [120.825, 8.905] }
+    track MOTOR_T = { layer = F.Cu, width = 0.22, from = [120.825, 8.905], to = [121.73, 8] }
+    track DRV_ENABLE = { layer = In2.Cu, width = 0.22, from = [71.75, 36.48], to = [50.27, 15] }
+    track DRV_ENABLE = { layer = In2.Cu, width = 0.22, from = [50.27, 15], to = [50.27, 8] }
+    track VBUS = { layer = F.Cu, width = 0.22, from = [25.175, 46], to = [27.175, 44] }
+    track VBUS = { layer = F.Cu, width = 0.22, from = [27.175, 44], to = [38.175, 44] }
+    track V3V3 = { layer = F.Cu, width = 0.22, from = [81.175, 21], to = [84.175, 24] }
+    track OC_HI = { layer = F.Cu, width = 0.22, from = [100.175, 27.35], to = [98.175, 27.35] }
+    track OC_HI = { layer = F.Cu, width = 0.22, from = [98.175, 27.35], to = [98.175, 35] }
+    track OC_LO = { layer = F.Cu, width = 0.22, from = [100.175, 26.7], to = [102.175, 26.7] }
+    track OC_LO = { layer = F.Cu, width = 0.22, from = [102.175, 26.7], to = [102.175, 35] }
+    track nFAULT = { layer = F.Cu, width = 0.22, from = [100.175, 29.3], to = [100.175, 29.95] }
+    track V3V3 = { layer = F.Cu, width = 0.22, from = [88.175, 28.65], to = [90.175, 28.65] }
+    track V3V3 = { layer = F.Cu, width = 0.22, from = [90.175, 28.65], to = [90.175, 23.2] }
+    track OC_HI = { layer = F.Cu, width = 0.22, from = [98.175, 27.35], to = [97.525, 26.7] }
+    track OC_HI = { layer = F.Cu, width = 0.22, from = [97.525, 26.7], to = [93.825, 26.7] }
+    track nFAULT = { layer = F.Cu, width = 0.22, from = [93.825, 29.3], to = [88.175, 29.3] }
+    track V3V3 = { layer = F.Cu, width = 0.22, from = [88.175, 28.65], to = [84.175, 28.65] }
+    track V3V3 = { layer = F.Cu, width = 0.22, from = [84.175, 28.65], to = [84.175, 24] }
+    track nFAULT = { layer = F.Cu, width = 0.22, from = [88.175, 29.3], to = [82.825, 29.3] }
+    track nFAULT = { layer = F.Cu, width = 0.22, from = [82.825, 29.3], to = [82.825, 27] }
+    track V3V3 = { layer = F.Cu, width = 0.22, from = [119.175, 16], to = [112.175, 16] }
+    track V3V3 = { layer = F.Cu, width = 0.22, from = [112.175, 16], to = [111.175, 15] }
+    track nFAULT = { layer = B.Cu, width = 0.22, from = [69.9, 39.75], to = [66.38, 36.23] }
+    track nFAULT = { layer = B.Cu, width = 0.22, from = [66.38, 36.23], to = [66.38, 9.27] }
+    track V3V3 = { layer = F.Cu, width = 0.22, from = [112.175, 16], to = [112.175, 28] }
+    track V3V3 = { layer = F.Cu, width = 0.22, from = [112.175, 28], to = [105.825, 28] }
+    track V3V3 = { layer = F.Cu, width = 0.22, from = [81.175, 21], to = [67.95, 21] }
+    track V3V3 = { layer = F.Cu, width = 0.22, from = [67.95, 21], to = [56.22, 9.27] }
+    track V3V3 = { layer = B.Cu, width = 0.22, from = [69.9, 40.75], to = [56.22, 27.07] }
+    track V3V3 = { layer = B.Cu, width = 0.22, from = [56.22, 27.07], to = [56.22, 9.27] }
+    track V3V3 = { layer = F.Cu, width = 0.22, from = [101.15, 8], to = [57.49, 8] }
+    track V3V3 = { layer = F.Cu, width = 0.22, from = [57.49, 8], to = [56.22, 9.27] }
+    track VCP = { layer = F.Cu, width = 0.16, from = [79.7, 42.275], to = [76.871573, 45.103427] }
+    track VCP = { layer = In2.Cu, width = 0.22, from = [76.871573, 45.103427], to = [76.871573, 40.398427] }
+    track VCP = { layer = In2.Cu, width = 0.22, from = [76.871573, 40.398427], to = [77.52, 39.75] }
+    track VBUS = { layer = F.Cu, width = 0.16, from = [78.1, 39.25], to = [78.75, 39.25] }
+    track VBUS = { layer = In2.Cu, width = 0.22, from = [78.75, 39.25], to = [78.75, 59.3] }
+    track VBUS = { layer = In2.Cu, width = 0.22, from = [78.75, 59.3], to = [60.6, 59.3] }
+    track VBUS = { layer = In2.Cu, width = 0.22, from = [60.6, 59.3], to = [60.6, 47.35] }
+    track DVDD = { layer = In2.Cu, width = 0.22, from = [74.6, 32.825], to = [75.25, 35.9] }
+    track V3V3 = { layer = F.Cu, width = 0.16, from = [68.7, 38.375], to = [68.891342, 37.91306] }
+    track V3V3 = { layer = In2.Cu, width = 0.22, from = [68.891342, 37.91306], to = [68.891342, 39.741342] }
+    track V3V3 = { layer = In2.Cu, width = 0.22, from = [68.891342, 39.741342], to = [69.9, 40.75] }
+    track V3V3 = { layer = In2.Cu, width = 0.22, from = [100.175, 28.65], to = [105.825, 28] }
+    track V3V3 = { layer = In2.Cu, width = 0.22, from = [102.175, 23.2], to = [100.175, 28.65] }
+    track V3V3 = { layer = In2.Cu, width = 0.22, from = [94.175, 35], to = [90.175, 28.65] }
+    track V3V3 = { layer = In2.Cu, width = 0.22, from = [94.175, 35], to = [100.175, 28.65] }
+    track V3V3 = { layer = In2.Cu, width = 0.22, from = [111.175, 37], to = [112.175, 28] }
+    track AUX12 = { layer = F.Cu, width = 0.16, from = [82.25, 36.975], to = [79.953899, 31.431723] }
+    track AUX12 = { layer = B.Cu, width = 0.22, from = [79.953899, 31.431723], to = [68.76339, 36.554516] }
+    track AUX12 = { layer = In2.Cu, width = 0.22, from = [68.76339, 36.554516], to = [77.52, 38.75] }
+    track AUX12 = { layer = F.Cu, width = 0.16, from = [37.73, 9], to = [38.112683, 9.92388] }
+    track AUX12 = { layer = In2.Cu, width = 0.22, from = [38.112683, 9.92388], to = [67.697804, 35.867388] }
+    track AUX12 = { layer = B.Cu, width = 0.22, from = [67.697804, 35.867388], to = [77.52, 38.75] }
+    track ADC_BUS = { layer = F.Cu, width = 0.16, from = [86.7, 6.73], to = [87.854849, 7.208354] }
+    track ADC_BUS = { layer = In2.Cu, width = 0.22, from = [87.854849, 7.208354], to = [87.854849, 16.629177] }
+    track ADC_BUS = { layer = In2.Cu, width = 0.22, from = [87.854849, 16.629177], to = [105.825, 16.629177] }
+    track ADC_BUS = { layer = In2.Cu, width = 0.22, from = [105.825, 16.629177], to = [105.825, 26.05] }
+    track ADC_BUS = { layer = F.Cu, width = 0.16, from = [86.7, 6.73], to = [86.221646, 5.575151] }
+    track ADC_BUS = { layer = B.Cu, width = 0.22, from = [42.375, 35], to = [42.375, 5.575151] }
+    track ADC_BUS = { layer = B.Cu, width = 0.22, from = [42.375, 5.575151], to = [86.221646, 5.575151] }
+    track ADC_TPCB = { layer = F.Cu, width = 0.16, from = [111.4, 33.175], to = [110.174018, 33.418863] }
+    track ADC_TPCB = { layer = In2.Cu, width = 0.22, from = [110.174018, 33.418863], to = [110.174018, 4.074431] }
+    track ADC_TPCB = { layer = In2.Cu, width = 0.22, from = [110.174018, 4.074431], to = [89.24, 4.074431] }
+    track ADC_TPCB = { layer = In2.Cu, width = 0.22, from = [89.24, 4.074431], to = [89.24, 6.73] }
+    track ADC_TMOTOR = { layer = B.Cu, width = 0.22, from = [118.175, 23], to = [91.78, 6.73] }
+    track OC_HI = { layer = In2.Cu, width = 0.22, from = [88.175, 27.35], to = [93.825, 26.7] }
+    track OC_HI = { layer = F.Cu, width = 0.16, from = [100.175, 27.35], to = [101.425, 27.35] }
+    track OC_HI = { layer = F.Cu, width = 0.16, from = [105.825, 26.7], to = [106.325, 26.7] }
+    track OC_HI = { layer = In2.Cu, width = 0.22, from = [101.425, 27.35], to = [106.325, 26.7] }
+    track OC_LO = { layer = F.Cu, width = 0.16, from = [88.175, 26.7], to = [87.375, 26.7] }
+    track OC_LO = { layer = F.Cu, width = 0.16, from = [93.825, 27.35], to = [96.963513, 27.974289] }
+    track OC_LO = { layer = In2.Cu, width = 0.22, from = [87.375, 26.7], to = [87.375, 27.974289] }
+    track OC_LO = { layer = In2.Cu, width = 0.22, from = [87.375, 27.974289], to = [96.963513, 27.974289] }
+    track OC_LO = { layer = F.Cu, width = 0.16, from = [93.825, 27.35], to = [94.325, 27.35] }
+    track OC_LO = { layer = In2.Cu, width = 0.22, from = [94.325, 27.35], to = [100.175, 26.7] }
+    track ADC_U = { layer = F.Cu, width = 0.16, from = [79.08, 6.73], to = [80.234849, 7.208354] }
+    track ADC_U = { layer = In2.Cu, width = 0.22, from = [71.975, 24], to = [80.234849, 15.740151] }
+    track ADC_U = { layer = In2.Cu, width = 0.22, from = [80.234849, 15.740151], to = [80.234849, 7.208354] }
+    track ADC_V = { layer = F.Cu, width = 0.16, from = [71.975, 26.8], to = [72.540685, 27.365685] }
+    track ADC_V = { layer = F.Cu, width = 0.16, from = [81.62, 6.73], to = [82.774849, 7.208354] }
+    track ADC_V = { layer = In2.Cu, width = 0.22, from = [72.540685, 27.365685], to = [82.774849, 17.131521] }
+    track ADC_V = { layer = In2.Cu, width = 0.22, from = [82.774849, 17.131521], to = [82.774849, 7.208354] }
+    track ADC_W = { layer = F.Cu, width = 0.16, from = [71.975, 29.6], to = [72.540685, 30.165685] }
+    track ADC_W = { layer = F.Cu, width = 0.16, from = [84.16, 6.73], to = [85.314849, 7.208354] }
+    track ADC_W = { layer = In2.Cu, width = 0.22, from = [72.540685, 30.165685], to = [85.314849, 17.391521] }
+    track ADC_W = { layer = In2.Cu, width = 0.22, from = [85.314849, 17.391521], to = [85.314849, 7.208354] }
+    track PH_U = { layer = F.Cu, width = 0.16, from = [51.31, 50.19], to = [50.155151, 49.711646] }
+    track PH_U = { layer = In2.Cu, width = 0.22, from = [50.155151, 49.711646], to = [65.837575, 45.230823] }
+    track PH_U = { layer = B.Cu, width = 0.22, from = [65.837575, 45.230823], to = [77.52, 40.75] }
+    track PH_W = { layer = F.Cu, width = 0.16, from = [95.69, 57.81], to = [96.844849, 58.288354] }
+    track PH_W = { layer = B.Cu, width = 0.22, from = [73.25, 43.52], to = [73.25, 42.904177] }
+    track PH_W = { layer = B.Cu, width = 0.22, from = [73.25, 42.904177], to = [96.844849, 42.904177] }
+    track PH_W = { layer = B.Cu, width = 0.22, from = [96.844849, 42.904177], to = [96.844849, 58.288354] }
+    track nFAULT = { layer = In2.Cu, width = 0.22, from = [100.175, 29.95], to = [105.825, 29.95] }
+    track nFAULT = { layer = F.Cu, width = 0.16, from = [100.175, 29.3], to = [98.949018, 29.056137] }
+    track nFAULT = { layer = In2.Cu, width = 0.22, from = [93.825, 29.3], to = [98.705155, 29.3] }
+    track nFAULT = { layer = In2.Cu, width = 0.22, from = [98.705155, 29.3], to = [98.949018, 29.056137] }
+    track nFAULT = { layer = F.Cu, width = 0.16, from = [82.825, 29.3], to = [83.437293, 30.778207] }
+    track nFAULT = { layer = In2.Cu, width = 0.22, from = [66.38, 9.27], to = [66.908646, 9.27] }
+    track nFAULT = { layer = In2.Cu, width = 0.22, from = [66.908646, 9.27], to = [66.908646, 30.778207] }
+    track nFAULT = { layer = In2.Cu, width = 0.22, from = [66.908646, 30.778207], to = [83.437293, 30.778207] }
+    track SPI_CLK = { layer = F.Cu, width = 0.16, from = [68.92, 6.73], to = [70.074849, 7.208354] }
+    track SPI_CLK = { layer = B.Cu, width = 0.22, from = [70.074849, 7.208354], to = [70.074849, 16] }
+    track SPI_CLK = { layer = B.Cu, width = 0.22, from = [70.074849, 16], to = [102.175, 16] }
+    track SPI_MISO = { layer = F.Cu, width = 0.16, from = [71.46, 6.73], to = [72.46, 6.73] }
+    track SPI_MISO = { layer = In2.Cu, width = 0.22, from = [72.46, 6.73], to = [73.80125, 19.6825] }
+    track SPI_MISO = { layer = B.Cu, width = 0.22, from = [73.80125, 19.6825], to = [85.825, 24] }
+    track SPI_MISO = { layer = F.Cu, width = 0.16, from = [109.825, 22], to = [109.633658, 22.46194] }
+    track SPI_MISO = { layer = In2.Cu, width = 0.22, from = [85.825, 24], to = [85.825, 39.23097] }
+    track SPI_MISO = { layer = In2.Cu, width = 0.22, from = [85.825, 39.23097], to = [109.633658, 39.23097] }
+    track SPI_MISO = { layer = In2.Cu, width = 0.22, from = [109.633658, 39.23097], to = [109.633658, 22.46194] }
+    track DRV_nCS = { layer = F.Cu, width = 0.16, from = [74, 6.73], to = [75, 6.73] }
+    track DRV_nCS = { layer = In2.Cu, width = 0.22, from = [75, 6.73], to = [75.95625, 17.4325] }
+    track DRV_nCS = { layer = B.Cu, width = 0.22, from = [75.95625, 17.4325], to = [82.825, 21] }
+    track DRV_nCS = { layer = F.Cu, width = 0.16, from = [82.825, 21], to = [88.368277, 23.296101] }
+    track DRV_nCS = { layer = F.Cu, width = 0.16, from = [71.1, 37.75], to = [68.837258, 35.487258] }
+    track DRV_nCS = { layer = B.Cu, width = 0.22, from = [88.368277, 23.296101], to = [68.837258, 35.487258] }
+    track ENC_nCS = { layer = B.Cu, width = 0.16, from = [74, 9.27], to = [74.612293, 10.748207] }
+    track ENC_nCS = { layer = F.Cu, width = 0.22, from = [74.612293, 10.748207], to = [99.271823, 10.317406] }
+    track ENC_nCS = { layer = B.Cu, width = 0.22, from = [99.271823, 10.317406], to = [112.825, 9.025] }
+    track ARM_CMD = { layer = F.Cu, width = 0.16, from = [76.54, 6.73], to = [75.774633, 4.882241] }
+    track ARM_CMD = { layer = In2.Cu, width = 0.22, from = [75.774633, 4.882241], to = [50.847759, 4.882241] }
+    track ARM_CMD = { layer = In2.Cu, width = 0.22, from = [50.847759, 4.882241], to = [47.73, 8] }
+    track BLEEDMID = { layer = In2.Cu, width = 0.22, from = [26.825, 46], to = [22.175, 42] }
+    track SENSE_U = { layer = F.Cu, width = 0.16, from = [88.175, 28], to = [86.605744, 27.687855] }
+    track SENSE_U = { layer = In2.Cu, width = 0.22, from = [86.605744, 27.687855], to = [86.605744, 26.05] }
+    track SENSE_U = { layer = In2.Cu, width = 0.22, from = [86.605744, 26.05], to = [88.175, 26.05] }
+    track SENSE_U = { layer = F.Cu, width = 0.16, from = [88.175, 26.05], to = [89.00647, 25.49443] }
+    track SENSE_U = { layer = B.Cu, width = 0.22, from = [68.175, 24], to = [68.175, 16.747215] }
+    track SENSE_U = { layer = B.Cu, width = 0.22, from = [68.175, 16.747215], to = [89.00647, 16.747215] }
+    track SENSE_U = { layer = B.Cu, width = 0.22, from = [89.00647, 16.747215], to = [89.00647, 25.49443] }
+    track SENSE_V = { layer = F.Cu, width = 0.22, from = [93.825, 26.05], to = [91.825, 26.05] }
+    track SENSE_V = { layer = F.Cu, width = 0.22, from = [91.825, 26.05], to = [91.825, 28] }
+    track SENSE_V = { layer = F.Cu, width = 0.22, from = [91.825, 28], to = [93.825, 28] }
+    track SENSE_V = { layer = F.Cu, width = 0.22, from = [68.175, 26.8], to = [53.0375, 26.8] }
+    track SENSE_V = { layer = F.Cu, width = 0.22, from = [53.0375, 26.8], to = [53.0375, 41.75] }
+    track SENSE_V = { layer = F.Cu, width = 0.22, from = [53.0375, 41.75], to = [69.9, 41.75] }
+    track SENSE_W = { layer = F.Cu, width = 0.16, from = [100.175, 28], to = [99.675, 28] }
+    track SENSE_W = { layer = F.Cu, width = 0.16, from = [100.175, 26.05], to = [99.609315, 25.484315] }
+    track SENSE_W = { layer = B.Cu, width = 0.22, from = [99.675, 28], to = [99.609315, 27.934315] }
+    track SENSE_W = { layer = B.Cu, width = 0.22, from = [99.609315, 27.934315], to = [99.609315, 25.484315] }
+    track SENSE_W = { layer = F.Cu, width = 0.16, from = [70.48, 42.25], to = [69.596117, 43.133883] }
+    track SENSE_W = { layer = F.Cu, width = 0.22, from = [68.175, 29.6], to = [60.240837, 32.98347] }
+    track SENSE_W = { layer = In2.Cu, width = 0.22, from = [60.240837, 32.98347], to = [69.596117, 43.133883] }
+    track DRV_WL = { layer = F.Cu, width = 0.16, from = [103.46, 69.975], to = [102.972274, 67.523037] }
+    track DRV_WL = { layer = B.Cu, width = 0.22, from = [102.972274, 67.523037], to = [72.75, 44.1] }
+    track KS_V_N = { layer = In2.Cu, width = 0.22, from = [87.05, 63.9], to = [87.05, 43.52] }
+    track KS_V_N = { layer = B.Cu, width = 0.22, from = [87.05, 43.52], to = [76.25, 43.52] }
+    track KS_V_P = { layer = F.Cu, width = 0.16, from = [87.05, 68.1], to = [86.161088, 66.769649] }
+    track KS_V_P = { layer = In2.Cu, width = 0.22, from = [86.161088, 66.769649], to = [86.161088, 44.1] }
+    track KS_V_P = { layer = B.Cu, width = 0.22, from = [86.161088, 44.1], to = [75.75, 44.1] }
+    track KS_W_N = { layer = F.Cu, width = 0.16, from = [113.05, 63.9], to = [113.403553, 64.253553] }
+    track KS_W_N = { layer = In2.Cu, width = 0.22, from = [113.403553, 64.253553], to = [91.163389, 59.215165] }
+    track KS_W_N = { layer = B.Cu, width = 0.22, from = [91.163389, 59.215165], to = [71.75, 44.1] }
+    track SPI_CLK = { layer = In3.Cu, width = 0.22, from = [102.175, 16], to = [70.48, 16] }
+    track SPI_CLK = { layer = In3.Cu, width = 0.22, from = [70.48, 16], to = [70.48, 38.25] }
+    track SPI_MISO = { layer = F.Cu, width = 0.16, from = [85.825, 24], to = [87.672759, 24.765367] }
+    track SPI_MISO = { layer = In3.Cu, width = 0.22, from = [70.48, 39.25], to = [71.076379, 39.25] }
+    track SPI_MISO = { layer = In3.Cu, width = 0.22, from = [71.076379, 39.25], to = [71.076379, 24.765367] }
+    track SPI_MISO = { layer = In3.Cu, width = 0.22, from = [71.076379, 24.765367], to = [87.672759, 24.765367] }
+    track SPI_MOSI = { layer = F.Cu, width = 0.16, from = [81.19, 19], to = [79.659266, 15.304482] }
+    track SPI_MOSI = { layer = In3.Cu, width = 0.22, from = [69.9, 38.75], to = [66.779633, 38.75] }
+    track SPI_MOSI = { layer = In3.Cu, width = 0.22, from = [66.779633, 38.75], to = [66.779633, 15.304482] }
+    track SPI_MOSI = { layer = In3.Cu, width = 0.22, from = [66.779633, 15.304482], to = [79.659266, 15.304482] }
+    track PWM_UH = { layer = F.Cu, width = 0.16, from = [58.76, 6.73], to = [59.914849, 7.208354] }
+    track PWM_UH = { layer = In4.Cu, width = 0.22, from = [59.914849, 7.208354], to = [59.914849, 23.564849] }
+    track PWM_UH = { layer = In4.Cu, width = 0.22, from = [59.914849, 23.564849], to = [72.25, 35.9] }
+    track PWM_VH = { layer = F.Cu, width = 0.16, from = [61.3, 6.73], to = [62.454849, 7.208354] }
+    track PWM_VH = { layer = In4.Cu, width = 0.22, from = [62.454849, 7.208354], to = [62.454849, 25.104849] }
+    track PWM_VH = { layer = In4.Cu, width = 0.22, from = [62.454849, 25.104849], to = [73.25, 35.9] }
+    track PWM_WH = { layer = F.Cu, width = 0.16, from = [63.84, 6.73], to = [64.994849, 7.208354] }
+    track PWM_WH = { layer = In4.Cu, width = 0.22, from = [64.994849, 7.208354], to = [64.994849, 26.644849] }
+    track PWM_WH = { layer = In4.Cu, width = 0.22, from = [64.994849, 26.644849], to = [74.25, 35.9] }
+    track SENSE_U = { layer = F.Cu, width = 0.16, from = [86.605744, 27.687855], to = [85.036488, 28] }
+    track SENSE_U = { layer = In2.Cu, width = 0.22, from = [85.036488, 28], to = [85.036488, 45.25] }
+    track SENSE_U = { layer = In3.Cu, width = 0.22, from = [85.036488, 45.25], to = [70.48, 41.25] }
+    track SENSE_V = { layer = F.Cu, width = 0.16, from = [68.175, 26.8], to = [68.715455, 26.438879] }
+    track SENSE_V = { layer = In4.Cu, width = 0.22, from = [68.715455, 26.438879], to = [68.715455, 22.244439] }
+    track SENSE_V = { layer = In4.Cu, width = 0.22, from = [68.715455, 22.244439], to = [91.825, 22.244439] }
+    track SENSE_V = { layer = In4.Cu, width = 0.22, from = [91.825, 22.244439], to = [91.825, 26.05] }
+    track SENSE_W = { layer = F.Cu, width = 0.16, from = [68.175, 29.6], to = [67.562707, 28.121793] }
+    track SENSE_W = { layer = In4.Cu, width = 0.22, from = [67.562707, 28.121793], to = [67.562707, 12.028054] }
+    track SENSE_W = { layer = In4.Cu, width = 0.22, from = [67.562707, 12.028054], to = [99.609315, 12.028054] }
+    track SENSE_W = { layer = In4.Cu, width = 0.22, from = [99.609315, 12.028054], to = [99.609315, 27.934315] }
+    track DRV_UH = { layer = F.Cu, width = 0.16, from = [39.46, 69.975], to = [38.679639, 66.051859] }
+    track DRV_UH = { layer = B.Cu, width = 0.16, from = [78.1, 40.25], to = [83.1, 40.25] }
+    track DRV_UH = { layer = In3.Cu, width = 0.22, from = [38.679639, 66.051859], to = [87.657963, 47.990558] }
+    track DRV_UH = { layer = F.Cu, width = 0.22, from = [87.657963, 47.990558], to = [83.1, 40.25] }
+    track DRV_UL = { layer = F.Cu, width = 0.16, from = [51.46, 69.975], to = [48.631573, 72.803427] }
+    track DRV_UL = { layer = In4.Cu, width = 0.22, from = [48.631573, 72.803427], to = [79.365786, 72.803427] }
+    track DRV_UL = { layer = In4.Cu, width = 0.22, from = [79.365786, 72.803427], to = [79.365786, 41.25] }
+    track DRV_UL = { layer = In4.Cu, width = 0.22, from = [79.365786, 41.25], to = [78.1, 41.25] }
+    track KS_U_N = { layer = F.Cu, width = 0.16, from = [61.05, 63.9], to = [66.593277, 66.196101] }
+    track KS_U_N = { layer = In3.Cu, width = 0.22, from = [66.593277, 66.196101], to = [88.346638, 66.196101] }
+    track KS_U_N = { layer = In3.Cu, width = 0.22, from = [88.346638, 66.196101], to = [88.346638, 42.25] }
+    track KS_U_N = { layer = In3.Cu, width = 0.22, from = [88.346638, 42.25], to = [78.1, 42.25] }
+    track KS_U_P = { layer = F.Cu, width = 0.16, from = [61.05, 68.1], to = [62.817767, 66.332233] }
+    track KS_U_P = { layer = In4.Cu, width = 0.22, from = [62.817767, 66.332233], to = [62.817767, 46.041116] }
+    track KS_U_P = { layer = In4.Cu, width = 0.22, from = [62.817767, 46.041116], to = [77.52, 46.041116] }
+    track KS_U_P = { layer = In4.Cu, width = 0.22, from = [77.52, 46.041116], to = [77.52, 41.75] }
+    track DRV_VL = { layer = F.Cu, width = 0.2, from = [77.46, 69.975], to = [77.16, 69.375] }
+    track DRV_VL = { layer = F.Cu, width = 0.2, from = [77.16, 69.375], to = [77.16, 66.975] }
+    track DRV_VL = { layer = F.Cu, width = 0.2, from = [77.16, 66.975], to = [75.66, 65.475] }
+    track DRV_VL = { layer = In4.Cu, width = 0.2, from = [75.66, 65.475], to = [75.06, 65.475] }
+    track DRV_VL = { layer = In4.Cu, width = 0.2, from = [75.06, 65.475], to = [67.86, 58.275] }
+    track DRV_VL = { layer = In4.Cu, width = 0.2, from = [67.86, 58.275], to = [67.86, 49.575] }
+    track DRV_VL = { layer = In4.Cu, width = 0.2, from = [67.86, 49.575], to = [70.56, 46.875] }
+    track DRV_VL = { layer = In2.Cu, width = 0.2, from = [70.56, 46.875], to = [70.56, 43.875] }
+    track DRV_VL = { layer = In2.Cu, width = 0.2, from = [70.56, 43.875], to = [71.76, 42.675] }
+    track DRV_VL = { layer = In2.Cu, width = 0.2, from = [71.76, 42.675], to = [74.76, 42.675] }
+    track DRV_VL = { layer = In2.Cu, width = 0.2, from = [74.76, 42.675], to = [75.36, 43.275] }
+    track DRV_VL = { layer = In2.Cu, width = 0.2, from = [75.36, 43.275], to = [75.25, 43.52] }
+    track DRV_VH = { layer = F.Cu, width = 0.2, from = [65.46, 69.975], to = [65.16, 69.375] }
+    track DRV_VH = { layer = F.Cu, width = 0.2, from = [65.16, 69.375], to = [65.16, 68.175] }
+    track DRV_VH = { layer = F.Cu, width = 0.2, from = [65.16, 68.175], to = [63.66, 66.675] }
+    track DRV_VH = { layer = In4.Cu, width = 0.2, from = [63.66, 66.675], to = [63.06, 67.275] }
+    track DRV_VH = { layer = In4.Cu, width = 0.2, from = [63.06, 67.275], to = [62.46, 67.275] }
+    track DRV_VH = { layer = In4.Cu, width = 0.2, from = [62.46, 67.275], to = [61.86, 66.675] }
+    track DRV_VH = { layer = In4.Cu, width = 0.2, from = [61.86, 66.675], to = [61.86, 45.975] }
+    track DRV_VH = { layer = In4.Cu, width = 0.2, from = [61.86, 45.975], to = [63.36, 44.475] }
+    track DRV_VH = { layer = In4.Cu, width = 0.2, from = [63.36, 44.475], to = [69.96, 44.475] }
+    track DRV_VH = { layer = In4.Cu, width = 0.2, from = [69.96, 44.475], to = [71.76, 42.675] }
+    track DRV_VH = { layer = In4.Cu, width = 0.2, from = [71.76, 42.675], to = [73.56, 42.675] }
+    track DRV_VH = { layer = In4.Cu, width = 0.2, from = [73.56, 42.675], to = [74.16, 43.275] }
+    track DRV_VH = { layer = In4.Cu, width = 0.2, from = [74.16, 43.275], to = [74.25, 43.52] }
+    track PWM_WL = { layer = In3.Cu, width = 0.2, from = [63.84, 9.27], to = [64.44, 9.87] }
+    track PWM_WL = { layer = In3.Cu, width = 0.2, from = [64.44, 9.87], to = [64.44, 29.97] }
+    track PWM_WL = { layer = In4.Cu, width = 0.2, from = [64.44, 29.97], to = [70.44, 35.97] }
+    track PWM_WL = { layer = In4.Cu, width = 0.2, from = [70.44, 35.97], to = [70.44, 36.27] }
+    track PWM_WL = { layer = In4.Cu, width = 0.2, from = [70.44, 36.27], to = [71.64, 37.47] }
+    track PWM_WL = { layer = In4.Cu, width = 0.2, from = [71.64, 37.47], to = [74.04, 37.47] }
+    track PWM_WL = { layer = In4.Cu, width = 0.2, from = [74.04, 37.47], to = [74.64, 36.87] }
+    track PWM_WL = { layer = In4.Cu, width = 0.2, from = [74.64, 36.87], to = [74.64, 36.57] }
+    track PWM_WL = { layer = In4.Cu, width = 0.2, from = [74.64, 36.57], to = [74.75, 36.48] }
+    track KS_W_P = { layer = F.Cu, width = 0.2, from = [113.05, 68.1], to = [112.45, 67.5] }
+    track KS_W_P = { layer = In4.Cu, width = 0.2, from = [112.45, 67.5], to = [107.95, 63] }
+    track KS_W_P = { layer = In4.Cu, width = 0.2, from = [107.95, 63], to = [98.65, 63] }
+    track KS_W_P = { layer = In4.Cu, width = 0.2, from = [98.65, 63], to = [84.25, 48.6] }
+    track KS_W_P = { layer = In3.Cu, width = 0.2, from = [84.25, 48.6], to = [74.95, 48.6] }
+    track KS_W_P = { layer = In3.Cu, width = 0.2, from = [74.95, 48.6], to = [70.75, 44.4] }
+    track KS_W_P = { layer = In3.Cu, width = 0.2, from = [70.75, 44.4], to = [70.75, 43.8] }
+    track KS_W_P = { layer = In3.Cu, width = 0.2, from = [70.75, 43.8], to = [71.35, 43.2] }
+    track KS_W_P = { layer = In3.Cu, width = 0.2, from = [71.35, 43.2], to = [71.95, 43.2] }
+    track KS_W_P = { layer = In3.Cu, width = 0.2, from = [71.95, 43.2], to = [72.25, 43.5] }
+    track KS_W_P = { layer = In3.Cu, width = 0.2, from = [72.25, 43.5], to = [72.25, 43.52] }
+    via VGLS = { at = [76.4000, 36.6700], size = 0.55, drill = 0.25 }
+    via VCP = { at = [76.871573, 45.103427], size = 0.55, drill = 0.25 }
+    via VBUS = { at = [78.75, 39.25], size = 0.55, drill = 0.25 }
+    via VBUS = { at = [60.6, 47.35], size = 0.55, drill = 0.25 }
+    via DVDD = { at = [74.6, 32.825], size = 0.55, drill = 0.25 }
+    via V3V3 = { at = [68.891342, 37.91306], size = 0.55, drill = 0.25 }
+    via V3V3 = { at = [100.175, 28.65], size = 0.55, drill = 0.25 }
+    via V3V3 = { at = [105.825, 28], size = 0.55, drill = 0.25 }
+    via V3V3 = { at = [102.175, 23.2], size = 0.55, drill = 0.25 }
+    via V3V3 = { at = [94.175, 35], size = 0.55, drill = 0.25 }
+    via V3V3 = { at = [90.175, 28.65], size = 0.55, drill = 0.25 }
+    via V3V3 = { at = [111.175, 37], size = 0.55, drill = 0.25 }
+    via V3V3 = { at = [112.175, 28], size = 0.55, drill = 0.25 }
+    via AUX12 = { at = [79.953899, 31.431723], size = 0.55, drill = 0.25 }
+    via AUX12 = { at = [68.76339, 36.554516], size = 0.55, drill = 0.25 }
+    via AUX12 = { at = [38.112683, 9.92388], size = 0.55, drill = 0.25 }
+    via AUX12 = { at = [67.697804, 35.867388], size = 0.55, drill = 0.25 }
+    via ADC_BUS = { at = [87.854849, 7.208354], size = 0.55, drill = 0.25 }
+    via ADC_BUS = { at = [105.825, 26.05], size = 0.55, drill = 0.25 }
+    via ADC_BUS = { at = [42.375, 35], size = 0.55, drill = 0.25 }
+    via ADC_BUS = { at = [86.221646, 5.575151], size = 0.55, drill = 0.25 }
+    via ADC_TPCB = { at = [110.174018, 33.418863], size = 0.55, drill = 0.25 }
+    via ADC_TMOTOR = { at = [118.175, 23], size = 0.55, drill = 0.25 }
+    via OC_HI = { at = [88.175, 27.35], size = 0.55, drill = 0.25 }
+    via OC_HI = { at = [93.825, 26.7], size = 0.55, drill = 0.25 }
+    via OC_HI = { at = [101.425, 27.35], size = 0.55, drill = 0.25 }
+    via OC_HI = { at = [106.325, 26.7], size = 0.55, drill = 0.25 }
+    via OC_LO = { at = [87.375, 26.7], size = 0.55, drill = 0.25 }
+    via OC_LO = { at = [96.963513, 27.974289], size = 0.55, drill = 0.25 }
+    via OC_LO = { at = [94.325, 27.35], size = 0.55, drill = 0.25 }
+    via OC_LO = { at = [100.175, 26.7], size = 0.55, drill = 0.25 }
+    via ADC_U = { at = [71.975, 24], size = 0.55, drill = 0.25 }
+    via ADC_U = { at = [80.234849, 7.208354], size = 0.55, drill = 0.25 }
+    via ADC_V = { at = [72.540685, 27.365685], size = 0.55, drill = 0.25 }
+    via ADC_V = { at = [82.774849, 7.208354], size = 0.55, drill = 0.25 }
+    via ADC_W = { at = [72.540685, 30.165685], size = 0.55, drill = 0.25 }
+    via ADC_W = { at = [85.314849, 7.208354], size = 0.55, drill = 0.25 }
+    via PH_U = { at = [50.155151, 49.711646], size = 0.55, drill = 0.25 }
+    via PH_U = { at = [65.837575, 45.230823], size = 0.55, drill = 0.25 }
+    via PH_W = { at = [96.844849, 58.288354], size = 0.55, drill = 0.25 }
+    via nFAULT = { at = [100.175, 29.95], size = 0.55, drill = 0.25 }
+    via nFAULT = { at = [105.825, 29.95], size = 0.55, drill = 0.25 }
+    via nFAULT = { at = [93.825, 29.3], size = 0.55, drill = 0.25 }
+    via nFAULT = { at = [98.949018, 29.056137], size = 0.55, drill = 0.25 }
+    via nFAULT = { at = [83.437293, 30.778207], size = 0.55, drill = 0.25 }
+    via SPI_CLK = { at = [70.074849, 7.208354], size = 0.55, drill = 0.25 }
+    via SPI_CLK = { at = [102.175, 16], size = 0.55, drill = 0.25 }
+    via SPI_MISO = { at = [72.46, 6.73], size = 0.55, drill = 0.25 }
+    via SPI_MISO = { at = [85.825, 24], size = 0.55, drill = 0.25 }
+    via SPI_MISO = { at = [73.80125, 19.6825], size = 0.55, drill = 0.25 }
+    via SPI_MISO = { at = [109.633658, 22.46194], size = 0.55, drill = 0.25 }
+    via DRV_nCS = { at = [75, 6.73], size = 0.55, drill = 0.25 }
+    via DRV_nCS = { at = [82.825, 21], size = 0.55, drill = 0.25 }
+    via DRV_nCS = { at = [75.95625, 17.4325], size = 0.55, drill = 0.25 }
+    via DRV_nCS = { at = [88.368277, 23.296101], size = 0.55, drill = 0.25 }
+    via DRV_nCS = { at = [68.837258, 35.487258], size = 0.55, drill = 0.25 }
+    via ENC_nCS = { at = [74.612293, 10.748207], size = 0.55, drill = 0.25 }
+    via ENC_nCS = { at = [112.825, 9.025], size = 0.55, drill = 0.25 }
+    via ENC_nCS = { at = [99.271823, 10.317406], size = 0.55, drill = 0.25 }
+    via ARM_CMD = { at = [75.774633, 4.882241], size = 0.55, drill = 0.25 }
+    via BLEEDMID = { at = [26.825, 46], size = 0.55, drill = 0.25 }
+    via BLEEDMID = { at = [22.175, 42], size = 0.55, drill = 0.25 }
+    via SENSE_U = { at = [86.605744, 27.687855], size = 0.55, drill = 0.25 }
+    via SENSE_U = { at = [88.175, 26.05], size = 0.55, drill = 0.25 }
+    via SENSE_U = { at = [68.175, 24], size = 0.55, drill = 0.25 }
+    via SENSE_U = { at = [89.00647, 25.49443], size = 0.55, drill = 0.25 }
+    via SENSE_W = { at = [99.675, 28], size = 0.55, drill = 0.25 }
+    via SENSE_W = { at = [99.609315, 25.484315], size = 0.55, drill = 0.25 }
+    via SENSE_W = { at = [69.596117, 43.133883], size = 0.55, drill = 0.25 }
+    via SENSE_W = { at = [60.240837, 32.98347], size = 0.55, drill = 0.25 }
+    via DRV_WL = { at = [102.972274, 67.523037], size = 0.55, drill = 0.25 }
+    via KS_V_N = { at = [87.05, 63.9], size = 0.55, drill = 0.25 }
+    via KS_V_N = { at = [87.05, 43.52], size = 0.55, drill = 0.25 }
+    via KS_V_P = { at = [86.161088, 66.769649], size = 0.55, drill = 0.25 }
+    via KS_V_P = { at = [86.161088, 44.1], size = 0.55, drill = 0.25 }
+    via KS_W_N = { at = [113.403553, 64.253553], size = 0.55, drill = 0.25 }
+    via KS_W_N = { at = [91.163389, 59.215165], size = 0.55, drill = 0.25 }
+    via SPI_MISO = { at = [87.672759, 24.765367], size = 0.55, drill = 0.25 }
+    via SPI_MOSI = { at = [79.659266, 15.304482], size = 0.55, drill = 0.25 }
+    via PWM_UH = { at = [59.914849, 7.208354], size = 0.55, drill = 0.25 }
+    via PWM_VH = { at = [62.454849, 7.208354], size = 0.55, drill = 0.25 }
+    via PWM_WH = { at = [64.994849, 7.208354], size = 0.55, drill = 0.25 }
+    via SENSE_U = { at = [85.036488, 28], size = 0.55, drill = 0.25 }
+    via SENSE_U = { at = [85.036488, 45.25], size = 0.55, drill = 0.25 }
+    via SENSE_V = { at = [68.715455, 26.438879], size = 0.55, drill = 0.25 }
+    via SENSE_V = { at = [91.825, 26.05], size = 0.55, drill = 0.25 }
+    via SENSE_W = { at = [67.562707, 28.121793], size = 0.55, drill = 0.25 }
+    via DRV_UH = { at = [38.679639, 66.051859], size = 0.55, drill = 0.25 }
+    via DRV_UH = { at = [83.1, 40.25], size = 0.55, drill = 0.25 }
+    via DRV_UH = { at = [87.657963, 47.990558], size = 0.55, drill = 0.25 }
+    via DRV_UL = { at = [48.631573, 72.803427], size = 0.55, drill = 0.25 }
+    via KS_U_N = { at = [66.593277, 66.196101], size = 0.55, drill = 0.25 }
+    via KS_U_P = { at = [62.817767, 66.332233], size = 0.55, drill = 0.25 }
+    via DRV_VL = { at = [75.66, 65.475], size = 0.55, drill = 0.25 }
+    via DRV_VL = { at = [70.56, 46.875], size = 0.55, drill = 0.25 }
+    via DRV_VH = { at = [63.66, 66.675], size = 0.55, drill = 0.25 }
+    via PWM_WL = { at = [64.44, 29.97], size = 0.55, drill = 0.25 }
+    via KS_W_P = { at = [112.45, 67.5], size = 0.55, drill = 0.25 }
+    via KS_W_P = { at = [84.25, 48.6], size = 0.55, drill = 0.25 }
+    via PWM_VL = { at = [65.7, 32.27], size = 0.55, drill = 0.25 }
+    via PWM_VL = { at = [73.1, 33.87], size = 0.55, drill = 0.25 }
+    via PWM_UL = { at = [64.56, 32.07], size = 0.55, drill = 0.25 }
+    via PWM_UL = { at = [72.36, 32.27], size = 0.55, drill = 0.25 }
+    track PWM_UL = { layer = In2.Cu, width = 0.15, from = [72.75,36.48], to = [72.75,35.10] }
+    track PWM_VL = { layer = In2.Cu, width = 0.15, from = [73.75,36.48], to = [73.75,35.10] }
+    track PWM_VL = { layer = In3.Cu, width = 0.2, from = [61.3, 9.27], to = [61.5, 10.07] }
+    track PWM_VL = { layer = In3.Cu, width = 0.2, from = [61.5, 10.07], to = [61.5, 28.07] }
+    track PWM_VL = { layer = In3.Cu, width = 0.2, from = [61.5, 28.07], to = [65.7, 32.27] }
+    track PWM_VL = { layer = F.Cu, width = 0.2, from = [65.7, 32.27], to = [71.5, 32.27] }
+    track PWM_VL = { layer = F.Cu, width = 0.2, from = [71.5, 32.27], to = [73.1, 33.87] }
+    track PWM_VL = { layer = In2.Cu, width = 0.2, from = [73.1, 33.87], to = [73.1, 34.47] }
+    track PWM_VL = { layer = In2.Cu, width = 0.2, from = [73.1, 34.47], to = [73.7, 35.07] }
+    track PWM_VL = { layer = In2.Cu, width = 0.2, from = [73.7, 35.07], to = [73.75, 35.1] }
+    track PWM_UL = { layer = In3.Cu, width = 0.2, from = [58.76, 9.27], to = [58.96, 10.07] }
+    track PWM_UL = { layer = In3.Cu, width = 0.2, from = [58.96, 10.07], to = [58.96, 26.47] }
+    track PWM_UL = { layer = In3.Cu, width = 0.2, from = [58.96, 26.47], to = [64.56, 32.07] }
+    track PWM_UL = { layer = F.Cu, width = 0.2, from = [64.56, 32.07], to = [65.16, 31.47] }
+    track PWM_UL = { layer = F.Cu, width = 0.2, from = [65.16, 31.47], to = [71.56, 31.47] }
+    track PWM_UL = { layer = F.Cu, width = 0.2, from = [71.56, 31.47], to = [72.36, 32.27] }
+    track PWM_UL = { layer = In2.Cu, width = 0.2, from = [72.36, 32.27], to = [72.36, 34.67] }
+    track PWM_UL = { layer = In2.Cu, width = 0.2, from = [72.36, 34.67], to = [72.76, 35.07] }
+    track PWM_UL = { layer = In2.Cu, width = 0.2, from = [72.76, 35.07], to = [72.75, 35.1] }
+}

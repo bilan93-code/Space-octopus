@@ -1,0 +1,17 @@
+runmat 0.7
+std 1
+assembly reducer_160 {
+    use part wave_generator as input_hub_and_cam
+    use part wave_bearing as flexible_bearing_envelope {
+        placement = { placement = offset, offset = { translation = [0 mm, 0 mm, 7 mm] } }
+    }
+    use part circular_spline as fixed_ring {
+        placement = { placement = offset, offset = { translation = [0 mm, 0 mm, 2 mm] } }
+    }
+    use part flexspline_cup as rotating_output_cup {
+        placement = { placement = offset, offset = { translation = [0 mm, 0 mm, 2 mm] } }
+    }
+    use part output_clamp_envelope as in_cup_clamp {
+        placement = { placement = offset, offset = { translation = [0 mm, 0 mm, 40.5 mm] } }
+    }
+}

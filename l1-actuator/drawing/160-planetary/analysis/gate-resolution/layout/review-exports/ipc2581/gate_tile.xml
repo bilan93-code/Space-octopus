@@ -1,0 +1,992 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<IPC-2581 revision="C" xmlns="http://webstds.ipc.org/2581" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Content roleRef="Owner">
+    <FunctionMode mode="USERDEF"/>
+    <StepRef name="gate_tile"/>
+    <LayerRef name="SILK_TOP"/>
+    <LayerRef name="PASTE_TOP"/>
+    <LayerRef name="MASK_TOP"/>
+    <LayerRef name="F.Cu"/>
+    <LayerRef name="In1.Cu"/>
+    <LayerRef name="In2.Cu"/>
+    <LayerRef name="B.Cu"/>
+    <LayerRef name="MASK_BOTTOM"/>
+    <LayerRef name="PASTE_BOTTOM"/>
+    <LayerRef name="SILK_BOTTOM"/>
+    <LayerRef name="DRILL_1_4"/>
+    <BomRef name="BOM"/>
+    <DictionaryLineDesc units="MILLIMETER">
+      <EntryLineDesc id="LINE_0"><LineDesc lineEnd="ROUND" lineWidth="0.05"/></EntryLineDesc>
+      <EntryLineDesc id="LINE_1"><LineDesc lineEnd="ROUND" lineWidth="0.6"/></EntryLineDesc>
+      <EntryLineDesc id="LINE_10"><LineDesc lineEnd="ROUND" lineWidth="0.65"/></EntryLineDesc>
+      <EntryLineDesc id="LINE_11"><LineDesc lineEnd="ROUND" lineWidth="0.12"/></EntryLineDesc>
+      <EntryLineDesc id="LINE_2"><LineDesc lineEnd="ROUND" lineWidth="0.4"/></EntryLineDesc>
+      <EntryLineDesc id="LINE_3"><LineDesc lineEnd="ROUND" lineWidth="0.5"/></EntryLineDesc>
+      <EntryLineDesc id="LINE_4"><LineDesc lineEnd="ROUND" lineWidth="0.62"/></EntryLineDesc>
+      <EntryLineDesc id="LINE_5"><LineDesc lineEnd="ROUND" lineWidth="0.55"/></EntryLineDesc>
+      <EntryLineDesc id="LINE_6"><LineDesc lineEnd="ROUND" lineWidth="1"/></EntryLineDesc>
+      <EntryLineDesc id="LINE_7"><LineDesc lineEnd="ROUND" lineWidth="0.35"/></EntryLineDesc>
+      <EntryLineDesc id="LINE_8"><LineDesc lineEnd="ROUND" lineWidth="0.7"/></EntryLineDesc>
+      <EntryLineDesc id="LINE_9"><LineDesc lineEnd="ROUND" lineWidth="0.85"/></EntryLineDesc>
+    </DictionaryLineDesc>
+    <DictionaryStandard units="MILLIMETER">
+      <EntryStandard id="PRIM_0"><RectCenter width="1.8" height="2.6"/></EntryStandard>
+      <EntryStandard id="PRIM_1"><RectCenter width="0.8" height="0.95"/></EntryStandard>
+      <EntryStandard id="PRIM_10"><Circle diameter="0.55"/></EntryStandard>
+      <EntryStandard id="PRIM_2"><RectCenter width="1.3" height="1.8"/></EntryStandard>
+      <EntryStandard id="PRIM_3"><RectCenter width="1.3" height="2.71"/></EntryStandard>
+      <EntryStandard id="PRIM_4"><RectCenter width="1.85" height="2.4"/></EntryStandard>
+      <EntryStandard id="PRIM_5"><RectCenter width="1.7" height="2.6"/></EntryStandard>
+      <EntryStandard id="PRIM_6"><RectCenter width="1.05" height="1.4"/></EntryStandard>
+      <EntryStandard id="PRIM_7"><RectCenter width="1.75" height="1.8"/></EntryStandard>
+      <EntryStandard id="PRIM_8"><RectCenter width="1.55" height="0.6"/></EntryStandard>
+      <EntryStandard id="PRIM_9"><Circle diameter="0.7"/></EntryStandard>
+    </DictionaryStandard>
+    <DictionaryUser units="MILLIMETER">
+    </DictionaryUser>
+  </Content>
+  <LogisticHeader>
+    <Role id="Owner" roleFunction="SENDER"/>
+    <Enterprise id="RunMat" code="NONE"/>
+    <Person name="RunMat" enterpriseRef="RunMat" roleRef="Owner"/>
+  </LogisticHeader>
+  <HistoryRecord number="1" origination="2000-01-01T00:00:00" software="RunMat" lastChange="2000-01-01T00:00:00">
+    <FileRevision fileRevisionId="1" comment="" label="">
+      <SoftwarePackage name="runmat-circuit" revision="0.7.2" vendor="Dystr"><Certification certificationStatus="SELFTEST"/></SoftwarePackage>
+    </FileRevision>
+  </HistoryRecord>
+  <Bom name="BOM">
+    <BomHeader assembly="gate_tile" revision="1"><StepRef name="gate_tile"/></BomHeader>
+    <BomItem OEMDesignNumberRef="C1206C333J5GACTU" quantity="1" pinCount="2" category="ELECTRICAL">
+      <RefDes name="C7" packageRef="C1206" populate="true" layerRef="F.Cu"/>
+      <Characteristics category="ELECTRICAL"/>
+    </BomItem>
+    <BomItem OEMDesignNumberRef="GRM1885C1H102JA01D" quantity="1" pinCount="2" category="ELECTRICAL">
+      <RefDes name="C8" packageRef="C0603" populate="true" layerRef="F.Cu"/>
+      <Characteristics category="ELECTRICAL"/>
+    </BomItem>
+    <BomItem OEMDesignNumberRef="GRM21BR71E225KA73L" quantity="1" pinCount="2" category="ELECTRICAL">
+      <RefDes name="C3" packageRef="S08" populate="true" layerRef="B.Cu"/>
+      <Characteristics category="ELECTRICAL"/>
+    </BomItem>
+    <BomItem OEMDesignNumberRef="GRM21BR71H104KA01L" quantity="3" pinCount="2" category="ELECTRICAL">
+      <RefDes name="C1" packageRef="S08" populate="true" layerRef="B.Cu"/>
+      <RefDes name="C2" packageRef="S08" populate="true" layerRef="B.Cu"/>
+      <RefDes name="C4" packageRef="S08" populate="true" layerRef="B.Cu"/>
+      <Characteristics category="ELECTRICAL"/>
+    </BomItem>
+    <BomItem OEMDesignNumberRef="GRM31CR71A226KE15L" quantity="1" pinCount="2" category="ELECTRICAL">
+      <RefDes name="C5" packageRef="C1206" populate="true" layerRef="F.Cu"/>
+      <Characteristics category="ELECTRICAL"/>
+    </BomItem>
+    <BomItem OEMDesignNumberRef="GRM32ER71E226KE15L" quantity="1" pinCount="2" category="ELECTRICAL">
+      <RefDes name="C6" packageRef="C1210" populate="true" layerRef="F.Cu"/>
+      <Characteristics category="ELECTRICAL"/>
+    </BomItem>
+    <BomItem OEMDesignNumberRef="IRLB4030_GATE_SOURCE_PICKOFF" quantity="1" pinCount="2" category="ELECTRICAL">
+      <RefDes name="J3" packageRef="LEADS" populate="true" layerRef="F.Cu"/>
+      <Characteristics category="ELECTRICAL"/>
+    </BomItem>
+    <BomItem OEMDesignNumberRef="ISOLATED_SOLDER_TAILS" quantity="1" pinCount="3" category="ELECTRICAL">
+      <RefDes name="J2" packageRef="BIAS3" populate="true" layerRef="F.Cu"/>
+      <Characteristics category="ELECTRICAL"/>
+    </BomItem>
+    <BomItem OEMDesignNumberRef="PRIMARY_SOLDER_TAILS" quantity="1" pinCount="4" category="ELECTRICAL">
+      <RefDes name="J1" packageRef="LOGIC4" populate="true" layerRef="F.Cu"/>
+      <Characteristics category="ELECTRICAL"/>
+    </BomItem>
+    <BomItem OEMDesignNumberRef="RC0805FR-0710KL" quantity="2" pinCount="2" category="ELECTRICAL">
+      <RefDes name="R1" packageRef="S08" populate="true" layerRef="F.Cu"/>
+      <RefDes name="R2" packageRef="S08" populate="true" layerRef="F.Cu"/>
+      <Characteristics category="ELECTRICAL"/>
+    </BomItem>
+    <BomItem OEMDesignNumberRef="RC0805FR-0747KL" quantity="1" pinCount="2" category="ELECTRICAL">
+      <RefDes name="RGS" packageRef="S08" populate="true" layerRef="B.Cu"/>
+      <Characteristics category="ELECTRICAL"/>
+    </BomItem>
+    <BomItem OEMDesignNumberRef="RC0805FR-076R8L" quantity="1" pinCount="2" category="ELECTRICAL">
+      <RefDes name="ROFF" packageRef="S08" populate="true" layerRef="F.Cu"/>
+      <Characteristics category="ELECTRICAL"/>
+    </BomItem>
+    <BomItem OEMDesignNumberRef="RC1206FR-0775RL" quantity="1" pinCount="2" category="ELECTRICAL">
+      <RefDes name="RON" packageRef="R12" populate="true" layerRef="F.Cu"/>
+      <Characteristics category="ELECTRICAL"/>
+    </BomItem>
+    <BomItem OEMDesignNumberRef="SS14-E3/61T" quantity="2" pinCount="2" category="ELECTRICAL">
+      <RefDes name="D1" packageRef="SMA" populate="true" layerRef="F.Cu"/>
+      <RefDes name="D2" packageRef="SMA" populate="true" layerRef="B.Cu"/>
+      <Characteristics category="ELECTRICAL"/>
+    </BomItem>
+    <BomItem OEMDesignNumberRef="UCC5350MCDR" quantity="1" pinCount="8" category="ELECTRICAL">
+      <RefDes name="U1" packageRef="TID" populate="true" layerRef="F.Cu"/>
+      <Characteristics category="ELECTRICAL"/>
+    </BomItem>
+  </Bom>
+  <Ecad name="gate_tile">
+    <CadHeader units="MILLIMETER"/>
+    <CadData>
+      <Layer name="SILK_TOP" layerFunction="SILKSCREEN" side="TOP" polarity="POSITIVE"/>
+      <Layer name="PASTE_TOP" layerFunction="SOLDERPASTE" side="TOP" polarity="POSITIVE"/>
+      <Layer name="MASK_TOP" layerFunction="SOLDERMASK" side="TOP" polarity="POSITIVE"/>
+      <Layer name="F.Cu" layerFunction="SIGNAL" side="TOP" polarity="POSITIVE"/>
+      <Layer name="In1.Cu" layerFunction="SIGNAL" side="INTERNAL" polarity="POSITIVE"/>
+      <Layer name="In2.Cu" layerFunction="SIGNAL" side="INTERNAL" polarity="POSITIVE"/>
+      <Layer name="B.Cu" layerFunction="SIGNAL" side="BOTTOM" polarity="POSITIVE"/>
+      <Layer name="MASK_BOTTOM" layerFunction="SOLDERMASK" side="BOTTOM" polarity="POSITIVE"/>
+      <Layer name="PASTE_BOTTOM" layerFunction="SOLDERPASTE" side="BOTTOM" polarity="POSITIVE"/>
+      <Layer name="SILK_BOTTOM" layerFunction="SILKSCREEN" side="BOTTOM" polarity="POSITIVE"/>
+      <Layer name="DIELECTRIC_1" layerFunction="DIELCORE" side="INTERNAL" polarity="POSITIVE"/>
+      <Layer name="DIELECTRIC_3" layerFunction="DIELCORE" side="INTERNAL" polarity="POSITIVE"/>
+      <Layer name="DIELECTRIC_5" layerFunction="DIELCORE" side="INTERNAL" polarity="POSITIVE"/>
+      <Layer name="DRILL_1_4" layerFunction="DRILL" side="ALL" polarity="POSITIVE"><Span fromLayer="F.Cu" toLayer="B.Cu"/></Layer>
+      <Stackup name="PRIMARY" overallThickness="0.84" tolPlus="0" tolMinus="0" whereMeasured="METAL" stackupStatus="PROPOSED">
+        <StackupGroup name="PRIMARY" thickness="0.84" tolPlus="0" tolMinus="0">
+          <StackupLayer layerOrGroupRef="F.Cu" thickness="0.035" tolPlus="0" tolMinus="0" sequence="1"/>
+          <StackupLayer layerOrGroupRef="DIELECTRIC_1" thickness="0.16" tolPlus="0" tolMinus="0" sequence="2"/>
+          <StackupLayer layerOrGroupRef="In1.Cu" thickness="0.035" tolPlus="0" tolMinus="0" sequence="3"/>
+          <StackupLayer layerOrGroupRef="DIELECTRIC_3" thickness="0.38" tolPlus="0" tolMinus="0" sequence="4"/>
+          <StackupLayer layerOrGroupRef="In2.Cu" thickness="0.035" tolPlus="0" tolMinus="0" sequence="5"/>
+          <StackupLayer layerOrGroupRef="DIELECTRIC_5" thickness="0.16" tolPlus="0" tolMinus="0" sequence="6"/>
+          <StackupLayer layerOrGroupRef="B.Cu" thickness="0.035" tolPlus="0" tolMinus="0" sequence="7"/>
+        </StackupGroup>
+      </Stackup>
+      <Step name="gate_tile">
+      <Datum x="0" y="0"/>
+      <Profile>
+        <Polygon>
+          <PolyBegin x="-6.3" y="-11.2"/>
+          <PolyStepSegment x="8.2" y="-11.2"/>
+          <PolyStepSegment x="8.2" y="17.2"/>
+          <PolyStepSegment x="-6.3" y="17.2"/>
+          <PolyStepSegment x="-6.3" y="-11.2"/>
+        </Polygon>
+        <Cutout>
+          <PolyBegin x="3.5314" y="-0.1305"/>
+          <PolyStepSegment x="3.5059" y="-0.2588"/>
+          <PolyStepSegment x="3.4639" y="-0.3827"/>
+          <PolyStepSegment x="3.406" y="-0.5"/>
+          <PolyStepSegment x="3.3334" y="-0.6088"/>
+          <PolyStepSegment x="3.2471" y="-0.7071"/>
+          <PolyStepSegment x="3.1488" y="-0.7934"/>
+          <PolyStepSegment x="3.04" y="-0.866"/>
+          <PolyStepSegment x="2.9227" y="-0.9239"/>
+          <PolyStepSegment x="2.7988" y="-0.9659"/>
+          <PolyStepSegment x="2.6705" y="-0.9914"/>
+          <PolyStepSegment x="2.54" y="-1"/>
+          <PolyStepSegment x="2.4095" y="-0.9914"/>
+          <PolyStepSegment x="2.2812" y="-0.9659"/>
+          <PolyStepSegment x="2.1573" y="-0.9239"/>
+          <PolyStepSegment x="2.04" y="-0.866"/>
+          <PolyStepSegment x="1.9312" y="-0.7934"/>
+          <PolyStepSegment x="1.8329" y="-0.7071"/>
+          <PolyStepSegment x="1.7466" y="-0.6088"/>
+          <PolyStepSegment x="1.674" y="-0.5"/>
+          <PolyStepSegment x="1.6161" y="-0.3827"/>
+          <PolyStepSegment x="1.5741" y="-0.2588"/>
+          <PolyStepSegment x="1.5486" y="-0.1305"/>
+          <PolyStepSegment x="1.54" y="0"/>
+          <PolyStepSegment x="1.5486" y="0.1305"/>
+          <PolyStepSegment x="1.5741" y="0.2588"/>
+          <PolyStepSegment x="1.6161" y="0.3827"/>
+          <PolyStepSegment x="1.674" y="0.5"/>
+          <PolyStepSegment x="1.7466" y="0.6088"/>
+          <PolyStepSegment x="1.8329" y="0.7071"/>
+          <PolyStepSegment x="1.9312" y="0.7934"/>
+          <PolyStepSegment x="2.04" y="0.866"/>
+          <PolyStepSegment x="2.1573" y="0.9239"/>
+          <PolyStepSegment x="2.2812" y="0.9659"/>
+          <PolyStepSegment x="2.4095" y="0.9914"/>
+          <PolyStepSegment x="2.54" y="1"/>
+          <PolyStepSegment x="2.6705" y="0.9914"/>
+          <PolyStepSegment x="2.7988" y="0.9659"/>
+          <PolyStepSegment x="2.9227" y="0.9239"/>
+          <PolyStepSegment x="3.04" y="0.866"/>
+          <PolyStepSegment x="3.1488" y="0.7934"/>
+          <PolyStepSegment x="3.2471" y="0.7071"/>
+          <PolyStepSegment x="3.3334" y="0.6088"/>
+          <PolyStepSegment x="3.406" y="0.5"/>
+          <PolyStepSegment x="3.4639" y="0.3827"/>
+          <PolyStepSegment x="3.5059" y="0.2588"/>
+          <PolyStepSegment x="3.5314" y="0.1305"/>
+          <PolyStepSegment x="3.54" y="0"/>
+          <PolyStepSegment x="3.5314" y="-0.1305"/>
+        </Cutout>
+      </Profile>
+      <Package name="BIAS3" type="OTHER" pinOne="1" pinOneOrientation="OTHER" height="0">
+        <Outline>
+          <Polygon>
+            <PolyBegin x="-4.45" y="-1.5"/>
+            <PolyStepSegment x="4.45" y="-1.5"/>
+            <PolyStepSegment x="4.45" y="1.5"/>
+            <PolyStepSegment x="-4.45" y="1.5"/>
+            <PolyStepSegment x="-4.45" y="-1.5"/>
+          </Polygon>
+          <LineDescRef id="LINE_0"/>
+        </Outline>
+        <Pin number="1" type="SURFACE" electricalType="ELECTRICAL" mountType="SURFACE_MOUNT_PAD">
+          <Location x="-3.3" y="0"/>
+          <StandardPrimitiveRef id="PRIM_0"/>
+        </Pin>
+        <Pin number="2" type="SURFACE" electricalType="ELECTRICAL" mountType="SURFACE_MOUNT_PAD">
+          <Location x="0" y="0"/>
+          <StandardPrimitiveRef id="PRIM_0"/>
+        </Pin>
+        <Pin number="3" type="SURFACE" electricalType="ELECTRICAL" mountType="SURFACE_MOUNT_PAD">
+          <Location x="3.3" y="0"/>
+          <StandardPrimitiveRef id="PRIM_0"/>
+        </Pin>
+      </Package>
+      <Package name="C0603" type="OTHER" pinOne="1" pinOneOrientation="OTHER" height="0.9">
+        <Outline>
+          <Polygon>
+            <PolyBegin x="-1.4" y="-0.7"/>
+            <PolyStepSegment x="1.4" y="-0.7"/>
+            <PolyStepSegment x="1.4" y="0.7"/>
+            <PolyStepSegment x="-1.4" y="0.7"/>
+            <PolyStepSegment x="-1.4" y="-0.7"/>
+          </Polygon>
+          <LineDescRef id="LINE_0"/>
+        </Outline>
+        <Pin number="1" type="SURFACE" electricalType="ELECTRICAL" mountType="SURFACE_MOUNT_PAD">
+          <Location x="-0.75" y="0"/>
+          <StandardPrimitiveRef id="PRIM_1"/>
+        </Pin>
+        <Pin number="2" type="SURFACE" electricalType="ELECTRICAL" mountType="SURFACE_MOUNT_PAD">
+          <Location x="0.75" y="0"/>
+          <StandardPrimitiveRef id="PRIM_1"/>
+        </Pin>
+      </Package>
+      <Package name="C1206" type="OTHER" pinOne="1" pinOneOrientation="OTHER" height="1.8">
+        <Outline>
+          <Polygon>
+            <PolyBegin x="-2.3" y="-1.1"/>
+            <PolyStepSegment x="2.3" y="-1.1"/>
+            <PolyStepSegment x="2.3" y="1.1"/>
+            <PolyStepSegment x="-2.3" y="1.1"/>
+            <PolyStepSegment x="-2.3" y="-1.1"/>
+          </Polygon>
+          <LineDescRef id="LINE_0"/>
+        </Outline>
+        <Pin number="1" type="SURFACE" electricalType="ELECTRICAL" mountType="SURFACE_MOUNT_PAD">
+          <Location x="-1.4" y="0"/>
+          <StandardPrimitiveRef id="PRIM_2"/>
+        </Pin>
+        <Pin number="2" type="SURFACE" electricalType="ELECTRICAL" mountType="SURFACE_MOUNT_PAD">
+          <Location x="1.4" y="0"/>
+          <StandardPrimitiveRef id="PRIM_2"/>
+        </Pin>
+      </Package>
+      <Package name="C1210" type="OTHER" pinOne="1" pinOneOrientation="OTHER" height="2.5">
+        <Outline>
+          <Polygon>
+            <PolyBegin x="-2.25" y="-1.6"/>
+            <PolyStepSegment x="2.25" y="-1.6"/>
+            <PolyStepSegment x="2.25" y="1.6"/>
+            <PolyStepSegment x="-2.25" y="1.6"/>
+            <PolyStepSegment x="-2.25" y="-1.6"/>
+          </Polygon>
+          <LineDescRef id="LINE_0"/>
+        </Outline>
+        <Pin number="1" type="SURFACE" electricalType="ELECTRICAL" mountType="SURFACE_MOUNT_PAD">
+          <Location x="-1.4" y="0"/>
+          <StandardPrimitiveRef id="PRIM_3"/>
+        </Pin>
+        <Pin number="2" type="SURFACE" electricalType="ELECTRICAL" mountType="SURFACE_MOUNT_PAD">
+          <Location x="1.4" y="0"/>
+          <StandardPrimitiveRef id="PRIM_3"/>
+        </Pin>
+      </Package>
+      <Package name="LEADS" type="OTHER" pinOne="1" pinOneOrientation="OTHER" height="0">
+        <Outline>
+          <Polygon>
+            <PolyBegin x="-1.1" y="-1.27"/>
+            <PolyStepSegment x="6.18" y="-1.27"/>
+            <PolyStepSegment x="6.18" y="1.27"/>
+            <PolyStepSegment x="-1.1" y="1.27"/>
+            <PolyStepSegment x="-1.1" y="-1.27"/>
+          </Polygon>
+          <LineDescRef id="LINE_0"/>
+        </Outline>
+        <Pin number="1" type="THRU" electricalType="ELECTRICAL" mountType="THROUGH_HOLE_PIN">
+          <Location x="0" y="0"/>
+          <StandardPrimitiveRef id="PRIM_4"/>
+        </Pin>
+        <Pin number="2" type="THRU" electricalType="ELECTRICAL" mountType="THROUGH_HOLE_PIN">
+          <Location x="5.08" y="0"/>
+          <StandardPrimitiveRef id="PRIM_4"/>
+        </Pin>
+      </Package>
+      <Package name="LOGIC4" type="OTHER" pinOne="1" pinOneOrientation="OTHER" height="0">
+        <Outline>
+          <Polygon>
+            <PolyBegin x="-5.5" y="-1.48"/>
+            <PolyStepSegment x="5.5" y="-1.48"/>
+            <PolyStepSegment x="5.5" y="1.48"/>
+            <PolyStepSegment x="-5.5" y="1.48"/>
+            <PolyStepSegment x="-5.5" y="-1.48"/>
+          </Polygon>
+          <LineDescRef id="LINE_0"/>
+        </Outline>
+        <Pin number="1" type="SURFACE" electricalType="ELECTRICAL" mountType="SURFACE_MOUNT_PAD">
+          <Location x="4.5" y="0"/>
+          <StandardPrimitiveRef id="PRIM_5"/>
+        </Pin>
+        <Pin number="2" type="SURFACE" electricalType="ELECTRICAL" mountType="SURFACE_MOUNT_PAD">
+          <Location x="1.5" y="0"/>
+          <StandardPrimitiveRef id="PRIM_5"/>
+        </Pin>
+        <Pin number="3" type="SURFACE" electricalType="ELECTRICAL" mountType="SURFACE_MOUNT_PAD">
+          <Location x="-1.5" y="0"/>
+          <StandardPrimitiveRef id="PRIM_5"/>
+        </Pin>
+        <Pin number="4" type="SURFACE" electricalType="ELECTRICAL" mountType="SURFACE_MOUNT_PAD">
+          <Location x="-4.5" y="0"/>
+          <StandardPrimitiveRef id="PRIM_5"/>
+        </Pin>
+      </Package>
+      <Package name="R12" type="OTHER" pinOne="1" pinOneOrientation="OTHER" height="0.61">
+        <Outline>
+          <Polygon>
+            <PolyBegin x="-2.3" y="-1.1"/>
+            <PolyStepSegment x="2.3" y="-1.1"/>
+            <PolyStepSegment x="2.3" y="1.1"/>
+            <PolyStepSegment x="-2.3" y="1.1"/>
+            <PolyStepSegment x="-2.3" y="-1.1"/>
+          </Polygon>
+          <LineDescRef id="LINE_0"/>
+        </Outline>
+        <Pin number="1" type="SURFACE" electricalType="ELECTRICAL" mountType="SURFACE_MOUNT_PAD">
+          <Location x="-1.4" y="0"/>
+          <StandardPrimitiveRef id="PRIM_2"/>
+        </Pin>
+        <Pin number="2" type="SURFACE" electricalType="ELECTRICAL" mountType="SURFACE_MOUNT_PAD">
+          <Location x="1.4" y="0"/>
+          <StandardPrimitiveRef id="PRIM_2"/>
+        </Pin>
+      </Package>
+      <Package name="S08" type="OTHER" pinOne="1" pinOneOrientation="OTHER" height="1.25">
+        <Outline>
+          <Polygon>
+            <PolyBegin x="-1.57" y="-0.9"/>
+            <PolyStepSegment x="1.57" y="-0.9"/>
+            <PolyStepSegment x="1.57" y="0.9"/>
+            <PolyStepSegment x="-1.57" y="0.9"/>
+            <PolyStepSegment x="-1.57" y="-0.9"/>
+          </Polygon>
+          <LineDescRef id="LINE_0"/>
+        </Outline>
+        <Pin number="1" type="SURFACE" electricalType="ELECTRICAL" mountType="SURFACE_MOUNT_PAD">
+          <Location x="-0.825" y="0"/>
+          <StandardPrimitiveRef id="PRIM_6"/>
+        </Pin>
+        <Pin number="2" type="SURFACE" electricalType="ELECTRICAL" mountType="SURFACE_MOUNT_PAD">
+          <Location x="0.825" y="0"/>
+          <StandardPrimitiveRef id="PRIM_6"/>
+        </Pin>
+      </Package>
+      <Package name="SMA" type="OTHER" pinOne="1" pinOneOrientation="OTHER" height="2.29">
+        <Outline>
+          <Polygon>
+            <PolyBegin x="-2.94" y="-1.7"/>
+            <PolyStepSegment x="2.94" y="-1.7"/>
+            <PolyStepSegment x="2.94" y="1.7"/>
+            <PolyStepSegment x="-2.94" y="1.7"/>
+            <PolyStepSegment x="-2.94" y="-1.7"/>
+          </Polygon>
+          <LineDescRef id="LINE_0"/>
+        </Outline>
+        <Pin number="1" type="SURFACE" electricalType="ELECTRICAL" mountType="SURFACE_MOUNT_PAD">
+          <Location x="-1.765" y="0"/>
+          <StandardPrimitiveRef id="PRIM_7"/>
+        </Pin>
+        <Pin number="2" type="SURFACE" electricalType="ELECTRICAL" mountType="SURFACE_MOUNT_PAD">
+          <Location x="1.765" y="0"/>
+          <StandardPrimitiveRef id="PRIM_7"/>
+        </Pin>
+      </Package>
+      <Package name="TID" type="OTHER" pinOne="1" pinOneOrientation="OTHER" height="1.75">
+        <Outline>
+          <Polygon>
+            <PolyBegin x="-3.72" y="-2.75"/>
+            <PolyStepSegment x="3.72" y="-2.75"/>
+            <PolyStepSegment x="3.72" y="2.75"/>
+            <PolyStepSegment x="-3.72" y="2.75"/>
+            <PolyStepSegment x="-3.72" y="-2.75"/>
+          </Polygon>
+          <LineDescRef id="LINE_0"/>
+        </Outline>
+        <Pin number="1" type="SURFACE" electricalType="ELECTRICAL" mountType="SURFACE_MOUNT_PAD">
+          <Location x="-2.7" y="1.905"/>
+          <StandardPrimitiveRef id="PRIM_8"/>
+        </Pin>
+        <Pin number="2" type="SURFACE" electricalType="ELECTRICAL" mountType="SURFACE_MOUNT_PAD">
+          <Location x="-2.7" y="0.635"/>
+          <StandardPrimitiveRef id="PRIM_8"/>
+        </Pin>
+        <Pin number="3" type="SURFACE" electricalType="ELECTRICAL" mountType="SURFACE_MOUNT_PAD">
+          <Location x="-2.7" y="-0.635"/>
+          <StandardPrimitiveRef id="PRIM_8"/>
+        </Pin>
+        <Pin number="4" type="SURFACE" electricalType="ELECTRICAL" mountType="SURFACE_MOUNT_PAD">
+          <Location x="-2.7" y="-1.905"/>
+          <StandardPrimitiveRef id="PRIM_8"/>
+        </Pin>
+        <Pin number="5" type="SURFACE" electricalType="ELECTRICAL" mountType="SURFACE_MOUNT_PAD">
+          <Location x="2.7" y="-1.905"/>
+          <StandardPrimitiveRef id="PRIM_8"/>
+        </Pin>
+        <Pin number="6" type="SURFACE" electricalType="ELECTRICAL" mountType="SURFACE_MOUNT_PAD">
+          <Location x="2.7" y="-0.635"/>
+          <StandardPrimitiveRef id="PRIM_8"/>
+        </Pin>
+        <Pin number="7" type="SURFACE" electricalType="ELECTRICAL" mountType="SURFACE_MOUNT_PAD">
+          <Location x="2.7" y="0.635"/>
+          <StandardPrimitiveRef id="PRIM_8"/>
+        </Pin>
+        <Pin number="8" type="SURFACE" electricalType="ELECTRICAL" mountType="SURFACE_MOUNT_PAD">
+          <Location x="2.7" y="1.905"/>
+          <StandardPrimitiveRef id="PRIM_8"/>
+        </Pin>
+      </Package>
+      <Component refDes="U1" packageRef="TID" layerRef="F.Cu" mountType="SMT" part="UCC5350MCDR">
+        <Xform rotation="-90" mirror="false"/>
+        <Location x="0.8" y="7.2"/>
+      </Component>
+      <Component refDes="RON" packageRef="R12" layerRef="F.Cu" mountType="SMT" part="RC1206FR-0775RL">
+        <Xform rotation="180" mirror="false"/>
+        <Location x="-1.85" y="2.375"/>
+      </Component>
+      <Component refDes="ROFF" packageRef="S08" layerRef="F.Cu" mountType="SMT" part="RC0805FR-076R8L">
+        <Xform rotation="0" mirror="false"/>
+        <Location x="-4.35" y="4.8"/>
+      </Component>
+      <Component refDes="RGS" packageRef="S08" layerRef="B.Cu" mountType="SMT" part="RC0805FR-0747KL">
+        <Xform rotation="0" mirror="true"/>
+        <Location x="-3.3" y="-6"/>
+      </Component>
+      <Component refDes="D1" packageRef="SMA" layerRef="F.Cu" mountType="SMT" part="SS14-E3/61T">
+        <Xform rotation="-90" mirror="false"/>
+        <Location x="-4.35" y="-1.85"/>
+      </Component>
+      <Component refDes="D2" packageRef="SMA" layerRef="B.Cu" mountType="SMT" part="SS14-E3/61T">
+        <Xform rotation="180" mirror="true"/>
+        <Location x="2.4" y="-3.3"/>
+      </Component>
+      <Component refDes="C1" packageRef="S08" layerRef="B.Cu" mountType="SMT" part="GRM21BR71H104KA01L">
+        <Xform rotation="180" mirror="true"/>
+        <Location x="0.8" y="11"/>
+      </Component>
+      <Component refDes="C2" packageRef="S08" layerRef="B.Cu" mountType="SMT" part="GRM21BR71H104KA01L">
+        <Xform rotation="180" mirror="true"/>
+        <Location x="0.8" y="4.4"/>
+      </Component>
+      <Component refDes="C3" packageRef="S08" layerRef="B.Cu" mountType="SMT" part="GRM21BR71E225KA73L">
+        <Xform rotation="180" mirror="true"/>
+        <Location x="0.8" y="2.4"/>
+      </Component>
+      <Component refDes="C4" packageRef="S08" layerRef="B.Cu" mountType="SMT" part="GRM21BR71H104KA01L">
+        <Xform rotation="-90" mirror="true"/>
+        <Location x="5.08" y="2.6"/>
+      </Component>
+      <Component refDes="J1" packageRef="LOGIC4" layerRef="F.Cu" mountType="SMT" part="PRIMARY_SOLDER_TAILS">
+        <Xform rotation="0" mirror="false"/>
+        <Location x="0.8" y="15"/>
+      </Component>
+      <Component refDes="J2" packageRef="BIAS3" layerRef="F.Cu" mountType="SMT" part="ISOLATED_SOLDER_TAILS">
+        <Xform rotation="0" mirror="false"/>
+        <Location x="1.4" y="-9.35"/>
+      </Component>
+      <Component refDes="J3" packageRef="LEADS" layerRef="F.Cu" mountType="THMT" part="IRLB4030_GATE_SOURCE_PICKOFF">
+        <Xform rotation="0" mirror="false"/>
+        <Location x="0" y="0"/>
+      </Component>
+      <Component refDes="C5" packageRef="C1206" layerRef="F.Cu" mountType="SMT" part="GRM31CR71A226KE15L">
+        <Xform rotation="-90" mirror="false"/>
+        <Location x="6.4" y="-4.6"/>
+      </Component>
+      <Component refDes="C6" packageRef="C1210" layerRef="F.Cu" mountType="SMT" part="GRM32ER71E226KE15L">
+        <Xform rotation="0" mirror="false"/>
+        <Location x="-0.25" y="-6"/>
+      </Component>
+      <Component refDes="C7" packageRef="C1206" layerRef="F.Cu" mountType="SMT" part="C1206C333J5GACTU">
+        <Xform rotation="0" mirror="false"/>
+        <Location x="2.54" y="-2.52"/>
+      </Component>
+      <Component refDes="R1" packageRef="S08" layerRef="F.Cu" mountType="SMT" part="RC0805FR-0710KL">
+        <Xform rotation="180" mirror="false"/>
+        <Location x="3.9" y="12.22"/>
+      </Component>
+      <Component refDes="R2" packageRef="S08" layerRef="F.Cu" mountType="SMT" part="RC0805FR-0710KL">
+        <Xform rotation="180" mirror="false"/>
+        <Location x="-2.4" y="12.22"/>
+      </Component>
+      <Component refDes="C8" packageRef="C0603" layerRef="F.Cu" mountType="SMT" part="GRM1885C1H102JA01D">
+        <Xform rotation="0" mirror="false"/>
+        <Location x="2.07" y="2.7"/>
+      </Component>
+      <LogicalNet name="DISCH">
+        <PinRef componentRef="ROFF" pin="1"/>
+        <PinRef componentRef="D1" pin="1"/>
+      </LogicalNet>
+      <LogicalNet name="GATE">
+        <PinRef componentRef="U1" pin="7"/>
+        <PinRef componentRef="RON" pin="2"/>
+        <PinRef componentRef="RGS" pin="1"/>
+        <PinRef componentRef="D1" pin="2"/>
+        <PinRef componentRef="D2" pin="1"/>
+        <PinRef componentRef="J3" pin="1"/>
+        <PinRef componentRef="C7" pin="1"/>
+        <PinRef componentRef="C8" pin="1"/>
+      </LogicalNet>
+      <LogicalNet name="GND_LOGIC">
+        <PinRef componentRef="U1" pin="4"/>
+        <PinRef componentRef="C1" pin="2"/>
+        <PinRef componentRef="J1" pin="4"/>
+        <PinRef componentRef="R1" pin="2"/>
+      </LogicalNet>
+      <LogicalNet name="GND_VEE">
+        <PinRef componentRef="U1" pin="8"/>
+        <PinRef componentRef="D2" pin="2"/>
+        <PinRef componentRef="C2" pin="2"/>
+        <PinRef componentRef="C3" pin="2"/>
+        <PinRef componentRef="C4" pin="2"/>
+        <PinRef componentRef="J2" pin="2"/>
+        <PinRef componentRef="C5" pin="2"/>
+        <PinRef componentRef="C8" pin="2"/>
+      </LogicalNet>
+      <LogicalNet name="INHIBIT">
+        <PinRef componentRef="U1" pin="3"/>
+        <PinRef componentRef="J1" pin="3"/>
+        <PinRef componentRef="R2" pin="1"/>
+      </LogicalNet>
+      <LogicalNet name="KSOURCE">
+        <PinRef componentRef="RGS" pin="2"/>
+        <PinRef componentRef="C4" pin="1"/>
+        <PinRef componentRef="J2" pin="3"/>
+        <PinRef componentRef="J3" pin="2"/>
+        <PinRef componentRef="C5" pin="1"/>
+        <PinRef componentRef="C6" pin="2"/>
+        <PinRef componentRef="C7" pin="2"/>
+      </LogicalNet>
+      <LogicalNet name="OUT">
+        <PinRef componentRef="U1" pin="6"/>
+        <PinRef componentRef="RON" pin="1"/>
+        <PinRef componentRef="ROFF" pin="2"/>
+      </LogicalNet>
+      <LogicalNet name="PWM">
+        <PinRef componentRef="U1" pin="2"/>
+        <PinRef componentRef="J1" pin="2"/>
+        <PinRef componentRef="R1" pin="1"/>
+      </LogicalNet>
+      <LogicalNet name="VCC1">
+        <PinRef componentRef="U1" pin="1"/>
+        <PinRef componentRef="C1" pin="1"/>
+        <PinRef componentRef="J1" pin="1"/>
+        <PinRef componentRef="R2" pin="2"/>
+      </LogicalNet>
+      <LogicalNet name="VPOS">
+        <PinRef componentRef="U1" pin="5"/>
+        <PinRef componentRef="C2" pin="1"/>
+        <PinRef componentRef="C3" pin="1"/>
+        <PinRef componentRef="J2" pin="1"/>
+        <PinRef componentRef="C6" pin="1"/>
+      </LogicalNet>
+      <LayerFeature layerRef="F.Cu">
+        <Set net="DISCH">
+          <Features><Line startX="-5.175" startY="4.8" endX="-4.695" endY="4.32"><LineDescRef id="LINE_7"/></Line></Features>
+          <Features><Line startX="-4.695" startY="4.32" endX="-4.695" endY="0.72"><LineDescRef id="LINE_7"/></Line></Features>
+          <Features><Line startX="-4.695" startY="0.72" endX="-4.35" endY="-0.085"><LineDescRef id="LINE_7"/></Line></Features>
+          <Pad><Xform rotation="0" mirror="false"/><Location x="-5.175" y="4.8"/><StandardPrimitiveRef id="PRIM_6"/><PinRef componentRef="ROFF" pin="1"/></Pad>
+          <Pad><Xform rotation="270" mirror="false"/><Location x="-4.35" y="-0.085"/><StandardPrimitiveRef id="PRIM_7"/><PinRef componentRef="D1" pin="1"/></Pad>
+        </Set>
+        <Set net="GATE">
+          <Features><Line startX="1.435" startY="4.5" endX="1.62" endY="3.9"><LineDescRef id="LINE_1"/></Line></Features>
+          <Features><Line startX="1.62" startY="3.9" endX="1.62" endY="1.77"><LineDescRef id="LINE_1"/></Line></Features>
+          <Features><Line startX="1.62" startY="1.77" endX="0.72" endY="1.04"><LineDescRef id="LINE_1"/></Line></Features>
+          <Features><Line startX="0.72" startY="1.04" endX="0" endY="0"><LineDescRef id="LINE_1"/></Line></Features>
+          <Features><Line startX="1.435" startY="4.5" endX="1.32" endY="2.7"><LineDescRef id="LINE_2"/></Line></Features>
+          <Features><Line startX="-3.25" startY="2.375" endX="-3.25" endY="1.75"><LineDescRef id="LINE_4"/></Line></Features>
+          <Features><Line startX="-3.25" startY="1.75" endX="-0.8" endY="0.7"><LineDescRef id="LINE_4"/></Line></Features>
+          <Features><Line startX="-0.8" startY="0.7" endX="0" endY="0"><LineDescRef id="LINE_4"/></Line></Features>
+          <Features><Line startX="0" startY="0" endX="-0.9" endY="-1.1"><LineDescRef id="LINE_1"/></Line></Features>
+          <Features><Line startX="-0.9" startY="-1.1" endX="-3" endY="-2.05"><LineDescRef id="LINE_1"/></Line></Features>
+          <Features><Line startX="-3" startY="-2.05" endX="-4.35" endY="-3.615"><LineDescRef id="LINE_1"/></Line></Features>
+          <Features><Line startX="0" startY="0" endX="0.45" endY="-0.8"><LineDescRef id="LINE_3"/></Line></Features>
+          <Features><Line startX="0.45" startY="-0.8" endX="0.75" endY="-1.35"><LineDescRef id="LINE_3"/></Line></Features>
+          <Features><Line startX="0.75" startY="-1.35" endX="1.14" endY="-2.52"><LineDescRef id="LINE_3"/></Line></Features>
+          <Features><Line startX="-2.955" startY="-5.52" endX="-4.155" endY="-4.32"><LineDescRef id="LINE_7"/></Line></Features>
+          <Features><Line startX="-4.155" startY="-4.32" endX="-4.35" endY="-3.615"><LineDescRef id="LINE_7"/></Line></Features>
+          <Pad><Location x="-2.955" y="-5.52"/><StandardPrimitiveRef id="PRIM_10"/></Pad>
+          <Pad><Xform rotation="270" mirror="false"/><Location x="1.435" y="4.5"/><StandardPrimitiveRef id="PRIM_8"/><PinRef componentRef="U1" pin="7"/></Pad>
+          <Pad><Xform rotation="180" mirror="false"/><Location x="-3.25" y="2.375"/><StandardPrimitiveRef id="PRIM_2"/><PinRef componentRef="RON" pin="2"/></Pad>
+          <Pad><Xform rotation="270" mirror="false"/><Location x="-4.35" y="-3.615"/><StandardPrimitiveRef id="PRIM_7"/><PinRef componentRef="D1" pin="2"/></Pad>
+          <Pad><Xform rotation="0" mirror="false"/><Location x="0" y="0"/><StandardPrimitiveRef id="PRIM_4"/><PinRef componentRef="J3" pin="1"/></Pad>
+          <Pad><Xform rotation="0" mirror="false"/><Location x="1.14" y="-2.52"/><StandardPrimitiveRef id="PRIM_2"/><PinRef componentRef="C7" pin="1"/></Pad>
+          <Pad><Xform rotation="0" mirror="false"/><Location x="1.32" y="2.7"/><StandardPrimitiveRef id="PRIM_1"/><PinRef componentRef="C8" pin="1"/></Pad>
+        </Set>
+        <Set net="GND_LOGIC">
+          <Features><Line startX="2.105" startY="11.48" endX="2.585" endY="11.96"><LineDescRef id="LINE_7"/></Line></Features>
+          <Features><Line startX="2.585" startY="11.96" endX="3.075" endY="12.22"><LineDescRef id="LINE_7"/></Line></Features>
+          <Features><Line startX="-1.105" startY="9.9" endX="-1.105" endY="10.86"><LineDescRef id="LINE_7"/></Line></Features>
+          <Features><Line startX="-1.105" startY="9.9" endX="-3.025" endY="9.9"><LineDescRef id="LINE_7"/></Line></Features>
+          <Features><Line startX="-3.025" startY="9.9" endX="-4.465" endY="11.34"><LineDescRef id="LINE_7"/></Line></Features>
+          <Features><Line startX="-4.465" startY="11.34" endX="-4.465" endY="13.74"><LineDescRef id="LINE_7"/></Line></Features>
+          <Features><Line startX="-4.465" startY="13.74" endX="-3.7" endY="15"><LineDescRef id="LINE_7"/></Line></Features>
+          <Pad><Location x="2.105" y="11.48"/><StandardPrimitiveRef id="PRIM_10"/></Pad>
+          <Pad><Location x="-1.105" y="10.86"/><StandardPrimitiveRef id="PRIM_10"/></Pad>
+          <Pad><Xform rotation="270" mirror="false"/><Location x="-1.105" y="9.9"/><StandardPrimitiveRef id="PRIM_8"/><PinRef componentRef="U1" pin="4"/></Pad>
+          <Pad><Xform rotation="0" mirror="false"/><Location x="-3.7" y="15"/><StandardPrimitiveRef id="PRIM_5"/><PinRef componentRef="J1" pin="4"/></Pad>
+          <Pad><Xform rotation="180" mirror="false"/><Location x="3.075" y="12.22"/><StandardPrimitiveRef id="PRIM_6"/><PinRef componentRef="R1" pin="2"/></Pad>
+        </Set>
+        <Set net="GND_VEE">
+          <Features><Line startX="2.705" startY="4.5" endX="2.82" endY="2.7"><LineDescRef id="LINE_2"/></Line></Features>
+          <Features><Line startX="2.705" startY="4.5" endX="2.95" endY="3.83"><LineDescRef id="LINE_5"/></Line></Features>
+          <Features><Line startX="2.95" startY="3.83" endX="3.25" endY="3.5"><LineDescRef id="LINE_5"/></Line></Features>
+          <Features><Line startX="4.885" startY="-4.02" endX="6.325" endY="-5.46"><LineDescRef id="LINE_7"/></Line></Features>
+          <Features><Line startX="6.325" startY="-5.46" endX="6.4" endY="-6"><LineDescRef id="LINE_7"/></Line></Features>
+          <Features><Line startX="1.4" startY="-9.35" endX="2.12" endY="-8.15"><LineDescRef id="LINE_7"/></Line></Features>
+          <Features><Line startX="2.12" startY="-8.15" endX="2.36" endY="-7.91"><LineDescRef id="LINE_7"/></Line></Features>
+          <Features><Line startX="3.8" startY="-6.47" endX="5.72" endY="-6.47"><LineDescRef id="LINE_7"/></Line></Features>
+          <Features><Line startX="5.72" startY="-6.47" endX="6.4" endY="-6"><LineDescRef id="LINE_7"/></Line></Features>
+          <Features><Line startX="6.565" startY="0.3" endX="6.565" endY="1.5"><LineDescRef id="LINE_7"/></Line></Features>
+          <Features><Line startX="6.565" startY="1.5" endX="5.365" endY="2.7"><LineDescRef id="LINE_7"/></Line></Features>
+          <Features><Line startX="5.365" startY="2.7" endX="2.82" endY="2.7"><LineDescRef id="LINE_7"/></Line></Features>
+          <Pad><Location x="3.25" y="3.5"/><StandardPrimitiveRef id="PRIM_9"/></Pad>
+          <Pad><Location x="4.885" y="-4.02"/><StandardPrimitiveRef id="PRIM_10"/></Pad>
+          <Pad><Location x="2.36" y="-7.91"/><StandardPrimitiveRef id="PRIM_10"/></Pad>
+          <Pad><Location x="3.8" y="-6.47"/><StandardPrimitiveRef id="PRIM_10"/></Pad>
+          <Pad><Location x="6.565" y="0.3"/><StandardPrimitiveRef id="PRIM_10"/></Pad>
+          <Pad><Xform rotation="270" mirror="false"/><Location x="2.705" y="4.5"/><StandardPrimitiveRef id="PRIM_8"/><PinRef componentRef="U1" pin="8"/></Pad>
+          <Pad><Xform rotation="0" mirror="false"/><Location x="1.4" y="-9.35"/><StandardPrimitiveRef id="PRIM_0"/><PinRef componentRef="J2" pin="2"/></Pad>
+          <Pad><Xform rotation="270" mirror="false"/><Location x="6.4" y="-6"/><StandardPrimitiveRef id="PRIM_2"/><PinRef componentRef="C5" pin="2"/></Pad>
+          <Pad><Xform rotation="0" mirror="false"/><Location x="2.82" y="2.7"/><StandardPrimitiveRef id="PRIM_1"/><PinRef componentRef="C8" pin="2"/></Pad>
+        </Set>
+        <Set net="INHIBIT">
+          <Features><Line startX="0.165" startY="9.9" endX="0.165" endY="10.62"><LineDescRef id="LINE_7"/></Line></Features>
+          <Features><Line startX="0.165" startY="10.62" endX="-1.275" endY="12.06"><LineDescRef id="LINE_7"/></Line></Features>
+          <Features><Line startX="-1.275" startY="12.06" endX="-1.575" endY="12.22"><LineDescRef id="LINE_7"/></Line></Features>
+          <Features><Line startX="-0.7" startY="15" endX="-1.42" endY="13.8"><LineDescRef id="LINE_7"/></Line></Features>
+          <Features><Line startX="-1.42" startY="13.8" endX="-1.42" endY="12.84"><LineDescRef id="LINE_7"/></Line></Features>
+          <Features><Line startX="-1.42" startY="12.84" endX="-1.575" endY="12.22"><LineDescRef id="LINE_7"/></Line></Features>
+          <Pad><Xform rotation="270" mirror="false"/><Location x="0.165" y="9.9"/><StandardPrimitiveRef id="PRIM_8"/><PinRef componentRef="U1" pin="3"/></Pad>
+          <Pad><Xform rotation="0" mirror="false"/><Location x="-0.7" y="15"/><StandardPrimitiveRef id="PRIM_5"/><PinRef componentRef="J1" pin="3"/></Pad>
+          <Pad><Xform rotation="180" mirror="false"/><Location x="-1.575" y="12.22"/><StandardPrimitiveRef id="PRIM_6"/><PinRef componentRef="R2" pin="1"/></Pad>
+        </Set>
+        <Set net="KSOURCE">
+          <Features><Line startX="5.08" startY="0" endX="6.4" endY="-1.2"><LineDescRef id="LINE_6"/></Line></Features>
+          <Features><Line startX="6.4" startY="-1.2" endX="6.4" endY="-3.2"><LineDescRef id="LINE_6"/></Line></Features>
+          <Features><Line startX="5.08" startY="0" endX="4.63" endY="-0.8"><LineDescRef id="LINE_3"/></Line></Features>
+          <Features><Line startX="4.63" startY="-0.8" endX="4.33" endY="-1.35"><LineDescRef id="LINE_3"/></Line></Features>
+          <Features><Line startX="4.33" startY="-1.35" endX="3.94" endY="-2.52"><LineDescRef id="LINE_3"/></Line></Features>
+          <Features><Line startX="1.15" startY="-6" endX="1.63" endY="-4.8"><LineDescRef id="LINE_7"/></Line></Features>
+          <Features><Line startX="1.63" startY="-4.8" endX="3.31" endY="-3.12"><LineDescRef id="LINE_7"/></Line></Features>
+          <Features><Line startX="3.31" startY="-3.12" endX="3.94" endY="-2.52"><LineDescRef id="LINE_7"/></Line></Features>
+          <Features><Line startX="4.7" startY="-9.35" endX="3.98" endY="-8.39"><LineDescRef id="LINE_7"/></Line></Features>
+          <Features><Line startX="3.98" startY="-8.39" endX="1.58" endY="-5.99"><LineDescRef id="LINE_7"/></Line></Features>
+          <Features><Line startX="1.58" startY="-5.99" endX="1.15" endY="-6"><LineDescRef id="LINE_7"/></Line></Features>
+          <Features><Line startX="-2.685" startY="-4.08" endX="-0.765" endY="-4.08"><LineDescRef id="LINE_7"/></Line></Features>
+          <Features><Line startX="-0.765" startY="-4.08" endX="0.675" endY="-5.52"><LineDescRef id="LINE_7"/></Line></Features>
+          <Features><Line startX="0.675" startY="-5.52" endX="1.15" endY="-6"><LineDescRef id="LINE_7"/></Line></Features>
+          <Pad><Location x="-2.685" y="-4.08"/><StandardPrimitiveRef id="PRIM_10"/></Pad>
+          <Pad><Xform rotation="0" mirror="false"/><Location x="4.7" y="-9.35"/><StandardPrimitiveRef id="PRIM_0"/><PinRef componentRef="J2" pin="3"/></Pad>
+          <Pad><Xform rotation="0" mirror="false"/><Location x="5.08" y="0"/><StandardPrimitiveRef id="PRIM_4"/><PinRef componentRef="J3" pin="2"/></Pad>
+          <Pad><Xform rotation="270" mirror="false"/><Location x="6.4" y="-3.2"/><StandardPrimitiveRef id="PRIM_2"/><PinRef componentRef="C5" pin="1"/></Pad>
+          <Pad><Xform rotation="0" mirror="false"/><Location x="1.15" y="-6"/><StandardPrimitiveRef id="PRIM_3"/><PinRef componentRef="C6" pin="2"/></Pad>
+          <Pad><Xform rotation="0" mirror="false"/><Location x="3.94" y="-2.52"/><StandardPrimitiveRef id="PRIM_2"/><PinRef componentRef="C7" pin="2"/></Pad>
+        </Set>
+        <Set net="OUT">
+          <Features><Line startX="0.165" startY="4.5" endX="0.165" endY="3.55"><LineDescRef id="LINE_3"/></Line></Features>
+          <Features><Line startX="0.165" startY="3.55" endX="-0.45" endY="3.15"><LineDescRef id="LINE_3"/></Line></Features>
+          <Features><Line startX="-0.45" startY="3.15" endX="-0.45" endY="2.375"><LineDescRef id="LINE_3"/></Line></Features>
+          <Features><Line startX="-0.45" startY="2.375" endX="-1.65" endY="2.98"><LineDescRef id="LINE_2"/></Line></Features>
+          <Pad><Location x="-1.65" y="2.98"/><StandardPrimitiveRef id="PRIM_9"/></Pad>
+          <Pad><Location x="-3.525" y="4.8"/><StandardPrimitiveRef id="PRIM_9"/></Pad>
+          <Pad><Xform rotation="270" mirror="false"/><Location x="0.165" y="4.5"/><StandardPrimitiveRef id="PRIM_8"/><PinRef componentRef="U1" pin="6"/></Pad>
+          <Pad><Xform rotation="180" mirror="false"/><Location x="-0.45" y="2.375"/><StandardPrimitiveRef id="PRIM_2"/><PinRef componentRef="RON" pin="1"/></Pad>
+          <Pad><Xform rotation="0" mirror="false"/><Location x="-3.525" y="4.8"/><StandardPrimitiveRef id="PRIM_6"/><PinRef componentRef="ROFF" pin="2"/></Pad>
+        </Set>
+        <Set net="PWM">
+          <Features><Line startX="2.3" startY="15" endX="3.02" endY="13.8"><LineDescRef id="LINE_7"/></Line></Features>
+          <Features><Line startX="3.02" startY="13.8" endX="3.5" endY="13.8"><LineDescRef id="LINE_7"/></Line></Features>
+          <Features><Line startX="3.5" startY="13.8" endX="4.46" endY="12.84"><LineDescRef id="LINE_7"/></Line></Features>
+          <Features><Line startX="4.46" startY="12.84" endX="4.725" endY="12.22"><LineDescRef id="LINE_7"/></Line></Features>
+          <Features><Line startX="1.435" startY="9.9" endX="1.195" endY="10.62"><LineDescRef id="LINE_7"/></Line></Features>
+          <Features><Line startX="1.195" startY="10.62" endX="1.195" endY="12.54"><LineDescRef id="LINE_7"/></Line></Features>
+          <Features><Line startX="1.195" startY="12.54" endX="2.155" endY="13.5"><LineDescRef id="LINE_7"/></Line></Features>
+          <Features><Line startX="2.155" startY="13.5" endX="3.835" endY="13.5"><LineDescRef id="LINE_7"/></Line></Features>
+          <Features><Line startX="3.835" startY="13.5" endX="4.555" endY="12.78"><LineDescRef id="LINE_7"/></Line></Features>
+          <Features><Line startX="4.555" startY="12.78" endX="4.725" endY="12.22"><LineDescRef id="LINE_7"/></Line></Features>
+          <Pad><Xform rotation="270" mirror="false"/><Location x="1.435" y="9.9"/><StandardPrimitiveRef id="PRIM_8"/><PinRef componentRef="U1" pin="2"/></Pad>
+          <Pad><Xform rotation="0" mirror="false"/><Location x="2.3" y="15"/><StandardPrimitiveRef id="PRIM_5"/><PinRef componentRef="J1" pin="2"/></Pad>
+          <Pad><Xform rotation="180" mirror="false"/><Location x="4.725" y="12.22"/><StandardPrimitiveRef id="PRIM_6"/><PinRef componentRef="R1" pin="1"/></Pad>
+        </Set>
+        <Set net="VCC1">
+          <Features><Line startX="2.705" startY="9.9" endX="2.465" endY="9.66"><LineDescRef id="LINE_7"/></Line></Features>
+          <Features><Line startX="-2.185" startY="10.76" endX="-3.145" endY="11.72"><LineDescRef id="LINE_7"/></Line></Features>
+          <Features><Line startX="-3.145" startY="11.72" endX="-3.225" endY="12.22"><LineDescRef id="LINE_7"/></Line></Features>
+          <Features><Line startX="2.705" startY="9.9" endX="2.945" endY="10.62"><LineDescRef id="LINE_7"/></Line></Features>
+          <Features><Line startX="2.945" startY="10.62" endX="5.345" endY="10.62"><LineDescRef id="LINE_7"/></Line></Features>
+          <Features><Line startX="5.345" startY="10.62" endX="5.825" endY="11.1"><LineDescRef id="LINE_7"/></Line></Features>
+          <Features><Line startX="5.825" startY="11.1" endX="5.825" endY="13.74"><LineDescRef id="LINE_7"/></Line></Features>
+          <Features><Line startX="5.825" startY="13.74" endX="5.3" endY="15"><LineDescRef id="LINE_7"/></Line></Features>
+          <Pad><Location x="2.465" y="9.66"/><StandardPrimitiveRef id="PRIM_10"/></Pad>
+          <Pad><Location x="-2.185" y="10.76"/><StandardPrimitiveRef id="PRIM_10"/></Pad>
+          <Pad><Xform rotation="270" mirror="false"/><Location x="2.705" y="9.9"/><StandardPrimitiveRef id="PRIM_8"/><PinRef componentRef="U1" pin="1"/></Pad>
+          <Pad><Xform rotation="0" mirror="false"/><Location x="5.3" y="15"/><StandardPrimitiveRef id="PRIM_5"/><PinRef componentRef="J1" pin="1"/></Pad>
+          <Pad><Xform rotation="180" mirror="false"/><Location x="-3.225" y="12.22"/><StandardPrimitiveRef id="PRIM_6"/><PinRef componentRef="R2" pin="2"/></Pad>
+        </Set>
+        <Set net="VPOS">
+          <Features><Line startX="-1.105" startY="4.5" endX="-1.6" endY="4.5"><LineDescRef id="LINE_3"/></Line></Features>
+          <Features><Line startX="-1.9" startY="-9.35" endX="-1.66" endY="-8.15"><LineDescRef id="LINE_7"/></Line></Features>
+          <Features><Line startX="-1.66" startY="-8.15" endX="-1.66" endY="-7.19"><LineDescRef id="LINE_7"/></Line></Features>
+          <Features><Line startX="-1.66" startY="-7.19" endX="-1.65" endY="-6"><LineDescRef id="LINE_7"/></Line></Features>
+          <Features><Line startX="-1.465" startY="-5.04" endX="-1.65" endY="-6"><LineDescRef id="LINE_7"/></Line></Features>
+          <Pad><Location x="-1.6" y="4.5"/><StandardPrimitiveRef id="PRIM_9"/></Pad>
+          <Pad><Location x="-1.465" y="-5.04"/><StandardPrimitiveRef id="PRIM_10"/></Pad>
+          <Pad><Xform rotation="270" mirror="false"/><Location x="-1.105" y="4.5"/><StandardPrimitiveRef id="PRIM_8"/><PinRef componentRef="U1" pin="5"/></Pad>
+          <Pad><Xform rotation="0" mirror="false"/><Location x="-1.9" y="-9.35"/><StandardPrimitiveRef id="PRIM_0"/><PinRef componentRef="J2" pin="1"/></Pad>
+          <Pad><Xform rotation="0" mirror="false"/><Location x="-1.65" y="-6"/><StandardPrimitiveRef id="PRIM_3"/><PinRef componentRef="C6" pin="1"/></Pad>
+        </Set>
+      </LayerFeature>
+      <LayerFeature layerRef="In1.Cu">
+        <Set net="GATE">
+          <Pad><Location x="-2.955" y="-5.52"/><StandardPrimitiveRef id="PRIM_10"/></Pad>
+          <Pad><Xform rotation="0" mirror="false"/><Location x="0" y="0"/><StandardPrimitiveRef id="PRIM_4"/><PinRef componentRef="J3" pin="1"/></Pad>
+        </Set>
+        <Set net="GND_LOGIC">
+          <Pad><Location x="2.105" y="11.48"/><StandardPrimitiveRef id="PRIM_10"/></Pad>
+          <Pad><Location x="-1.105" y="10.86"/><StandardPrimitiveRef id="PRIM_10"/></Pad>
+        </Set>
+        <Set net="GND_VEE">
+          <Features><Line startX="2.36" startY="-7.91" endX="3.8" endY="-6.47"><LineDescRef id="LINE_7"/></Line></Features>
+          <Pad><Location x="3.25" y="3.5"/><StandardPrimitiveRef id="PRIM_9"/></Pad>
+          <Pad><Location x="4.885" y="-4.02"/><StandardPrimitiveRef id="PRIM_10"/></Pad>
+          <Pad><Location x="2.36" y="-7.91"/><StandardPrimitiveRef id="PRIM_10"/></Pad>
+          <Pad><Location x="3.8" y="-6.47"/><StandardPrimitiveRef id="PRIM_10"/></Pad>
+          <Pad><Location x="6.565" y="0.3"/><StandardPrimitiveRef id="PRIM_10"/></Pad>
+        </Set>
+        <Set net="KSOURCE">
+          <Pad><Location x="-2.685" y="-4.08"/><StandardPrimitiveRef id="PRIM_10"/></Pad>
+          <Pad><Xform rotation="0" mirror="false"/><Location x="5.08" y="0"/><StandardPrimitiveRef id="PRIM_4"/><PinRef componentRef="J3" pin="2"/></Pad>
+        </Set>
+        <Set net="OUT">
+          <Features><Line startX="-1.65" startY="2.98" endX="-3.525" endY="4.8"><LineDescRef id="LINE_3"/></Line></Features>
+          <Pad><Location x="-1.65" y="2.98"/><StandardPrimitiveRef id="PRIM_9"/></Pad>
+          <Pad><Location x="-3.525" y="4.8"/><StandardPrimitiveRef id="PRIM_9"/></Pad>
+        </Set>
+        <Set net="VCC1">
+          <Pad><Location x="2.465" y="9.66"/><StandardPrimitiveRef id="PRIM_10"/></Pad>
+          <Pad><Location x="-2.185" y="10.76"/><StandardPrimitiveRef id="PRIM_10"/></Pad>
+        </Set>
+        <Set net="VPOS">
+          <Pad><Location x="-1.6" y="4.5"/><StandardPrimitiveRef id="PRIM_9"/></Pad>
+          <Pad><Location x="-1.465" y="-5.04"/><StandardPrimitiveRef id="PRIM_10"/></Pad>
+        </Set>
+      </LayerFeature>
+      <LayerFeature layerRef="In2.Cu">
+        <Set net="GATE">
+          <Pad><Location x="-2.955" y="-5.52"/><StandardPrimitiveRef id="PRIM_10"/></Pad>
+          <Pad><Xform rotation="0" mirror="false"/><Location x="0" y="0"/><StandardPrimitiveRef id="PRIM_4"/><PinRef componentRef="J3" pin="1"/></Pad>
+        </Set>
+        <Set net="GND_LOGIC">
+          <Pad><Location x="2.105" y="11.48"/><StandardPrimitiveRef id="PRIM_10"/></Pad>
+          <Pad><Location x="-1.105" y="10.86"/><StandardPrimitiveRef id="PRIM_10"/></Pad>
+        </Set>
+        <Set net="GND_VEE">
+          <Pad><Location x="3.25" y="3.5"/><StandardPrimitiveRef id="PRIM_9"/></Pad>
+          <Pad><Location x="4.885" y="-4.02"/><StandardPrimitiveRef id="PRIM_10"/></Pad>
+          <Pad><Location x="2.36" y="-7.91"/><StandardPrimitiveRef id="PRIM_10"/></Pad>
+          <Pad><Location x="3.8" y="-6.47"/><StandardPrimitiveRef id="PRIM_10"/></Pad>
+          <Pad><Location x="6.565" y="0.3"/><StandardPrimitiveRef id="PRIM_10"/></Pad>
+        </Set>
+        <Set net="KSOURCE">
+          <Pad><Location x="-2.685" y="-4.08"/><StandardPrimitiveRef id="PRIM_10"/></Pad>
+          <Pad><Xform rotation="0" mirror="false"/><Location x="5.08" y="0"/><StandardPrimitiveRef id="PRIM_4"/><PinRef componentRef="J3" pin="2"/></Pad>
+        </Set>
+        <Set net="OUT">
+          <Pad><Location x="-1.65" y="2.98"/><StandardPrimitiveRef id="PRIM_9"/></Pad>
+          <Pad><Location x="-3.525" y="4.8"/><StandardPrimitiveRef id="PRIM_9"/></Pad>
+        </Set>
+        <Set net="VCC1">
+          <Pad><Location x="2.465" y="9.66"/><StandardPrimitiveRef id="PRIM_10"/></Pad>
+          <Pad><Location x="-2.185" y="10.76"/><StandardPrimitiveRef id="PRIM_10"/></Pad>
+        </Set>
+        <Set net="VPOS">
+          <Pad><Location x="-1.6" y="4.5"/><StandardPrimitiveRef id="PRIM_9"/></Pad>
+          <Pad><Location x="-1.465" y="-5.04"/><StandardPrimitiveRef id="PRIM_10"/></Pad>
+        </Set>
+      </LayerFeature>
+      <LayerFeature layerRef="B.Cu">
+        <Set net="GATE">
+          <Features><Line startX="0" startY="0" endX="0" endY="-1.65"><LineDescRef id="LINE_10"/></Line></Features>
+          <Features><Line startX="0" startY="-1.65" endX="0.635" endY="-2.32"><LineDescRef id="LINE_10"/></Line></Features>
+          <Features><Line startX="0.635" startY="-2.32" endX="0.635" endY="-3.3"><LineDescRef id="LINE_10"/></Line></Features>
+          <Features><Line startX="-2.475" startY="-6" endX="-2.955" endY="-5.52"><LineDescRef id="LINE_7"/></Line></Features>
+          <Pad><Location x="-2.955" y="-5.52"/><StandardPrimitiveRef id="PRIM_10"/></Pad>
+          <Pad><Xform rotation="180" mirror="true"/><Location x="-2.475" y="-6"/><StandardPrimitiveRef id="PRIM_6"/><PinRef componentRef="RGS" pin="1"/></Pad>
+          <Pad><Xform rotation="0" mirror="true"/><Location x="0.635" y="-3.3"/><StandardPrimitiveRef id="PRIM_7"/><PinRef componentRef="D2" pin="1"/></Pad>
+          <Pad><Xform rotation="0" mirror="false"/><Location x="0" y="0"/><StandardPrimitiveRef id="PRIM_4"/><PinRef componentRef="J3" pin="1"/></Pad>
+        </Set>
+        <Set net="GND_LOGIC">
+          <Features><Line startX="1.625" startY="11" endX="2.105" endY="11.48"><LineDescRef id="LINE_7"/></Line></Features>
+          <Features><Line startX="-1.105" startY="10.86" endX="-1.105" endY="12.06"><LineDescRef id="LINE_7"/></Line></Features>
+          <Features><Line startX="-1.105" startY="12.06" endX="-0.865" endY="12.3"><LineDescRef id="LINE_7"/></Line></Features>
+          <Features><Line startX="-0.865" startY="12.3" endX="0.815" endY="12.3"><LineDescRef id="LINE_7"/></Line></Features>
+          <Features><Line startX="0.815" startY="12.3" endX="1.535" endY="11.58"><LineDescRef id="LINE_7"/></Line></Features>
+          <Features><Line startX="1.535" startY="11.58" endX="1.625" endY="11"><LineDescRef id="LINE_7"/></Line></Features>
+          <Pad><Location x="2.105" y="11.48"/><StandardPrimitiveRef id="PRIM_10"/></Pad>
+          <Pad><Location x="-1.105" y="10.86"/><StandardPrimitiveRef id="PRIM_10"/></Pad>
+          <Pad><Xform rotation="0" mirror="true"/><Location x="1.625" y="11"/><StandardPrimitiveRef id="PRIM_6"/><PinRef componentRef="C1" pin="2"/></Pad>
+        </Set>
+        <Set net="GND_VEE">
+          <Features><Line startX="3.25" startY="3.5" endX="3.8" endY="3.425"><LineDescRef id="LINE_8"/></Line></Features>
+          <Features><Line startX="3.8" startY="3.425" endX="5.08" endY="3.425"><LineDescRef id="LINE_8"/></Line></Features>
+          <Features><Line startX="3.25" startY="3.5" endX="2.53" endY="3.65"><LineDescRef id="LINE_1"/></Line></Features>
+          <Features><Line startX="2.53" startY="3.65" endX="1.625" endY="4.4"><LineDescRef id="LINE_1"/></Line></Features>
+          <Features><Line startX="1.625" startY="4.4" endX="1.625" endY="2.4"><LineDescRef id="LINE_1"/></Line></Features>
+          <Features><Line startX="4.165" startY="-3.3" endX="4.885" endY="-4.02"><LineDescRef id="LINE_7"/></Line></Features>
+          <Features><Line startX="4.165" startY="-3.3" endX="4.885" endY="-2.58"><LineDescRef id="LINE_7"/></Line></Features>
+          <Features><Line startX="4.885" startY="-2.58" endX="5.605" endY="-2.58"><LineDescRef id="LINE_7"/></Line></Features>
+          <Features><Line startX="5.605" startY="-2.58" endX="6.565" endY="-1.62"><LineDescRef id="LINE_7"/></Line></Features>
+          <Features><Line startX="6.565" startY="-1.62" endX="6.565" endY="0.3"><LineDescRef id="LINE_7"/></Line></Features>
+          <Pad><Location x="3.25" y="3.5"/><StandardPrimitiveRef id="PRIM_9"/></Pad>
+          <Pad><Location x="4.885" y="-4.02"/><StandardPrimitiveRef id="PRIM_10"/></Pad>
+          <Pad><Location x="2.36" y="-7.91"/><StandardPrimitiveRef id="PRIM_10"/></Pad>
+          <Pad><Location x="3.8" y="-6.47"/><StandardPrimitiveRef id="PRIM_10"/></Pad>
+          <Pad><Location x="6.565" y="0.3"/><StandardPrimitiveRef id="PRIM_10"/></Pad>
+          <Pad><Xform rotation="0" mirror="true"/><Location x="4.165" y="-3.3"/><StandardPrimitiveRef id="PRIM_7"/><PinRef componentRef="D2" pin="2"/></Pad>
+          <Pad><Xform rotation="0" mirror="true"/><Location x="1.625" y="4.4"/><StandardPrimitiveRef id="PRIM_6"/><PinRef componentRef="C2" pin="2"/></Pad>
+          <Pad><Xform rotation="0" mirror="true"/><Location x="1.625" y="2.4"/><StandardPrimitiveRef id="PRIM_6"/><PinRef componentRef="C3" pin="2"/></Pad>
+          <Pad><Xform rotation="90" mirror="true"/><Location x="5.08" y="3.425"/><StandardPrimitiveRef id="PRIM_6"/><PinRef componentRef="C4" pin="2"/></Pad>
+        </Set>
+        <Set net="KSOURCE">
+          <Features><Line startX="5.08" startY="1.775" endX="5.08" endY="0"><LineDescRef id="LINE_9"/></Line></Features>
+          <Features><Line startX="-4.125" startY="-6" endX="-3.885" endY="-5.52"><LineDescRef id="LINE_7"/></Line></Features>
+          <Features><Line startX="-3.885" startY="-5.52" endX="-3.885" endY="-5.28"><LineDescRef id="LINE_7"/></Line></Features>
+          <Features><Line startX="-3.885" startY="-5.28" endX="-2.685" endY="-4.08"><LineDescRef id="LINE_7"/></Line></Features>
+          <Pad><Location x="-2.685" y="-4.08"/><StandardPrimitiveRef id="PRIM_10"/></Pad>
+          <Pad><Xform rotation="180" mirror="true"/><Location x="-4.125" y="-6"/><StandardPrimitiveRef id="PRIM_6"/><PinRef componentRef="RGS" pin="2"/></Pad>
+          <Pad><Xform rotation="90" mirror="true"/><Location x="5.08" y="1.775"/><StandardPrimitiveRef id="PRIM_6"/><PinRef componentRef="C4" pin="1"/></Pad>
+          <Pad><Xform rotation="0" mirror="false"/><Location x="5.08" y="0"/><StandardPrimitiveRef id="PRIM_4"/><PinRef componentRef="J3" pin="2"/></Pad>
+        </Set>
+        <Set net="OUT">
+          <Pad><Location x="-1.65" y="2.98"/><StandardPrimitiveRef id="PRIM_9"/></Pad>
+          <Pad><Location x="-3.525" y="4.8"/><StandardPrimitiveRef id="PRIM_9"/></Pad>
+        </Set>
+        <Set net="VCC1">
+          <Features><Line startX="2.465" startY="9.66" endX="0.785" endY="9.66"><LineDescRef id="LINE_7"/></Line></Features>
+          <Features><Line startX="0.785" startY="9.66" endX="0.065" endY="10.38"><LineDescRef id="LINE_7"/></Line></Features>
+          <Features><Line startX="0.065" startY="10.38" endX="-0.025" endY="11"><LineDescRef id="LINE_7"/></Line></Features>
+          <Features><Line startX="-0.025" startY="11" endX="-0.265" endY="10.52"><LineDescRef id="LINE_7"/></Line></Features>
+          <Features><Line startX="-0.265" startY="10.52" endX="-0.745" endY="10.04"><LineDescRef id="LINE_7"/></Line></Features>
+          <Features><Line startX="-0.745" startY="10.04" endX="-1.465" endY="10.04"><LineDescRef id="LINE_7"/></Line></Features>
+          <Features><Line startX="-1.465" startY="10.04" endX="-2.185" endY="10.76"><LineDescRef id="LINE_7"/></Line></Features>
+          <Pad><Location x="2.465" y="9.66"/><StandardPrimitiveRef id="PRIM_10"/></Pad>
+          <Pad><Location x="-2.185" y="10.76"/><StandardPrimitiveRef id="PRIM_10"/></Pad>
+          <Pad><Xform rotation="0" mirror="true"/><Location x="-0.025" y="11"/><StandardPrimitiveRef id="PRIM_6"/><PinRef componentRef="C1" pin="1"/></Pad>
+        </Set>
+        <Set net="VPOS">
+          <Features><Line startX="-1.6" startY="4.5" endX="-0.025" endY="4.4"><LineDescRef id="LINE_1"/></Line></Features>
+          <Features><Line startX="-0.025" startY="4.4" endX="-0.025" endY="2.4"><LineDescRef id="LINE_1"/></Line></Features>
+          <Features><Line startX="-0.025" startY="2.4" endX="-0.505" endY="1.92"><LineDescRef id="LINE_7"/></Line></Features>
+          <Features><Line startX="-0.505" startY="1.92" endX="-0.985" endY="1.92"><LineDescRef id="LINE_7"/></Line></Features>
+          <Features><Line startX="-0.985" startY="1.92" endX="-1.705" endY="1.2"><LineDescRef id="LINE_7"/></Line></Features>
+          <Features><Line startX="-1.705" startY="1.2" endX="-1.705" endY="-4.8"><LineDescRef id="LINE_7"/></Line></Features>
+          <Features><Line startX="-1.705" startY="-4.8" endX="-1.465" endY="-5.04"><LineDescRef id="LINE_7"/></Line></Features>
+          <Pad><Location x="-1.6" y="4.5"/><StandardPrimitiveRef id="PRIM_9"/></Pad>
+          <Pad><Location x="-1.465" y="-5.04"/><StandardPrimitiveRef id="PRIM_10"/></Pad>
+          <Pad><Xform rotation="0" mirror="true"/><Location x="-0.025" y="4.4"/><StandardPrimitiveRef id="PRIM_6"/><PinRef componentRef="C2" pin="1"/></Pad>
+          <Pad><Xform rotation="0" mirror="true"/><Location x="-0.025" y="2.4"/><StandardPrimitiveRef id="PRIM_6"/><PinRef componentRef="C3" pin="1"/></Pad>
+        </Set>
+      </LayerFeature>
+      <LayerFeature layerRef="SILK_TOP">
+        <Set>
+          <Features><Polyline>
+            <PolyBegin x="3.449706" y="9.78"/>
+            <PolyStepSegment x="3.52" y="9.850294"/>
+            <PolyStepSegment x="3.52" y="9.949706"/>
+            <PolyStepSegment x="3.449706" y="10.02"/>
+            <PolyStepSegment x="3.350294" y="10.02"/>
+            <PolyStepSegment x="3.28" y="9.949706"/>
+            <PolyStepSegment x="3.28" y="9.850294"/>
+            <PolyStepSegment x="3.350294" y="9.78"/>
+            <PolyStepSegment x="3.449706" y="9.78"/>
+            <LineDescRef id="LINE_11"/>
+          </Polyline></Features>
+          <Features><Polyline>
+            <PolyBegin x="-5.18" y="-1.27"/>
+            <PolyStepSegment x="-3.52" y="-1.27"/>
+            <LineDescRef id="LINE_11"/>
+          </Polyline></Features>
+          <Features><Polyline>
+            <PolyBegin x="5.43" y="16.823848"/>
+            <PolyStepSegment x="5.353848" y="16.9"/>
+            <PolyStepSegment x="5.246152" y="16.9"/>
+            <PolyStepSegment x="5.17" y="16.823848"/>
+            <PolyStepSegment x="5.17" y="16.716152"/>
+            <PolyStepSegment x="5.246152" y="16.64"/>
+            <PolyStepSegment x="5.353848" y="16.64"/>
+            <PolyStepSegment x="5.43" y="16.716152"/>
+            <PolyStepSegment x="5.43" y="16.823848"/>
+            <LineDescRef id="LINE_11"/>
+          </Polyline></Features>
+          <Features><Polyline>
+            <PolyBegin x="-3.12" y="-9.296152"/>
+            <PolyStepSegment x="-3.196152" y="-9.22"/>
+            <PolyStepSegment x="-3.303848" y="-9.22"/>
+            <PolyStepSegment x="-3.38" y="-9.296152"/>
+            <PolyStepSegment x="-3.38" y="-9.403848"/>
+            <PolyStepSegment x="-3.303848" y="-9.48"/>
+            <PolyStepSegment x="-3.196152" y="-9.48"/>
+            <PolyStepSegment x="-3.12" y="-9.403848"/>
+            <PolyStepSegment x="-3.12" y="-9.296152"/>
+            <LineDescRef id="LINE_11"/>
+          </Polyline></Features>
+          <Features><Polyline>
+            <PolyBegin x="-0.83" y="-1.570294"/>
+            <PolyStepSegment x="-0.900294" y="-1.5"/>
+            <PolyStepSegment x="-0.999706" y="-1.5"/>
+            <PolyStepSegment x="-1.07" y="-1.570294"/>
+            <PolyStepSegment x="-1.07" y="-1.669706"/>
+            <PolyStepSegment x="-0.999706" y="-1.74"/>
+            <PolyStepSegment x="-0.900294" y="-1.74"/>
+            <PolyStepSegment x="-0.83" y="-1.669706"/>
+            <PolyStepSegment x="-0.83" y="-1.570294"/>
+            <LineDescRef id="LINE_11"/>
+          </Polyline></Features>
+        </Set>
+      </LayerFeature>
+      <LayerFeature layerRef="SILK_BOTTOM">
+        <Set>
+          <Features><Polyline>
+            <PolyBegin x="1.82" y="-2.47"/>
+            <PolyStepSegment x="1.82" y="-4.13"/>
+            <LineDescRef id="LINE_11"/>
+          </Polyline></Features>
+        </Set>
+      </LayerFeature>
+      <LayerFeature layerRef="DRILL_1_4">
+        <Set>
+          <Hole name="V34" diameter="0.3" platingStatus="VIA" plusTol="0" minusTol="0" x="-1.65" y="2.98"/>
+          <Hole name="V35" diameter="0.3" platingStatus="VIA" plusTol="0" minusTol="0" x="-3.525" y="4.8"/>
+          <Hole name="V42" diameter="0.3" platingStatus="VIA" plusTol="0" minusTol="0" x="3.25" y="3.5"/>
+          <Hole name="V47" diameter="0.3" platingStatus="VIA" plusTol="0" minusTol="0" x="-1.6" y="4.5"/>
+          <Hole name="V48" diameter="0.25" platingStatus="VIA" plusTol="0" minusTol="0" x="2.105" y="11.48"/>
+          <Hole name="V49" diameter="0.25" platingStatus="VIA" plusTol="0" minusTol="0" x="2.465" y="9.66"/>
+          <Hole name="V50" diameter="0.25" platingStatus="VIA" plusTol="0" minusTol="0" x="-1.105" y="10.86"/>
+          <Hole name="V51" diameter="0.25" platingStatus="VIA" plusTol="0" minusTol="0" x="-2.955" y="-5.52"/>
+          <Hole name="V52" diameter="0.25" platingStatus="VIA" plusTol="0" minusTol="0" x="-2.185" y="10.76"/>
+          <Hole name="V53" diameter="0.25" platingStatus="VIA" plusTol="0" minusTol="0" x="4.885" y="-4.02"/>
+          <Hole name="V54" diameter="0.25" platingStatus="VIA" plusTol="0" minusTol="0" x="-2.685" y="-4.08"/>
+          <Hole name="V55" diameter="0.25" platingStatus="VIA" plusTol="0" minusTol="0" x="2.36" y="-7.91"/>
+          <Hole name="V56" diameter="0.25" platingStatus="VIA" plusTol="0" minusTol="0" x="3.8" y="-6.47"/>
+          <Hole name="V57" diameter="0.25" platingStatus="VIA" plusTol="0" minusTol="0" x="6.565" y="0.3"/>
+          <Hole name="V58" diameter="0.25" platingStatus="VIA" plusTol="0" minusTol="0" x="-1.465" y="-5.04"/>
+          <Hole name="13-1" diameter="1.4" platingStatus="PLATED" plusTol="0" minusTol="0" x="0" y="0"/>
+          <Hole name="13-2" diameter="1.4" platingStatus="PLATED" plusTol="0" minusTol="0" x="5.08" y="0"/>
+        </Set>
+      </LayerFeature>
+      </Step>
+    </CadData>
+  </Ecad>
+</IPC-2581>

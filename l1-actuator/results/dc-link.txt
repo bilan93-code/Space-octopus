@@ -1,0 +1,2 @@
+Link 10.778 Arms equivalent: max modeled capacitor current 4.497 Arms (1.499 A/cap equal, 2.249 A/cap 50% share), capacitive ripple 0.030 V p-p, excludes ESR/ESL.
+Link 12.000 Arms equivalent: max modeled capacitor current 5.084 Arms (1.695 A/cap equal, 2.542 A/cap 50% share), capacitive ripple 0.034 V p-p, excludes ESR/ESL.

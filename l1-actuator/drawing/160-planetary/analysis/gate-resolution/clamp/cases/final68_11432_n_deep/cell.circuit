@@ -1,0 +1,46 @@
+runmat 0.7
+std 1
+// Analysis-only ports expose differential waveforms at the transistor die and shunt.
+circuit switching_cell {
+    root = main
+    part "HALFBRIDGE_MODEL" = {
+        category = integrated_circuit, prefix = "U", package = "SOIC14",
+        manufacturer = "Project", description = "Simulation-only model of one drive leg",
+        spice = { library = "cell.lib", model = switchcell, nodes = [BUS,CMD,CMDH,VGSLO,VGSHI,VSH,CSA,RET,POWER] },
+        pins = [
+            { name = BUS, pad = "1", type = passive }, { name = CMD, pad = "2", type = passive },
+            { name = CMDH, pad = "3", type = passive }, { name = VGSLO, pad = "4", type = passive },
+            { name = VGSHI, pad = "5", type = passive }, { name = VSH, pad = "6", type = passive },
+            { name = CSA, pad = "7", type = passive }, { name = RET, pad = "8", type = passive }, { name = POWER, pad = "9", type = passive }
+        ]
+    }
+    sheet main {
+        component U1 = { part = "HALFBRIDGE_MODEL" }
+        net BUS = { power_flag = true }
+        net GND = { power_flag = true }
+        port CMD : passive
+        port CMDH : passive
+        port VGSLO : passive
+        port VGSHI : passive
+        port VSH : passive
+        port CSA : passive
+        port POWER : passive
+        connect = [net.BUS, U1.BUS]
+        connect = [net.CMD, port.CMD, U1.CMD]
+        connect = [net.CMDH, port.CMDH, U1.CMDH]
+        connect = [net.VGSLO, port.VGSLO, U1.VGSLO]
+        connect = [net.VGSHI, port.VGSHI, U1.VGSHI]
+        connect = [net.VSH, port.VSH, U1.VSH]
+        connect = [net.CSA, port.CSA, U1.CSA]
+        connect = [net.POWER, port.POWER, U1.POWER]
+        connect = [net.GND, U1.RET]
+    }
+    simulation switching {
+        sheet = main
+        source BUS = { p = net.BUS, dc = 54 V }
+        source LOW = { p = net.CMD, dc = 0 V }
+        source HIGH = { p = net.CMDH, dc = 0 V }
+        analysis edge = tran { stop = 20.5 us, step = 1 ns, max_step = 1 ns }
+        probe = [net.VGSHI,net.VGSLO,net.VSH]
+    }
+}

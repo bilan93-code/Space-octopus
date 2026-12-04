@@ -1,0 +1,50 @@
+* Clean-sheet representative switching cell for the RunMat native SPICE engine.
+* Pin order: supply, PWM command, low-FET Vds, low-FET Vgs, high-FET Vgs,
+* raw shunt voltage, emulated CSA output, return, terminal instantaneous power.
+.subckt switchcell BUS CMD VDSLO VGSLO VGSHI VSH CSA RET POWER
+* Phase inductance sustains current during this single commutation.
+ILOAD BUS SW DC 20.000
+* Bus, package and return nodes have distinct parasitic inductances.
+RBUS BUS BPRE 30m
+LBUS BPRE DH 65n
+RHD DH DHINT 5.65m
+MHI DHINT GHI SHI SHI DMOS L=1u W=1u
+DHI SHI DHINT DBODY
+CGSH GHI SHI 2.967n
+CGDH GHI DHINT 0.2250n
+CDSH DHINT SHI 0.547n
+LSH SHI SW 8n
+* Gate driver off-state pulldown referred to SH at the switch node.
+RGIH GHI GHPIN 2.6
+RHOFF GHPIN GHLEAD 5.2
+CADDH GHPIN SW 4.7n
+LGH GHLEAD SW 65n
+* Active low-side driver is a bidirectional, current-limited voltage follower.
+BOUT SEXT OUT I={limit((V(CMD,RET)-V(OUT,SEXT))/1,-0.300,0.050)}
+RWEAK OUT SEXT 10meg
+LGATE OUT GF 65n
+RGATE GF GLPIN 4.7
+RGIL GLPIN GLO 2.6
+CADDL GLPIN SEXT 4.7n
+RBL GLO SL 47k
+CGSL GLO SL 2.967n
+CGDL GLO DL 0.2250n
+CDSL DL SL 0.547n
+RLD SW DL 5.65m
+MLO DL GLO SL SL DMOS L=1u W=1u
+DLO SL DL DBODY
+LSL SL SEXT 8n
+RSH SEXT RET 10m
+* Ideal differential monitors, with reference at RET.
+EDS VDSLO RET SW SEXT 1
+EGS VGSLO RET GLO SL 1
+EH VGSHI RET GHI SHI 1
+ES VSH RET SEXT RET 1
+BPOWER POWER RET V={V(SW,SEXT)*V(SEXT,RET)/0.01}
+* Simplified 5 V/V bipolar CSA with 54 ns pole fitted to 250 ns typical 1 percent settling.
+BCS CRAW RET V={limit(1.65+5*V(SEXT,RET),0.05,3.25)}
+RF CRAW CSA 1k
+CF CSA RET 54p
+.model DMOS NMOS(level=1 vto=2.7 kp=186 lambda=0)
+.model DBODY D(is=1n n=1.4 rs=3m tt=30n)
+.ends switchcell

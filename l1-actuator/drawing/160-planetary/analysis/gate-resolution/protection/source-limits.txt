@@ -1,0 +1,7 @@
+Three carrier CB1..3 at 42 V: 1.244 J nominal, 1.492 J at +20% C.
+Three carrier CB1..3 at 48 V: 1.624 J nominal, 1.949 J at +20% C.
+Three carrier CB1..3 at 54 V: 2.056 J nominal, 2.467 J at +20% C.
+Illustrative ceiling 100A after an already measured 47.602A crossing: required L >=1390.4nH at 1397ns interval (54V/25mohm); purely resistive steady bound R>=0.540ohm.
+Illustrative ceiling 200A after an already measured 47.602A crossing: required L >=466.4nH at 1397ns interval (54V/25mohm); purely resistive steady bound R>=0.270ohm.
+Illustrative ceiling 400A after an already measured 47.602A crossing: required L >=191.4nH at 1397ns interval (54V/25mohm); purely resistive steady bound R>=0.135ohm.
+Illustrative ceiling 730A after an already measured 47.602A crossing: required L >=89.5nH at 1397ns interval (54V/25mohm); purely resistive steady bound R>=0.074ohm.

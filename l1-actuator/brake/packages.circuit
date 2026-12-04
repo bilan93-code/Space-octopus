@@ -1,0 +1,173 @@
+runmat 0.7
+std 1
+
+footprint KK2 = {
+    pads = [
+        { number = "1", shape = rect, layers = through, drill = 1.500, size = [2.400, 2.400], at = [0.0000, 0.0000] },
+        { number = "2", shape = oval, layers = through, drill = 1.500, size = [2.400, 2.400], at = [3.9600, 0.0000] }
+    ],
+    courtyard = rect([-2.40, -4.10], [6.36, 4.10])
+}
+
+footprint H2 = {
+    pads = [
+        { number = "1", shape = rect, layers = through, drill = 1.000, size = [1.750, 1.750], at = [0.0000, 0.0000] },
+        { number = "2", shape = oval, layers = through, drill = 1.000, size = [1.750, 1.750], at = [2.5400, 0.0000] }
+    ],
+    courtyard = rect([-1.55, -1.55], [4.09, 1.55])
+}
+
+footprint H3 = {
+    pads = [
+        { number = "1", shape = rect, layers = through, drill = 1.000, size = [1.750, 1.750], at = [0.0000, 0.0000] },
+        { number = "2", shape = oval, layers = through, drill = 1.000, size = [1.750, 1.750], at = [2.5400, 0.0000] },
+        { number = "3", shape = oval, layers = through, drill = 1.000, size = [1.750, 1.750], at = [5.0800, 0.0000] }
+    ],
+    courtyard = rect([-1.55, -1.55], [6.63, 1.55])
+}
+
+footprint H9 = {
+    pads = [
+        { number = "1", shape = rect, layers = through, drill = 1.000, size = [1.750, 1.750], at = [0.0000, 0.0000] },
+        { number = "2", shape = oval, layers = through, drill = 1.000, size = [1.750, 1.750], at = [2.5400, 0.0000] },
+        { number = "3", shape = oval, layers = through, drill = 1.000, size = [1.750, 1.750], at = [5.0800, 0.0000] },
+        { number = "4", shape = oval, layers = through, drill = 1.000, size = [1.750, 1.750], at = [7.6200, 0.0000] },
+        { number = "5", shape = oval, layers = through, drill = 1.000, size = [1.750, 1.750], at = [10.1600, 0.0000] },
+        { number = "6", shape = oval, layers = through, drill = 1.000, size = [1.750, 1.750], at = [12.7000, 0.0000] },
+        { number = "7", shape = oval, layers = through, drill = 1.000, size = [1.750, 1.750], at = [15.2400, 0.0000] },
+        { number = "8", shape = oval, layers = through, drill = 1.000, size = [1.750, 1.750], at = [17.7800, 0.0000] },
+        { number = "9", shape = oval, layers = through, drill = 1.000, size = [1.750, 1.750], at = [20.3200, 0.0000] }
+    ],
+    courtyard = rect([-1.55, -1.55], [21.87, 1.55])
+}
+
+footprint BR0805 = {
+    pads = [
+        { number = "1", shape = rect, layers = smd, size = [1.050, 1.400], at = [-0.9500, 0.0000] },
+        { number = "2", shape = rect, layers = smd, size = [1.050, 1.400], at = [0.9500, 0.0000] }
+    ],
+    courtyard = rect([-1.65, -0.95], [1.65, 0.95])
+}
+
+footprint C1210 = {
+    pads = [
+        { number = "1", shape = rect, layers = smd, size = [1.400, 2.550], at = [-1.4500, 0.0000] },
+        { number = "2", shape = rect, layers = smd, size = [1.400, 2.550], at = [1.4500, 0.0000] }
+    ],
+    courtyard = rect([-2.35, -1.55], [2.35, 1.55])
+}
+
+footprint R2512 = {
+    pads = [
+        { number = "1", shape = rect, layers = smd, size = [1.650, 3.680], at = [-2.8500, 0.0000] },
+        { number = "2", shape = rect, layers = smd, size = [1.650, 3.680], at = [2.8500, 0.0000] }
+    ],
+    courtyard = rect([-3.94, -2.10], [3.94, 2.10])
+}
+
+footprint SO8 = {
+    pads = [
+        { number = "1", shape = rect, layers = smd, size = [1.700, 0.650], at = [-2.6500, 1.9050] },
+        { number = "2", shape = rect, layers = smd, size = [1.700, 0.650], at = [-2.6500, 0.6350] },
+        { number = "3", shape = rect, layers = smd, size = [1.700, 0.650], at = [-2.6500, -0.6350] },
+        { number = "4", shape = rect, layers = smd, size = [1.700, 0.650], at = [-2.6500, -1.9050] },
+        { number = "5", shape = rect, layers = smd, size = [1.700, 0.650], at = [2.6500, -1.9050] },
+        { number = "6", shape = rect, layers = smd, size = [1.700, 0.650], at = [2.6500, -0.6350] },
+        { number = "7", shape = rect, layers = smd, size = [1.700, 0.650], at = [2.6500, 0.6350] },
+        { number = "8", shape = rect, layers = smd, size = [1.700, 0.650], at = [2.6500, 1.9050] }
+    ],
+    courtyard = rect([-3.80, -2.85], [3.80, 2.85])
+}
+
+footprint SOT6 = {
+    pads = [
+        { number = "1", shape = rect, layers = smd, size = [1.000, 0.600], at = [-1.2500, 0.9500] },
+        { number = "2", shape = rect, layers = smd, size = [1.000, 0.600], at = [-1.2500, 0.0000] },
+        { number = "3", shape = rect, layers = smd, size = [1.000, 0.600], at = [-1.2500, -0.9500] },
+        { number = "4", shape = rect, layers = smd, size = [1.000, 0.600], at = [1.2500, -0.9500] },
+        { number = "5", shape = rect, layers = smd, size = [1.000, 0.600], at = [1.2500, 0.0000] },
+        { number = "6", shape = rect, layers = smd, size = [1.000, 0.600], at = [1.2500, 0.9500] }
+    ],
+    courtyard = rect([-2.00, -1.70], [2.00, 1.70])
+}
+
+footprint SOT5 = {
+    pads = [
+        { number = "1", shape = rect, layers = smd, size = [1.000, 0.600], at = [-1.2500, 0.9500] },
+        { number = "2", shape = rect, layers = smd, size = [1.000, 0.600], at = [-1.2500, 0.0000] },
+        { number = "3", shape = rect, layers = smd, size = [1.000, 0.600], at = [-1.2500, -0.9500] },
+        { number = "4", shape = rect, layers = smd, size = [1.000, 0.600], at = [1.2500, -0.9500] },
+        { number = "5", shape = rect, layers = smd, size = [1.000, 0.600], at = [1.2500, 0.9500] }
+    ],
+    courtyard = rect([-2.00, -1.70], [2.00, 1.70])
+}
+
+footprint SOT3 = {
+    pads = [
+        { number = "1", shape = rect, layers = smd, size = [1.000, 0.650], at = [-1.0000, 0.9500] },
+        { number = "2", shape = rect, layers = smd, size = [1.000, 0.650], at = [-1.0000, -0.9500] },
+        { number = "3", shape = rect, layers = smd, size = [1.000, 0.650], at = [1.0000, 0.0000] }
+    ],
+    courtyard = rect([-1.80, -1.70], [1.80, 1.70])
+}
+
+footprint DIP14 = {
+    pads = [
+        { number = "1", shape = rect, layers = through, drill = 0.900, size = [1.650, 1.650], at = [-3.8100, 7.6200] },
+        { number = "2", shape = oval, layers = through, drill = 0.900, size = [1.650, 1.650], at = [-3.8100, 5.0800] },
+        { number = "3", shape = oval, layers = through, drill = 0.900, size = [1.650, 1.650], at = [-3.8100, 2.5400] },
+        { number = "4", shape = oval, layers = through, drill = 0.900, size = [1.650, 1.650], at = [-3.8100, 0.0000] },
+        { number = "5", shape = oval, layers = through, drill = 0.900, size = [1.650, 1.650], at = [-3.8100, -2.5400] },
+        { number = "6", shape = oval, layers = through, drill = 0.900, size = [1.650, 1.650], at = [-3.8100, -5.0800] },
+        { number = "7", shape = oval, layers = through, drill = 0.900, size = [1.650, 1.650], at = [-3.8100, -7.6200] },
+        { number = "8", shape = oval, layers = through, drill = 0.900, size = [1.650, 1.650], at = [3.8100, -7.6200] },
+        { number = "9", shape = oval, layers = through, drill = 0.900, size = [1.650, 1.650], at = [3.8100, -5.0800] },
+        { number = "10", shape = oval, layers = through, drill = 0.900, size = [1.650, 1.650], at = [3.8100, -2.5400] },
+        { number = "11", shape = oval, layers = through, drill = 0.900, size = [1.650, 1.650], at = [3.8100, 0.0000] },
+        { number = "12", shape = oval, layers = through, drill = 0.900, size = [1.650, 1.650], at = [3.8100, 2.5400] },
+        { number = "13", shape = oval, layers = through, drill = 0.900, size = [1.650, 1.650], at = [3.8100, 5.0800] },
+        { number = "14", shape = oval, layers = through, drill = 0.900, size = [1.650, 1.650], at = [3.8100, 7.6200] }
+    ],
+    courtyard = rect([-5.00, -10.10], [5.00, 10.10])
+}
+
+footprint DIP8 = {
+    pads = [
+        { number = "1", shape = rect, layers = through, drill = 0.900, size = [1.650, 1.650], at = [-3.8100, 3.8100] },
+        { number = "2", shape = oval, layers = through, drill = 0.900, size = [1.650, 1.650], at = [-3.8100, 1.2700] },
+        { number = "3", shape = oval, layers = through, drill = 0.900, size = [1.650, 1.650], at = [-3.8100, -1.2700] },
+        { number = "4", shape = oval, layers = through, drill = 0.900, size = [1.650, 1.650], at = [-3.8100, -3.8100] },
+        { number = "5", shape = oval, layers = through, drill = 0.900, size = [1.650, 1.650], at = [3.8100, -3.8100] },
+        { number = "6", shape = oval, layers = through, drill = 0.900, size = [1.650, 1.650], at = [3.8100, -1.2700] },
+        { number = "7", shape = oval, layers = through, drill = 0.900, size = [1.650, 1.650], at = [3.8100, 1.2700] },
+        { number = "8", shape = oval, layers = through, drill = 0.900, size = [1.650, 1.650], at = [3.8100, 3.8100] }
+    ],
+    courtyard = rect([-5.00, -5.60], [5.00, 5.60])
+}
+
+footprint VOM4 = {
+    pads = [
+        { number = "1", shape = rect, layers = smd, size = [1.150, 0.900], at = [-3.1250, 1.2700] },
+        { number = "2", shape = rect, layers = smd, size = [1.150, 0.900], at = [-3.1250, -1.2700] },
+        { number = "3", shape = rect, layers = smd, size = [1.150, 0.900], at = [3.1250, -1.2700] },
+        { number = "4", shape = rect, layers = smd, size = [1.150, 0.900], at = [3.1250, 1.2700] }
+    ],
+    courtyard = rect([-4.15, -2.70], [4.15, 2.70])
+}
+
+footprint TO220 = {
+    pads = [
+        { number = "1", shape = rect, layers = through, drill = 1.400, size = [1.950, 2.600], at = [-2.5400, 0.0000] },
+        { number = "2", shape = oval, layers = through, drill = 1.400, size = [1.950, 2.600], at = [0.0000, 0.0000] },
+        { number = "3", shape = oval, layers = through, drill = 1.400, size = [1.950, 2.600], at = [2.5400, 0.0000] }
+    ],
+    courtyard = rect([-5.65, -3.40], [5.65, 3.40])
+}
+
+footprint DO201 = {
+    pads = [
+        { number = "1", shape = rect, layers = through, drill = 1.650, size = [2.500, 2.500], at = [-7.6200, 0.0000] },
+        { number = "2", shape = oval, layers = through, drill = 1.650, size = [2.500, 2.500], at = [7.6200, 0.0000] }
+    ],
+    courtyard = rect([-9.10, -3.10], [9.10, 3.10])
+}

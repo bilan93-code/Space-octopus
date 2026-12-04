@@ -1,0 +1,10 @@
+runmat 0.7
+std 1
+assembly six_tiles {
+ use assembly gate_tile_assy as gate_Q1 { placement = { placement = offset, offset = { translation = [-36.5400 mm,25.0000 mm,0.0000 mm], rotation = { rotation=axis_angle,axis=[0,0,1],angle=0.0000 deg } } } }
+ use assembly gate_tile_assy as gate_Q2 { placement = { placement = offset, offset = { translation = [-19.5400 mm,25.0000 mm,0.0000 mm], rotation = { rotation=axis_angle,axis=[0,0,1],angle=0.0000 deg } } } }
+ use assembly gate_tile_assy as gate_Q3 { placement = { placement = offset, offset = { translation = [6.4600 mm,25.0000 mm,0.0000 mm], rotation = { rotation=axis_angle,axis=[0,0,1],angle=0.0000 deg } } } }
+ use assembly gate_tile_assy as gate_Q4 { placement = { placement = offset, offset = { translation = [23.4600 mm,25.0000 mm,0.0000 mm], rotation = { rotation=axis_angle,axis=[0,0,1],angle=0.0000 deg } } } }
+ use assembly gate_tile_assy as gate_Q5 { placement = { placement = offset, offset = { translation = [-11.5400 mm,-9.0000 mm,0.0000 mm], rotation = { rotation=axis_angle,axis=[0,0,1],angle=0.0000 deg } } } }
+ use assembly gate_tile_assy as gate_Q6 { placement = { placement = offset, offset = { translation = [5.4600 mm,-9.0000 mm,0.0000 mm], rotation = { rotation=axis_angle,axis=[0,0,1],angle=0.0000 deg } } } }
+}

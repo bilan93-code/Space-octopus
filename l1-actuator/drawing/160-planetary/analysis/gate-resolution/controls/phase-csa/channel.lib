@@ -1,0 +1,14 @@
+* Nominal single-pole, slew-limited OPA320 surrogate; no OEM silicon macromodel.
+.subckt csa P N REF RAW ADC R
+RKP P VP 2k
+RR REF VP 10k
+RKN N VN 2k
+RF RAW VN 10k
+BGM R DOM I={limit(0.1256637*V(VP,VN),-0.010,0.010)}
+RD DOM R 795.775k
+CD DOM R 1n
+BDRV DR R V={limit(V(DOM,R),0.025,3.275)}
+RO DR RAW 1
+RC RAW ADC 100
+CIN ADC R 1n
+.ends csa

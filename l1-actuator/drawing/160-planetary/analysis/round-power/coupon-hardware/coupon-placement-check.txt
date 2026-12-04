@@ -1,0 +1,2 @@
+References 44, minimum provisional rectangular courtyard separation 0.410 mm (D1 / Q1), edge 7.480 mm.
+M4 tool squares 18 mm, clear of all other planned courtyards. I/O land edges 8.10 mm, high/low live output lands 3.21 mm (NC lands between).

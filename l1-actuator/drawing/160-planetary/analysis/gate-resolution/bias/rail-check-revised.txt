@@ -1,0 +1,7 @@
+Network 1: absolute positive / negative / span deviations 120.641 / 113.113 / 90.800 mV, maximum KCL residual 1.1e-17 A.
+Network 2: absolute positive / negative / span deviations 207.099 / 193.969 / 155.047 mV, maximum KCL residual 1.29e-17 A.
+Network 3: absolute positive / negative / span deviations 4517.029 / 4516.580 / 664.883 mV, maximum KCL residual 5.68e-16 A.
+Network 4: absolute positive / negative / span deviations 103.249 / 96.850 / 80.656 mV, maximum KCL residual 8.23e-18 A.
+Network 5: absolute positive / negative / span deviations 128.570 / 107.995 / 131.658 mV, maximum KCL residual 7.36e-18 A.
+Network 6: absolute positive / negative / span deviations 147.302 / 142.109 / 127.305 mV, maximum KCL residual 8.85e-18 A.
+20k worst coincident profile, nominal resolution to twofold refinement: largest voltage-extrema difference 0.5834 mV.

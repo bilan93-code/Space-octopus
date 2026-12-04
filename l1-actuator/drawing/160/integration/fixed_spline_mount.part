@@ -1,0 +1,31 @@
+runmat 0.7
+std 1
+part fixed_spline_mount {
+    sketch profile on origin.xy {
+        e1 = line(start = [-75.000000 mm, -94.000000 mm], end = [75.000000 mm, -94.000000 mm])
+        e2 = line(start = [75.000000 mm, -94.000000 mm], end = [75.000000 mm, 61.300000 mm])
+        e3 = line(start = [75.000000 mm, 61.300000 mm], end = [66.000000 mm, 70.300000 mm])
+        e4 = line(start = [66.000000 mm, 70.300000 mm], end = [-66.000000 mm, 70.300000 mm])
+        e5 = line(start = [-66.000000 mm, 70.300000 mm], end = [-75.000000 mm, 61.300000 mm])
+        e6 = line(start = [-75.000000 mm, 61.300000 mm], end = [-75.000000 mm, -94.000000 mm])
+        register = circle(center = [0.000000 mm, 0.000000 mm], radius = 55.150000 mm)
+        drill1 = circle(center = [60.000000 mm, 0.000000 mm], radius = 3.300000 mm)
+        drill2 = circle(center = [55.432772 mm, 22.961006 mm], radius = 3.300000 mm)
+        drill3 = circle(center = [42.426407 mm, 42.426407 mm], radius = 3.300000 mm)
+        drill4 = circle(center = [22.961006 mm, 55.432772 mm], radius = 3.300000 mm)
+        drill5 = circle(center = [0.000000 mm, 60.000000 mm], radius = 3.300000 mm)
+        drill6 = circle(center = [-22.961006 mm, 55.432772 mm], radius = 3.300000 mm)
+        drill7 = circle(center = [-42.426407 mm, 42.426407 mm], radius = 3.300000 mm)
+        drill8 = circle(center = [-55.432772 mm, 22.961006 mm], radius = 3.300000 mm)
+        drill9 = circle(center = [-60.000000 mm, 0.000000 mm], radius = 3.300000 mm)
+        drill10 = circle(center = [-55.432772 mm, -22.961006 mm], radius = 3.300000 mm)
+        drill11 = circle(center = [-42.426407 mm, -42.426407 mm], radius = 3.300000 mm)
+        drill12 = circle(center = [-22.961006 mm, -55.432772 mm], radius = 3.300000 mm)
+        drill13 = circle(center = [-0.000000 mm, -60.000000 mm], radius = 3.300000 mm)
+        drill14 = circle(center = [22.961006 mm, -55.432772 mm], radius = 3.300000 mm)
+        drill15 = circle(center = [42.426407 mm, -42.426407 mm], radius = 3.300000 mm)
+        drill16 = circle(center = [55.432772 mm, -22.961006 mm], radius = 3.300000 mm)
+    }
+    feature body = extrude(profile = sketch.profile, distance = 5.000000 mm, mode = new)
+    output fixed_spline_mount = { body = feature.body.body, label = "Fixed spline reaction bracket", material = "material.6061_aluminum", color = "#A3B4C0" }
+}

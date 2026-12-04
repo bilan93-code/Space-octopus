@@ -1,0 +1,11 @@
+runmat 0.7
+std 1
+part pc_fet { sketch s on origin.xy {
+e1=line(start=[-5.3350 mm,-2.9200 mm],end=[5.3350 mm,-2.9200 mm])
+e2=line(start=[5.3350 mm,-2.9200 mm],end=[5.3350 mm,1.9100 mm])
+e3=line(start=[5.3350 mm,1.9100 mm],end=[-5.3350 mm,1.9100 mm])
+e4=line(start=[-5.3350 mm,1.9100 mm],end=[-5.3350 mm,-2.9200 mm])
+}
+feature b=extrude(profile=sketch.s,distance=20.700 mm,mode=new)
+output pc_fet={body=feature.b.body,color="#353a3e"}
+}

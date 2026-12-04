@@ -1,0 +1,10 @@
+Option 8 steady brake 91.7977 vs spatial 91.798 C, hottest winding 62.900 C, rejected 34.803 W.
+Option 8 dt 1 s, C x0.5: coil 5/15/30/60 min 58.97/76.42/86.99/91.33 C; reaches 82/85 C at 20.833/25.548 min; 4 h 91.798 C; max energy residual 4.11e-12 W.
+Option 8 dt 1 s, C x1.0: coil 5/15/30/60 min 52.51/64.54/76.42/86.99 C; reaches 82/85 C at 41.652/51.079 min; 4 h 91.793 C; max energy residual 6.31e-12 W.
+Option 8 dt 2 s, C x1.0: coil 5/15/30/60 min 52.51/64.54/76.42/86.99 C; reaches 82/85 C at 41.665/51.096 min; 4 h 91.793 C; max energy residual 4.11e-12 W.
+Option 8 dt 1 s, C x1.5: coil 5/15/30/60 min 50.17/58.97/69.24/81.35 C; reaches 82/85 C at 62.471/76.611 min; 4 h 91.699 C; max energy residual 1.01e-11 W.
+Option 9 steady brake 73.6360 vs spatial 73.636 C, hottest winding 69.933 C, rejected 53.083 W.
+Option 9 dt 1 s, C x0.5: coil 5/15/30/60 min 59.93/71.12/73.45/73.64 C; reaches 82/85 C at Inf/Inf min; 4 h 73.636 C; max energy residual 8.46e-12 W.
+Option 9 dt 1 s, C x1.0: coil 5/15/30/60 min 53.45/64.56/71.12/73.45 C; reaches 82/85 C at Inf/Inf min; 4 h 73.636 C; max energy residual 1.39e-11 W.
+Option 9 dt 2 s, C x1.0: coil 5/15/30/60 min 53.45/64.55/71.12/73.45 C; reaches 82/85 C at Inf/Inf min; 4 h 73.636 C; max energy residual 8.23e-12 W.
+Option 9 dt 1 s, C x1.5: coil 5/15/30/60 min 50.88/59.94/67.69/72.59 C; reaches 82/85 C at Inf/Inf min; 4 h 73.636 C; max energy residual 3.74e-11 W.

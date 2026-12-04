@@ -1,0 +1,17 @@
+ 20 g on worst 20 g cap: F 3.923 N, moment 0.0863 Nm, two bare 0.8 mm leads weak-axis 858 MPa, lead-pair axial couple 11.51 N.
+ 60 g on worst 20 g cap: F 11.768 N, moment 0.2589 Nm, two bare 0.8 mm leads weak-axis 2575 MPa, lead-pair axial couple 34.52 N.
+300 g on worst 20 g cap: F 58.840 N, moment 1.2945 Nm, two bare 0.8 mm leads weak-axis 12876 MPa, lead-pair axial couple 172.60 N.
+At nominal 14g and 20g weak-axis screen 601 MPa. No alloy yield/fatigue rating assumed for leads.
+Total clamp load 254.97 N (3 cans at 300g, whole 80g upper kit at 100g). Two-post share 127.49 N, tube 110.6 MPa, 0.184 mm tip, M3 fastener direct tension/shear 25.3 MPa.
+Deck at 28.43 mm from nearest support; effective strip 8mm x 4mm, force 70.74 N incl 1/3 deck, nominal 94.3 MPa (Kt=1.5 => 141.4), defl 0.184 mm, conditional allowable margin 0.13. Post allowable margin 0.45.
+Two capture bands at 11.95 and 37.95 mm above laminate: 300g lateral can inertia 58.84 N, upper reaction 22.74 N, lower 36.10 N. Half-projected liner pressure 1.00 MPa; peak axial outer-rim mean 1.64 MPa.
+Axial load toward board into detachable lower rolled-rim stop: 2.42 MPa mean contact, nominal 0.20mm axial travel, 24.35 mm2 contact area.
+Lower PEEK guide treated as cantilever, E=2.5GPa, lower band reaction: 4.30 MPa bending and 0.036 mm tip.
+M4 terminal with 6g local total at 60g, 22mm lever: 3.53 N, 0.078 Nm.
+M4 terminal with 16g local total at 60g, 22mm lever: 9.41 N, 0.207 Nm.
+M4 terminal with 36g local total at 60g, 22mm lever: 21.18 N, 0.466 Nm.
+M4 published tightening torque 1.20 Nm: tooling couple 133 N on 9mm span; at 8 equally sharing posts and r=4mm, ideal tangential 37.5 N/post.
+65K Al-FR4 mismatch 689 ue, R63 shift 0.043mm, diametric 126 mm 0.087mm, fully stuck equibiaxial stress 16.40 MPa (E20GPa nu .16).
+M3 hole radial free 0.10 mm nominal; trial 3.10mm actual leaves 0.05 mm, nominal residual with single fixed datum 0.013, worst -0.037 mm before manufacturing/registration.
+At 200N preload per standoff: mean post-foot compression 5.36 MPa. 6 x 200N at friction .15 permits 180N nominal shear before slip; true mixed support at temperature unknown.
+5mm Al cold plate 0.213kg; uniform smear of plate+200g board+80g kit at 20g: perfect clamped/simple support R69, w(0) 0.0028/0.0114 mm. 5K through thickness curvature sag 0.056 mm.

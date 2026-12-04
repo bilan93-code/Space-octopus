@@ -1,0 +1,7 @@
+runmat 0.7
+std 1
+assembly round_supported {
+    use assembly round_controller from "../../../electronics" as controller
+    use assembly restraint_kit as restraint
+    use assembly guide_all as guides
+}

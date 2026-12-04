@@ -1,0 +1,37 @@
+runmat 0.7
+std 1
+part interstage_12_section {
+    sketch sleeve on origin.xy {
+        outer = circle(center = [0.0000000 mm, 0.0000000 mm], radius = 75.0000000 mm)
+        inner = circle(center = [0.0000000 mm, 0.0000000 mm], radius = 68.0000000 mm)
+        fix1 = circle(center = [71.0000000 mm, 0.0000000 mm], radius = 2.7500000 mm)
+        fix2 = circle(center = [50.2045815 mm, 50.2045815 mm], radius = 2.7500000 mm)
+        fix3 = circle(center = [0.0000000 mm, 71.0000000 mm], radius = 2.7500000 mm)
+        fix4 = circle(center = [-50.2045815 mm, 50.2045815 mm], radius = 2.7500000 mm)
+        fix5 = circle(center = [-71.0000000 mm, 0.0000000 mm], radius = 2.7500000 mm)
+        fix6 = circle(center = [-50.2045815 mm, -50.2045815 mm], radius = 2.7500000 mm)
+        fix7 = circle(center = [-0.0000000 mm, -71.0000000 mm], radius = 2.7500000 mm)
+        fix8 = circle(center = [50.2045815 mm, -50.2045815 mm], radius = 2.7500000 mm)
+    }
+    feature body = extrude(profile = sketch.sleeve, distance = 15.0000000 mm, mode = new)
+    feature webface = plane.offset(base = origin.xy, distance = 6.0000000 mm)
+    sketch web on plane.webface {
+        outer = circle(center = [0.0000000 mm, 0.0000000 mm], radius = 68.1000000 mm)
+        bearing = circle(center = [0.0000000 mm, 0.0000000 mm], radius = 20.0000000 mm)
+        opening1 = circle(center = [44.0000000 mm, 0.0000000 mm], radius = 12.0000000 mm)
+        opening2 = circle(center = [22.0000000 mm, 38.1051178 mm], radius = 12.0000000 mm)
+        opening3 = circle(center = [-22.0000000 mm, 38.1051178 mm], radius = 12.0000000 mm)
+        opening4 = circle(center = [-44.0000000 mm, 0.0000000 mm], radius = 12.0000000 mm)
+        opening5 = circle(center = [-22.0000000 mm, -38.1051178 mm], radius = 12.0000000 mm)
+        opening6 = circle(center = [22.0000000 mm, -38.1051178 mm], radius = 12.0000000 mm)
+    }
+    feature internal_web = extrude(profile = sketch.web, distance = 3.0000000 mm, mode = add)
+    sketch service_section on origin.xy {
+        edge1 = line(start = [-80.000000 mm, 0.470000 mm], end = [80.000000 mm, 0.470000 mm])
+        edge2 = line(start = [80.000000 mm, 0.470000 mm], end = [80.000000 mm, 81.000000 mm])
+        edge3 = line(start = [80.000000 mm, 81.000000 mm], end = [-80.000000 mm, 81.000000 mm])
+        edge4 = line(start = [-80.000000 mm, 81.000000 mm], end = [-80.000000 mm, 0.470000 mm])
+    }
+    feature inspection_cut = extrude(profile = sketch.service_section, distance = 15.000000 mm, mode = cut)
+    output interstage_12_section = { body = feature.body.body, material = "material.steel", color = "#718C9C" }
+}

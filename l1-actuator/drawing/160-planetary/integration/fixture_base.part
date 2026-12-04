@@ -1,0 +1,12 @@
+runmat 0.7
+std 1
+part fixture_base {
+    sketch profile on origin.xy {
+        e1 = line(start = [-91.000000 mm, -104.000000 mm], end = [91.000000 mm, -104.000000 mm])
+        e2 = line(start = [91.000000 mm, -104.000000 mm], end = [91.000000 mm, -94.000000 mm])
+        e3 = line(start = [91.000000 mm, -94.000000 mm], end = [-91.000000 mm, -94.000000 mm])
+        e4 = line(start = [-91.000000 mm, -94.000000 mm], end = [-91.000000 mm, -104.000000 mm])
+    }
+    feature body = extrude(profile = sketch.profile, distance = 410.000000 mm, mode = new)
+    output fixture_base = { body = feature.body.body, label = "Narrow bench fixture", material = "material.6061_aluminum", color = "#ADB9C2" }
+}

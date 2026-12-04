@@ -1,0 +1,1 @@
+Full artwork: effective thickness mean 46.323, median 44.415, min 0.000, max 141.815 um over centers <=69mm. Residual 3.77e-15 W.

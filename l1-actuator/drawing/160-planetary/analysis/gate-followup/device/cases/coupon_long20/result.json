@@ -1,0 +1,101 @@
+[
+  {
+    "path": "/workspace/l1-actuator/drawing/160-planetary/analysis/gate-followup/device/cases/coupon_long20/cell.circuit",
+    "passed": true,
+    "errors": 0,
+    "warnings": 0,
+    "findings": [],
+    "measurements": [
+      {
+        "simulation": "switching",
+        "name": "MHI_during_fall_A",
+        "value": 9.313225746154785e-10,
+        "unit": "V"
+      },
+      {
+        "simulation": "switching",
+        "name": "MHI_during_rise_A",
+        "value": 2.3283064365386963e-10,
+        "unit": "V"
+      },
+      {
+        "simulation": "switching",
+        "name": "MHI_edge_peak_A",
+        "value": 9.313225746154785e-10,
+        "unit": "V"
+      },
+      {
+        "simulation": "switching",
+        "name": "MHI_peak_A",
+        "value": 0.000244140625,
+        "unit": "V"
+      },
+      {
+        "simulation": "switching",
+        "name": "active_die_max",
+        "value": 10.623573939681501,
+        "unit": "V"
+      },
+      {
+        "simulation": "switching",
+        "name": "active_die_min",
+        "value": -2.201387072472581,
+        "unit": "V"
+      },
+      {
+        "simulation": "switching",
+        "name": "active_pin_max",
+        "value": 10.763485744796192,
+        "unit": "V"
+      },
+      {
+        "simulation": "switching",
+        "name": "active_pin_min",
+        "value": -1.6226697983229605,
+        "unit": "V"
+      },
+      {
+        "simulation": "switching",
+        "name": "die_edge_max",
+        "value": 0.16176900732988742,
+        "unit": "V"
+      },
+      {
+        "simulation": "switching",
+        "name": "die_max",
+        "value": 0.16176900732988742,
+        "unit": "V"
+      },
+      {
+        "simulation": "switching",
+        "name": "die_min",
+        "value": -2.496950404519506,
+        "unit": "V"
+      },
+      {
+        "simulation": "switching",
+        "name": "pin_edge_max",
+        "value": 1.0411204104574523,
+        "unit": "V"
+      },
+      {
+        "simulation": "switching",
+        "name": "pin_max",
+        "value": 1.0411204104574523,
+        "unit": "V"
+      },
+      {
+        "simulation": "switching",
+        "name": "pin_min",
+        "value": -1.8987107862333659,
+        "unit": "V"
+      }
+    ],
+    "ran": [
+      "compile",
+      "erc",
+      "review",
+      "simulation:switching"
+    ]
+  }
+]

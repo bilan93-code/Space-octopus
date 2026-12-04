@@ -1,0 +1,12 @@
+runmat 0.7
+std 1
+part encoder_ic {
+    sketch profile on origin.xy {
+        e1 = line(start = [-2.800000 mm, -2.800000 mm], end = [2.800000 mm, -2.800000 mm])
+        e2 = line(start = [2.800000 mm, -2.800000 mm], end = [2.800000 mm, 2.800000 mm])
+        e3 = line(start = [2.800000 mm, 2.800000 mm], end = [-2.800000 mm, 2.800000 mm])
+        e4 = line(start = [-2.800000 mm, 2.800000 mm], end = [-2.800000 mm, -2.800000 mm])
+    }
+    feature body = extrude(profile = sketch.profile, distance = 1.000000 mm, mode = new)
+    output encoder_ic = { body = feature.body.body, label = "Encoder IC and face", material = "material.plastic", color = "#172B39" }
+}

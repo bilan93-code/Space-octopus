@@ -1,0 +1,747 @@
+runmat 0.7
+std 1
+use circuit controller
+layout controller {
+    stackup rigid {
+        finish = ENIG
+        layer "F.Mask" = { kind = mask, thickness = 0.02, material = solder_mask }
+        layer "F.Cu" = { kind = copper, thickness = 0.07, weight = 2, material = copper }
+        layer pp1 = { kind = prepreg, thickness = 0.16, material = fr4 }
+        layer "In1.Cu" = { kind = copper, thickness = 0.035, weight = 1, material = copper }
+        layer core = { kind = core, thickness = 0.23, material = fr4 }
+        layer "In2.Cu" = { kind = copper, thickness = 0.035, weight = 1, material = copper }
+        layer pp23 = { kind = prepreg, thickness = 0.70, material = fr4 }
+        layer "In3.Cu" = { kind = copper, thickness = 0.035, weight = 1, material = copper }
+        layer core34 = { kind = core, thickness = 0.23, material = fr4 }
+        layer "In4.Cu" = { kind = copper, thickness = 0.035, weight = 1, material = copper }
+        layer pp2 = { kind = prepreg, thickness = 0.16, material = fr4 }
+        layer "B.Cu" = { kind = copper, thickness = 0.07, weight = 2, material = copper }
+        layer "B.Mask" = { kind = mask, thickness = 0.02, material = solder_mask }
+    }
+    outline = [[69.00000, 0.00000], [68.97636, 1.80621], [68.90544, 3.61118], [68.78730, 5.41368], [68.62201, 7.21246], [68.40970, 9.00631], [68.15050, 10.79398], [67.84459, 12.57425], [67.49218, 14.34591], [67.09352, 16.10773], [66.64888, 17.85851], [66.15856, 19.59706], [65.62290, 21.32217], [65.04226, 23.03267], [64.41705, 24.72739], [63.74769, 26.40516], [63.03464, 28.06483], [62.27838, 29.70527], [61.47945, 31.32534], [60.63838, 32.92395], [59.75575, 34.50000], [58.83217, 36.05240], [57.86827, 37.58009], [56.86471, 39.08203], [55.82217, 40.55718], [54.74138, 42.00454], [53.62307, 43.42311], [52.46801, 44.81192], [51.27699, 46.17001], [50.05083, 47.49647], [48.79037, 48.79037], [47.49647, 50.05083], [46.17001, 51.27699], [44.81192, 52.46801], [43.42311, 53.62307], [42.00454, 54.74138], [40.55718, 55.82217], [39.08203, 56.86471], [37.58009, 57.86827], [36.05240, 58.83217], [34.50000, 59.75575], [32.92395, 60.63838], [31.32534, 61.47945], [29.70527, 62.27838], [28.06483, 63.03464], [26.40516, 63.74769], [24.72739, 64.41705], [23.03267, 65.04226], [21.32217, 65.62290], [19.59706, 66.15856], [17.85851, 66.64888], [16.10773, 67.09352], [14.34591, 67.49218], [12.57425, 67.84459], [10.79398, 68.15050], [9.00631, 68.40970], [7.21246, 68.62201], [5.41368, 68.78730], [3.61118, 68.90544], [1.80621, 68.97636], [0.00000, 69.00000], [-1.80621, 68.97636], [-3.61118, 68.90544], [-5.41368, 68.78730], [-7.21246, 68.62201], [-9.00631, 68.40970], [-10.79398, 68.15050], [-12.57425, 67.84459], [-14.34591, 67.49218], [-16.10773, 67.09352], [-17.85851, 66.64888], [-19.59706, 66.15856], [-21.32217, 65.62290], [-23.03267, 65.04226], [-24.72739, 64.41705], [-26.40516, 63.74769], [-28.06483, 63.03464], [-29.70527, 62.27838], [-31.32534, 61.47945], [-32.92395, 60.63838], [-34.50000, 59.75575], [-36.05240, 58.83217], [-37.58009, 57.86827], [-39.08203, 56.86471], [-40.55718, 55.82217], [-42.00454, 54.74138], [-43.42311, 53.62307], [-44.81192, 52.46801], [-46.17001, 51.27699], [-47.49647, 50.05083], [-48.79037, 48.79037], [-50.05083, 47.49647], [-51.27699, 46.17001], [-52.46801, 44.81192], [-53.62307, 43.42311], [-54.74138, 42.00454], [-55.82217, 40.55718], [-56.86471, 39.08203], [-57.86827, 37.58009], [-58.83217, 36.05240], [-59.75575, 34.50000], [-60.63838, 32.92395], [-61.47945, 31.32534], [-62.27838, 29.70527], [-63.03464, 28.06483], [-63.74769, 26.40516], [-64.41705, 24.72739], [-65.04226, 23.03267], [-65.62290, 21.32217], [-66.15856, 19.59706], [-66.64888, 17.85851], [-67.09352, 16.10773], [-67.49218, 14.34591], [-67.84459, 12.57425], [-68.15050, 10.79398], [-68.40970, 9.00631], [-68.62201, 7.21246], [-68.78730, 5.41368], [-68.90544, 3.61118], [-68.97636, 1.80621], [-69.00000, 0.00000], [-68.97636, -1.80621], [-68.90544, -3.61118], [-68.78730, -5.41368], [-68.62201, -7.21246], [-68.40970, -9.00631], [-68.15050, -10.79398], [-67.84459, -12.57425], [-67.49218, -14.34591], [-67.09352, -16.10773], [-66.64888, -17.85851], [-66.15856, -19.59706], [-65.62290, -21.32217], [-65.04226, -23.03267], [-64.41705, -24.72739], [-63.74769, -26.40516], [-63.03464, -28.06483], [-62.27838, -29.70527], [-61.47945, -31.32534], [-60.63838, -32.92395], [-59.75575, -34.50000], [-58.83217, -36.05240], [-57.86827, -37.58009], [-56.86471, -39.08203], [-55.82217, -40.55718], [-54.74138, -42.00454], [-53.62307, -43.42311], [-52.46801, -44.81192], [-51.27699, -46.17001], [-50.05083, -47.49647], [-48.79037, -48.79037], [-47.49647, -50.05083], [-46.17001, -51.27699], [-44.81192, -52.46801], [-43.42311, -53.62307], [-42.00454, -54.74138], [-40.55718, -55.82217], [-39.08203, -56.86471], [-37.58009, -57.86827], [-36.05240, -58.83217], [-34.50000, -59.75575], [-32.92395, -60.63838], [-31.32534, -61.47945], [-29.70527, -62.27838], [-28.06483, -63.03464], [-26.40516, -63.74769], [-24.72739, -64.41705], [-23.03267, -65.04226], [-21.32217, -65.62290], [-19.59706, -66.15856], [-17.85851, -66.64888], [-16.10773, -67.09352], [-14.34591, -67.49218], [-12.57425, -67.84459], [-10.79398, -68.15050], [-9.00631, -68.40970], [-7.21246, -68.62201], [-5.41368, -68.78730], [-3.61118, -68.90544], [-1.80621, -68.97636], [-0.00000, -69.00000], [1.80621, -68.97636], [3.61118, -68.90544], [5.41368, -68.78730], [7.21246, -68.62201], [9.00631, -68.40970], [10.79398, -68.15050], [12.57425, -67.84459], [14.34591, -67.49218], [16.10773, -67.09352], [17.85851, -66.64888], [19.59706, -66.15856], [21.32217, -65.62290], [23.03267, -65.04226], [24.72739, -64.41705], [26.40516, -63.74769], [28.06483, -63.03464], [29.70527, -62.27838], [31.32534, -61.47945], [32.92395, -60.63838], [34.50000, -59.75575], [36.05240, -58.83217], [37.58009, -57.86827], [39.08203, -56.86471], [40.55718, -55.82217], [42.00454, -54.74138], [43.42311, -53.62307], [44.81192, -52.46801], [46.17001, -51.27699], [47.49647, -50.05083], [48.79037, -48.79037], [50.05083, -47.49647], [51.27699, -46.17001], [52.46801, -44.81192], [53.62307, -43.42311], [54.74138, -42.00454], [55.82217, -40.55718], [56.86471, -39.08203], [57.86827, -37.58009], [58.83217, -36.05240], [59.75575, -34.50000], [60.63838, -32.92395], [61.47945, -31.32534], [62.27838, -29.70527], [63.03464, -28.06483], [63.74769, -26.40516], [64.41705, -24.72739], [65.04226, -23.03267], [65.62290, -21.32217], [66.15856, -19.59706], [66.64888, -17.85851], [67.09352, -16.10773], [67.49218, -14.34591], [67.84459, -12.57425], [68.15050, -10.79398], [68.40970, -9.00631], [68.62201, -7.21246], [68.78730, -5.41368], [68.90544, -3.61118], [68.97636, -1.80621]]
+    limits = { clearance = 0.15, track = 0.15, via_diameter = 0.55, drill = 0.25, annular = 0.125, hole_to_hole = 0.3, copper_to_edge = 0.5, silk_to_pad = 0.12 }
+    net PUMP_HI
+    net PUMP_LO
+    net VCP
+    net VBUS
+    net VGLS
+    net GND
+    net DVDD
+    net V3V3
+    net AUX12
+    net ADC_BUS
+    net ADC_TPCB
+    net ADC_TMOTOR
+    net OC_HI
+    net OC_LO
+    net ADC_U
+    net ADC_V
+    net ADC_W
+    net PH_U
+    net PH_V
+    net PH_W
+    net nFAULT
+    net SPI_CLK
+    net SPI_MISO
+    net SPI_MOSI
+    net DRV_nCS
+    net ENC_nCS
+    net ARM_CMD
+    net PWM_UH
+    net PWM_UL
+    net PWM_VH
+    net PWM_VL
+    net PWM_WH
+    net PWM_WL
+    net ENC_CLK
+    net ENC_MOSI
+    net ENC_MISO
+    net MOTOR_T
+    net DRV_ENABLE
+    net G_UH
+    net G_UL
+    net LS_U
+    net G_VH
+    net G_VL
+    net LS_V
+    net G_WH
+    net G_WL
+    net LS_W
+    net DIVMID
+    net BLEEDMID
+    net SENSE_U
+    net SENSE_V
+    net SENSE_W
+    net DRV_UH
+    net DRV_UL
+    net DRV_VH
+    net DRV_VL
+    net DRV_WH
+    net DRV_WL
+    net KS_U_N
+    net KS_U_P
+    net KS_V_N
+    net KS_V_P
+    net KS_W_N
+    net KS_W_P
+    net BR_V3V3
+    net GND_BRAKE
+    net BR_AUX12
+    net BR_ARM_BTN
+    net BR_ADC
+    net BR_SUP24
+    net BR_DUMP
+    net BR_SW
+    net BR_FUSED24
+    net BR_COIL_P
+    net BR_REQUEST
+    net BR_PULL
+    net BR_E
+    net BR_R
+    net BR_ARMED
+    net BR_ESW
+    net BR_RSW
+    net BR_STOP_SRC
+    net BR_CLR_N
+    net BR_Q1_GATE
+    net BR_Q2_GATE
+    net BR_NREQ
+    net BR_REF
+    net BR_THR
+    net BR_CHOP
+    net BR_UV24
+    net BR_UV12
+    net BR_RUN
+    net BR_PERMIT
+    net BR_GATE_DR
+    net BR_PVDR
+    net BR_PVLED
+    net BR_CS
+    net BR_TRIP
+    net BR_REF24
+    net BR_REF12
+    net BR_CLK
+    footprint C1 = { package = C_0805_2012Metric_IPCN, at = [6.00000, 13.00000], rotation = -90, value = "47 nF", pads = { "1" = PUMP_HI, "2" = PUMP_LO }, properties = { "param:capacitance" = "47 nF" } }
+    footprint C2 = { package = C_0805_2012Metric_IPCN, at = [4.00000, 19.00000], rotation = -90, value = "1 µF", pads = { "1" = VCP, "2" = VBUS }, properties = { "param:capacitance" = "1 µF" } }
+    footprint C3 = { package = C_0805_2012Metric_IPCN, at = [-6.00000, 13.00000], rotation = 90, value = "1 µF", pads = { "1" = VGLS, "2" = GND }, properties = { "param:capacitance" = "1 µF" } }
+    footprint C4 = { package = C_0805_2012Metric_IPCN, at = [0.00000, 19.00000], rotation = 90, value = "1 µF", pads = { "1" = DVDD, "2" = GND }, properties = { "param:capacitance" = "1 µF" } }
+    footprint C5 = { package = C_0805_2012Metric_IPCN, at = [-4.00000, 19.00000], rotation = 90, value = "100 nF", pads = { "1" = V3V3, "2" = GND }, properties = { "param:capacitance" = "100 nF" } }
+    footprint C6 = { package = C_0805_2012Metric_IPCN, at = [7.50000, 11.50000], rotation = 180, side = bottom, value = "100 nF", pads = { "1" = AUX12, "2" = GND }, properties = { "param:capacitance" = "100 nF" } }
+    footprint C7 = { package = C_1210_3225Metric_IPCN, at = [20.00000, 10.00000], rotation = 0, value = "22 µF", pads = { "1" = AUX12, "2" = GND }, properties = { "param:capacitance" = "22 µF" } }
+    footprint C8 = { package = C_1210_3225Metric_IPCN, at = [25.00000, 4.00000], rotation = 0, value = "22 µF", pads = { "1" = AUX12, "2" = GND }, properties = { "param:capacitance" = "22 µF" } }
+    footprint C9 = { package = C_0805_2012Metric_IPCN, at = [-21.00000, 5.00000], rotation = 0, value = "1 nF", pads = { "1" = ADC_BUS, "2" = GND }, properties = { "param:capacitance" = "1 nF" } }
+    footprint C10 = { package = C_0805_2012Metric_IPCN, at = [30.00000, 4.00000], rotation = 90, value = "100 nF", pads = { "1" = ADC_TPCB, "2" = GND }, properties = { "param:capacitance" = "100 nF" } }
+    footprint C11 = { package = C_0805_2012Metric_IPCN, at = [34.00000, 2.00000], rotation = 0, value = "100 nF", pads = { "1" = ADC_TMOTOR, "2" = GND }, properties = { "param:capacitance" = "100 nF" } }
+    footprint C12 = { package = C_0805_2012Metric_IPCN, at = [27.00000, -8.00000], rotation = 0, value = "100 nF", pads = { "1" = V3V3, "2" = GND }, properties = { "param:capacitance" = "100 nF" } }
+    footprint C13 = { package = C_1210_3225Metric_IPCN, at = [-24.00000, 10.00000], rotation = -90, value = "1 µF", pads = { "1" = VBUS, "2" = GND }, properties = { "param:capacitance" = "1 µF" } }
+    footprint C14 = { package = C_1210_3225Metric_IPCN, at = [12.00000, 10.00000], rotation = -90, value = "1 µF", pads = { "1" = VBUS, "2" = GND }, properties = { "param:capacitance" = "1 µF" } }
+    footprint C15 = { package = C_1210_3225Metric_IPCN, at = [-6.00000, -11.00000], rotation = -90, value = "1 µF", pads = { "1" = VBUS, "2" = GND }, properties = { "param:capacitance" = "1 µF" } }
+    footprint C16 = { package = C_0805_2012Metric_IPCN, at = [3.00000, -9.00000], rotation = 0, value = "100 nF", pads = { "1" = V3V3, "2" = GND }, properties = { "param:capacitance" = "100 nF" } }
+    footprint C17 = { package = C_0805_2012Metric_IPCN, at = [27.00000, -11.00000], rotation = 0, value = "100 nF", pads = { "1" = V3V3, "2" = GND }, properties = { "param:capacitance" = "100 nF" } }
+    footprint C18 = { package = C_0805_2012Metric_IPCN, at = [31.00000, 9.00000], rotation = 90, value = "1 nF", pads = { "1" = OC_HI, "2" = GND }, properties = { "param:capacitance" = "1 nF" } }
+    footprint C19 = { package = C_0805_2012Metric_IPCN, at = [31.00000, 14.00000], rotation = 90, value = "1 nF", pads = { "1" = OC_LO, "2" = GND }, properties = { "param:capacitance" = "1 nF" } }
+    footprint CB1 = { package = RADIAL16_P7_5, at = [-19.00000, 40.00000], rotation = 0, value = "470 µF", pads = { "1" = VBUS, "2" = GND }, properties = { "param:capacitance" = "470 µF" } }
+    footprint CB2 = { package = RADIAL16_P7_5, at = [18.00000, 40.00000], rotation = 0, value = "470 µF", pads = { "1" = VBUS, "2" = GND }, properties = { "param:capacitance" = "470 µF" } }
+    footprint CB3 = { package = RADIAL16_P7_5, at = [45.00000, 22.00000], rotation = 0, value = "470 µF", pads = { "1" = VBUS, "2" = GND }, properties = { "param:capacitance" = "470 µF" } }
+    footprint CF1 = { package = C_0805_2012Metric_IPCN, at = [-1.00000, -6.00000], rotation = 0, value = "470 pF", pads = { "1" = ADC_U, "2" = GND }, properties = { "param:capacitance" = "470 pF" } }
+    footprint CF2 = { package = C_0805_2012Metric_IPCN, at = [-14.00000, 4.00000], rotation = 0, value = "470 pF", pads = { "1" = ADC_V, "2" = GND }, properties = { "param:capacitance" = "470 pF" } }
+    footprint CF3 = { package = C_0805_2012Metric_IPCN, at = [-14.00000, 7.00000], rotation = 0, value = "470 pF", pads = { "1" = ADC_W, "2" = GND }, properties = { "param:capacitance" = "470 pF" } }
+    footprint D1 = { package = SMB_DO214AA, at = [-37.00000, 17.00000], rotation = -90, pads = { "1" = VBUS, "2" = GND } }
+    footprint J1 = { package = REDCUBE7460307, at = [-49.00000, 15.00000], rotation = 0, pads = { "1" = VBUS, "2" = VBUS, "3" = VBUS, "4" = VBUS, "5" = VBUS, "6" = VBUS, "7" = VBUS, "8" = VBUS } }
+    footprint J2 = { package = REDCUBE7460307, at = [-48.00000, -7.00000], rotation = 0, pads = { "1" = GND, "2" = GND, "3" = GND, "4" = GND, "5" = GND, "6" = GND, "7" = GND, "8" = GND } }
+    footprint J3 = { package = REDCUBE7460307, at = [-37.00000, 40.00000], rotation = 0, pads = { "1" = PH_U, "2" = PH_U, "3" = PH_U, "4" = PH_U, "5" = PH_U, "6" = PH_U, "7" = PH_U, "8" = PH_U } }
+    footprint J4 = { package = REDCUBE7460307, at = [0.00000, 51.00000], rotation = 0, pads = { "1" = PH_V, "2" = PH_V, "3" = PH_V, "4" = PH_V, "5" = PH_V, "6" = PH_V, "7" = PH_V, "8" = PH_V } }
+    footprint J5 = { package = REDCUBE7460307, at = [37.00000, 40.00000], rotation = 0, pads = { "1" = PH_W, "2" = PH_W, "3" = PH_W, "4" = PH_W, "5" = PH_W, "6" = PH_W, "7" = PH_W, "8" = PH_W } }
+    footprint J6 = { package = "PinHeader_1x02_P2.54mm_Vertical", at = [45.00000, -9.00000], rotation = 90, pads = { "1" = AUX12, "2" = GND } }
+    footprint J7 = { package = "PinHeader_2x15_P2.54mm_Vertical", at = [32.00000, -3.00000], rotation = 90, pads = { "1" = GND, "10" = nFAULT, "11" = SPI_CLK, "12" = GND, "13" = SPI_MISO, "14" = SPI_MOSI, "15" = DRV_nCS, "16" = ENC_nCS, "17" = ARM_CMD, "18" = GND, "19" = ADC_U, "2" = V3V3, "20" = GND, "21" = ADC_V, "22" = GND, "23" = ADC_W, "24" = GND, "25" = ADC_BUS, "26" = GND, "27" = ADC_TPCB, "28" = GND, "29" = ADC_TMOTOR, "3" = PWM_UH, "30" = GND, "4" = PWM_UL, "5" = PWM_VH, "6" = PWM_VL, "7" = PWM_WH, "8" = PWM_WL, "9" = GND } }
+    footprint J8 = { package = "PinHeader_1x06_P2.54mm_Vertical", at = [44.00000, -18.00000], rotation = 90, pads = { "1" = V3V3, "2" = GND, "3" = ENC_CLK, "4" = ENC_MOSI, "5" = ENC_MISO, "6" = ENC_nCS } }
+    footprint J9 = { package = "PinHeader_1x02_P2.54mm_Vertical", at = [43.00000, -22.00000], rotation = 90, pads = { "1" = MOTOR_T, "2" = GND } }
+    footprint J10 = { package = "PinHeader_1x02_P2.54mm_Vertical", at = [40.00000, -13.00000], rotation = 90, pads = { "1" = ARM_CMD, "2" = DRV_ENABLE } }
+    footprint Q1 = { package = TO220_IRLB4030, at = [-24.00000, 20.00000], rotation = 0, pads = { "1" = G_UH, "2" = VBUS, "3" = PH_U } }
+    footprint Q2 = { package = TO220_IRLB4030, at = [-12.00000, 20.00000], rotation = 0, pads = { "1" = G_UL, "2" = PH_U, "3" = LS_U } }
+    footprint Q3 = { package = TO220_IRLB4030, at = [12.00000, 20.00000], rotation = 0, pads = { "1" = G_VH, "2" = VBUS, "3" = PH_V } }
+    footprint Q4 = { package = TO220_IRLB4030, at = [24.00000, 20.00000], rotation = 0, pads = { "1" = G_VL, "2" = PH_V, "3" = LS_V } }
+    footprint Q5 = { package = TO220_IRLB4030, at = [-6.00000, -1.00000], rotation = 0, pads = { "1" = G_WH, "2" = VBUS, "3" = PH_W } }
+    footprint Q6 = { package = TO220_IRLB4030, at = [6.00000, -1.00000], rotation = 0, pads = { "1" = G_WL, "2" = PH_W, "3" = LS_W } }
+    footprint R1 = { package = R_0805_2012Metric_IPCN, at = [3.00000, -12.00000], rotation = 0, value = "4.7 kΩ", pads = { "1" = V3V3, "2" = nFAULT }, properties = { "param:resistance" = "4.7 kΩ" } }
+    footprint R2 = { package = R_0805_2012Metric_IPCN, at = [13.00000, 15.00000], rotation = 0, value = "2.2 kΩ", pads = { "1" = V3V3, "2" = SPI_MISO }, properties = { "param:resistance" = "2.2 kΩ" } }
+    footprint R3 = { package = R_0805_2012Metric_IPCN, at = [14.00000, -15.00000], rotation = 0, value = "10 kΩ", pads = { "1" = V3V3, "2" = DRV_nCS }, properties = { "param:resistance" = "10 kΩ" } }
+    footprint R4 = { package = R_0805_2012Metric_IPCN, at = [32.00000, -8.00000], rotation = 0, value = "10 kΩ", pads = { "1" = V3V3, "2" = ENC_nCS }, properties = { "param:resistance" = "10 kΩ" } }
+    footprint R5 = { package = R_0805_2012Metric_IPCN, at = [-17.00000, -7.00000], rotation = 0, value = "10 kΩ", pads = { "1" = DRV_ENABLE, "2" = GND }, properties = { "param:resistance" = "10 kΩ" } }
+    footprint R6 = { package = R_0805_2012Metric_IPCN, at = [-23.00000, 15.00000], rotation = 0, value = "100 kΩ", pads = { "1" = VBUS, "2" = DIVMID }, properties = { "param:resistance" = "100 kΩ" } }
+    footprint R7 = { package = R_0805_2012Metric_IPCN, at = [-29.00000, 10.00000], rotation = 0, value = "100 kΩ", pads = { "1" = DIVMID, "2" = ADC_BUS }, properties = { "param:resistance" = "100 kΩ" } }
+    footprint R8 = { package = R_0805_2012Metric_IPCN, at = [-26.00000, 5.00000], rotation = 0, value = "10 kΩ", pads = { "1" = ADC_BUS, "2" = GND }, properties = { "param:resistance" = "10 kΩ" } }
+    footprint R9 = { package = R_0805_2012Metric_IPCN, at = [34.00000, 5.00000], rotation = 0, value = "10 kΩ", pads = { "1" = V3V3, "2" = ADC_TPCB }, properties = { "param:resistance" = "10 kΩ" } }
+    footprint R10 = { package = R_0805_2012Metric_IPCN, at = [37.00000, -8.00000], rotation = 0, value = "3.32 kΩ", pads = { "1" = V3V3, "2" = MOTOR_T }, properties = { "param:resistance" = "3.32 kΩ" } }
+    footprint R11 = { package = R_0805_2012Metric_IPCN, at = [32.00000, -11.00000], rotation = 0, value = "100 Ω", pads = { "1" = MOTOR_T, "2" = ADC_TMOTOR }, properties = { "param:resistance" = "100 Ω" } }
+    footprint R12 = { package = R_0805_2012Metric_IPCN, at = [-32.00000, 14.00000], rotation = 0, value = "15 kΩ", pads = { "1" = VBUS, "2" = BLEEDMID }, properties = { "param:resistance" = "15 kΩ" } }
+    footprint R13 = { package = R_0805_2012Metric_IPCN, at = [-35.00000, 11.00000], rotation = 0, value = "15 kΩ", pads = { "1" = BLEEDMID, "2" = GND }, properties = { "param:resistance" = "15 kΩ" } }
+    footprint R14 = { package = R_0805_2012Metric_IPCN, at = [20.00000, -15.00000], rotation = 0, value = "33 Ω", pads = { "1" = SPI_CLK, "2" = ENC_CLK }, properties = { "param:resistance" = "33 Ω" } }
+    footprint R15 = { package = R_0805_2012Metric_IPCN, at = [24.00000, -18.00000], rotation = 0, value = "33 Ω", pads = { "1" = SPI_MOSI, "2" = ENC_MOSI }, properties = { "param:resistance" = "33 Ω" } }
+    footprint R16 = { package = R_0805_2012Metric_IPCN, at = [35.00000, 8.00000], rotation = 0, value = "33 Ω", pads = { "1" = ENC_MISO, "2" = SPI_MISO }, properties = { "param:resistance" = "33 Ω" } }
+    footprint R17 = { package = R_0805_2012Metric_IPCN, at = [3.00000, 23.00000], rotation = 0, value = "3.01 kΩ", pads = { "1" = V3V3, "2" = OC_HI }, properties = { "param:resistance" = "3.01 kΩ" } }
+    footprint R18 = { package = R_0805_2012Metric_IPCN, at = [35.00000, 11.00000], rotation = 0, value = "16.2 kΩ", pads = { "1" = OC_HI, "2" = OC_LO }, properties = { "param:resistance" = "16.2 kΩ" } }
+    footprint R19 = { package = R_0805_2012Metric_IPCN, at = [33.00000, 18.00000], rotation = 0, value = "3.01 kΩ", pads = { "1" = OC_LO, "2" = GND }, properties = { "param:resistance" = "3.01 kΩ" } }
+    footprint RF1 = { package = R_0805_2012Metric_IPCN, at = [-15.00000, 0.00000], rotation = 0, value = "100 Ω", pads = { "1" = SENSE_U, "2" = ADC_U }, properties = { "param:resistance" = "100 Ω" } }
+    footprint RF2 = { package = R_0805_2012Metric_IPCN, at = [-15.00000, -3.00000], rotation = 0, value = "100 Ω", pads = { "1" = SENSE_V, "2" = ADC_V }, properties = { "param:resistance" = "100 Ω" } }
+    footprint RF3 = { package = R_0805_2012Metric_IPCN, at = [-15.00000, 10.00000], rotation = 0, value = "100 Ω", pads = { "1" = SENSE_W, "2" = ADC_W }, properties = { "param:resistance" = "100 Ω" } }
+    footprint RG1 = { package = R_0805_2012Metric_IPCN, at = [-26.54000, 15.50000], rotation = 90, value = "4.7 Ω", pads = { "1" = DRV_UH, "2" = G_UH }, properties = { "param:resistance" = "4.7 Ω" } }
+    footprint RG2 = { package = R_0805_2012Metric_IPCN, at = [-14.54000, 15.50000], rotation = 90, value = "4.7 Ω", pads = { "1" = DRV_UL, "2" = G_UL }, properties = { "param:resistance" = "4.7 Ω" } }
+    footprint RG3 = { package = R_0805_2012Metric_IPCN, at = [9.46000, 15.50000], rotation = 90, value = "4.7 Ω", pads = { "1" = DRV_VH, "2" = G_VH }, properties = { "param:resistance" = "4.7 Ω" } }
+    footprint RG4 = { package = R_0805_2012Metric_IPCN, at = [21.46000, 15.50000], rotation = 90, value = "4.7 Ω", pads = { "1" = DRV_VL, "2" = G_VL }, properties = { "param:resistance" = "4.7 Ω" } }
+    footprint RG5 = { package = R_0805_2012Metric_IPCN, at = [-8.54000, -5.50000], rotation = 90, value = "4.7 Ω", pads = { "1" = DRV_WH, "2" = G_WH }, properties = { "param:resistance" = "4.7 Ω" } }
+    footprint RG6 = { package = R_0805_2012Metric_IPCN, at = [3.46000, -5.50000], rotation = 90, value = "4.7 Ω", pads = { "1" = DRV_WL, "2" = G_WL }, properties = { "param:resistance" = "4.7 Ω" } }
+    footprint RGS1 = { package = R_0805_2012Metric_IPCN, at = [-24.00000, 23.10000], rotation = 180, side = bottom, value = "10 kΩ", pads = { "1" = G_UH, "2" = PH_U }, properties = { "param:resistance" = "10 kΩ" } }
+    footprint RGS2 = { package = R_0805_2012Metric_IPCN, at = [-12.00000, 23.10000], rotation = 180, side = bottom, value = "10 kΩ", pads = { "1" = G_UL, "2" = LS_U }, properties = { "param:resistance" = "10 kΩ" } }
+    footprint RGS3 = { package = R_0805_2012Metric_IPCN, at = [12.00000, 23.10000], rotation = 180, side = bottom, value = "10 kΩ", pads = { "1" = G_VH, "2" = PH_V }, properties = { "param:resistance" = "10 kΩ" } }
+    footprint RGS4 = { package = R_0805_2012Metric_IPCN, at = [24.00000, 23.10000], rotation = 180, side = bottom, value = "10 kΩ", pads = { "1" = G_VL, "2" = LS_V }, properties = { "param:resistance" = "10 kΩ" } }
+    footprint RGS5 = { package = R_0805_2012Metric_IPCN, at = [-6.00000, 2.10000], rotation = 180, side = bottom, value = "10 kΩ", pads = { "1" = G_WH, "2" = PH_W }, properties = { "param:resistance" = "10 kΩ" } }
+    footprint RGS6 = { package = R_0805_2012Metric_IPCN, at = [6.00000, 2.10000], rotation = 180, side = bottom, value = "10 kΩ", pads = { "1" = G_WL, "2" = LS_W }, properties = { "param:resistance" = "10 kΩ" } }
+    footprint RK1N = { package = R_0603_1608Metric_IPCN, at = [-13.21000, 11.94500], rotation = 180, value = "0 Ω", pads = { "1" = GND, "2" = KS_U_N }, properties = { "param:resistance" = "0 Ω" } }
+    footprint RK1P = { package = R_0603_1608Metric_IPCN, at = [-12.46000, 15.40500], rotation = 270, value = "0 Ω", pads = { "1" = LS_U, "2" = KS_U_P }, properties = { "param:resistance" = "0 Ω" } }
+    footprint RK2N = { package = R_0603_1608Metric_IPCN, at = [23.54000, 9.64500], rotation = 90, value = "0 Ω", pads = { "1" = GND, "2" = KS_V_N }, properties = { "param:resistance" = "0 Ω" } }
+    footprint RK2P = { package = R_0603_1608Metric_IPCN, at = [22.79000, 12.85500], rotation = 180, value = "0 Ω", pads = { "1" = LS_V, "2" = KS_V_P }, properties = { "param:resistance" = "0 Ω" } }
+    footprint RK3N = { package = R_0603_1608Metric_IPCN, at = [11.54000, -11.60500], rotation = 90, value = "0 Ω", pads = { "1" = GND, "2" = KS_W_N }, properties = { "param:resistance" = "0 Ω" } }
+    footprint RK3P = { package = R_0603_1608Metric_IPCN, at = [12.29000, -8.39500], rotation = 0, value = "0 Ω", pads = { "1" = LS_W, "2" = KS_W_P }, properties = { "param:resistance" = "0 Ω" } }
+    footprint RS1 = { package = WSLP2512_10M, at = [-9.46000, 13.30000], rotation = -90, value = "10 mΩ", pads = { "1" = LS_U, "2" = GND }, properties = { "param:resistance" = "10 mΩ" } }
+    footprint RS2 = { package = WSLP2512_10M, at = [26.54000, 11.00000], rotation = -90, value = "10 mΩ", pads = { "1" = LS_V, "2" = GND }, properties = { "param:resistance" = "10 mΩ" } }
+    footprint RS3 = { package = WSLP2512_10M, at = [8.54000, -10.00000], rotation = -90, value = "10 mΩ", pads = { "1" = LS_W, "2" = GND }, properties = { "param:resistance" = "10 mΩ" } }
+    footprint RT1 = { package = R_0805_2012Metric_IPCN, at = [33.00000, 22.00000], rotation = 0, value = "10 kΩ", pads = { "1" = ADC_TPCB, "2" = GND }, properties = { "param:resistance" = "10 kΩ" } }
+    footprint U1 = { package = WQFN40_RTA, at = [0.00000, 13.00000], rotation = 180, pads = { "1" = PUMP_LO, "10" = KS_U_N, "11" = KS_V_N, "12" = KS_V_P, "13" = DRV_VL, "14" = PH_V, "15" = DRV_VH, "16" = DRV_WH, "17" = PH_W, "18" = DRV_WL, "19" = KS_W_P, "2" = PUMP_HI, "20" = KS_W_N, "21" = SENSE_W, "22" = SENSE_V, "23" = SENSE_U, "24" = V3V3, "25" = GND, "26" = nFAULT, "27" = SPI_MISO, "28" = SPI_MOSI, "29" = SPI_CLK, "3" = AUX12, "30" = DRV_nCS, "31" = DRV_ENABLE, "32" = PWM_UH, "33" = PWM_UL, "34" = PWM_VH, "35" = PWM_VL, "36" = PWM_WH, "37" = PWM_WL, "38" = DVDD, "39" = GND, "4" = VBUS, "40" = VGLS, "41" = GND, "5" = VCP, "6" = DRV_UH, "7" = PH_U, "8" = DRV_UL, "9" = KS_U_P } }
+    footprint U2 = { package = "TSSOP-14_4.4x4.85mm_P0.65mm_IPCN", at = [18.00000, 4.00000], rotation = 0, pads = { "1" = nFAULT, "10" = OC_LO, "11" = SENSE_V, "12" = GND, "13" = nFAULT, "14" = nFAULT, "2" = nFAULT, "3" = V3V3, "4" = SENSE_U, "5" = OC_HI, "6" = OC_LO, "7" = SENSE_U, "8" = SENSE_V, "9" = OC_HI } }
+    footprint U3 = { package = "TSSOP-14_4.4x4.85mm_P0.65mm_IPCN", at = [20.00000, -10.00000], rotation = 0, pads = { "1" = nFAULT, "10" = GND, "11" = V3V3, "12" = GND, "14" = nFAULT, "2" = nFAULT, "3" = V3V3, "4" = SENSE_W, "5" = OC_HI, "6" = OC_LO, "7" = SENSE_W, "8" = ADC_BUS, "9" = OC_HI } }
+    footprint BR_C1 = { package = BR0805, at = [-15.00000, -23.00000], pads = { "1" = BR_V3V3, "2" = GND_BRAKE } }
+    footprint BR_C2 = { package = BR0805, at = [-15.00000, -28.00000], pads = { "1" = BR_V3V3, "2" = GND_BRAKE } }
+    footprint BR_C3 = { package = BR0805, at = [-27.00000, -26.00000], pads = { "1" = BR_V3V3, "2" = GND_BRAKE } }
+    footprint BR_C4 = { package = BR0805, at = [-22.00000, -27.00000], pads = { "1" = BR_V3V3, "2" = GND_BRAKE } }
+    footprint BR_C5 = { package = BR0805, at = [-19.00000, -39.00000], pads = { "1" = BR_V3V3, "2" = GND_BRAKE } }
+    footprint BR_C6 = { package = BR0805, at = [-14.00000, -38.00000], pads = { "1" = BR_V3V3, "2" = GND_BRAKE } }
+    footprint BR_C7 = { package = BR0805, at = [13.00000, -40.00000], pads = { "1" = BR_V3V3, "2" = GND_BRAKE } }
+    footprint BR_C8 = { package = BR0805, at = [-1.00000, -27.00000], pads = { "1" = BR_V3V3, "2" = GND_BRAKE } }
+    footprint BR_C9 = { package = BR0805, at = [22.00000, -40.00000], pads = { "1" = BR_AUX12, "2" = GND_BRAKE } }
+    footprint BR_C10 = { package = BR0805, at = [-35.00000, -48.00000], pads = { "1" = BR_V3V3, "2" = GND_BRAKE } }
+    footprint BR_C11 = { package = BR0805, at = [-40.00000, -32.00000], pads = { "1" = BR_ARM_BTN, "2" = GND_BRAKE } }
+    footprint BR_C12 = { package = C1210, at = [29.00000, -43.00000], pads = { "1" = BR_AUX12, "2" = GND_BRAKE } }
+    footprint BR_C13 = { package = BR0805, at = [4.00000, -26.00000], pads = { "1" = BR_ADC, "2" = GND_BRAKE } }
+    footprint BR_C14 = { package = BR0805, at = [-24.00000, -57.00000], pads = { "1" = BR_V3V3, "2" = GND_BRAKE } }
+    footprint BR_C15 = { package = BR0805, at = [-14.00000, -20.00000], pads = { "1" = BR_SUP24, "2" = GND_BRAKE } }
+    footprint BR_D1 = { package = DO201, at = [34.00000, -28.00000], rotation = 180, pads = { "1" = BR_DUMP, "2" = BR_SW } }
+    footprint BR_J1 = { package = KK2, at = [-39.00000, -21.00000], pads = { "1" = BR_FUSED24, "2" = GND_BRAKE } }
+    footprint BR_J2 = { package = KK2, at = [2.00000, -19.00000], pads = { "1" = BR_COIL_P, "2" = BR_SW } }
+    footprint BR_J3 = { package = KK2, at = [29.00000, -17.00000], pads = { "1" = BR_DUMP, "2" = BR_SUP24 } }
+    footprint BR_J4 = { package = KK2, at = [-26.00000, -19.00000], pads = { "1" = BR_FUSED24, "2" = BR_SUP24 } }
+    footprint BR_J5 = { package = H2, at = [-41.00000, -40.00000], pads = { "1" = BR_V3V3, "2" = BR_ARM_BTN } }
+    footprint BR_J6 = { package = H9, at = [-25.00000, -53.00000], pads = { "1" = BR_V3V3, "2" = GND_BRAKE, "3" = BR_REQUEST, "4" = BR_PULL, "5" = BR_ADC, "6" = BR_E, "7" = BR_R, "8" = BR_ARMED, "9" = GND_BRAKE } }
+    footprint BR_J7 = { package = H3, at = [-11.00000, -49.00000], pads = { "1" = BR_ESW, "2" = GND_BRAKE, "3" = BR_RSW } }
+    footprint BR_J8 = { package = H2, at = [39.00000, -33.00000], pads = { "1" = BR_AUX12, "2" = GND_BRAKE } }
+    footprint BR_J9 = { package = H2, at = [-39.00000, -36.00000], pads = { "1" = BR_STOP_SRC, "2" = BR_CLR_N } }
+    footprint BR_Q1 = { package = TO220, at = [15.00000, -21.00000], pads = { "1" = BR_Q1_GATE, "2" = BR_SW, "3" = GND_BRAKE } }
+    footprint BR_Q2 = { package = TO220, at = [31.00000, -36.00000], pads = { "1" = BR_Q2_GATE, "2" = BR_DUMP, "3" = BR_SUP24 } }
+    footprint BR_Q3 = { package = SOT3, at = [-19.00000, -43.00000], pads = { "1" = BR_REQUEST, "2" = GND_BRAKE, "3" = BR_NREQ } }
+    footprint BR_R1 = { package = BR0805, at = [-9.00000, -32.00000], pads = { "1" = BR_REF, "2" = BR_THR } }
+    footprint BR_R2 = { package = BR0805, at = [-9.00000, -35.00000], pads = { "1" = BR_PULL, "2" = BR_THR } }
+    footprint BR_R3 = { package = BR0805, at = [-4.00000, -35.00000], pads = { "1" = BR_THR, "2" = GND_BRAKE } }
+    footprint BR_R4 = { package = BR0805, at = [4.00000, -29.00000], pads = { "1" = BR_CHOP, "2" = BR_THR } }
+    footprint BR_R5 = { package = BR0805, at = [-37.00000, -27.00000], pads = { "1" = BR_SUP24, "2" = BR_UV24 } }
+    footprint BR_R6 = { package = BR0805, at = [-42.00000, -27.00000], pads = { "1" = BR_UV24, "2" = GND_BRAKE } }
+    footprint BR_R7 = { package = BR0805, at = [-45.00000, -30.00000], pads = { "1" = BR_AUX12, "2" = BR_UV12 } }
+    footprint BR_R8 = { package = BR0805, at = [-44.00000, -35.00000], pads = { "1" = BR_UV12, "2" = GND_BRAKE } }
+    footprint BR_R9 = { package = BR0805, at = [-46.00000, -38.00000], pads = { "1" = BR_V3V3, "2" = BR_STOP_SRC } }
+    footprint BR_R10 = { package = BR0805, at = [-41.00000, -44.00000], pads = { "1" = BR_CLR_N, "2" = GND_BRAKE } }
+    footprint BR_R11 = { package = BR0805, at = [-18.00000, -47.00000], pads = { "1" = BR_REQUEST, "2" = GND_BRAKE } }
+    footprint BR_R12 = { package = BR0805, at = [-9.00000, -38.00000], pads = { "1" = BR_PULL, "2" = GND_BRAKE } }
+    footprint BR_R13 = { package = BR0805, at = [-14.00000, -41.00000], pads = { "1" = BR_NREQ, "2" = BR_V3V3 } }
+    footprint BR_R14 = { package = BR0805, at = [-40.00000, -48.00000], pads = { "1" = BR_ARM_BTN, "2" = GND_BRAKE } }
+    footprint BR_R15 = { package = BR0805, at = [11.00000, -29.00000], pads = { "1" = BR_RUN, "2" = GND_BRAKE } }
+    footprint BR_R16 = { package = BR0805, at = [13.00000, -43.00000], pads = { "1" = BR_PERMIT, "2" = GND_BRAKE } }
+    footprint BR_R17 = { package = BR0805, at = [-3.00000, -20.00000], pads = { "1" = BR_GATE_DR, "2" = BR_Q1_GATE } }
+    footprint BR_R18 = { package = BR0805, at = [24.00000, -23.00000], pads = { "1" = BR_Q1_GATE, "2" = GND_BRAKE } }
+    footprint BR_R19 = { package = BR0805, at = [29.00000, -23.00000], pads = { "1" = BR_PVDR, "2" = BR_PVLED } }
+    footprint BR_R20 = { package = BR0805, at = [-8.00000, -20.00000], pads = { "1" = BR_CS, "2" = BR_ADC } }
+    footprint BR_R21 = { package = BR0805, at = [-9.00000, -45.00000], pads = { "1" = BR_V3V3, "2" = BR_E } }
+    footprint BR_R22 = { package = BR0805, at = [-4.00000, -45.00000], pads = { "1" = BR_V3V3, "2" = BR_R } }
+    footprint BR_R23 = { package = BR0805, at = [-10.00000, -57.00000], pads = { "1" = BR_E, "2" = BR_ESW } }
+    footprint BR_R24 = { package = BR0805, at = [0.00000, -53.00000], pads = { "1" = BR_R, "2" = BR_RSW } }
+    footprint BR_R25 = { package = BR0805, at = [34.00000, -23.00000], pads = { "1" = BR_Q2_GATE, "2" = BR_SUP24 } }
+    footprint BR_R26 = { package = BR0805, at = [-19.00000, -31.00000], value = "13.3 kΩ", pads = { "1" = BR_REF, "2" = BR_TRIP }, properties = { "param:resistance" = "13.3 kΩ" } }
+    footprint BR_R27 = { package = BR0805, at = [-14.00000, -44.00000], pads = { "1" = BR_TRIP, "2" = GND_BRAKE } }
+    footprint BR_RS1 = { package = R2512, at = [-13.00000, -16.00000], pads = { "1" = BR_SUP24, "2" = BR_COIL_P } }
+    footprint BR_U1 = { package = SO8, at = [-8.00000, -25.00000], rotation = 180, pads = { "1" = BR_COIL_P, "2" = GND_BRAKE, "3" = GND_BRAKE, "5" = BR_CS, "6" = BR_V3V3, "7" = GND_BRAKE, "8" = BR_SUP24 } }
+    footprint BR_U2 = { package = SOT6, at = [-14.00000, -32.00000], pads = { "1" = BR_CLR_N, "2" = GND_BRAKE, "3" = BR_TRIP, "4" = BR_CS, "5" = BR_REF, "6" = BR_V3V3 } }
+    footprint BR_U3 = { package = SOT6, at = [-32.00000, -27.00000], pads = { "1" = BR_CLR_N, "2" = GND_BRAKE, "3" = BR_UV24, "4" = BR_REF24, "5" = BR_REF24, "6" = BR_V3V3 } }
+    footprint BR_U4 = { package = SOT6, at = [-35.00000, -32.00000], pads = { "1" = BR_CLR_N, "2" = GND_BRAKE, "3" = BR_UV12, "4" = BR_REF12, "5" = BR_REF12, "6" = BR_V3V3 } }
+    footprint BR_U5 = { package = SOT3, at = [-19.00000, -35.00000], pads = { "1" = BR_CLR_N, "2" = GND_BRAKE, "3" = BR_V3V3 } }
+    footprint BR_U6 = { package = DIP14, at = [-27.00000, -39.00000], pads = { "1" = BR_CLR_N, "10" = BR_V3V3, "11" = GND_BRAKE, "12" = GND_BRAKE, "13" = BR_V3V3, "14" = BR_V3V3, "2" = BR_NREQ, "3" = BR_CLK, "4" = BR_V3V3, "5" = BR_ARMED, "7" = GND_BRAKE } }
+    footprint BR_U7 = { package = DIP14, at = [5.00000, -41.00000], pads = { "1" = BR_ARMED, "10" = GND_BRAKE, "12" = GND_BRAKE, "13" = GND_BRAKE, "14" = BR_V3V3, "2" = BR_REQUEST, "3" = BR_PERMIT, "4" = BR_PERMIT, "5" = BR_CHOP, "6" = BR_RUN, "7" = GND_BRAKE, "9" = GND_BRAKE } }
+    footprint BR_U8 = { package = SOT5, at = [-3.00000, -31.00000], pads = { "1" = BR_CHOP, "2" = GND_BRAKE, "3" = BR_THR, "4" = BR_CS, "5" = BR_V3V3 } }
+    footprint BR_U9 = { package = DIP8, at = [19.00000, -32.00000], pads = { "2" = BR_RUN, "3" = GND_BRAKE, "4" = BR_PERMIT, "5" = BR_PVDR, "6" = BR_AUX12, "7" = BR_GATE_DR } }
+    footprint BR_U10 = { package = VOM4, at = [42.00000, -38.00000], pads = { "1" = BR_PVLED, "2" = GND_BRAKE, "3" = BR_SUP24, "4" = BR_Q2_GATE } }
+    footprint BR_U11 = { package = SOT5, at = [-36.00000, -44.00000], pads = { "2" = BR_ARM_BTN, "3" = GND_BRAKE, "4" = BR_CLK, "5" = BR_V3V3 } }
+    package C_0805_2012Metric_IPCN = {
+        description = "C chip 0805 (2012 metric), IPC-7351B density B",
+        pads = [
+            { number = "1", shape = roundrect, size = [1.26, 1.46], at = [-0.825, 0], layers = smd },
+            { number = "2", shape = roundrect, size = [1.26, 1.46], at = [0.825, 0], layers = smd }
+        ],
+        courtyard = rect([-1.71, -0.98], [1.71, 0.98]),
+        fab = [rect([-1, -0.625], [1, 0.625]), text([0, 0], "${REFERENCE}", size = 0.5)],
+        body = {
+            height = 0.6,
+            material = "material.ceramic_x7r_mlcc",
+            model = "${RUNMAT_3DMODELS}/C_0805_2012Metric_IPCN.step"
+        }
+    }
+    package C_1210_3225Metric_IPCN = {
+        description = "C chip 1210 (3225 metric), IPC-7351B density B",
+        pads = [
+            { number = "1", shape = roundrect, size = [1.26, 2.71], at = [-1.425, 0], layers = smd },
+            { number = "2", shape = roundrect, size = [1.26, 2.71], at = [1.425, 0], layers = smd }
+        ],
+        courtyard = rect([-2.31, -1.61], [2.31, 1.61]),
+        silk = [line([-0.535, -1.36], [0.535, -1.36]), line([-0.535, 1.36], [0.535, 1.36])],
+        fab = [rect([-1.6, -1.25], [1.6, 1.25]), text([0, 0], "${REFERENCE}")],
+        body = {
+            height = 0.6,
+            material = "material.ceramic_x7r_mlcc",
+            model = "${RUNMAT_3DMODELS}/C_1210_3225Metric_IPCN.step"
+        }
+    }
+    package RADIAL16_P7_5 = {
+        pads = [
+            { number = "1", shape = rect, size = [2.4, 2.4], at = [-3.75, 0], layers = through, drill = 1.1 },
+            { number = "2", shape = circle, size = [2.4, 2.4], at = [3.75, 0], layers = through, drill = 1.1 }
+        ],
+        courtyard = polygon([[8.55, 0], [8.385714, 1.668022], [7.89917, 3.271943], [7.109065, 4.750125], [6.045763, 6.045763], [4.750125, 7.109065], [3.271943, 7.89917], [1.668022, 8.385714], [0, 8.55], [-1.668022, 8.385714], [-3.271943, 7.89917], [-4.750125, 7.109065], [-6.045763, 6.045763], [-7.109065, 4.750125], [-7.89917, 3.271943], [-8.385714, 1.668022], [-8.55, 0], [-8.385714, -1.668022], [-7.89917, -3.271943], [-7.109065, -4.750125], [-6.045763, -6.045763], [-4.750125, -7.109065], [-3.271943, -7.89917], [-1.668022, -8.385714], [0, -8.55], [1.668022, -8.385714], [3.271943, -7.89917], [4.750125, -7.109065], [6.045763, -6.045763], [7.109065, -4.750125], [7.89917, -3.271943], [8.385714, -1.668022]]),
+        silk = [circle([-5.8, 2.5], 0.15, fill = true)],
+        fab = [circle([0, 0], 8)],
+        body = { size = [16.5, 16.5], height = 42 }
+    }
+    package SMB_DO214AA = {
+        pads = [
+            { number = "1", shape = rect, size = [2.16, 2.26], at = [-2.45, 0], layers = smd },
+            { number = "2", shape = rect, size = [2.16, 2.26], at = [2.45, 0], layers = smd }
+        ],
+        courtyard = rect([-3.82, -2.25], [3.82, 2.25]),
+        silk = [circle([-2.65, 1.7], 0.13, fill = true)],
+        fab = [rect([-2.8, -1.97], [2.8, 1.97])],
+        body = { height = 2.61 }
+    }
+    package REDCUBE7460307 = {
+        pads = [
+            { number = "1", shape = circle, size = [2.2, 2.2], at = [-3.81, 3.81], layers = through, drill = 1.475 },
+            { number = "2", shape = circle, size = [2.2, 2.2], at = [-1.27, 3.81], layers = through, drill = 1.475 },
+            { number = "3", shape = circle, size = [2.2, 2.2], at = [1.27, 3.81], layers = through, drill = 1.475 },
+            { number = "4", shape = circle, size = [2.2, 2.2], at = [3.81, 3.81], layers = through, drill = 1.475 },
+            { number = "5", shape = circle, size = [2.2, 2.2], at = [-3.81, -3.81], layers = through, drill = 1.475 },
+            { number = "6", shape = circle, size = [2.2, 2.2], at = [-1.27, -3.81], layers = through, drill = 1.475 },
+            { number = "7", shape = circle, size = [2.2, 2.2], at = [1.27, -3.81], layers = through, drill = 1.475 },
+            { number = "8", shape = circle, size = [2.2, 2.2], at = [3.81, -3.81], layers = through, drill = 1.475 }
+        ],
+        courtyard = rect([-7.55, -7.55], [7.55, 7.55]),
+        fab = [rect([-4.5, -4.5], [4.5, 4.5])],
+        body = { height = 10.5 }
+    }
+    package "PinHeader_1x02_P2.54mm_Vertical" = {
+        description = "Pin header 1x2, pitch 2.54 mm",
+        pads = [
+            { number = "1", shape = rect, size = [1.7, 1.7], at = [0, 1.27], layers = through, drill = 1 },
+            { number = "2", shape = oval, size = [1.7, 1.7], at = [0, -1.27], layers = through, drill = 1 }
+        ],
+        courtyard = rect([-1.77, -3.04], [1.77, 3.04]),
+        silk = [
+            line([-1.38, -2.65], [1.38, -2.65]),
+            line([1.38, -2.65], [1.38, 2.65]),
+            line([-1.38, 2.65], [1.38, 2.65]),
+            line([-1.38, -2.65], [-1.38, 2.65])
+        ],
+        fab = [rect([-1.27, -2.54], [1.27, 2.54]), text([0, 0], "${REFERENCE}")],
+        body = {
+            height = 8.5,
+            material = "material.pa66_gf30",
+            model = "${RUNMAT_3DMODELS}/PinHeader_1x02_P2.54mm_Vertical.step"
+        }
+    }
+    package "PinHeader_2x15_P2.54mm_Vertical" = {
+        description = "Pin header 2x15, pitch 2.54 mm",
+        pads = [
+            { number = "1", shape = rect, size = [1.7, 1.7], at = [-1.27, 17.78], layers = through, drill = 1 },
+            { number = "2", shape = oval, size = [1.7, 1.7], at = [1.27, 17.78], layers = through, drill = 1 },
+            { number = "3", shape = oval, size = [1.7, 1.7], at = [-1.27, 15.24], layers = through, drill = 1 },
+            { number = "4", shape = oval, size = [1.7, 1.7], at = [1.27, 15.24], layers = through, drill = 1 },
+            { number = "5", shape = oval, size = [1.7, 1.7], at = [-1.27, 12.7], layers = through, drill = 1 },
+            { number = "6", shape = oval, size = [1.7, 1.7], at = [1.27, 12.7], layers = through, drill = 1 },
+            { number = "7", shape = oval, size = [1.7, 1.7], at = [-1.27, 10.16], layers = through, drill = 1 },
+            { number = "8", shape = oval, size = [1.7, 1.7], at = [1.27, 10.16], layers = through, drill = 1 },
+            { number = "9", shape = oval, size = [1.7, 1.7], at = [-1.27, 7.62], layers = through, drill = 1 },
+            { number = "10", shape = oval, size = [1.7, 1.7], at = [1.27, 7.62], layers = through, drill = 1 },
+            { number = "11", shape = oval, size = [1.7, 1.7], at = [-1.27, 5.08], layers = through, drill = 1 },
+            { number = "12", shape = oval, size = [1.7, 1.7], at = [1.27, 5.08], layers = through, drill = 1 },
+            { number = "13", shape = oval, size = [1.7, 1.7], at = [-1.27, 2.54], layers = through, drill = 1 },
+            { number = "14", shape = oval, size = [1.7, 1.7], at = [1.27, 2.54], layers = through, drill = 1 },
+            { number = "15", shape = oval, size = [1.7, 1.7], at = [-1.27, 0], layers = through, drill = 1 },
+            { number = "16", shape = oval, size = [1.7, 1.7], at = [1.27, 0], layers = through, drill = 1 },
+            { number = "17", shape = oval, size = [1.7, 1.7], at = [-1.27, -2.54], layers = through, drill = 1 },
+            { number = "18", shape = oval, size = [1.7, 1.7], at = [1.27, -2.54], layers = through, drill = 1 },
+            { number = "19", shape = oval, size = [1.7, 1.7], at = [-1.27, -5.08], layers = through, drill = 1 },
+            { number = "20", shape = oval, size = [1.7, 1.7], at = [1.27, -5.08], layers = through, drill = 1 },
+            { number = "21", shape = oval, size = [1.7, 1.7], at = [-1.27, -7.62], layers = through, drill = 1 },
+            { number = "22", shape = oval, size = [1.7, 1.7], at = [1.27, -7.62], layers = through, drill = 1 },
+            { number = "23", shape = oval, size = [1.7, 1.7], at = [-1.27, -10.16], layers = through, drill = 1 },
+            { number = "24", shape = oval, size = [1.7, 1.7], at = [1.27, -10.16], layers = through, drill = 1 },
+            { number = "25", shape = oval, size = [1.7, 1.7], at = [-1.27, -12.7], layers = through, drill = 1 },
+            { number = "26", shape = oval, size = [1.7, 1.7], at = [1.27, -12.7], layers = through, drill = 1 },
+            { number = "27", shape = oval, size = [1.7, 1.7], at = [-1.27, -15.24], layers = through, drill = 1 },
+            { number = "28", shape = oval, size = [1.7, 1.7], at = [1.27, -15.24], layers = through, drill = 1 },
+            { number = "29", shape = oval, size = [1.7, 1.7], at = [-1.27, -17.78], layers = through, drill = 1 },
+            { number = "30", shape = oval, size = [1.7, 1.7], at = [1.27, -17.78], layers = through, drill = 1 }
+        ],
+        courtyard = rect([-3.04, -19.55], [3.04, 19.55]),
+        silk = [
+            line([-2.65, -19.16], [2.65, -19.16]),
+            line([2.65, -19.16], [2.65, 19.16]),
+            line([-2.65, 19.16], [2.65, 19.16]),
+            line([-2.65, -19.16], [-2.65, 19.16])
+        ],
+        fab = [rect([-2.54, -19.05], [2.54, 19.05]), text([0, 0], "${REFERENCE}")],
+        body = {
+            height = 8.5,
+            material = "material.pa66_gf30",
+            model = "${RUNMAT_3DMODELS}/PinHeader_2x15_P2.54mm_Vertical.step"
+        }
+    }
+    package "PinHeader_1x06_P2.54mm_Vertical" = {
+        description = "Pin header 1x6, pitch 2.54 mm",
+        pads = [
+            { number = "1", shape = rect, size = [1.7, 1.7], at = [0, 6.35], layers = through, drill = 1 },
+            { number = "2", shape = oval, size = [1.7, 1.7], at = [0, 3.81], layers = through, drill = 1 },
+            { number = "3", shape = oval, size = [1.7, 1.7], at = [0, 1.27], layers = through, drill = 1 },
+            { number = "4", shape = oval, size = [1.7, 1.7], at = [0, -1.27], layers = through, drill = 1 },
+            { number = "5", shape = oval, size = [1.7, 1.7], at = [0, -3.81], layers = through, drill = 1 },
+            { number = "6", shape = oval, size = [1.7, 1.7], at = [0, -6.35], layers = through, drill = 1 }
+        ],
+        courtyard = rect([-1.77, -8.12], [1.77, 8.12]),
+        silk = [
+            line([-1.38, -7.73], [1.38, -7.73]),
+            line([1.38, -7.73], [1.38, 7.73]),
+            line([-1.38, 7.73], [1.38, 7.73]),
+            line([-1.38, -7.73], [-1.38, 7.73])
+        ],
+        fab = [rect([-1.27, -7.62], [1.27, 7.62]), text([0, 0], "${REFERENCE}")],
+        body = {
+            height = 8.5,
+            material = "material.pa66_gf30",
+            model = "${RUNMAT_3DMODELS}/PinHeader_1x06_P2.54mm_Vertical.step"
+        }
+    }
+    package TO220_IRLB4030 = {
+        pads = [
+            { number = "1", shape = rect, size = [1.95, 2.6], at = [-2.54, 0], layers = through, drill = 1.4 },
+            { number = "2", shape = oval, size = [1.95, 2.6], at = [0, 0], layers = through, drill = 1.4 },
+            { number = "3", shape = oval, size = [1.95, 2.6], at = [2.54, 0], layers = through, drill = 1.4 }
+        ],
+        courtyard = rect([-5.65, -2.45], [5.65, 3.3]),
+        silk = [circle([-4.6, -1.6], 0.13, fill = true)],
+        fab = [rect([-5.335, -1.91], [5.335, 2.92])],
+        body = { height = 20.7 }
+    }
+    package R_0805_2012Metric_IPCN = {
+        description = "R chip 0805 (2012 metric), IPC-7351B density B",
+        pads = [
+            { number = "1", shape = roundrect, size = [1.26, 1.46], at = [-0.825, 0], layers = smd },
+            { number = "2", shape = roundrect, size = [1.26, 1.46], at = [0.825, 0], layers = smd }
+        ],
+        courtyard = rect([-1.71, -0.98], [1.71, 0.98]),
+        fab = [rect([-1, -0.625], [1, 0.625]), text([0, 0], "${REFERENCE}", size = 0.5)],
+        body = {
+            height = 0.6,
+            material = "material.ceramic_alumina_96",
+            model = "${RUNMAT_3DMODELS}/R_0805_2012Metric_IPCN.step"
+        }
+    }
+    package R_0603_1608Metric_IPCN = {
+        description = "R chip 0603 (1608 metric), IPC-7351B density B",
+        pads = [
+            { number = "1", shape = roundrect, size = [0.96, 0.96], at = [-0.75, 0], layers = smd },
+            { number = "2", shape = roundrect, size = [0.96, 0.96], at = [0.75, 0], layers = smd }
+        ],
+        courtyard = rect([-1.48, -0.73], [1.48, 0.73]),
+        fab = [rect([-0.8, -0.4], [0.8, 0.4]), text([0, 0], "${REFERENCE}", size = 0.32)],
+        body = {
+            height = 0.45,
+            material = "material.ceramic_alumina_96",
+            model = "${RUNMAT_3DMODELS}/R_0603_1608Metric_IPCN.step"
+        }
+    }
+    package WSLP2512_10M = {
+        pads = [
+            { number = "1", shape = rect, size = [1.65, 3.68], at = [-2.855, 0], layers = smd },
+            { number = "2", shape = rect, size = [1.65, 3.68], at = [2.855, 0], layers = smd }
+        ],
+        courtyard = rect([-3.94, -2.1], [3.94, 2.1]),
+        fab = [rect([-3.175, -1.59], [3.175, 1.59])],
+        body = { height = 0.89 }
+    }
+    package WQFN40_RTA = {
+        pads = [
+            { number = "1", shape = roundrect, size = [0.6, 0.22], ratio = 0.08, at = [-2.9, 2.25], layers = smd },
+            { number = "2", shape = roundrect, size = [0.6, 0.22], ratio = 0.08, at = [-2.9, 1.75], layers = smd },
+            { number = "3", shape = roundrect, size = [0.6, 0.22], ratio = 0.08, at = [-2.9, 1.25], layers = smd },
+            { number = "4", shape = roundrect, size = [0.6, 0.22], ratio = 0.08, at = [-2.9, 0.75], layers = smd },
+            { number = "5", shape = roundrect, size = [0.6, 0.22], ratio = 0.08, at = [-2.9, 0.25], layers = smd },
+            { number = "6", shape = roundrect, size = [0.6, 0.22], ratio = 0.08, at = [-2.9, -0.25], layers = smd },
+            { number = "7", shape = roundrect, size = [0.6, 0.22], ratio = 0.08, at = [-2.9, -0.75], layers = smd },
+            { number = "8", shape = roundrect, size = [0.6, 0.22], ratio = 0.08, at = [-2.9, -1.25], layers = smd },
+            { number = "9", shape = roundrect, size = [0.6, 0.22], ratio = 0.08, at = [-2.9, -1.75], layers = smd },
+            { number = "10", shape = roundrect, size = [0.6, 0.22], ratio = 0.08, at = [-2.9, -2.25], layers = smd },
+            { number = "11", shape = roundrect, size = [0.22, 0.6], ratio = 0.08, at = [-2.25, -2.9], layers = smd },
+            { number = "12", shape = roundrect, size = [0.22, 0.6], ratio = 0.08, at = [-1.75, -2.9], layers = smd },
+            { number = "13", shape = roundrect, size = [0.22, 0.6], ratio = 0.08, at = [-1.25, -2.9], layers = smd },
+            { number = "14", shape = roundrect, size = [0.22, 0.6], ratio = 0.08, at = [-0.75, -2.9], layers = smd },
+            { number = "15", shape = roundrect, size = [0.22, 0.6], ratio = 0.08, at = [-0.25, -2.9], layers = smd },
+            { number = "16", shape = roundrect, size = [0.22, 0.6], ratio = 0.08, at = [0.25, -2.9], layers = smd },
+            { number = "17", shape = roundrect, size = [0.22, 0.6], ratio = 0.08, at = [0.75, -2.9], layers = smd },
+            { number = "18", shape = roundrect, size = [0.22, 0.6], ratio = 0.08, at = [1.25, -2.9], layers = smd },
+            { number = "19", shape = roundrect, size = [0.22, 0.6], ratio = 0.08, at = [1.75, -2.9], layers = smd },
+            { number = "20", shape = roundrect, size = [0.22, 0.6], ratio = 0.08, at = [2.25, -2.9], layers = smd },
+            { number = "21", shape = roundrect, size = [0.6, 0.22], ratio = 0.08, at = [2.9, -2.25], layers = smd },
+            { number = "22", shape = roundrect, size = [0.6, 0.22], ratio = 0.08, at = [2.9, -1.75], layers = smd },
+            { number = "23", shape = roundrect, size = [0.6, 0.22], ratio = 0.08, at = [2.9, -1.25], layers = smd },
+            { number = "24", shape = roundrect, size = [0.6, 0.22], ratio = 0.08, at = [2.9, -0.75], layers = smd },
+            { number = "25", shape = roundrect, size = [0.6, 0.22], ratio = 0.08, at = [2.9, -0.25], layers = smd },
+            { number = "26", shape = roundrect, size = [0.6, 0.22], ratio = 0.08, at = [2.9, 0.25], layers = smd },
+            { number = "27", shape = roundrect, size = [0.6, 0.22], ratio = 0.08, at = [2.9, 0.75], layers = smd },
+            { number = "28", shape = roundrect, size = [0.6, 0.22], ratio = 0.08, at = [2.9, 1.25], layers = smd },
+            { number = "29", shape = roundrect, size = [0.6, 0.22], ratio = 0.08, at = [2.9, 1.75], layers = smd },
+            { number = "30", shape = roundrect, size = [0.6, 0.22], ratio = 0.08, at = [2.9, 2.25], layers = smd },
+            { number = "31", shape = roundrect, size = [0.22, 0.6], ratio = 0.08, at = [2.25, 2.9], layers = smd },
+            { number = "32", shape = roundrect, size = [0.22, 0.6], ratio = 0.08, at = [1.75, 2.9], layers = smd },
+            { number = "33", shape = roundrect, size = [0.22, 0.6], ratio = 0.08, at = [1.25, 2.9], layers = smd },
+            { number = "34", shape = roundrect, size = [0.22, 0.6], ratio = 0.08, at = [0.75, 2.9], layers = smd },
+            { number = "35", shape = roundrect, size = [0.22, 0.6], ratio = 0.08, at = [0.25, 2.9], layers = smd },
+            { number = "36", shape = roundrect, size = [0.22, 0.6], ratio = 0.08, at = [-0.25, 2.9], layers = smd },
+            { number = "37", shape = roundrect, size = [0.22, 0.6], ratio = 0.08, at = [-0.75, 2.9], layers = smd },
+            { number = "38", shape = roundrect, size = [0.22, 0.6], ratio = 0.08, at = [-1.25, 2.9], layers = smd },
+            { number = "39", shape = roundrect, size = [0.22, 0.6], ratio = 0.08, at = [-1.75, 2.9], layers = smd },
+            { number = "40", shape = roundrect, size = [0.22, 0.6], ratio = 0.08, at = [-2.25, 2.9], layers = smd },
+            { number = "41", shape = rect, size = [4.15, 4.15], at = [0, 0], layers = smd, paste_expand = -0.275, thermal = true }
+        ],
+        courtyard = rect([-3.48, -3.48], [3.48, 3.48]),
+        silk = [circle([-3.15, 3.15], 0.13, fill = true)],
+        fab = [rect([-3, -3], [3, 3])],
+        body = { height = 0.8 }
+    }
+    package "TSSOP-14_4.4x4.85mm_P0.65mm_IPCN" = {
+        description = "TSSOP 14 pins, pitch 0.65 mm, IPC-7351B density B",
+        pads = [
+            { number = "1", shape = roundrect, size = [1.66, 0.38], at = [-2.825, 1.95], layers = smd },
+            { number = "2", shape = roundrect, size = [1.66, 0.38], at = [-2.825, 1.3], layers = smd },
+            { number = "3", shape = roundrect, size = [1.66, 0.38], at = [-2.825, 0.65], layers = smd },
+            { number = "4", shape = roundrect, size = [1.66, 0.38], at = [-2.825, 0], layers = smd },
+            { number = "5", shape = roundrect, size = [1.66, 0.38], at = [-2.825, -0.65], layers = smd },
+            { number = "6", shape = roundrect, size = [1.66, 0.38], at = [-2.825, -1.3], layers = smd },
+            { number = "7", shape = roundrect, size = [1.66, 0.38], at = [-2.825, -1.95], layers = smd },
+            { number = "8", shape = roundrect, size = [1.66, 0.38], at = [2.825, -1.95], layers = smd },
+            { number = "9", shape = roundrect, size = [1.66, 0.38], at = [2.825, -1.3], layers = smd },
+            { number = "10", shape = roundrect, size = [1.66, 0.38], at = [2.825, -0.65], layers = smd },
+            { number = "11", shape = roundrect, size = [1.66, 0.38], at = [2.825, 0], layers = smd },
+            { number = "12", shape = roundrect, size = [1.66, 0.38], at = [2.825, 0.65], layers = smd },
+            { number = "13", shape = roundrect, size = [1.66, 0.38], at = [2.825, 1.3], layers = smd },
+            { number = "14", shape = roundrect, size = [1.66, 0.38], at = [2.825, 1.95], layers = smd }
+        ],
+        courtyard = rect([-3.91, -2.68], [3.91, 2.68]),
+        silk = [
+            line([-2.31, -2.535], [2.31, -2.535]),
+            line([2.31, -2.535], [2.31, -2.4]),
+            line([2.31, 2.4], [2.31, 2.535]),
+            line([-2.31, 2.535], [2.31, 2.535]),
+            line([-2.31, -2.535], [-2.31, -2.4]),
+            line([-2.31, 2.4], [-2.31, 2.535]),
+            circle([-3.955, 1.95], 0.1, fill = true)
+        ],
+        fab = [rect([-2.2, -2.425], [2.2, 2.425]), text([0, 0], "${REFERENCE}")],
+        body = {
+            height = 1.2,
+            material = "material.mold_compound_epoxy",
+            model = "${RUNMAT_3DMODELS}/TSSOP-14_4.4x4.85mm_P0.65mm_IPCN.step"
+        }
+    }
+    package BR0805 = {
+        pads = [
+            { number = "1", shape = rect, size = [1.05, 1.4], at = [-0.95, 0], layers = smd },
+            { number = "2", shape = rect, size = [1.05, 1.4], at = [0.95, 0], layers = smd }
+        ],
+        courtyard = rect([-1.65, -0.95], [1.65, 0.95])
+    }
+    package C1210 = {
+        pads = [
+            { number = "1", shape = rect, size = [1.4, 2.55], at = [-1.45, 0], layers = smd },
+            { number = "2", shape = rect, size = [1.4, 2.55], at = [1.45, 0], layers = smd }
+        ],
+        courtyard = rect([-2.35, -1.55], [2.35, 1.55])
+    }
+    package DO201 = {
+        pads = [
+            { number = "1", shape = rect, size = [2.5, 2.5], at = [-7.62, 0], layers = through, drill = 1.65 },
+            { number = "2", shape = oval, size = [2.5, 2.5], at = [7.62, 0], layers = through, drill = 1.65 }
+        ],
+        courtyard = rect([-9.1, -3.1], [9.1, 3.1])
+    }
+    package KK2 = {
+        pads = [
+            { number = "1", shape = rect, size = [2.4, 2.4], at = [0, 0], layers = through, drill = 1.5 },
+            { number = "2", shape = oval, size = [2.4, 2.4], at = [3.96, 0], layers = through, drill = 1.5 }
+        ],
+        courtyard = rect([-2.4, -4.1], [6.36, 4.1])
+    }
+    package H2 = {
+        pads = [
+            { number = "1", shape = rect, size = [1.75, 1.75], at = [0, 0], layers = through, drill = 1 },
+            { number = "2", shape = oval, size = [1.75, 1.75], at = [2.54, 0], layers = through, drill = 1 }
+        ],
+        courtyard = rect([-1.55, -1.55], [4.09, 1.55])
+    }
+    package H9 = {
+        pads = [
+            { number = "1", shape = rect, size = [1.75, 1.75], at = [0, 0], layers = through, drill = 1 },
+            { number = "2", shape = oval, size = [1.75, 1.75], at = [2.54, 0], layers = through, drill = 1 },
+            { number = "3", shape = oval, size = [1.75, 1.75], at = [5.08, 0], layers = through, drill = 1 },
+            { number = "4", shape = oval, size = [1.75, 1.75], at = [7.62, 0], layers = through, drill = 1 },
+            { number = "5", shape = oval, size = [1.75, 1.75], at = [10.16, 0], layers = through, drill = 1 },
+            { number = "6", shape = oval, size = [1.75, 1.75], at = [12.7, 0], layers = through, drill = 1 },
+            { number = "7", shape = oval, size = [1.75, 1.75], at = [15.24, 0], layers = through, drill = 1 },
+            { number = "8", shape = oval, size = [1.75, 1.75], at = [17.78, 0], layers = through, drill = 1 },
+            { number = "9", shape = oval, size = [1.75, 1.75], at = [20.32, 0], layers = through, drill = 1 }
+        ],
+        courtyard = rect([-1.55, -1.55], [21.87, 1.55])
+    }
+    package H3 = {
+        pads = [
+            { number = "1", shape = rect, size = [1.75, 1.75], at = [0, 0], layers = through, drill = 1 },
+            { number = "2", shape = oval, size = [1.75, 1.75], at = [2.54, 0], layers = through, drill = 1 },
+            { number = "3", shape = oval, size = [1.75, 1.75], at = [5.08, 0], layers = through, drill = 1 }
+        ],
+        courtyard = rect([-1.55, -1.55], [6.63, 1.55])
+    }
+    package TO220 = {
+        pads = [
+            { number = "1", shape = rect, size = [1.95, 2.6], at = [-2.54, 0], layers = through, drill = 1.4 },
+            { number = "2", shape = oval, size = [1.95, 2.6], at = [0, 0], layers = through, drill = 1.4 },
+            { number = "3", shape = oval, size = [1.95, 2.6], at = [2.54, 0], layers = through, drill = 1.4 }
+        ],
+        courtyard = rect([-5.65, -3.4], [5.65, 3.4])
+    }
+    package SOT3 = {
+        pads = [
+            { number = "1", shape = rect, size = [1, 0.65], at = [-1, 0.95], layers = smd },
+            { number = "2", shape = rect, size = [1, 0.65], at = [-1, -0.95], layers = smd },
+            { number = "3", shape = rect, size = [1, 0.65], at = [1, 0], layers = smd }
+        ],
+        courtyard = rect([-1.8, -1.7], [1.8, 1.7])
+    }
+    package R2512 = {
+        pads = [
+            { number = "1", shape = rect, size = [1.65, 3.68], at = [-2.85, 0], layers = smd },
+            { number = "2", shape = rect, size = [1.65, 3.68], at = [2.85, 0], layers = smd }
+        ],
+        courtyard = rect([-3.94, -2.1], [3.94, 2.1])
+    }
+    package SO8 = {
+        pads = [
+            { number = "1", shape = rect, size = [1.7, 0.65], at = [-2.65, 1.905], layers = smd },
+            { number = "2", shape = rect, size = [1.7, 0.65], at = [-2.65, 0.635], layers = smd },
+            { number = "3", shape = rect, size = [1.7, 0.65], at = [-2.65, -0.635], layers = smd },
+            { number = "4", shape = rect, size = [1.7, 0.65], at = [-2.65, -1.905], layers = smd },
+            { number = "5", shape = rect, size = [1.7, 0.65], at = [2.65, -1.905], layers = smd },
+            { number = "6", shape = rect, size = [1.7, 0.65], at = [2.65, -0.635], layers = smd },
+            { number = "7", shape = rect, size = [1.7, 0.65], at = [2.65, 0.635], layers = smd },
+            { number = "8", shape = rect, size = [1.7, 0.65], at = [2.65, 1.905], layers = smd }
+        ],
+        courtyard = rect([-3.8, -2.85], [3.8, 2.85])
+    }
+    package SOT6 = {
+        pads = [
+            { number = "1", shape = rect, size = [1, 0.6], at = [-1.25, 0.95], layers = smd },
+            { number = "2", shape = rect, size = [1, 0.6], at = [-1.25, 0], layers = smd },
+            { number = "3", shape = rect, size = [1, 0.6], at = [-1.25, -0.95], layers = smd },
+            { number = "4", shape = rect, size = [1, 0.6], at = [1.25, -0.95], layers = smd },
+            { number = "5", shape = rect, size = [1, 0.6], at = [1.25, 0], layers = smd },
+            { number = "6", shape = rect, size = [1, 0.6], at = [1.25, 0.95], layers = smd }
+        ],
+        courtyard = rect([-2, -1.7], [2, 1.7])
+    }
+    package DIP14 = {
+        pads = [
+            { number = "1", shape = rect, size = [1.65, 1.65], at = [-3.81, 7.62], layers = through, drill = 0.9 },
+            { number = "2", shape = oval, size = [1.65, 1.65], at = [-3.81, 5.08], layers = through, drill = 0.9 },
+            { number = "3", shape = oval, size = [1.65, 1.65], at = [-3.81, 2.54], layers = through, drill = 0.9 },
+            { number = "4", shape = oval, size = [1.65, 1.65], at = [-3.81, 0], layers = through, drill = 0.9 },
+            { number = "5", shape = oval, size = [1.65, 1.65], at = [-3.81, -2.54], layers = through, drill = 0.9 },
+            { number = "6", shape = oval, size = [1.65, 1.65], at = [-3.81, -5.08], layers = through, drill = 0.9 },
+            { number = "7", shape = oval, size = [1.65, 1.65], at = [-3.81, -7.62], layers = through, drill = 0.9 },
+            { number = "8", shape = oval, size = [1.65, 1.65], at = [3.81, -7.62], layers = through, drill = 0.9 },
+            { number = "9", shape = oval, size = [1.65, 1.65], at = [3.81, -5.08], layers = through, drill = 0.9 },
+            { number = "10", shape = oval, size = [1.65, 1.65], at = [3.81, -2.54], layers = through, drill = 0.9 },
+            { number = "11", shape = oval, size = [1.65, 1.65], at = [3.81, 0], layers = through, drill = 0.9 },
+            { number = "12", shape = oval, size = [1.65, 1.65], at = [3.81, 2.54], layers = through, drill = 0.9 },
+            { number = "13", shape = oval, size = [1.65, 1.65], at = [3.81, 5.08], layers = through, drill = 0.9 },
+            { number = "14", shape = oval, size = [1.65, 1.65], at = [3.81, 7.62], layers = through, drill = 0.9 }
+        ],
+        courtyard = rect([-5, -10.1], [5, 10.1])
+    }
+    package SOT5 = {
+        pads = [
+            { number = "1", shape = rect, size = [1, 0.6], at = [-1.25, 0.95], layers = smd },
+            { number = "2", shape = rect, size = [1, 0.6], at = [-1.25, 0], layers = smd },
+            { number = "3", shape = rect, size = [1, 0.6], at = [-1.25, -0.95], layers = smd },
+            { number = "4", shape = rect, size = [1, 0.6], at = [1.25, -0.95], layers = smd },
+            { number = "5", shape = rect, size = [1, 0.6], at = [1.25, 0.95], layers = smd }
+        ],
+        courtyard = rect([-2, -1.7], [2, 1.7])
+    }
+    package DIP8 = {
+        pads = [
+            { number = "1", shape = rect, size = [1.65, 1.65], at = [-3.81, 3.81], layers = through, drill = 0.9 },
+            { number = "2", shape = oval, size = [1.65, 1.65], at = [-3.81, 1.27], layers = through, drill = 0.9 },
+            { number = "3", shape = oval, size = [1.65, 1.65], at = [-3.81, -1.27], layers = through, drill = 0.9 },
+            { number = "4", shape = oval, size = [1.65, 1.65], at = [-3.81, -3.81], layers = through, drill = 0.9 },
+            { number = "5", shape = oval, size = [1.65, 1.65], at = [3.81, -3.81], layers = through, drill = 0.9 },
+            { number = "6", shape = oval, size = [1.65, 1.65], at = [3.81, -1.27], layers = through, drill = 0.9 },
+            { number = "7", shape = oval, size = [1.65, 1.65], at = [3.81, 1.27], layers = through, drill = 0.9 },
+            { number = "8", shape = oval, size = [1.65, 1.65], at = [3.81, 3.81], layers = through, drill = 0.9 }
+        ],
+        courtyard = rect([-5, -5.6], [5, 5.6])
+    }
+    package VOM4 = {
+        pads = [
+            { number = "1", shape = rect, size = [1.15, 0.9], at = [-3.125, 1.27], layers = smd },
+            { number = "2", shape = rect, size = [1.15, 0.9], at = [-3.125, -1.27], layers = smd },
+            { number = "3", shape = rect, size = [1.15, 0.9], at = [3.125, -1.27], layers = smd },
+            { number = "4", shape = rect, size = [1.15, 0.9], at = [3.125, 1.27], layers = smd }
+        ],
+        courtyard = rect([-4.15, -2.7], [4.15, 2.7])
+    }
+    cutout = [[64.60000, 0.00000], [64.59230, 0.15683], [64.56926, 0.31214], [64.53110, 0.46446], [64.47821, 0.61229], [64.41107, 0.75423], [64.33035, 0.88891], [64.23682, 1.01503], [64.13137, 1.13137], [64.01503, 1.23682], [63.88891, 1.33035], [63.75423, 1.41107], [63.61229, 1.47821], [63.46446, 1.53110], [63.31214, 1.56926], [63.15683, 1.59230], [63.00000, 1.60000], [62.84317, 1.59230], [62.68786, 1.56926], [62.53554, 1.53110], [62.38771, 1.47821], [62.24577, 1.41107], [62.11109, 1.33035], [61.98497, 1.23682], [61.86863, 1.13137], [61.76318, 1.01503], [61.66965, 0.88891], [61.58893, 0.75423], [61.52179, 0.61229], [61.46890, 0.46446], [61.43074, 0.31214], [61.40770, 0.15683], [61.40000, 0.00000], [61.40770, -0.15683], [61.43074, -0.31214], [61.46890, -0.46446], [61.52179, -0.61229], [61.58893, -0.75423], [61.66965, -0.88891], [61.76318, -1.01503], [61.86863, -1.13137], [61.98497, -1.23682], [62.11109, -1.33035], [62.24577, -1.41107], [62.38771, -1.47821], [62.53554, -1.53110], [62.68786, -1.56926], [62.84317, -1.59230], [63.00000, -1.60000], [63.15683, -1.59230], [63.31214, -1.56926], [63.46446, -1.53110], [63.61229, -1.47821], [63.75423, -1.41107], [63.88891, -1.33035], [64.01503, -1.23682], [64.13137, -1.13137], [64.23682, -1.01503], [64.33035, -0.88891], [64.41107, -0.75423], [64.47821, -0.61229], [64.53110, -0.46446], [64.56926, -0.31214], [64.59230, -0.15683]]
+    keepout mechanics_1 = { layers = [F.Cu, In1.Cu, In2.Cu, In3.Cu, In4.Cu, B.Cu], tracks = true, vias = true, pours = true, outline = [[67.35000, 0.00000], [67.32905, 0.42637], [67.26642, 0.84864], [67.16269, 1.26274], [67.01888, 1.66467], [66.83636, 2.05058], [66.61689, 2.41673], [66.36260, 2.75961], [66.07591, 3.07591], [65.75961, 3.36260], [65.41673, 3.61689], [65.05058, 3.83636], [64.66467, 4.01888], [64.26274, 4.16269], [63.84864, 4.26642], [63.42637, 4.32905], [63.00000, 4.35000], [62.57363, 4.32905], [62.15136, 4.26642], [61.73726, 4.16269], [61.33533, 4.01888], [60.94942, 3.83636], [60.58327, 3.61689], [60.24039, 3.36260], [59.92409, 3.07591], [59.63740, 2.75961], [59.38311, 2.41673], [59.16364, 2.05058], [58.98112, 1.66467], [58.83731, 1.26274], [58.73358, 0.84864], [58.67095, 0.42637], [58.65000, 0.00000], [58.67095, -0.42637], [58.73358, -0.84864], [58.83731, -1.26274], [58.98112, -1.66467], [59.16364, -2.05058], [59.38311, -2.41673], [59.63740, -2.75961], [59.92409, -3.07591], [60.24039, -3.36260], [60.58327, -3.61689], [60.94942, -3.83636], [61.33533, -4.01888], [61.73726, -4.16269], [62.15136, -4.26642], [62.57363, -4.32905], [63.00000, -4.35000], [63.42637, -4.32905], [63.84864, -4.26642], [64.26274, -4.16269], [64.66467, -4.01888], [65.05058, -3.83636], [65.41673, -3.61689], [65.75961, -3.36260], [66.07591, -3.07591], [66.36260, -2.75961], [66.61689, -2.41673], [66.83636, -2.05058], [67.01888, -1.66467], [67.16269, -1.26274], [67.26642, -0.84864], [67.32905, -0.42637]] }
+    cutout = [[33.10000, 54.55960], [33.09230, 54.71643], [33.06926, 54.87174], [33.03110, 55.02406], [32.97821, 55.17189], [32.91107, 55.31384], [32.83035, 55.44851], [32.73682, 55.57463], [32.63137, 55.69097], [32.51503, 55.79642], [32.38891, 55.88995], [32.25423, 55.97067], [32.11229, 56.03781], [31.96446, 56.09070], [31.81214, 56.12886], [31.65683, 56.15190], [31.50000, 56.15960], [31.34317, 56.15190], [31.18786, 56.12886], [31.03554, 56.09070], [30.88771, 56.03781], [30.74577, 55.97067], [30.61109, 55.88995], [30.48497, 55.79642], [30.36863, 55.69097], [30.26318, 55.57463], [30.16965, 55.44851], [30.08893, 55.31384], [30.02179, 55.17189], [29.96890, 55.02406], [29.93074, 54.87174], [29.90770, 54.71643], [29.90000, 54.55960], [29.90770, 54.40277], [29.93074, 54.24746], [29.96890, 54.09514], [30.02179, 53.94731], [30.08893, 53.80537], [30.16965, 53.67069], [30.26318, 53.54457], [30.36863, 53.42823], [30.48497, 53.32278], [30.61109, 53.22925], [30.74577, 53.14853], [30.88771, 53.08139], [31.03554, 53.02850], [31.18786, 52.99034], [31.34317, 52.96730], [31.50000, 52.95960], [31.65683, 52.96730], [31.81214, 52.99034], [31.96446, 53.02850], [32.11229, 53.08139], [32.25423, 53.14853], [32.38891, 53.22925], [32.51503, 53.32278], [32.63137, 53.42823], [32.73682, 53.54457], [32.83035, 53.67069], [32.91107, 53.80537], [32.97821, 53.94731], [33.03110, 54.09514], [33.06926, 54.24746], [33.09230, 54.40277]]
+    keepout mechanics_2 = { layers = [F.Cu, In1.Cu, In2.Cu, In3.Cu, In4.Cu, B.Cu], tracks = true, vias = true, pours = true, outline = [[35.85000, 54.55960], [35.82905, 54.98597], [35.76642, 55.40824], [35.66269, 55.82234], [35.51888, 56.22427], [35.33636, 56.61018], [35.11689, 56.97633], [34.86260, 57.31921], [34.57591, 57.63551], [34.25961, 57.92220], [33.91673, 58.17649], [33.55058, 58.39596], [33.16467, 58.57848], [32.76274, 58.72229], [32.34864, 58.82602], [31.92637, 58.88865], [31.50000, 58.90960], [31.07363, 58.88865], [30.65136, 58.82602], [30.23726, 58.72229], [29.83533, 58.57848], [29.44942, 58.39596], [29.08327, 58.17649], [28.74039, 57.92220], [28.42409, 57.63551], [28.13740, 57.31921], [27.88311, 56.97633], [27.66364, 56.61018], [27.48112, 56.22427], [27.33731, 55.82234], [27.23358, 55.40824], [27.17095, 54.98597], [27.15000, 54.55960], [27.17095, 54.13323], [27.23358, 53.71096], [27.33731, 53.29686], [27.48112, 52.89493], [27.66364, 52.50902], [27.88311, 52.14287], [28.13740, 51.79999], [28.42409, 51.48369], [28.74039, 51.19700], [29.08327, 50.94271], [29.44942, 50.72324], [29.83533, 50.54072], [30.23726, 50.39691], [30.65136, 50.29318], [31.07363, 50.23055], [31.50000, 50.20960], [31.92637, 50.23055], [32.34864, 50.29318], [32.76274, 50.39691], [33.16467, 50.54072], [33.55058, 50.72324], [33.91673, 50.94271], [34.25961, 51.19700], [34.57591, 51.48369], [34.86260, 51.79999], [35.11689, 52.14287], [35.33636, 52.50902], [35.51888, 52.89493], [35.66269, 53.29686], [35.76642, 53.71096], [35.82905, 54.13323]] }
+    cutout = [[-29.90000, 54.55960], [-29.90770, 54.71643], [-29.93074, 54.87174], [-29.96890, 55.02406], [-30.02179, 55.17189], [-30.08893, 55.31384], [-30.16965, 55.44851], [-30.26318, 55.57463], [-30.36863, 55.69097], [-30.48497, 55.79642], [-30.61109, 55.88995], [-30.74577, 55.97067], [-30.88771, 56.03781], [-31.03554, 56.09070], [-31.18786, 56.12886], [-31.34317, 56.15190], [-31.50000, 56.15960], [-31.65683, 56.15190], [-31.81214, 56.12886], [-31.96446, 56.09070], [-32.11229, 56.03781], [-32.25423, 55.97067], [-32.38891, 55.88995], [-32.51503, 55.79642], [-32.63137, 55.69097], [-32.73682, 55.57463], [-32.83035, 55.44851], [-32.91107, 55.31384], [-32.97821, 55.17189], [-33.03110, 55.02406], [-33.06926, 54.87174], [-33.09230, 54.71643], [-33.10000, 54.55960], [-33.09230, 54.40277], [-33.06926, 54.24746], [-33.03110, 54.09514], [-32.97821, 53.94731], [-32.91107, 53.80537], [-32.83035, 53.67069], [-32.73682, 53.54457], [-32.63137, 53.42823], [-32.51503, 53.32278], [-32.38891, 53.22925], [-32.25423, 53.14853], [-32.11229, 53.08139], [-31.96446, 53.02850], [-31.81214, 52.99034], [-31.65683, 52.96730], [-31.50000, 52.95960], [-31.34317, 52.96730], [-31.18786, 52.99034], [-31.03554, 53.02850], [-30.88771, 53.08139], [-30.74577, 53.14853], [-30.61109, 53.22925], [-30.48497, 53.32278], [-30.36863, 53.42823], [-30.26318, 53.54457], [-30.16965, 53.67069], [-30.08893, 53.80537], [-30.02179, 53.94731], [-29.96890, 54.09514], [-29.93074, 54.24746], [-29.90770, 54.40277]]
+    keepout mechanics_3 = { layers = [F.Cu, In1.Cu, In2.Cu, In3.Cu, In4.Cu, B.Cu], tracks = true, vias = true, pours = true, outline = [[-27.15000, 54.55960], [-27.17095, 54.98597], [-27.23358, 55.40824], [-27.33731, 55.82234], [-27.48112, 56.22427], [-27.66364, 56.61018], [-27.88311, 56.97633], [-28.13740, 57.31921], [-28.42409, 57.63551], [-28.74039, 57.92220], [-29.08327, 58.17649], [-29.44942, 58.39596], [-29.83533, 58.57848], [-30.23726, 58.72229], [-30.65136, 58.82602], [-31.07363, 58.88865], [-31.50000, 58.90960], [-31.92637, 58.88865], [-32.34864, 58.82602], [-32.76274, 58.72229], [-33.16467, 58.57848], [-33.55058, 58.39596], [-33.91673, 58.17649], [-34.25961, 57.92220], [-34.57591, 57.63551], [-34.86260, 57.31921], [-35.11689, 56.97633], [-35.33636, 56.61018], [-35.51888, 56.22427], [-35.66269, 55.82234], [-35.76642, 55.40824], [-35.82905, 54.98597], [-35.85000, 54.55960], [-35.82905, 54.13323], [-35.76642, 53.71096], [-35.66269, 53.29686], [-35.51888, 52.89493], [-35.33636, 52.50902], [-35.11689, 52.14287], [-34.86260, 51.79999], [-34.57591, 51.48369], [-34.25961, 51.19700], [-33.91673, 50.94271], [-33.55058, 50.72324], [-33.16467, 50.54072], [-32.76274, 50.39691], [-32.34864, 50.29318], [-31.92637, 50.23055], [-31.50000, 50.20960], [-31.07363, 50.23055], [-30.65136, 50.29318], [-30.23726, 50.39691], [-29.83533, 50.54072], [-29.44942, 50.72324], [-29.08327, 50.94271], [-28.74039, 51.19700], [-28.42409, 51.48369], [-28.13740, 51.79999], [-27.88311, 52.14287], [-27.66364, 52.50902], [-27.48112, 52.89493], [-27.33731, 53.29686], [-27.23358, 53.71096], [-27.17095, 54.13323]] }
+    cutout = [[-61.40000, 0.00000], [-61.40770, 0.15683], [-61.43074, 0.31214], [-61.46890, 0.46446], [-61.52179, 0.61229], [-61.58893, 0.75423], [-61.66965, 0.88891], [-61.76318, 1.01503], [-61.86863, 1.13137], [-61.98497, 1.23682], [-62.11109, 1.33035], [-62.24577, 1.41107], [-62.38771, 1.47821], [-62.53554, 1.53110], [-62.68786, 1.56926], [-62.84317, 1.59230], [-63.00000, 1.60000], [-63.15683, 1.59230], [-63.31214, 1.56926], [-63.46446, 1.53110], [-63.61229, 1.47821], [-63.75423, 1.41107], [-63.88891, 1.33035], [-64.01503, 1.23682], [-64.13137, 1.13137], [-64.23682, 1.01503], [-64.33035, 0.88891], [-64.41107, 0.75423], [-64.47821, 0.61229], [-64.53110, 0.46446], [-64.56926, 0.31214], [-64.59230, 0.15683], [-64.60000, 0.00000], [-64.59230, -0.15683], [-64.56926, -0.31214], [-64.53110, -0.46446], [-64.47821, -0.61229], [-64.41107, -0.75423], [-64.33035, -0.88891], [-64.23682, -1.01503], [-64.13137, -1.13137], [-64.01503, -1.23682], [-63.88891, -1.33035], [-63.75423, -1.41107], [-63.61229, -1.47821], [-63.46446, -1.53110], [-63.31214, -1.56926], [-63.15683, -1.59230], [-63.00000, -1.60000], [-62.84317, -1.59230], [-62.68786, -1.56926], [-62.53554, -1.53110], [-62.38771, -1.47821], [-62.24577, -1.41107], [-62.11109, -1.33035], [-61.98497, -1.23682], [-61.86863, -1.13137], [-61.76318, -1.01503], [-61.66965, -0.88891], [-61.58893, -0.75423], [-61.52179, -0.61229], [-61.46890, -0.46446], [-61.43074, -0.31214], [-61.40770, -0.15683]]
+    keepout mechanics_4 = { layers = [F.Cu, In1.Cu, In2.Cu, In3.Cu, In4.Cu, B.Cu], tracks = true, vias = true, pours = true, outline = [[-58.65000, 0.00000], [-58.67095, 0.42637], [-58.73358, 0.84864], [-58.83731, 1.26274], [-58.98112, 1.66467], [-59.16364, 2.05058], [-59.38311, 2.41673], [-59.63740, 2.75961], [-59.92409, 3.07591], [-60.24039, 3.36260], [-60.58327, 3.61689], [-60.94942, 3.83636], [-61.33533, 4.01888], [-61.73726, 4.16269], [-62.15136, 4.26642], [-62.57363, 4.32905], [-63.00000, 4.35000], [-63.42637, 4.32905], [-63.84864, 4.26642], [-64.26274, 4.16269], [-64.66467, 4.01888], [-65.05058, 3.83636], [-65.41673, 3.61689], [-65.75961, 3.36260], [-66.07591, 3.07591], [-66.36260, 2.75961], [-66.61689, 2.41673], [-66.83636, 2.05058], [-67.01888, 1.66467], [-67.16269, 1.26274], [-67.26642, 0.84864], [-67.32905, 0.42637], [-67.35000, 0.00000], [-67.32905, -0.42637], [-67.26642, -0.84864], [-67.16269, -1.26274], [-67.01888, -1.66467], [-66.83636, -2.05058], [-66.61689, -2.41673], [-66.36260, -2.75961], [-66.07591, -3.07591], [-65.75961, -3.36260], [-65.41673, -3.61689], [-65.05058, -3.83636], [-64.66467, -4.01888], [-64.26274, -4.16269], [-63.84864, -4.26642], [-63.42637, -4.32905], [-63.00000, -4.35000], [-62.57363, -4.32905], [-62.15136, -4.26642], [-61.73726, -4.16269], [-61.33533, -4.01888], [-60.94942, -3.83636], [-60.58327, -3.61689], [-60.24039, -3.36260], [-59.92409, -3.07591], [-59.63740, -2.75961], [-59.38311, -2.41673], [-59.16364, -2.05058], [-58.98112, -1.66467], [-58.83731, -1.26274], [-58.73358, -0.84864], [-58.67095, -0.42637]] }
+    cutout = [[-29.90000, -54.55960], [-29.90770, -54.40277], [-29.93074, -54.24746], [-29.96890, -54.09514], [-30.02179, -53.94731], [-30.08893, -53.80537], [-30.16965, -53.67069], [-30.26318, -53.54457], [-30.36863, -53.42823], [-30.48497, -53.32278], [-30.61109, -53.22925], [-30.74577, -53.14853], [-30.88771, -53.08139], [-31.03554, -53.02850], [-31.18786, -52.99034], [-31.34317, -52.96730], [-31.50000, -52.95960], [-31.65683, -52.96730], [-31.81214, -52.99034], [-31.96446, -53.02850], [-32.11229, -53.08139], [-32.25423, -53.14853], [-32.38891, -53.22925], [-32.51503, -53.32278], [-32.63137, -53.42823], [-32.73682, -53.54457], [-32.83035, -53.67069], [-32.91107, -53.80537], [-32.97821, -53.94731], [-33.03110, -54.09514], [-33.06926, -54.24746], [-33.09230, -54.40277], [-33.10000, -54.55960], [-33.09230, -54.71643], [-33.06926, -54.87174], [-33.03110, -55.02406], [-32.97821, -55.17189], [-32.91107, -55.31384], [-32.83035, -55.44851], [-32.73682, -55.57463], [-32.63137, -55.69097], [-32.51503, -55.79642], [-32.38891, -55.88995], [-32.25423, -55.97067], [-32.11229, -56.03781], [-31.96446, -56.09070], [-31.81214, -56.12886], [-31.65683, -56.15190], [-31.50000, -56.15960], [-31.34317, -56.15190], [-31.18786, -56.12886], [-31.03554, -56.09070], [-30.88771, -56.03781], [-30.74577, -55.97067], [-30.61109, -55.88995], [-30.48497, -55.79642], [-30.36863, -55.69097], [-30.26318, -55.57463], [-30.16965, -55.44851], [-30.08893, -55.31384], [-30.02179, -55.17189], [-29.96890, -55.02406], [-29.93074, -54.87174], [-29.90770, -54.71643]]
+    keepout mechanics_5 = { layers = [F.Cu, In1.Cu, In2.Cu, In3.Cu, In4.Cu, B.Cu], tracks = true, vias = true, pours = true, outline = [[-27.15000, -54.55960], [-27.17095, -54.13323], [-27.23358, -53.71096], [-27.33731, -53.29686], [-27.48112, -52.89493], [-27.66364, -52.50902], [-27.88311, -52.14287], [-28.13740, -51.79999], [-28.42409, -51.48369], [-28.74039, -51.19700], [-29.08327, -50.94271], [-29.44942, -50.72324], [-29.83533, -50.54072], [-30.23726, -50.39691], [-30.65136, -50.29318], [-31.07363, -50.23055], [-31.50000, -50.20960], [-31.92637, -50.23055], [-32.34864, -50.29318], [-32.76274, -50.39691], [-33.16467, -50.54072], [-33.55058, -50.72324], [-33.91673, -50.94271], [-34.25961, -51.19700], [-34.57591, -51.48369], [-34.86260, -51.79999], [-35.11689, -52.14287], [-35.33636, -52.50902], [-35.51888, -52.89493], [-35.66269, -53.29686], [-35.76642, -53.71096], [-35.82905, -54.13323], [-35.85000, -54.55960], [-35.82905, -54.98597], [-35.76642, -55.40824], [-35.66269, -55.82234], [-35.51888, -56.22427], [-35.33636, -56.61018], [-35.11689, -56.97633], [-34.86260, -57.31921], [-34.57591, -57.63551], [-34.25961, -57.92220], [-33.91673, -58.17649], [-33.55058, -58.39596], [-33.16467, -58.57848], [-32.76274, -58.72229], [-32.34864, -58.82602], [-31.92637, -58.88865], [-31.50000, -58.90960], [-31.07363, -58.88865], [-30.65136, -58.82602], [-30.23726, -58.72229], [-29.83533, -58.57848], [-29.44942, -58.39596], [-29.08327, -58.17649], [-28.74039, -57.92220], [-28.42409, -57.63551], [-28.13740, -57.31921], [-27.88311, -56.97633], [-27.66364, -56.61018], [-27.48112, -56.22427], [-27.33731, -55.82234], [-27.23358, -55.40824], [-27.17095, -54.98597]] }
+    cutout = [[33.10000, -54.55960], [33.09230, -54.40277], [33.06926, -54.24746], [33.03110, -54.09514], [32.97821, -53.94731], [32.91107, -53.80537], [32.83035, -53.67069], [32.73682, -53.54457], [32.63137, -53.42823], [32.51503, -53.32278], [32.38891, -53.22925], [32.25423, -53.14853], [32.11229, -53.08139], [31.96446, -53.02850], [31.81214, -52.99034], [31.65683, -52.96730], [31.50000, -52.95960], [31.34317, -52.96730], [31.18786, -52.99034], [31.03554, -53.02850], [30.88771, -53.08139], [30.74577, -53.14853], [30.61109, -53.22925], [30.48497, -53.32278], [30.36863, -53.42823], [30.26318, -53.54457], [30.16965, -53.67069], [30.08893, -53.80537], [30.02179, -53.94731], [29.96890, -54.09514], [29.93074, -54.24746], [29.90770, -54.40277], [29.90000, -54.55960], [29.90770, -54.71643], [29.93074, -54.87174], [29.96890, -55.02406], [30.02179, -55.17189], [30.08893, -55.31384], [30.16965, -55.44851], [30.26318, -55.57463], [30.36863, -55.69097], [30.48497, -55.79642], [30.61109, -55.88995], [30.74577, -55.97067], [30.88771, -56.03781], [31.03554, -56.09070], [31.18786, -56.12886], [31.34317, -56.15190], [31.50000, -56.15960], [31.65683, -56.15190], [31.81214, -56.12886], [31.96446, -56.09070], [32.11229, -56.03781], [32.25423, -55.97067], [32.38891, -55.88995], [32.51503, -55.79642], [32.63137, -55.69097], [32.73682, -55.57463], [32.83035, -55.44851], [32.91107, -55.31384], [32.97821, -55.17189], [33.03110, -55.02406], [33.06926, -54.87174], [33.09230, -54.71643]]
+    keepout mechanics_6 = { layers = [F.Cu, In1.Cu, In2.Cu, In3.Cu, In4.Cu, B.Cu], tracks = true, vias = true, pours = true, outline = [[35.85000, -54.55960], [35.82905, -54.13323], [35.76642, -53.71096], [35.66269, -53.29686], [35.51888, -52.89493], [35.33636, -52.50902], [35.11689, -52.14287], [34.86260, -51.79999], [34.57591, -51.48369], [34.25961, -51.19700], [33.91673, -50.94271], [33.55058, -50.72324], [33.16467, -50.54072], [32.76274, -50.39691], [32.34864, -50.29318], [31.92637, -50.23055], [31.50000, -50.20960], [31.07363, -50.23055], [30.65136, -50.29318], [30.23726, -50.39691], [29.83533, -50.54072], [29.44942, -50.72324], [29.08327, -50.94271], [28.74039, -51.19700], [28.42409, -51.48369], [28.13740, -51.79999], [27.88311, -52.14287], [27.66364, -52.50902], [27.48112, -52.89493], [27.33731, -53.29686], [27.23358, -53.71096], [27.17095, -54.13323], [27.15000, -54.55960], [27.17095, -54.98597], [27.23358, -55.40824], [27.33731, -55.82234], [27.48112, -56.22427], [27.66364, -56.61018], [27.88311, -56.97633], [28.13740, -57.31921], [28.42409, -57.63551], [28.74039, -57.92220], [29.08327, -58.17649], [29.44942, -58.39596], [29.83533, -58.57848], [30.23726, -58.72229], [30.65136, -58.82602], [31.07363, -58.88865], [31.50000, -58.90960], [31.92637, -58.88865], [32.34864, -58.82602], [32.76274, -58.72229], [33.16467, -58.57848], [33.55058, -58.39596], [33.91673, -58.17649], [34.25961, -57.92220], [34.57591, -57.63551], [34.86260, -57.31921], [35.11689, -56.97633], [35.33636, -56.61018], [35.51888, -56.22427], [35.66269, -55.82234], [35.76642, -55.40824], [35.82905, -54.98597]] }
+    cutout = [[-21.30000, 27.50000], [-21.31300, 27.76465], [-21.35188, 28.02674], [-21.41626, 28.28377], [-21.50553, 28.53325], [-21.61881, 28.77277], [-21.75503, 29.00004], [-21.91287, 29.21286], [-22.09081, 29.40919], [-22.28714, 29.58713], [-22.49996, 29.74497], [-22.72723, 29.88119], [-22.96675, 29.99447], [-23.21623, 30.08374], [-23.47326, 30.14812], [-23.73535, 30.18700], [-24.00000, 30.20000], [-24.26465, 30.18700], [-24.52674, 30.14812], [-24.78377, 30.08374], [-25.03325, 29.99447], [-25.27277, 29.88119], [-25.50004, 29.74497], [-25.71286, 29.58713], [-25.90919, 29.40919], [-26.08713, 29.21286], [-26.24497, 29.00004], [-26.38119, 28.77277], [-26.49447, 28.53325], [-26.58374, 28.28377], [-26.64812, 28.02674], [-26.68700, 27.76465], [-26.70000, 27.50000], [-26.68700, 27.23535], [-26.64812, 26.97326], [-26.58374, 26.71623], [-26.49447, 26.46675], [-26.38119, 26.22723], [-26.24497, 25.99996], [-26.08713, 25.78714], [-25.90919, 25.59081], [-25.71286, 25.41287], [-25.50004, 25.25503], [-25.27277, 25.11881], [-25.03325, 25.00553], [-24.78377, 24.91626], [-24.52674, 24.85188], [-24.26465, 24.81300], [-24.00000, 24.80000], [-23.73535, 24.81300], [-23.47326, 24.85188], [-23.21623, 24.91626], [-22.96675, 25.00553], [-22.72723, 25.11881], [-22.49996, 25.25503], [-22.28714, 25.41287], [-22.09081, 25.59081], [-21.91287, 25.78714], [-21.75503, 25.99996], [-21.61881, 26.22723], [-21.50553, 26.46675], [-21.41626, 26.71623], [-21.35188, 26.97326], [-21.31300, 27.23535]]
+    keepout mechanics_7 = { layers = [F.Cu, In1.Cu, In2.Cu, In3.Cu, In4.Cu, B.Cu], tracks = true, vias = true, pours = true, outline = [[-20.55000, 27.50000], [-20.56661, 27.83816], [-20.61629, 28.17306], [-20.69856, 28.50148], [-20.81262, 28.82026], [-20.95737, 29.12632], [-21.13143, 29.41672], [-21.33311, 29.68866], [-21.56048, 29.93952], [-21.81134, 30.16689], [-22.08328, 30.36857], [-22.37368, 30.54263], [-22.67974, 30.68738], [-22.99852, 30.80144], [-23.32694, 30.88371], [-23.66184, 30.93339], [-24.00000, 30.95000], [-24.33816, 30.93339], [-24.67306, 30.88371], [-25.00148, 30.80144], [-25.32026, 30.68738], [-25.62632, 30.54263], [-25.91672, 30.36857], [-26.18866, 30.16689], [-26.43952, 29.93952], [-26.66689, 29.68866], [-26.86857, 29.41672], [-27.04263, 29.12632], [-27.18738, 28.82026], [-27.30144, 28.50148], [-27.38371, 28.17306], [-27.43339, 27.83816], [-27.45000, 27.50000], [-27.43339, 27.16184], [-27.38371, 26.82694], [-27.30144, 26.49852], [-27.18738, 26.17974], [-27.04263, 25.87368], [-26.86857, 25.58328], [-26.66689, 25.31134], [-26.43952, 25.06048], [-26.18866, 24.83311], [-25.91672, 24.63143], [-25.62632, 24.45737], [-25.32026, 24.31262], [-25.00148, 24.19856], [-24.67306, 24.11629], [-24.33816, 24.06661], [-24.00000, 24.05000], [-23.66184, 24.06661], [-23.32694, 24.11629], [-22.99852, 24.19856], [-22.67974, 24.31262], [-22.37368, 24.45737], [-22.08328, 24.63143], [-21.81134, 24.83311], [-21.56048, 25.06048], [-21.33311, 25.31134], [-21.13143, 25.58328], [-20.95737, 25.87368], [-20.81262, 26.17974], [-20.69856, 26.49852], [-20.61629, 26.82694], [-20.56661, 27.16184]] }
+    cutout = [[-9.30000, 27.50000], [-9.31300, 27.76465], [-9.35188, 28.02674], [-9.41626, 28.28377], [-9.50553, 28.53325], [-9.61881, 28.77277], [-9.75503, 29.00004], [-9.91287, 29.21286], [-10.09081, 29.40919], [-10.28714, 29.58713], [-10.49996, 29.74497], [-10.72723, 29.88119], [-10.96675, 29.99447], [-11.21623, 30.08374], [-11.47326, 30.14812], [-11.73535, 30.18700], [-12.00000, 30.20000], [-12.26465, 30.18700], [-12.52674, 30.14812], [-12.78377, 30.08374], [-13.03325, 29.99447], [-13.27277, 29.88119], [-13.50004, 29.74497], [-13.71286, 29.58713], [-13.90919, 29.40919], [-14.08713, 29.21286], [-14.24497, 29.00004], [-14.38119, 28.77277], [-14.49447, 28.53325], [-14.58374, 28.28377], [-14.64812, 28.02674], [-14.68700, 27.76465], [-14.70000, 27.50000], [-14.68700, 27.23535], [-14.64812, 26.97326], [-14.58374, 26.71623], [-14.49447, 26.46675], [-14.38119, 26.22723], [-14.24497, 25.99996], [-14.08713, 25.78714], [-13.90919, 25.59081], [-13.71286, 25.41287], [-13.50004, 25.25503], [-13.27277, 25.11881], [-13.03325, 25.00553], [-12.78377, 24.91626], [-12.52674, 24.85188], [-12.26465, 24.81300], [-12.00000, 24.80000], [-11.73535, 24.81300], [-11.47326, 24.85188], [-11.21623, 24.91626], [-10.96675, 25.00553], [-10.72723, 25.11881], [-10.49996, 25.25503], [-10.28714, 25.41287], [-10.09081, 25.59081], [-9.91287, 25.78714], [-9.75503, 25.99996], [-9.61881, 26.22723], [-9.50553, 26.46675], [-9.41626, 26.71623], [-9.35188, 26.97326], [-9.31300, 27.23535]]
+    keepout mechanics_8 = { layers = [F.Cu, In1.Cu, In2.Cu, In3.Cu, In4.Cu, B.Cu], tracks = true, vias = true, pours = true, outline = [[-8.55000, 27.50000], [-8.56661, 27.83816], [-8.61629, 28.17306], [-8.69856, 28.50148], [-8.81262, 28.82026], [-8.95737, 29.12632], [-9.13143, 29.41672], [-9.33311, 29.68866], [-9.56048, 29.93952], [-9.81134, 30.16689], [-10.08328, 30.36857], [-10.37368, 30.54263], [-10.67974, 30.68738], [-10.99852, 30.80144], [-11.32694, 30.88371], [-11.66184, 30.93339], [-12.00000, 30.95000], [-12.33816, 30.93339], [-12.67306, 30.88371], [-13.00148, 30.80144], [-13.32026, 30.68738], [-13.62632, 30.54263], [-13.91672, 30.36857], [-14.18866, 30.16689], [-14.43952, 29.93952], [-14.66689, 29.68866], [-14.86857, 29.41672], [-15.04263, 29.12632], [-15.18738, 28.82026], [-15.30144, 28.50148], [-15.38371, 28.17306], [-15.43339, 27.83816], [-15.45000, 27.50000], [-15.43339, 27.16184], [-15.38371, 26.82694], [-15.30144, 26.49852], [-15.18738, 26.17974], [-15.04263, 25.87368], [-14.86857, 25.58328], [-14.66689, 25.31134], [-14.43952, 25.06048], [-14.18866, 24.83311], [-13.91672, 24.63143], [-13.62632, 24.45737], [-13.32026, 24.31262], [-13.00148, 24.19856], [-12.67306, 24.11629], [-12.33816, 24.06661], [-12.00000, 24.05000], [-11.66184, 24.06661], [-11.32694, 24.11629], [-10.99852, 24.19856], [-10.67974, 24.31262], [-10.37368, 24.45737], [-10.08328, 24.63143], [-9.81134, 24.83311], [-9.56048, 25.06048], [-9.33311, 25.31134], [-9.13143, 25.58328], [-8.95737, 25.87368], [-8.81262, 26.17974], [-8.69856, 26.49852], [-8.61629, 26.82694], [-8.56661, 27.16184]] }
+    cutout = [[14.70000, 27.50000], [14.68700, 27.76465], [14.64812, 28.02674], [14.58374, 28.28377], [14.49447, 28.53325], [14.38119, 28.77277], [14.24497, 29.00004], [14.08713, 29.21286], [13.90919, 29.40919], [13.71286, 29.58713], [13.50004, 29.74497], [13.27277, 29.88119], [13.03325, 29.99447], [12.78377, 30.08374], [12.52674, 30.14812], [12.26465, 30.18700], [12.00000, 30.20000], [11.73535, 30.18700], [11.47326, 30.14812], [11.21623, 30.08374], [10.96675, 29.99447], [10.72723, 29.88119], [10.49996, 29.74497], [10.28714, 29.58713], [10.09081, 29.40919], [9.91287, 29.21286], [9.75503, 29.00004], [9.61881, 28.77277], [9.50553, 28.53325], [9.41626, 28.28377], [9.35188, 28.02674], [9.31300, 27.76465], [9.30000, 27.50000], [9.31300, 27.23535], [9.35188, 26.97326], [9.41626, 26.71623], [9.50553, 26.46675], [9.61881, 26.22723], [9.75503, 25.99996], [9.91287, 25.78714], [10.09081, 25.59081], [10.28714, 25.41287], [10.49996, 25.25503], [10.72723, 25.11881], [10.96675, 25.00553], [11.21623, 24.91626], [11.47326, 24.85188], [11.73535, 24.81300], [12.00000, 24.80000], [12.26465, 24.81300], [12.52674, 24.85188], [12.78377, 24.91626], [13.03325, 25.00553], [13.27277, 25.11881], [13.50004, 25.25503], [13.71286, 25.41287], [13.90919, 25.59081], [14.08713, 25.78714], [14.24497, 25.99996], [14.38119, 26.22723], [14.49447, 26.46675], [14.58374, 26.71623], [14.64812, 26.97326], [14.68700, 27.23535]]
+    keepout mechanics_9 = { layers = [F.Cu, In1.Cu, In2.Cu, In3.Cu, In4.Cu, B.Cu], tracks = true, vias = true, pours = true, outline = [[15.45000, 27.50000], [15.43339, 27.83816], [15.38371, 28.17306], [15.30144, 28.50148], [15.18738, 28.82026], [15.04263, 29.12632], [14.86857, 29.41672], [14.66689, 29.68866], [14.43952, 29.93952], [14.18866, 30.16689], [13.91672, 30.36857], [13.62632, 30.54263], [13.32026, 30.68738], [13.00148, 30.80144], [12.67306, 30.88371], [12.33816, 30.93339], [12.00000, 30.95000], [11.66184, 30.93339], [11.32694, 30.88371], [10.99852, 30.80144], [10.67974, 30.68738], [10.37368, 30.54263], [10.08328, 30.36857], [9.81134, 30.16689], [9.56048, 29.93952], [9.33311, 29.68866], [9.13143, 29.41672], [8.95737, 29.12632], [8.81262, 28.82026], [8.69856, 28.50148], [8.61629, 28.17306], [8.56661, 27.83816], [8.55000, 27.50000], [8.56661, 27.16184], [8.61629, 26.82694], [8.69856, 26.49852], [8.81262, 26.17974], [8.95737, 25.87368], [9.13143, 25.58328], [9.33311, 25.31134], [9.56048, 25.06048], [9.81134, 24.83311], [10.08328, 24.63143], [10.37368, 24.45737], [10.67974, 24.31262], [10.99852, 24.19856], [11.32694, 24.11629], [11.66184, 24.06661], [12.00000, 24.05000], [12.33816, 24.06661], [12.67306, 24.11629], [13.00148, 24.19856], [13.32026, 24.31262], [13.62632, 24.45737], [13.91672, 24.63143], [14.18866, 24.83311], [14.43952, 25.06048], [14.66689, 25.31134], [14.86857, 25.58328], [15.04263, 25.87368], [15.18738, 26.17974], [15.30144, 26.49852], [15.38371, 26.82694], [15.43339, 27.16184]] }
+    cutout = [[26.70000, 27.50000], [26.68700, 27.76465], [26.64812, 28.02674], [26.58374, 28.28377], [26.49447, 28.53325], [26.38119, 28.77277], [26.24497, 29.00004], [26.08713, 29.21286], [25.90919, 29.40919], [25.71286, 29.58713], [25.50004, 29.74497], [25.27277, 29.88119], [25.03325, 29.99447], [24.78377, 30.08374], [24.52674, 30.14812], [24.26465, 30.18700], [24.00000, 30.20000], [23.73535, 30.18700], [23.47326, 30.14812], [23.21623, 30.08374], [22.96675, 29.99447], [22.72723, 29.88119], [22.49996, 29.74497], [22.28714, 29.58713], [22.09081, 29.40919], [21.91287, 29.21286], [21.75503, 29.00004], [21.61881, 28.77277], [21.50553, 28.53325], [21.41626, 28.28377], [21.35188, 28.02674], [21.31300, 27.76465], [21.30000, 27.50000], [21.31300, 27.23535], [21.35188, 26.97326], [21.41626, 26.71623], [21.50553, 26.46675], [21.61881, 26.22723], [21.75503, 25.99996], [21.91287, 25.78714], [22.09081, 25.59081], [22.28714, 25.41287], [22.49996, 25.25503], [22.72723, 25.11881], [22.96675, 25.00553], [23.21623, 24.91626], [23.47326, 24.85188], [23.73535, 24.81300], [24.00000, 24.80000], [24.26465, 24.81300], [24.52674, 24.85188], [24.78377, 24.91626], [25.03325, 25.00553], [25.27277, 25.11881], [25.50004, 25.25503], [25.71286, 25.41287], [25.90919, 25.59081], [26.08713, 25.78714], [26.24497, 25.99996], [26.38119, 26.22723], [26.49447, 26.46675], [26.58374, 26.71623], [26.64812, 26.97326], [26.68700, 27.23535]]
+    keepout mechanics_10 = { layers = [F.Cu, In1.Cu, In2.Cu, In3.Cu, In4.Cu, B.Cu], tracks = true, vias = true, pours = true, outline = [[27.45000, 27.50000], [27.43339, 27.83816], [27.38371, 28.17306], [27.30144, 28.50148], [27.18738, 28.82026], [27.04263, 29.12632], [26.86857, 29.41672], [26.66689, 29.68866], [26.43952, 29.93952], [26.18866, 30.16689], [25.91672, 30.36857], [25.62632, 30.54263], [25.32026, 30.68738], [25.00148, 30.80144], [24.67306, 30.88371], [24.33816, 30.93339], [24.00000, 30.95000], [23.66184, 30.93339], [23.32694, 30.88371], [22.99852, 30.80144], [22.67974, 30.68738], [22.37368, 30.54263], [22.08328, 30.36857], [21.81134, 30.16689], [21.56048, 29.93952], [21.33311, 29.68866], [21.13143, 29.41672], [20.95737, 29.12632], [20.81262, 28.82026], [20.69856, 28.50148], [20.61629, 28.17306], [20.56661, 27.83816], [20.55000, 27.50000], [20.56661, 27.16184], [20.61629, 26.82694], [20.69856, 26.49852], [20.81262, 26.17974], [20.95737, 25.87368], [21.13143, 25.58328], [21.33311, 25.31134], [21.56048, 25.06048], [21.81134, 24.83311], [22.08328, 24.63143], [22.37368, 24.45737], [22.67974, 24.31262], [22.99852, 24.19856], [23.32694, 24.11629], [23.66184, 24.06661], [24.00000, 24.05000], [24.33816, 24.06661], [24.67306, 24.11629], [25.00148, 24.19856], [25.32026, 24.31262], [25.62632, 24.45737], [25.91672, 24.63143], [26.18866, 24.83311], [26.43952, 25.06048], [26.66689, 25.31134], [26.86857, 25.58328], [27.04263, 25.87368], [27.18738, 26.17974], [27.30144, 26.49852], [27.38371, 26.82694], [27.43339, 27.16184]] }
+    cutout = [[-3.30000, 6.50000], [-3.31300, 6.76465], [-3.35188, 7.02674], [-3.41626, 7.28377], [-3.50553, 7.53325], [-3.61881, 7.77277], [-3.75503, 8.00004], [-3.91287, 8.21286], [-4.09081, 8.40919], [-4.28714, 8.58713], [-4.49996, 8.74497], [-4.72723, 8.88119], [-4.96675, 8.99447], [-5.21623, 9.08374], [-5.47326, 9.14812], [-5.73535, 9.18700], [-6.00000, 9.20000], [-6.26465, 9.18700], [-6.52674, 9.14812], [-6.78377, 9.08374], [-7.03325, 8.99447], [-7.27277, 8.88119], [-7.50004, 8.74497], [-7.71286, 8.58713], [-7.90919, 8.40919], [-8.08713, 8.21286], [-8.24497, 8.00004], [-8.38119, 7.77277], [-8.49447, 7.53325], [-8.58374, 7.28377], [-8.64812, 7.02674], [-8.68700, 6.76465], [-8.70000, 6.50000], [-8.68700, 6.23535], [-8.64812, 5.97326], [-8.58374, 5.71623], [-8.49447, 5.46675], [-8.38119, 5.22723], [-8.24497, 4.99996], [-8.08713, 4.78714], [-7.90919, 4.59081], [-7.71286, 4.41287], [-7.50004, 4.25503], [-7.27277, 4.11881], [-7.03325, 4.00553], [-6.78377, 3.91626], [-6.52674, 3.85188], [-6.26465, 3.81300], [-6.00000, 3.80000], [-5.73535, 3.81300], [-5.47326, 3.85188], [-5.21623, 3.91626], [-4.96675, 4.00553], [-4.72723, 4.11881], [-4.49996, 4.25503], [-4.28714, 4.41287], [-4.09081, 4.59081], [-3.91287, 4.78714], [-3.75503, 4.99996], [-3.61881, 5.22723], [-3.50553, 5.46675], [-3.41626, 5.71623], [-3.35188, 5.97326], [-3.31300, 6.23535]]
+    keepout mechanics_11 = { layers = [F.Cu, In1.Cu, In2.Cu, In3.Cu, In4.Cu, B.Cu], tracks = true, vias = true, pours = true, outline = [[-2.55000, 6.50000], [-2.56661, 6.83816], [-2.61629, 7.17306], [-2.69856, 7.50148], [-2.81262, 7.82026], [-2.95737, 8.12632], [-3.13143, 8.41672], [-3.33311, 8.68866], [-3.56048, 8.93952], [-3.81134, 9.16689], [-4.08328, 9.36857], [-4.37368, 9.54263], [-4.67974, 9.68738], [-4.99852, 9.80144], [-5.32694, 9.88371], [-5.66184, 9.93339], [-6.00000, 9.95000], [-6.33816, 9.93339], [-6.67306, 9.88371], [-7.00148, 9.80144], [-7.32026, 9.68738], [-7.62632, 9.54263], [-7.91672, 9.36857], [-8.18866, 9.16689], [-8.43952, 8.93952], [-8.66689, 8.68866], [-8.86857, 8.41672], [-9.04263, 8.12632], [-9.18738, 7.82026], [-9.30144, 7.50148], [-9.38371, 7.17306], [-9.43339, 6.83816], [-9.45000, 6.50000], [-9.43339, 6.16184], [-9.38371, 5.82694], [-9.30144, 5.49852], [-9.18738, 5.17974], [-9.04263, 4.87368], [-8.86857, 4.58328], [-8.66689, 4.31134], [-8.43952, 4.06048], [-8.18866, 3.83311], [-7.91672, 3.63143], [-7.62632, 3.45737], [-7.32026, 3.31262], [-7.00148, 3.19856], [-6.67306, 3.11629], [-6.33816, 3.06661], [-6.00000, 3.05000], [-5.66184, 3.06661], [-5.32694, 3.11629], [-4.99852, 3.19856], [-4.67974, 3.31262], [-4.37368, 3.45737], [-4.08328, 3.63143], [-3.81134, 3.83311], [-3.56048, 4.06048], [-3.33311, 4.31134], [-3.13143, 4.58328], [-2.95737, 4.87368], [-2.81262, 5.17974], [-2.69856, 5.49852], [-2.61629, 5.82694], [-2.56661, 6.16184]] }
+    cutout = [[8.70000, 6.50000], [8.68700, 6.76465], [8.64812, 7.02674], [8.58374, 7.28377], [8.49447, 7.53325], [8.38119, 7.77277], [8.24497, 8.00004], [8.08713, 8.21286], [7.90919, 8.40919], [7.71286, 8.58713], [7.50004, 8.74497], [7.27277, 8.88119], [7.03325, 8.99447], [6.78377, 9.08374], [6.52674, 9.14812], [6.26465, 9.18700], [6.00000, 9.20000], [5.73535, 9.18700], [5.47326, 9.14812], [5.21623, 9.08374], [4.96675, 8.99447], [4.72723, 8.88119], [4.49996, 8.74497], [4.28714, 8.58713], [4.09081, 8.40919], [3.91287, 8.21286], [3.75503, 8.00004], [3.61881, 7.77277], [3.50553, 7.53325], [3.41626, 7.28377], [3.35188, 7.02674], [3.31300, 6.76465], [3.30000, 6.50000], [3.31300, 6.23535], [3.35188, 5.97326], [3.41626, 5.71623], [3.50553, 5.46675], [3.61881, 5.22723], [3.75503, 4.99996], [3.91287, 4.78714], [4.09081, 4.59081], [4.28714, 4.41287], [4.49996, 4.25503], [4.72723, 4.11881], [4.96675, 4.00553], [5.21623, 3.91626], [5.47326, 3.85188], [5.73535, 3.81300], [6.00000, 3.80000], [6.26465, 3.81300], [6.52674, 3.85188], [6.78377, 3.91626], [7.03325, 4.00553], [7.27277, 4.11881], [7.50004, 4.25503], [7.71286, 4.41287], [7.90919, 4.59081], [8.08713, 4.78714], [8.24497, 4.99996], [8.38119, 5.22723], [8.49447, 5.46675], [8.58374, 5.71623], [8.64812, 5.97326], [8.68700, 6.23535]]
+    keepout mechanics_12 = { layers = [F.Cu, In1.Cu, In2.Cu, In3.Cu, In4.Cu, B.Cu], tracks = true, vias = true, pours = true, outline = [[9.45000, 6.50000], [9.43339, 6.83816], [9.38371, 7.17306], [9.30144, 7.50148], [9.18738, 7.82026], [9.04263, 8.12632], [8.86857, 8.41672], [8.66689, 8.68866], [8.43952, 8.93952], [8.18866, 9.16689], [7.91672, 9.36857], [7.62632, 9.54263], [7.32026, 9.68738], [7.00148, 9.80144], [6.67306, 9.88371], [6.33816, 9.93339], [6.00000, 9.95000], [5.66184, 9.93339], [5.32694, 9.88371], [4.99852, 9.80144], [4.67974, 9.68738], [4.37368, 9.54263], [4.08328, 9.36857], [3.81134, 9.16689], [3.56048, 8.93952], [3.33311, 8.68866], [3.13143, 8.41672], [2.95737, 8.12632], [2.81262, 7.82026], [2.69856, 7.50148], [2.61629, 7.17306], [2.56661, 6.83816], [2.55000, 6.50000], [2.56661, 6.16184], [2.61629, 5.82694], [2.69856, 5.49852], [2.81262, 5.17974], [2.95737, 4.87368], [3.13143, 4.58328], [3.33311, 4.31134], [3.56048, 4.06048], [3.81134, 3.83311], [4.08328, 3.63143], [4.37368, 3.45737], [4.67974, 3.31262], [4.99852, 3.19856], [5.32694, 3.11629], [5.66184, 3.06661], [6.00000, 3.05000], [6.33816, 3.06661], [6.67306, 3.11629], [7.00148, 3.19856], [7.32026, 3.31262], [7.62632, 3.45737], [7.91672, 3.63143], [8.18866, 3.83311], [8.43952, 4.06048], [8.66689, 4.31134], [8.86857, 4.58328], [9.04263, 4.87368], [9.18738, 5.17974], [9.30144, 5.49852], [9.38371, 5.82694], [9.43339, 6.16184]] }
+}

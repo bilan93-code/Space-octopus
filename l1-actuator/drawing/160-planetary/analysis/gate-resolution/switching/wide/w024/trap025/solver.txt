@@ -1,0 +1,1 @@
+Error: "analysis `edge`: the circuit matrix is singular at `xu1.shi`: a node has no DC path to ground, or voltage sources or inductors form a loop"

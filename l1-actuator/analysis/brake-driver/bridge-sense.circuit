@@ -1,0 +1,45 @@
+runmat 0.7
+std 1
+
+// One bridge phase. The proxy uses Kelvin differential voltage and an ideal
+// half-reference output bias in its linear, settled region. It has no blanking.
+circuit bridgesense {
+    root = main
+    part "RS" = { category = resistor, package = "R2512", prefix = "R", pins = [{ name = A, pad = "1", type = passive }, { name = B, pad = "2", type = passive }] }
+    part "R" = { category = resistor, package = "R0805", prefix = "R", pins = [{ name = A, pad = "1", type = passive }, { name = B, pad = "2", type = passive }] }
+    part "C" = { category = capacitor, package = "C0805", prefix = "C", pins = [{ name = A, pad = "1", type = passive }, { name = B, pad = "2", type = passive }] }
+    part "DRV_CSA_PROXY" = { category = ic, package = "SOIC8", prefix = "U", pins = [{ name = PLUS, pad = "1", type = passive }, { name = MINUS, pad = "2", type = passive }, { name = OUT, pad = "3", type = passive }, { name = REF, pad = "4", type = passive }] }
+    sheet main {
+        component RS1 = { part = "RS", value = 0.010 ohm }
+        component RF1 = { part = "R", value = 100 ohm }
+        component CF1 = { part = "C", value = 470 pF }
+        component R17 = { part = "R", value = 3.01 kohm }
+        component R18 = { part = "R", value = 16.2 kohm }
+        component R19 = { part = "R", value = 3.01 kohm }
+        component U1 = { part = "DRV_CSA_PROXY" }
+        net VIO = { power_flag = true }
+        net VMID = { power_flag = true }
+        connect = [net.VIO, R17.A]
+        connect = [net.HIGH_OC, R17.B, R18.A]
+        connect = [net.LOW_OC, R18.B, R19.A]
+        connect = [net.VMID, U1.REF]
+        connect = [net.SH, RS1.A, U1.PLUS]
+        connect = [net.GND, R19.B, RS1.B, U1.MINUS, CF1.B]
+        connect = [net.SENSE_U, U1.OUT, RF1.A]
+        connect = [net.ADC_U, RF1.B, CF1.A]
+    }
+    simulation signed_current {
+        sheet = main
+        source VS = { p = net.VIO, dc = 3.3 V }
+        source VM = { p = net.VMID, dc = 1.65 V }
+        source IT = { p = net.GND, n = net.SH, current = true, pulse = { from = -20 A, to = 20 A, delay = 1 us, rise = 1 ns, fall = 1 ns, width = 4 us, period = 10 us } }
+        model U1 = { library = "brake-sense.lib", subckt = "DIFF5MID", pins = [PLUS, MINUS, OUT, REF] }
+        analysis step = tran { stop = 2 us, step = 2 ns }
+        probe = [net.SH, net.SENSE_U, net.ADC_U, net.HIGH_OC, net.LOW_OC]
+        measure minus20 = { of = step, min = net.ADC_U, spec = { min = 0.649 V, max = 0.651 V } }
+        measure plus20 = { of = step, final = net.ADC_U, spec = { min = 2.649 V, max = 2.651 V } }
+        measure filter = { of = step, rise_time = net.ADC_U, spec = { min = 98 ns, max = 110 ns } }
+        measure upper = { of = step, final = net.HIGH_OC, spec = { min = 2.852 V, max = 2.854 V } }
+        measure lower = { of = step, final = net.LOW_OC, spec = { min = 0.446 V, max = 0.448 V } }
+    }
+}

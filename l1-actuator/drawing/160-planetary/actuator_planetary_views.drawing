@@ -1,0 +1,50 @@
+runmat 0.7
+std 1
+drawing actuator_planetary_views {
+    format installed = {
+        size = { size = iso, name = A3 },
+        title_block = [
+            { label = "Assembly", source = { source = literal, text = "Coaxial planetary actuator" } },
+            { label = "View", source = { source = literal, text = "Service cutaway and controller" } },
+            { label = "Drawing", source = { source = literal, text = "L1-JA-P160-GA / concept" } },
+            { label = "Sheet", source = { source = sheet_number } }
+        ]
+    }
+    format modules = {
+        size = { size = iso, name = A3 },
+        title_block = [
+            { label = "Assembly", source = { source = literal, text = "Coaxial planetary actuator" } },
+            { label = "View", source = { source = literal, text = "Exploded stack and gear engagement" } },
+            { label = "Drawing", source = { source = literal, text = "L1-JA-P160-GA / concept" } },
+            { label = "Sheet", source = { source = sheet_number } }
+        ]
+    }
+    sheet "1" = { format = installed, scale = [1, 3], projection = third_angle }
+    sheet "2" = { format = modules, scale = [1, 3], projection = third_angle }
+    view joint = standard(orientation = isometric, sheet = "1", model = { assembly = actuator_planetary_sheet_frame }, at = [127, 163], scale = [2, 5], display = visible_lines)
+    view electronics = standard(orientation = top, sheet = "1", model = { assembly = round_controller, from = "./electronics/round_controller.assembly" }, at = [313, 171], scale = [2, 3], display = visible_lines)
+    view exploded = standard(orientation = isometric, sheet = "2", model = { assembly = actuator_planetary_exploded_sheet_frame }, at = [127, 168], scale = [1, 4], display = visible_lines)
+    view gear = standard(orientation = top, sheet = "2", model = { assembly = stage3_mesh, from = "./planetary/stage3_mesh.assembly" }, at = [310, 170], scale = [3, 4], display = visible_lines)
+    annotation installed_label = note(text = "INSTALLED SERVICE CUTAWAY", view = joint, at = [26, 270])
+    annotation controller_label = note(text = "ROUND CONTROLLER / COMPONENT FACE", view = electronics, at = [245, 270])
+    annotation exploded_label = note(text = "EXPLODED AXIAL STACK", view = exploded, at = [26, 270])
+    annotation mesh_label = note(text = "STAGE 3  /  TRANSVERSE GEAR MESH", view = gear, at = [245, 270])
+    table board_data = notes(rows = [
+        "Round PCB diameter 138 mm. Six 3.2 mm holes on diameter 126 mm. The 142 mm cold plate faces the brake.",
+        "Component face points rearward. Nominal cover clearance is 8.2 mm above the tallest part. The shaft ends 17.5 mm ahead of the PCB module."
+    ], width = 145, sheet = "1", at = [246, 103])
+    table interfaces = notes(rows = [
+        "Installed order from the rear cover toward the load: round controller, encoder, spring-applied brake, TBM2G-11526C motor, three-stage planetary reduction, output.",
+        "All stations in mm from the brake back face: motor Z 83 to 127.39, reducer Z 150 to 263. The bench fixture extends from Z -112 to 298.",
+        "The controller is an axial packaging study. Copper routing, thermal contact, harness clearances and an energized prototype require independent verification."
+    ], width = 171, sheet = "1", at = [25, 82])
+    table stage_data = notes(rows = [
+        "Tooth counts (sun / planet / ring): stages 1 and 2, 24 / 36 / 96. Stage 3, 30 / 66 / 162.",
+        "Stage 3: 0.80 mm module, 20 degree pressure angle, 26 mm face width and 129.6 mm ring pitch diameter.",
+        "Fixed-ring ratios are 5 x 5 x 6.4 = 160. At 1 rpm output the motor runs at 160 rpm."
+    ], width = 145, sheet = "2", at = [246, 103])
+    table transmission = notes(rows = [
+        "The shaft drives the first sun. Each fixed-ring stage transmits through its carrier to the following sun or output. The exploded view opens the carrier cages to show the three meshes.",
+        "The joint must deliver 220 N m at zero speed and through 1 rpm. The spring brake must also hold 220 N m with both motor and coil de-energized."
+    ], width = 171, sheet = "2", at = [25, 82])
+}

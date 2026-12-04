@@ -1,0 +1,12 @@
+runmat 0.7
+std 1
+part tab_dielectric {
+    sketch plan on origin.xy {
+        outline_1 = line(start = [-4.90000 mm, 0.00000 mm], end = [4.90000 mm, 0.00000 mm])
+        outline_2 = line(start = [4.90000 mm, 0.00000 mm], end = [4.90000 mm, 0.60000 mm])
+        outline_3 = line(start = [4.90000 mm, 0.60000 mm], end = [-4.90000 mm, 0.60000 mm])
+        outline_4 = line(start = [-4.90000 mm, 0.60000 mm], end = [-4.90000 mm, 0.00000 mm])
+    }
+    feature body = extrude(profile = sketch.plan, distance = 10.500000 mm, mode = new)
+    output tab_dielectric = { body = feature.body.body, color = "#799F9C" }
+}

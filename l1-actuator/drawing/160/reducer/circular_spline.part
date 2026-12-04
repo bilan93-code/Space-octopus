@@ -1,0 +1,32 @@
+runmat 0.7
+std 1
+part circular_spline {
+    sketch mount on origin.xy {
+        outer = circle(center = [0.000000 mm, 0.000000 mm], radius = 67.500000 mm)
+        inner = circle(center = [0.000000 mm, 0.000000 mm], radius = 51.200000 mm)
+        bolt1 = circle(center = [60.000000 mm, 0.000000 mm], radius = 3.300000 mm)
+        bolt2 = circle(center = [55.432772 mm, 22.961006 mm], radius = 3.300000 mm)
+        bolt3 = circle(center = [42.426407 mm, 42.426407 mm], radius = 3.300000 mm)
+        bolt4 = circle(center = [22.961006 mm, 55.432772 mm], radius = 3.300000 mm)
+        bolt5 = circle(center = [0.000000 mm, 60.000000 mm], radius = 3.300000 mm)
+        bolt6 = circle(center = [-22.961006 mm, 55.432772 mm], radius = 3.300000 mm)
+        bolt7 = circle(center = [-42.426407 mm, 42.426407 mm], radius = 3.300000 mm)
+        bolt8 = circle(center = [-55.432772 mm, 22.961006 mm], radius = 3.300000 mm)
+        bolt9 = circle(center = [-60.000000 mm, 0.000000 mm], radius = 3.300000 mm)
+        bolt10 = circle(center = [-55.432772 mm, -22.961006 mm], radius = 3.300000 mm)
+        bolt11 = circle(center = [-42.426407 mm, -42.426407 mm], radius = 3.300000 mm)
+        bolt12 = circle(center = [-22.961006 mm, -55.432772 mm], radius = 3.300000 mm)
+        bolt13 = circle(center = [-0.000000 mm, -60.000000 mm], radius = 3.300000 mm)
+        bolt14 = circle(center = [22.961006 mm, -55.432772 mm], radius = 3.300000 mm)
+        bolt15 = circle(center = [42.426407 mm, -42.426407 mm], radius = 3.300000 mm)
+        bolt16 = circle(center = [55.432772 mm, -22.961006 mm], radius = 3.300000 mm)
+    }
+    feature body = extrude(profile = sketch.mount, distance = 17.000000 mm, mode = new)
+    feature mount_shoulder = plane.offset(base = origin.xy, distance = 17.000000 mm)
+    sketch pilot on plane.mount_shoulder {
+        outer = circle(center = [0.000000 mm, 0.000000 mm], radius = 55.000000 mm)
+        inner = circle(center = [0.000000 mm, 0.000000 mm], radius = 51.200000 mm)
+    }
+    feature output_pilot = extrude(profile = sketch.pilot, distance = 4.000000 mm, mode = add)
+    output circular_spline = { body = feature.body.body }
+}

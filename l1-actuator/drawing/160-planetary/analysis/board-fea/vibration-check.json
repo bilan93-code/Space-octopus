@@ -1,0 +1,1261 @@
+{
+  "contract": "assessments_v1",
+  "diagnostics": [],
+  "geometryPreviews": [
+    {
+      "geometryId": "disk",
+      "modulePath": "vibration.fea",
+      "sourcePath": "disk.part"
+    }
+  ],
+  "kind": "fea",
+  "program": {
+    "executionBindings": [],
+    "executionPolicies": [],
+    "geometries": [
+      {
+        "cad_parameters": [],
+        "geometry_id": "disk",
+        "module_path": "vibration.fea",
+        "parameters": [],
+        "regions": [
+          {
+            "cardinality": "exactly_one",
+            "region_id": "laminate",
+            "role": "solid",
+            "selector": {
+              "kind": "name",
+              "value": "disk"
+            }
+          },
+          {
+            "cardinality": "exactly_one",
+            "region_id": "upper",
+            "role": "face",
+            "selector": {
+              "kind": "name",
+              "value": "upper"
+            }
+          },
+          {
+            "cardinality": "exactly_one",
+            "region_id": "m1",
+            "role": "face",
+            "selector": {
+              "kind": "name",
+              "value": "seat_1"
+            }
+          },
+          {
+            "cardinality": "exactly_one",
+            "region_id": "m2",
+            "role": "face",
+            "selector": {
+              "kind": "name",
+              "value": "seat_2"
+            }
+          },
+          {
+            "cardinality": "exactly_one",
+            "region_id": "m3",
+            "role": "face",
+            "selector": {
+              "kind": "name",
+              "value": "seat_3"
+            }
+          },
+          {
+            "cardinality": "exactly_one",
+            "region_id": "m4",
+            "role": "face",
+            "selector": {
+              "kind": "name",
+              "value": "seat_4"
+            }
+          },
+          {
+            "cardinality": "exactly_one",
+            "region_id": "m5",
+            "role": "face",
+            "selector": {
+              "kind": "name",
+              "value": "seat_5"
+            }
+          },
+          {
+            "cardinality": "exactly_one",
+            "region_id": "m6",
+            "role": "face",
+            "selector": {
+              "kind": "name",
+              "value": "seat_6"
+            }
+          }
+        ],
+        "source": {
+          "authored_units": null,
+          "capabilities": {
+            "engineering_properties": false,
+            "material_candidates": false,
+            "parameters": false,
+            "persistent_ids": true,
+            "regeneration": false,
+            "topology": true
+          },
+          "content_digest": [
+            19,
+            16,
+            98,
+            125,
+            108,
+            65,
+            37,
+            45,
+            75,
+            89,
+            247,
+            129,
+            51,
+            251,
+            190,
+            1,
+            86,
+            172,
+            78,
+            126,
+            70,
+            87,
+            36,
+            191,
+            5,
+            244,
+            115,
+            23,
+            201,
+            221,
+            118,
+            222
+          ],
+          "exchange": {
+            "associations": [],
+            "capabilities": [
+              {
+                "capability": "product_structure",
+                "detail": "STEP exchange product structure inventory",
+                "disposition": "absent",
+                "evidence_entity_ids": []
+              },
+              {
+                "capability": "persistent_ids",
+                "detail": "STEP exchange persistent ids inventory",
+                "disposition": "absent",
+                "evidence_entity_ids": []
+              },
+              {
+                "capability": "parameters",
+                "detail": "STEP exchange shape parameters inventory",
+                "disposition": "absent",
+                "evidence_entity_ids": []
+              },
+              {
+                "capability": "materials",
+                "detail": "STEP exchange physical materials inventory",
+                "disposition": "absent",
+                "evidence_entity_ids": []
+              },
+              {
+                "capability": "engineering_properties",
+                "detail": "STEP exchange engineering properties inventory",
+                "disposition": "absent",
+                "evidence_entity_ids": []
+              }
+            ],
+            "engineering_properties": [],
+            "materials": [],
+            "parameters": [],
+            "persistent_ids": [],
+            "schemas": [
+              "AP242_MANAGED_MODEL_BASED_3D_ENGINEERING_MIM_LF. {1 0 10303 442 1 1 4 \n}"
+            ],
+            "unsupported": []
+          },
+          "format": "step",
+          "kind": "imported",
+          "logical_path": "disk.part",
+          "topology_digest": [
+            183,
+            177,
+            156,
+            36,
+            119,
+            139,
+            53,
+            132,
+            134,
+            105,
+            70,
+            0,
+            58,
+            193,
+            206,
+            169,
+            134,
+            121,
+            12,
+            215,
+            186,
+            145,
+            6,
+            14,
+            183,
+            168,
+            202,
+            204,
+            128,
+            248,
+            19,
+            190
+          ],
+          "unit_evidence": {
+            "contexts": [
+              {
+                "context": "STEP representation #1121",
+                "source_symbol": "mm",
+                "unit": {
+                  "dimension": {
+                    "amount": 0,
+                    "current": 0,
+                    "information": 0,
+                    "length": 1,
+                    "luminous_intensity": 0,
+                    "mass": 0,
+                    "temperature": 0,
+                    "time": 0
+                  },
+                  "offset": 0.0,
+                  "scale": 0.001
+                }
+              }
+            ],
+            "status": "declared"
+          }
+        }
+      }
+    ],
+    "materials": [
+      {
+        "material": {
+          "acoustic": null,
+          "damping": null,
+          "elasticity": {
+            "kind": "isotropic_linear",
+            "properties": {
+              "poisson_ratio": 0.15,
+              "youngs_modulus_pa": 20000000000.0
+            }
+          },
+          "electrical": null,
+          "fluid": null,
+          "mass_density_kg_per_m3": 6388.44785,
+          "material_id": "populated",
+          "name": "populated",
+          "plastic": null,
+          "provenance": {
+            "kind": "authored"
+          },
+          "thermal": null
+        },
+        "modulePath": "vibration.fea"
+      }
+    ],
+    "meshes": [
+      {
+        "geometry": {
+          "geometry_id": "disk",
+          "module_path": "vibration.fea"
+        },
+        "mesh_id": "disk",
+        "module_path": "vibration.fea",
+        "settings": {
+          "cancellation": {
+            "maximum_checkpoint_latency_ms": 1000,
+            "maximum_work_units_between_checks": 100000
+          },
+          "deterministic_seed": 0,
+          "element_order": "tet10",
+          "limits": {
+            "maximum_elements": 10000000,
+            "maximum_nodes": 10000000,
+            "maximum_recursion_depth": 256
+          },
+          "maximum_chordal_deviation_m": 0.00004,
+          "maximum_grading_ratio": 1.3,
+          "target_edge_length_m": 0.0009000000000000001
+        }
+      }
+    ],
+    "models": [
+      {
+        "boundaries": [],
+        "connectors": [],
+        "constraints": [
+          {
+            "constraint_id": "seat1",
+            "kind": {
+              "kind": "structural_fixed",
+              "target": {
+                "cardinality": "one_or_more",
+                "region": {
+                  "geometry_id": "disk",
+                  "module_path": "vibration.fea",
+                  "region_id": "m1",
+                  "role": "face",
+                  "source": "geometry"
+                }
+              }
+            }
+          },
+          {
+            "constraint_id": "seat2",
+            "kind": {
+              "kind": "structural_fixed",
+              "target": {
+                "cardinality": "one_or_more",
+                "region": {
+                  "geometry_id": "disk",
+                  "module_path": "vibration.fea",
+                  "region_id": "m2",
+                  "role": "face",
+                  "source": "geometry"
+                }
+              }
+            }
+          },
+          {
+            "constraint_id": "seat3",
+            "kind": {
+              "kind": "structural_fixed",
+              "target": {
+                "cardinality": "one_or_more",
+                "region": {
+                  "geometry_id": "disk",
+                  "module_path": "vibration.fea",
+                  "region_id": "m3",
+                  "role": "face",
+                  "source": "geometry"
+                }
+              }
+            }
+          },
+          {
+            "constraint_id": "seat4",
+            "kind": {
+              "kind": "structural_fixed",
+              "target": {
+                "cardinality": "one_or_more",
+                "region": {
+                  "geometry_id": "disk",
+                  "module_path": "vibration.fea",
+                  "region_id": "m4",
+                  "role": "face",
+                  "source": "geometry"
+                }
+              }
+            }
+          },
+          {
+            "constraint_id": "seat5",
+            "kind": {
+              "kind": "structural_fixed",
+              "target": {
+                "cardinality": "one_or_more",
+                "region": {
+                  "geometry_id": "disk",
+                  "module_path": "vibration.fea",
+                  "region_id": "m5",
+                  "role": "face",
+                  "source": "geometry"
+                }
+              }
+            }
+          },
+          {
+            "constraint_id": "seat6",
+            "kind": {
+              "kind": "structural_fixed",
+              "target": {
+                "cardinality": "one_or_more",
+                "region": {
+                  "geometry_id": "disk",
+                  "module_path": "vibration.fea",
+                  "region_id": "m6",
+                  "role": "face",
+                  "source": "geometry"
+                }
+              }
+            }
+          }
+        ],
+        "electromagnetic": null,
+        "excitation_cases": [],
+        "excitations": [],
+        "includes": [],
+        "initial_conditions": [],
+        "inputs": [],
+        "interfaces": [],
+        "layups": [],
+        "material_assignments": [
+          {
+            "material": {
+              "material_id": "populated",
+              "module_path": "vibration.fea",
+              "source": "declaration"
+            },
+            "target": {
+              "region": {
+                "geometry_id": "disk",
+                "module_path": "vibration.fea",
+                "region_id": "laminate",
+                "role": "solid",
+                "source": "geometry"
+              },
+              "role": "solid"
+            }
+          }
+        ],
+        "model_id": "coupon",
+        "module_path": "vibration.fea",
+        "orientations": [],
+        "parameterized_signals": [],
+        "property_assignments": [],
+        "random_excitations": [
+          {
+            "channels": [
+              {
+                "channel_id": "z",
+                "direction": {
+                  "frame": "global",
+                  "vector": [
+                    0.0,
+                    0.0,
+                    1.0
+                  ]
+                },
+                "quantity": "base_acceleration"
+              }
+            ],
+            "convention": "one_sided_per_hertz",
+            "evidence": {
+              "equivalent_degrees_of_freedom": 32.0,
+              "max_absolute_density_error": null
+            },
+            "excitation_id": "launch",
+            "extrapolation": "reject",
+            "frequencies_hz": [
+              20.0,
+              21.8101547,
+              23.7841423,
+              25.9367911,
+              28.2842712,
+              30.8442165,
+              33.6358566,
+              36.6801617,
+              40.0,
+              43.6203093,
+              47.5682846,
+              51.8735822,
+              56.5685425,
+              61.688433,
+              67.2717132,
+              73.3603235,
+              80.0,
+              800.0,
+              847.1517992,
+              897.0827136,
+              949.9565435,
+              1005.9467437,
+              1065.2369923,
+              1128.0217932,
+              1194.5071146,
+              1264.9110641,
+              1339.4646047,
+              1418.4123122,
+              1502.0131779,
+              1590.5414575,
+              1684.2875718,
+              1783.5590585,
+              1888.6815817,
+              2000.0
+            ],
+            "interpolation": "linear_frequency",
+            "spectral_density": {
+              "authored": {
+                "provenance_digest": "sha256:5df958faa938e44d532bb37f3f23db21867367d2b8dc44c72b30eace691ee4db",
+                "values": [
+                  {
+                    "values": [
+                      {
+                        "imaginary": 0.0,
+                        "real": 0.96170384
+                      }
+                    ]
+                  },
+                  {
+                    "values": [
+                      {
+                        "imaginary": 0.0,
+                        "real": 1.14366505
+                      }
+                    ]
+                  },
+                  {
+                    "values": [
+                      {
+                        "imaginary": 0.0,
+                        "real": 1.36005462
+                      }
+                    ]
+                  },
+                  {
+                    "values": [
+                      {
+                        "imaginary": 0.0,
+                        "real": 1.61738663
+                      }
+                    ]
+                  },
+                  {
+                    "values": [
+                      {
+                        "imaginary": 0.0,
+                        "real": 1.92340768
+                      }
+                    ]
+                  },
+                  {
+                    "values": [
+                      {
+                        "imaginary": 0.0,
+                        "real": 2.2873301
+                      }
+                    ]
+                  },
+                  {
+                    "values": [
+                      {
+                        "imaginary": 0.0,
+                        "real": 2.72010923
+                      }
+                    ]
+                  },
+                  {
+                    "values": [
+                      {
+                        "imaginary": 0.0,
+                        "real": 3.23477325
+                      }
+                    ]
+                  },
+                  {
+                    "values": [
+                      {
+                        "imaginary": 0.0,
+                        "real": 3.84681537
+                      }
+                    ]
+                  },
+                  {
+                    "values": [
+                      {
+                        "imaginary": 0.0,
+                        "real": 4.57466021
+                      }
+                    ]
+                  },
+                  {
+                    "values": [
+                      {
+                        "imaginary": 0.0,
+                        "real": 5.44021847
+                      }
+                    ]
+                  },
+                  {
+                    "values": [
+                      {
+                        "imaginary": 0.0,
+                        "real": 6.46954651
+                      }
+                    ]
+                  },
+                  {
+                    "values": [
+                      {
+                        "imaginary": 0.0,
+                        "real": 7.69363074
+                      }
+                    ]
+                  },
+                  {
+                    "values": [
+                      {
+                        "imaginary": 0.0,
+                        "real": 9.14932041
+                      }
+                    ]
+                  },
+                  {
+                    "values": [
+                      {
+                        "imaginary": 0.0,
+                        "real": 10.88043693
+                      }
+                    ]
+                  },
+                  {
+                    "values": [
+                      {
+                        "imaginary": 0.0,
+                        "real": 12.93909302
+                      }
+                    ]
+                  },
+                  {
+                    "values": [
+                      {
+                        "imaginary": 0.0,
+                        "real": 15.38726148
+                      }
+                    ]
+                  },
+                  {
+                    "values": [
+                      {
+                        "imaginary": 0.0,
+                        "real": 15.38726148
+                      }
+                    ]
+                  },
+                  {
+                    "values": [
+                      {
+                        "imaginary": 0.0,
+                        "real": 13.72204479
+                      }
+                    ]
+                  },
+                  {
+                    "values": [
+                      {
+                        "imaginary": 0.0,
+                        "real": 12.23703865
+                      }
+                    ]
+                  },
+                  {
+                    "values": [
+                      {
+                        "imaginary": 0.0,
+                        "real": 10.91274056
+                      }
+                    ]
+                  },
+                  {
+                    "values": [
+                      {
+                        "imaginary": 0.0,
+                        "real": 9.73175864
+                      }
+                    ]
+                  },
+                  {
+                    "values": [
+                      {
+                        "imaginary": 0.0,
+                        "real": 8.67858314
+                      }
+                    ]
+                  },
+                  {
+                    "values": [
+                      {
+                        "imaginary": 0.0,
+                        "real": 7.73938279
+                      }
+                    ]
+                  },
+                  {
+                    "values": [
+                      {
+                        "imaginary": 0.0,
+                        "real": 6.90182314
+                      }
+                    ]
+                  },
+                  {
+                    "values": [
+                      {
+                        "imaginary": 0.0,
+                        "real": 6.15490459
+                      }
+                    ]
+                  },
+                  {
+                    "values": [
+                      {
+                        "imaginary": 0.0,
+                        "real": 5.48881792
+                      }
+                    ]
+                  },
+                  {
+                    "values": [
+                      {
+                        "imaginary": 0.0,
+                        "real": 4.89481546
+                      }
+                    ]
+                  },
+                  {
+                    "values": [
+                      {
+                        "imaginary": 0.0,
+                        "real": 4.36509623
+                      }
+                    ]
+                  },
+                  {
+                    "values": [
+                      {
+                        "imaginary": 0.0,
+                        "real": 3.89270346
+                      }
+                    ]
+                  },
+                  {
+                    "values": [
+                      {
+                        "imaginary": 0.0,
+                        "real": 3.47143326
+                      }
+                    ]
+                  },
+                  {
+                    "values": [
+                      {
+                        "imaginary": 0.0,
+                        "real": 3.09575312
+                      }
+                    ]
+                  },
+                  {
+                    "values": [
+                      {
+                        "imaginary": 0.0,
+                        "real": 2.76072926
+                      }
+                    ]
+                  },
+                  {
+                    "values": [
+                      {
+                        "imaginary": 0.0,
+                        "real": 2.46196184
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          }
+        ],
+        "response_spectra": [],
+        "sections": [],
+        "signals": [],
+        "thermal": null,
+        "thermo_mechanical": null
+      }
+    ],
+    "studies": [
+      {
+        "geometry": {
+          "arguments": [],
+          "definition": {
+            "geometry_id": "disk",
+            "module_path": "vibration.fea"
+          }
+        },
+        "inputs": [],
+        "mesh": {
+          "mesh_id": "disk",
+          "module_path": "vibration.fea"
+        },
+        "model": {
+          "arguments": [],
+          "model": {
+            "model_id": "coupon",
+            "module_path": "vibration.fea"
+          }
+        },
+        "module_path": "vibration.fea",
+        "outputs": [
+          {
+            "expression": {
+              "kind": "analysis_field",
+              "location": "node",
+              "quantity": "displacement",
+              "step_id": "vibration"
+            },
+            "output_id": "displacement",
+            "policy": {
+              "compression": "lossless",
+              "partial_access": "manifest_and_chunks",
+              "precision": null,
+              "purpose": "publication",
+              "retention": "canonical"
+            }
+          }
+        ],
+        "sequence": {
+          "branches": [],
+          "dependencies": [
+            {
+              "predecessor": "modes",
+              "reason": "state_transfer",
+              "successor": "vibration"
+            }
+          ],
+          "sequence_id": "board_review.sequence",
+          "steps": [
+            {
+              "accuracy": {
+                "accuracy_plan_id": "modes.accuracy",
+                "criteria": [
+                  {
+                    "contribution": "algebraic",
+                    "criterion_id": "algebraic_residual",
+                    "evidence": "backward_error_bound",
+                    "mandatory": true,
+                    "target": "global_equilibrium",
+                    "tolerance": {
+                      "relative": 1E-12
+                    }
+                  }
+                ],
+                "equivalence": {
+                  "relative_tolerance": 1E-10
+                },
+                "exceeded_limit": "fail",
+                "resources": {
+                  "maximum_refinement_cycles": 0,
+                  "maximum_resident_bytes": null,
+                  "maximum_samples": 1000000,
+                  "maximum_solver_tightenings": 0,
+                  "maximum_wall_time_milliseconds": 3600000
+                },
+                "unavailable_evidence": "fail"
+              },
+              "activations": [],
+              "excitation_case_selection": "all",
+              "family": "structural",
+              "independent_domain": {
+                "eigenvalue": {
+                  "requested_count": 40
+                }
+              },
+              "observations": [],
+              "procedure": "modal_extraction",
+              "restart": "fresh",
+              "settings": "none",
+              "solution_space": "direct",
+              "state_inputs": [],
+              "state_outputs": [
+                {
+                  "completeness": "complete",
+                  "kind": "modal_basis",
+                  "persistence": "until_dependents_complete",
+                  "state_id": "basis"
+                }
+              ],
+              "step_id": "modes"
+            },
+            {
+              "accuracy": {
+                "accuracy_plan_id": "vibration.accuracy",
+                "criteria": [
+                  {
+                    "contribution": "frequency_sampling",
+                    "criterion_id": "frequency_quadrature",
+                    "evidence": "convergence_study",
+                    "mandatory": true,
+                    "target": "numerical_result",
+                    "tolerance": {
+                      "relative": 0.00001
+                    }
+                  }
+                ],
+                "equivalence": {
+                  "relative_tolerance": 1E-10
+                },
+                "exceeded_limit": "fail",
+                "resources": {
+                  "maximum_refinement_cycles": 14,
+                  "maximum_resident_bytes": null,
+                  "maximum_samples": 1000000,
+                  "maximum_solver_tightenings": 0,
+                  "maximum_wall_time_milliseconds": 3600000
+                },
+                "unavailable_evidence": "fail"
+              },
+              "activations": [],
+              "excitation_case_selection": "all",
+              "family": "structural",
+              "independent_domain": {
+                "random_excitation": {
+                  "excitation_id": "launch"
+                }
+              },
+              "observations": [
+                {
+                  "field": {
+                    "complex_representation": "real",
+                    "component": "all",
+                    "cost": {
+                      "mode": "automatic"
+                    },
+                    "frame": "global",
+                    "observation_id": "displacement",
+                    "output_location": "node",
+                    "purpose": "publication",
+                    "quantity": "displacement",
+                    "recovery": "native",
+                    "reduction": null,
+                    "sampling": "final",
+                    "sign_convention": "native",
+                    "source_location": "node",
+                    "storage": {
+                      "compression": "lossless",
+                      "partial_access": "manifest_and_chunks",
+                      "precision": "real64",
+                      "retention": "canonical"
+                    },
+                    "target": "whole_model",
+                    "value_shape": "vector3"
+                  }
+                }
+              ],
+              "procedure": "random_response",
+              "restart": "fresh",
+              "settings": {
+                "structural_random_response": {
+                  "minimum_cumulative_mass_ratio": 0.9,
+                  "modal_damping_ratio": 0.03
+                }
+              },
+              "solution_space": "modal_reduced",
+              "state_inputs": [
+                {
+                  "conflict": "reject",
+                  "input_id": "modes_basis_input",
+                  "required_kind": "modal_basis",
+                  "source": {
+                    "upstream": {
+                      "producer_step": "modes",
+                      "state_id": "basis"
+                    }
+                  },
+                  "use_as": "modal_basis"
+                }
+              ],
+              "state_outputs": [
+                {
+                  "completeness": "complete",
+                  "kind": "structural_random_statistics",
+                  "persistence": "until_dependents_complete",
+                  "state_id": "random_statistics"
+                }
+              ],
+              "step_id": "vibration"
+            }
+          ],
+          "transitions": [
+            {
+              "consumer_step": "vibration",
+              "method": "reuse",
+              "producer_step": "modes",
+              "reference": "preserve",
+              "state_id": "basis",
+              "topology": "require_identical",
+              "transition_id": "modes_to_vibration_basis"
+            }
+          ]
+        },
+        "study_id": "board_review"
+      }
+    ],
+    "sweeps": []
+  },
+  "revision": [
+    185,
+    239,
+    242,
+    167,
+    235,
+    172,
+    114,
+    65,
+    226,
+    61,
+    104,
+    198,
+    33,
+    13,
+    10,
+    41,
+    107,
+    233,
+    172,
+    88,
+    196,
+    129,
+    59,
+    147,
+    168,
+    27,
+    15,
+    180,
+    190,
+    71,
+    237,
+    230
+  ],
+  "rootModule": "vibration.fea",
+  "roots": [
+    {
+      "id": "board_review",
+      "kind": "study"
+    }
+  ],
+  "selected": null,
+  "selection_error": null,
+  "sourceIndex": {
+    "entries": [
+      {
+        "identity": {
+          "kind": "declaration",
+          "module_path": "vibration.fea",
+          "symbol": {
+            "kind": "geometry",
+            "name": "disk"
+          }
+        },
+        "location": {
+          "path": "vibration.fea",
+          "span": {
+            "end": 577,
+            "start": 0
+          }
+        }
+      },
+      {
+        "identity": {
+          "kind": "declaration",
+          "module_path": "vibration.fea",
+          "symbol": {
+            "kind": "material",
+            "name": "populated"
+          }
+        },
+        "location": {
+          "path": "vibration.fea",
+          "span": {
+            "end": 810,
+            "start": 693
+          }
+        }
+      },
+      {
+        "identity": {
+          "kind": "declaration",
+          "module_path": "vibration.fea",
+          "symbol": {
+            "kind": "mesh",
+            "name": "disk"
+          }
+        },
+        "location": {
+          "path": "vibration.fea",
+          "span": {
+            "end": 692,
+            "start": 578
+          }
+        }
+      },
+      {
+        "identity": {
+          "kind": "declaration",
+          "module_path": "vibration.fea",
+          "symbol": {
+            "kind": "model",
+            "name": "coupon"
+          }
+        },
+        "location": {
+          "path": "vibration.fea",
+          "span": {
+            "end": 2700,
+            "start": 811
+          }
+        }
+      },
+      {
+        "identity": {
+          "kind": "declaration",
+          "module_path": "vibration.fea",
+          "symbol": {
+            "kind": "study",
+            "name": "board_review"
+          }
+        },
+        "location": {
+          "path": "vibration.fea",
+          "span": {
+            "end": 3180,
+            "start": 2701
+          }
+        }
+      },
+      {
+        "identity": {
+          "kind": "model_member",
+          "member_id": "seat1",
+          "member_kind": "constraint",
+          "model_id": "coupon",
+          "module_path": "vibration.fea"
+        },
+        "location": {
+          "path": "vibration.fea",
+          "span": {
+            "end": 967,
+            "start": 893
+          }
+        }
+      },
+      {
+        "identity": {
+          "kind": "model_member",
+          "member_id": "seat2",
+          "member_kind": "constraint",
+          "model_id": "coupon",
+          "module_path": "vibration.fea"
+        },
+        "location": {
+          "path": "vibration.fea",
+          "span": {
+            "end": 1046,
+            "start": 972
+          }
+        }
+      },
+      {
+        "identity": {
+          "kind": "model_member",
+          "member_id": "seat3",
+          "member_kind": "constraint",
+          "model_id": "coupon",
+          "module_path": "vibration.fea"
+        },
+        "location": {
+          "path": "vibration.fea",
+          "span": {
+            "end": 1125,
+            "start": 1051
+          }
+        }
+      },
+      {
+        "identity": {
+          "kind": "model_member",
+          "member_id": "seat4",
+          "member_kind": "constraint",
+          "model_id": "coupon",
+          "module_path": "vibration.fea"
+        },
+        "location": {
+          "path": "vibration.fea",
+          "span": {
+            "end": 1204,
+            "start": 1130
+          }
+        }
+      },
+      {
+        "identity": {
+          "kind": "model_member",
+          "member_id": "seat5",
+          "member_kind": "constraint",
+          "model_id": "coupon",
+          "module_path": "vibration.fea"
+        },
+        "location": {
+          "path": "vibration.fea",
+          "span": {
+            "end": 1283,
+            "start": 1209
+          }
+        }
+      },
+      {
+        "identity": {
+          "kind": "model_member",
+          "member_id": "seat6",
+          "member_kind": "constraint",
+          "model_id": "coupon",
+          "module_path": "vibration.fea"
+        },
+        "location": {
+          "path": "vibration.fea",
+          "span": {
+            "end": 1362,
+            "start": 1288
+          }
+        }
+      },
+      {
+        "identity": {
+          "kind": "model_member",
+          "member_id": "launch",
+          "member_kind": "random_excitation",
+          "model_id": "coupon",
+          "module_path": "vibration.fea"
+        },
+        "location": {
+          "path": "vibration.fea",
+          "span": {
+            "end": 2698,
+            "start": 1367
+          }
+        }
+      },
+      {
+        "identity": {
+          "kind": "study_member",
+          "member_id": "displacement",
+          "member_kind": "output",
+          "module_path": "vibration.fea",
+          "study_id": "board_review"
+        },
+        "location": {
+          "path": "vibration.fea",
+          "span": {
+            "end": 3178,
+            "start": 3114
+          }
+        }
+      }
+    ]
+  },
+  "status": "valid",
+  "studies": 1,
+  "sweeps": 0
+}

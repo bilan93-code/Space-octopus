@@ -1,0 +1,901 @@
+runmat 0.7
+std 1
+assembly round_controller {
+    use part round_plate as ground_cold_plate {
+        placement = { placement = offset, offset = { translation = [0.00000 mm, 0.00000 mm, 0.00000 mm] } }
+    }
+    use part round_laminate as board {
+        placement = { placement = offset, offset = { translation = [0.00000 mm, 0.00000 mm, 12.00000 mm] } }
+    }
+    use part standoff as post_1 {
+        placement = { placement = offset, offset = { translation = [63.00000 mm, 0.00000 mm, 5.00000 mm] } }
+    }
+    use part rail_post as thermal_post_1 {
+        placement = { placement = offset, offset = { translation = [-24.00000 mm, 27.50000 mm, 5.00000 mm] } }
+    }
+    use part standoff as post_2 {
+        placement = { placement = offset, offset = { translation = [31.50000 mm, 54.55960 mm, 5.00000 mm] } }
+    }
+    use part rail_post as thermal_post_2 {
+        placement = { placement = offset, offset = { translation = [-12.00000 mm, 27.50000 mm, 5.00000 mm] } }
+    }
+    use part standoff as post_3 {
+        placement = { placement = offset, offset = { translation = [-31.50000 mm, 54.55960 mm, 5.00000 mm] } }
+    }
+    use part rail_post as thermal_post_3 {
+        placement = { placement = offset, offset = { translation = [12.00000 mm, 27.50000 mm, 5.00000 mm] } }
+    }
+    use part standoff as post_4 {
+        placement = { placement = offset, offset = { translation = [-63.00000 mm, 0.00000 mm, 5.00000 mm] } }
+    }
+    use part rail_post as thermal_post_4 {
+        placement = { placement = offset, offset = { translation = [24.00000 mm, 27.50000 mm, 5.00000 mm] } }
+    }
+    use part standoff as post_5 {
+        placement = { placement = offset, offset = { translation = [-31.50000 mm, -54.55960 mm, 5.00000 mm] } }
+    }
+    use part rail_post as thermal_post_5 {
+        placement = { placement = offset, offset = { translation = [-6.00000 mm, 6.50000 mm, 5.00000 mm] } }
+    }
+    use part standoff as post_6 {
+        placement = { placement = offset, offset = { translation = [31.50000 mm, -54.55960 mm, 5.00000 mm] } }
+    }
+    use part rail_post as thermal_post_6 {
+        placement = { placement = offset, offset = { translation = [6.00000 mm, 6.50000 mm, 5.00000 mm] } }
+    }
+    use part rail as bridge_clamp_1 {
+        placement = { placement = offset, offset = { translation = [-18.00000 mm, 20.00000 mm, 22.00000 mm] } }
+    }
+    use part rail as bridge_clamp_2 {
+        placement = { placement = offset, offset = { translation = [18.00000 mm, 20.00000 mm, 22.00000 mm] } }
+    }
+    use part rail as bridge_clamp_3 {
+        placement = { placement = offset, offset = { translation = [0.00000 mm, -1.00000 mm, 22.00000 mm] } }
+    }
+    use part contact_shoe_RS1 as contact_shoe_RS1 {
+        placement = { placement = offset, offset = { translation = [-9.46000 mm, 13.30000 mm, 5.00000 mm] } }
+    }
+    use part contact_film_RS1 as contact_film_RS1 {
+        placement = { placement = offset, offset = { translation = [-9.46000 mm, 13.30000 mm, 11.50000 mm] } }
+    }
+    use part contact_shoe_RS2 as contact_shoe_RS2 {
+        placement = { placement = offset, offset = { translation = [26.54000 mm, 11.00000 mm, 5.00000 mm] } }
+    }
+    use part contact_film_RS2 as contact_film_RS2 {
+        placement = { placement = offset, offset = { translation = [26.54000 mm, 11.00000 mm, 11.50000 mm] } }
+    }
+    use part contact_shoe_RS3 as contact_shoe_RS3 {
+        placement = { placement = offset, offset = { translation = [8.54000 mm, -10.00000 mm, 5.00000 mm] } }
+    }
+    use part contact_film_RS3 as contact_film_RS3 {
+        placement = { placement = offset, offset = { translation = [8.54000 mm, -10.00000 mm, 11.50000 mm] } }
+    }
+    use part contact_shoe_U1 as contact_shoe_U1 {
+        placement = { placement = offset, offset = { translation = [0.00000 mm, 13.00000 mm, 5.00000 mm] } }
+    }
+    use part contact_film_U1 as contact_film_U1 {
+        placement = { placement = offset, offset = { translation = [0.00000 mm, 13.00000 mm, 11.50000 mm] } }
+    }
+    use part contact_shoe_BR_RS1 as contact_shoe_BR_RS1 {
+        placement = { placement = offset, offset = { translation = [-13.00000 mm, -16.00000 mm, 5.00000 mm] } }
+    }
+    use part contact_film_BR_RS1 as contact_film_BR_RS1 {
+        placement = { placement = offset, offset = { translation = [-13.00000 mm, -16.00000 mm, 11.50000 mm] } }
+    }
+    use part c0805 as C1 {
+        placement = { placement = offset, offset = { translation = [6.00000 mm, 13.00000 mm, 13.80000 mm], rotation = { rotation = axis_angle, axis = [0, 0, 1], angle = -90.00000 deg } } }
+    }
+    use part c0805 as C2 {
+        placement = { placement = offset, offset = { translation = [4.00000 mm, 19.00000 mm, 13.80000 mm], rotation = { rotation = axis_angle, axis = [0, 0, 1], angle = -90.00000 deg } } }
+    }
+    use part c0805 as C3 {
+        placement = { placement = offset, offset = { translation = [-6.00000 mm, 13.00000 mm, 13.80000 mm], rotation = { rotation = axis_angle, axis = [0, 0, 1], angle = 90.00000 deg } } }
+    }
+    use part c0805 as C4 {
+        placement = { placement = offset, offset = { translation = [0.00000 mm, 19.00000 mm, 13.80000 mm], rotation = { rotation = axis_angle, axis = [0, 0, 1], angle = 90.00000 deg } } }
+    }
+    use part c0805 as C5 {
+        placement = { placement = offset, offset = { translation = [-4.00000 mm, 19.00000 mm, 13.80000 mm], rotation = { rotation = axis_angle, axis = [0, 0, 1], angle = 90.00000 deg } } }
+    }
+    use part c0805 as C6 {
+        placement = { placement = offset, offset = { translation = [7.50000 mm, 11.50000 mm, 10.75000 mm], rotation = { rotation = axis_angle, axis = [0, 0, 1], angle = 180.00000 deg } } }
+    }
+    use part c1210 as C7 {
+        placement = { placement = offset, offset = { translation = [20.00000 mm, 10.00000 mm, 13.80000 mm] } }
+    }
+    use part c1210 as C8 {
+        placement = { placement = offset, offset = { translation = [25.00000 mm, 4.00000 mm, 13.80000 mm] } }
+    }
+    use part c0805 as C9 {
+        placement = { placement = offset, offset = { translation = [-21.00000 mm, 5.00000 mm, 13.80000 mm] } }
+    }
+    use part c0805 as C10 {
+        placement = { placement = offset, offset = { translation = [30.00000 mm, 4.00000 mm, 13.80000 mm], rotation = { rotation = axis_angle, axis = [0, 0, 1], angle = 90.00000 deg } } }
+    }
+    use part c0805 as C11 {
+        placement = { placement = offset, offset = { translation = [34.00000 mm, 2.00000 mm, 13.80000 mm] } }
+    }
+    use part c0805 as C12 {
+        placement = { placement = offset, offset = { translation = [27.00000 mm, -8.00000 mm, 13.80000 mm] } }
+    }
+    use part c1210 as C13 {
+        placement = { placement = offset, offset = { translation = [-24.00000 mm, 10.00000 mm, 13.80000 mm], rotation = { rotation = axis_angle, axis = [0, 0, 1], angle = -90.00000 deg } } }
+    }
+    use part c1210 as C14 {
+        placement = { placement = offset, offset = { translation = [12.00000 mm, 10.00000 mm, 13.80000 mm], rotation = { rotation = axis_angle, axis = [0, 0, 1], angle = -90.00000 deg } } }
+    }
+    use part c1210 as C15 {
+        placement = { placement = offset, offset = { translation = [-6.00000 mm, -11.00000 mm, 13.80000 mm], rotation = { rotation = axis_angle, axis = [0, 0, 1], angle = -90.00000 deg } } }
+    }
+    use part c0805 as C16 {
+        placement = { placement = offset, offset = { translation = [3.00000 mm, -9.00000 mm, 13.80000 mm] } }
+    }
+    use part c0805 as C17 {
+        placement = { placement = offset, offset = { translation = [27.00000 mm, -11.00000 mm, 13.80000 mm] } }
+    }
+    use part c0805 as C18 {
+        placement = { placement = offset, offset = { translation = [31.00000 mm, 9.00000 mm, 13.80000 mm], rotation = { rotation = axis_angle, axis = [0, 0, 1], angle = 90.00000 deg } } }
+    }
+    use part c0805 as C19 {
+        placement = { placement = offset, offset = { translation = [31.00000 mm, 14.00000 mm, 13.80000 mm], rotation = { rotation = axis_angle, axis = [0, 0, 1], angle = 90.00000 deg } } }
+    }
+    use part cap_bung as CB1_seat {
+        placement = { placement = offset, offset = { translation = [-19.00000 mm, 40.00000 mm, 13.80000 mm] } }
+    }
+    use part cap_sleeve as CB1 {
+        placement = { placement = offset, offset = { translation = [-19.00000 mm, 40.00000 mm, 15.80000 mm] } }
+    }
+    use part cap_lid as CB1_lid {
+        placement = { placement = offset, offset = { translation = [-19.00000 mm, 40.00000 mm, 55.00000 mm] } }
+    }
+    use part cap_bung as CB2_seat {
+        placement = { placement = offset, offset = { translation = [18.00000 mm, 40.00000 mm, 13.80000 mm] } }
+    }
+    use part cap_sleeve as CB2 {
+        placement = { placement = offset, offset = { translation = [18.00000 mm, 40.00000 mm, 15.80000 mm] } }
+    }
+    use part cap_lid as CB2_lid {
+        placement = { placement = offset, offset = { translation = [18.00000 mm, 40.00000 mm, 55.00000 mm] } }
+    }
+    use part cap_bung as CB3_seat {
+        placement = { placement = offset, offset = { translation = [45.00000 mm, 22.00000 mm, 13.80000 mm] } }
+    }
+    use part cap_sleeve as CB3 {
+        placement = { placement = offset, offset = { translation = [45.00000 mm, 22.00000 mm, 15.80000 mm] } }
+    }
+    use part cap_lid as CB3_lid {
+        placement = { placement = offset, offset = { translation = [45.00000 mm, 22.00000 mm, 55.00000 mm] } }
+    }
+    use part c0805 as CF1 {
+        placement = { placement = offset, offset = { translation = [-1.00000 mm, -6.00000 mm, 13.80000 mm] } }
+    }
+    use part c0805 as CF2 {
+        placement = { placement = offset, offset = { translation = [-14.00000 mm, 4.00000 mm, 13.80000 mm] } }
+    }
+    use part c0805 as CF3 {
+        placement = { placement = offset, offset = { translation = [-14.00000 mm, 7.00000 mm, 13.80000 mm] } }
+    }
+    use part smb as D1 {
+        placement = { placement = offset, offset = { translation = [-37.00000 mm, 17.00000 mm, 13.80000 mm], rotation = { rotation = axis_angle, axis = [0, 0, 1], angle = -90.00000 deg } } }
+    }
+    use part terminal as J1 {
+        placement = { placement = offset, offset = { translation = [-49.00000 mm, 15.00000 mm, 13.80000 mm] } }
+    }
+    use part terminal as J2 {
+        placement = { placement = offset, offset = { translation = [-48.00000 mm, -7.00000 mm, 13.80000 mm] } }
+    }
+    use part terminal as J3 {
+        placement = { placement = offset, offset = { translation = [-37.00000 mm, 40.00000 mm, 13.80000 mm] } }
+    }
+    use part terminal as J4 {
+        placement = { placement = offset, offset = { translation = [0.00000 mm, 51.00000 mm, 13.80000 mm] } }
+    }
+    use part terminal as J5 {
+        placement = { placement = offset, offset = { translation = [37.00000 mm, 40.00000 mm, 13.80000 mm] } }
+    }
+    use part header_1x2 as J6 {
+        placement = { placement = offset, offset = { translation = [45.00000 mm, -9.00000 mm, 13.80000 mm] } }
+    }
+    use part mating_pin as J6_pin1 {
+        placement = { placement = offset, offset = { translation = [43.73000 mm, -9.00000 mm, 16.30000 mm] } }
+    }
+    use part mating_pin as J6_pin2 {
+        placement = { placement = offset, offset = { translation = [46.27000 mm, -9.00000 mm, 16.30000 mm] } }
+    }
+    use part header_2x15 as J7 {
+        placement = { placement = offset, offset = { translation = [32.00000 mm, -3.00000 mm, 13.80000 mm] } }
+    }
+    use part mating_pin as J7_pin1 {
+        placement = { placement = offset, offset = { translation = [14.22000 mm, -4.27000 mm, 16.30000 mm] } }
+    }
+    use part mating_pin as J7_pin2 {
+        placement = { placement = offset, offset = { translation = [14.22000 mm, -1.73000 mm, 16.30000 mm] } }
+    }
+    use part mating_pin as J7_pin3 {
+        placement = { placement = offset, offset = { translation = [16.76000 mm, -4.27000 mm, 16.30000 mm] } }
+    }
+    use part mating_pin as J7_pin4 {
+        placement = { placement = offset, offset = { translation = [16.76000 mm, -1.73000 mm, 16.30000 mm] } }
+    }
+    use part mating_pin as J7_pin5 {
+        placement = { placement = offset, offset = { translation = [19.30000 mm, -4.27000 mm, 16.30000 mm] } }
+    }
+    use part mating_pin as J7_pin6 {
+        placement = { placement = offset, offset = { translation = [19.30000 mm, -1.73000 mm, 16.30000 mm] } }
+    }
+    use part mating_pin as J7_pin7 {
+        placement = { placement = offset, offset = { translation = [21.84000 mm, -4.27000 mm, 16.30000 mm] } }
+    }
+    use part mating_pin as J7_pin8 {
+        placement = { placement = offset, offset = { translation = [21.84000 mm, -1.73000 mm, 16.30000 mm] } }
+    }
+    use part mating_pin as J7_pin9 {
+        placement = { placement = offset, offset = { translation = [24.38000 mm, -4.27000 mm, 16.30000 mm] } }
+    }
+    use part mating_pin as J7_pin10 {
+        placement = { placement = offset, offset = { translation = [24.38000 mm, -1.73000 mm, 16.30000 mm] } }
+    }
+    use part mating_pin as J7_pin11 {
+        placement = { placement = offset, offset = { translation = [26.92000 mm, -4.27000 mm, 16.30000 mm] } }
+    }
+    use part mating_pin as J7_pin12 {
+        placement = { placement = offset, offset = { translation = [26.92000 mm, -1.73000 mm, 16.30000 mm] } }
+    }
+    use part mating_pin as J7_pin13 {
+        placement = { placement = offset, offset = { translation = [29.46000 mm, -4.27000 mm, 16.30000 mm] } }
+    }
+    use part mating_pin as J7_pin14 {
+        placement = { placement = offset, offset = { translation = [29.46000 mm, -1.73000 mm, 16.30000 mm] } }
+    }
+    use part mating_pin as J7_pin15 {
+        placement = { placement = offset, offset = { translation = [32.00000 mm, -4.27000 mm, 16.30000 mm] } }
+    }
+    use part mating_pin as J7_pin16 {
+        placement = { placement = offset, offset = { translation = [32.00000 mm, -1.73000 mm, 16.30000 mm] } }
+    }
+    use part mating_pin as J7_pin17 {
+        placement = { placement = offset, offset = { translation = [34.54000 mm, -4.27000 mm, 16.30000 mm] } }
+    }
+    use part mating_pin as J7_pin18 {
+        placement = { placement = offset, offset = { translation = [34.54000 mm, -1.73000 mm, 16.30000 mm] } }
+    }
+    use part mating_pin as J7_pin19 {
+        placement = { placement = offset, offset = { translation = [37.08000 mm, -4.27000 mm, 16.30000 mm] } }
+    }
+    use part mating_pin as J7_pin20 {
+        placement = { placement = offset, offset = { translation = [37.08000 mm, -1.73000 mm, 16.30000 mm] } }
+    }
+    use part mating_pin as J7_pin21 {
+        placement = { placement = offset, offset = { translation = [39.62000 mm, -4.27000 mm, 16.30000 mm] } }
+    }
+    use part mating_pin as J7_pin22 {
+        placement = { placement = offset, offset = { translation = [39.62000 mm, -1.73000 mm, 16.30000 mm] } }
+    }
+    use part mating_pin as J7_pin23 {
+        placement = { placement = offset, offset = { translation = [42.16000 mm, -4.27000 mm, 16.30000 mm] } }
+    }
+    use part mating_pin as J7_pin24 {
+        placement = { placement = offset, offset = { translation = [42.16000 mm, -1.73000 mm, 16.30000 mm] } }
+    }
+    use part mating_pin as J7_pin25 {
+        placement = { placement = offset, offset = { translation = [44.70000 mm, -4.27000 mm, 16.30000 mm] } }
+    }
+    use part mating_pin as J7_pin26 {
+        placement = { placement = offset, offset = { translation = [44.70000 mm, -1.73000 mm, 16.30000 mm] } }
+    }
+    use part mating_pin as J7_pin27 {
+        placement = { placement = offset, offset = { translation = [47.24000 mm, -4.27000 mm, 16.30000 mm] } }
+    }
+    use part mating_pin as J7_pin28 {
+        placement = { placement = offset, offset = { translation = [47.24000 mm, -1.73000 mm, 16.30000 mm] } }
+    }
+    use part mating_pin as J7_pin29 {
+        placement = { placement = offset, offset = { translation = [49.78000 mm, -4.27000 mm, 16.30000 mm] } }
+    }
+    use part mating_pin as J7_pin30 {
+        placement = { placement = offset, offset = { translation = [49.78000 mm, -1.73000 mm, 16.30000 mm] } }
+    }
+    use part header_1x6 as J8 {
+        placement = { placement = offset, offset = { translation = [44.00000 mm, -18.00000 mm, 13.80000 mm] } }
+    }
+    use part mating_pin as J8_pin1 {
+        placement = { placement = offset, offset = { translation = [37.65000 mm, -18.00000 mm, 16.30000 mm] } }
+    }
+    use part mating_pin as J8_pin2 {
+        placement = { placement = offset, offset = { translation = [40.19000 mm, -18.00000 mm, 16.30000 mm] } }
+    }
+    use part mating_pin as J8_pin3 {
+        placement = { placement = offset, offset = { translation = [42.73000 mm, -18.00000 mm, 16.30000 mm] } }
+    }
+    use part mating_pin as J8_pin4 {
+        placement = { placement = offset, offset = { translation = [45.27000 mm, -18.00000 mm, 16.30000 mm] } }
+    }
+    use part mating_pin as J8_pin5 {
+        placement = { placement = offset, offset = { translation = [47.81000 mm, -18.00000 mm, 16.30000 mm] } }
+    }
+    use part mating_pin as J8_pin6 {
+        placement = { placement = offset, offset = { translation = [50.35000 mm, -18.00000 mm, 16.30000 mm] } }
+    }
+    use part header_1x2 as J9 {
+        placement = { placement = offset, offset = { translation = [43.00000 mm, -22.00000 mm, 13.80000 mm] } }
+    }
+    use part mating_pin as J9_pin1 {
+        placement = { placement = offset, offset = { translation = [41.73000 mm, -22.00000 mm, 16.30000 mm] } }
+    }
+    use part mating_pin as J9_pin2 {
+        placement = { placement = offset, offset = { translation = [44.27000 mm, -22.00000 mm, 16.30000 mm] } }
+    }
+    use part header_1x2 as J10 {
+        placement = { placement = offset, offset = { translation = [40.00000 mm, -13.00000 mm, 13.80000 mm] } }
+    }
+    use part mating_pin as J10_pin1 {
+        placement = { placement = offset, offset = { translation = [38.73000 mm, -13.00000 mm, 16.30000 mm] } }
+    }
+    use part mating_pin as J10_pin2 {
+        placement = { placement = offset, offset = { translation = [41.27000 mm, -13.00000 mm, 16.30000 mm] } }
+    }
+    use part fet_mould as Q1 {
+        placement = { placement = offset, offset = { translation = [-24.00000 mm, 20.00000 mm, 17.60000 mm] } }
+    }
+    use part fet_tab as Q1_tab {
+        placement = { placement = offset, offset = { translation = [-24.00000 mm, 22.92000 mm, 28.00000 mm], rotation = { rotation = axis_angle, axis = [1, 0, 0], angle = 90.00000 deg } } }
+    }
+    use part fet_pin as Q1_lead1 {
+        placement = { placement = offset, offset = { translation = [-26.54000 mm, 20.00000 mm, 13.80000 mm] } }
+    }
+    use part fet_pin as Q1_lead2 {
+        placement = { placement = offset, offset = { translation = [-24.00000 mm, 20.00000 mm, 13.80000 mm] } }
+    }
+    use part fet_pin as Q1_lead3 {
+        placement = { placement = offset, offset = { translation = [-21.46000 mm, 20.00000 mm, 13.80000 mm] } }
+    }
+    use part tab_dielectric as Q1_insulator {
+        placement = { placement = offset, offset = { translation = [-24.00000 mm, 22.92000 mm, 22.50000 mm] } }
+    }
+    use part fet_mould as Q2 {
+        placement = { placement = offset, offset = { translation = [-12.00000 mm, 20.00000 mm, 17.60000 mm] } }
+    }
+    use part fet_tab as Q2_tab {
+        placement = { placement = offset, offset = { translation = [-12.00000 mm, 22.92000 mm, 28.00000 mm], rotation = { rotation = axis_angle, axis = [1, 0, 0], angle = 90.00000 deg } } }
+    }
+    use part fet_pin as Q2_lead1 {
+        placement = { placement = offset, offset = { translation = [-14.54000 mm, 20.00000 mm, 13.80000 mm] } }
+    }
+    use part fet_pin as Q2_lead2 {
+        placement = { placement = offset, offset = { translation = [-12.00000 mm, 20.00000 mm, 13.80000 mm] } }
+    }
+    use part fet_pin as Q2_lead3 {
+        placement = { placement = offset, offset = { translation = [-9.46000 mm, 20.00000 mm, 13.80000 mm] } }
+    }
+    use part tab_dielectric as Q2_insulator {
+        placement = { placement = offset, offset = { translation = [-12.00000 mm, 22.92000 mm, 22.50000 mm] } }
+    }
+    use part fet_mould as Q3 {
+        placement = { placement = offset, offset = { translation = [12.00000 mm, 20.00000 mm, 17.60000 mm] } }
+    }
+    use part fet_tab as Q3_tab {
+        placement = { placement = offset, offset = { translation = [12.00000 mm, 22.92000 mm, 28.00000 mm], rotation = { rotation = axis_angle, axis = [1, 0, 0], angle = 90.00000 deg } } }
+    }
+    use part fet_pin as Q3_lead1 {
+        placement = { placement = offset, offset = { translation = [9.46000 mm, 20.00000 mm, 13.80000 mm] } }
+    }
+    use part fet_pin as Q3_lead2 {
+        placement = { placement = offset, offset = { translation = [12.00000 mm, 20.00000 mm, 13.80000 mm] } }
+    }
+    use part fet_pin as Q3_lead3 {
+        placement = { placement = offset, offset = { translation = [14.54000 mm, 20.00000 mm, 13.80000 mm] } }
+    }
+    use part tab_dielectric as Q3_insulator {
+        placement = { placement = offset, offset = { translation = [12.00000 mm, 22.92000 mm, 22.50000 mm] } }
+    }
+    use part fet_mould as Q4 {
+        placement = { placement = offset, offset = { translation = [24.00000 mm, 20.00000 mm, 17.60000 mm] } }
+    }
+    use part fet_tab as Q4_tab {
+        placement = { placement = offset, offset = { translation = [24.00000 mm, 22.92000 mm, 28.00000 mm], rotation = { rotation = axis_angle, axis = [1, 0, 0], angle = 90.00000 deg } } }
+    }
+    use part fet_pin as Q4_lead1 {
+        placement = { placement = offset, offset = { translation = [21.46000 mm, 20.00000 mm, 13.80000 mm] } }
+    }
+    use part fet_pin as Q4_lead2 {
+        placement = { placement = offset, offset = { translation = [24.00000 mm, 20.00000 mm, 13.80000 mm] } }
+    }
+    use part fet_pin as Q4_lead3 {
+        placement = { placement = offset, offset = { translation = [26.54000 mm, 20.00000 mm, 13.80000 mm] } }
+    }
+    use part tab_dielectric as Q4_insulator {
+        placement = { placement = offset, offset = { translation = [24.00000 mm, 22.92000 mm, 22.50000 mm] } }
+    }
+    use part fet_mould as Q5 {
+        placement = { placement = offset, offset = { translation = [-6.00000 mm, -1.00000 mm, 17.60000 mm] } }
+    }
+    use part fet_tab as Q5_tab {
+        placement = { placement = offset, offset = { translation = [-6.00000 mm, 1.92000 mm, 28.00000 mm], rotation = { rotation = axis_angle, axis = [1, 0, 0], angle = 90.00000 deg } } }
+    }
+    use part fet_pin as Q5_lead1 {
+        placement = { placement = offset, offset = { translation = [-8.54000 mm, -1.00000 mm, 13.80000 mm] } }
+    }
+    use part fet_pin as Q5_lead2 {
+        placement = { placement = offset, offset = { translation = [-6.00000 mm, -1.00000 mm, 13.80000 mm] } }
+    }
+    use part fet_pin as Q5_lead3 {
+        placement = { placement = offset, offset = { translation = [-3.46000 mm, -1.00000 mm, 13.80000 mm] } }
+    }
+    use part tab_dielectric as Q5_insulator {
+        placement = { placement = offset, offset = { translation = [-6.00000 mm, 1.92000 mm, 22.50000 mm] } }
+    }
+    use part fet_mould as Q6 {
+        placement = { placement = offset, offset = { translation = [6.00000 mm, -1.00000 mm, 17.60000 mm] } }
+    }
+    use part fet_tab as Q6_tab {
+        placement = { placement = offset, offset = { translation = [6.00000 mm, 1.92000 mm, 28.00000 mm], rotation = { rotation = axis_angle, axis = [1, 0, 0], angle = 90.00000 deg } } }
+    }
+    use part fet_pin as Q6_lead1 {
+        placement = { placement = offset, offset = { translation = [3.46000 mm, -1.00000 mm, 13.80000 mm] } }
+    }
+    use part fet_pin as Q6_lead2 {
+        placement = { placement = offset, offset = { translation = [6.00000 mm, -1.00000 mm, 13.80000 mm] } }
+    }
+    use part fet_pin as Q6_lead3 {
+        placement = { placement = offset, offset = { translation = [8.54000 mm, -1.00000 mm, 13.80000 mm] } }
+    }
+    use part tab_dielectric as Q6_insulator {
+        placement = { placement = offset, offset = { translation = [6.00000 mm, 1.92000 mm, 22.50000 mm] } }
+    }
+    use part r0805 as R1 {
+        placement = { placement = offset, offset = { translation = [3.00000 mm, -12.00000 mm, 13.80000 mm] } }
+    }
+    use part r0805 as R2 {
+        placement = { placement = offset, offset = { translation = [13.00000 mm, 15.00000 mm, 13.80000 mm] } }
+    }
+    use part r0805 as R3 {
+        placement = { placement = offset, offset = { translation = [14.00000 mm, -15.00000 mm, 13.80000 mm] } }
+    }
+    use part r0805 as R4 {
+        placement = { placement = offset, offset = { translation = [32.00000 mm, -8.00000 mm, 13.80000 mm] } }
+    }
+    use part r0805 as R5 {
+        placement = { placement = offset, offset = { translation = [-17.00000 mm, -7.00000 mm, 13.80000 mm] } }
+    }
+    use part r0805 as R6 {
+        placement = { placement = offset, offset = { translation = [-23.00000 mm, 15.00000 mm, 13.80000 mm] } }
+    }
+    use part r0805 as R7 {
+        placement = { placement = offset, offset = { translation = [-29.00000 mm, 10.00000 mm, 13.80000 mm] } }
+    }
+    use part r0805 as R8 {
+        placement = { placement = offset, offset = { translation = [-26.00000 mm, 5.00000 mm, 13.80000 mm] } }
+    }
+    use part r0805 as R9 {
+        placement = { placement = offset, offset = { translation = [34.00000 mm, 5.00000 mm, 13.80000 mm] } }
+    }
+    use part r0805 as R10 {
+        placement = { placement = offset, offset = { translation = [37.00000 mm, -8.00000 mm, 13.80000 mm] } }
+    }
+    use part r0805 as R11 {
+        placement = { placement = offset, offset = { translation = [32.00000 mm, -11.00000 mm, 13.80000 mm] } }
+    }
+    use part r0805 as R12 {
+        placement = { placement = offset, offset = { translation = [-32.00000 mm, 14.00000 mm, 13.80000 mm] } }
+    }
+    use part r0805 as R13 {
+        placement = { placement = offset, offset = { translation = [-35.00000 mm, 11.00000 mm, 13.80000 mm] } }
+    }
+    use part r0805 as R14 {
+        placement = { placement = offset, offset = { translation = [20.00000 mm, -15.00000 mm, 13.80000 mm] } }
+    }
+    use part r0805 as R15 {
+        placement = { placement = offset, offset = { translation = [24.00000 mm, -18.00000 mm, 13.80000 mm] } }
+    }
+    use part r0805 as R16 {
+        placement = { placement = offset, offset = { translation = [35.00000 mm, 8.00000 mm, 13.80000 mm] } }
+    }
+    use part r0805 as R17 {
+        placement = { placement = offset, offset = { translation = [3.00000 mm, 23.00000 mm, 13.80000 mm] } }
+    }
+    use part r0805 as R18 {
+        placement = { placement = offset, offset = { translation = [35.00000 mm, 11.00000 mm, 13.80000 mm] } }
+    }
+    use part r0805 as R19 {
+        placement = { placement = offset, offset = { translation = [33.00000 mm, 18.00000 mm, 13.80000 mm] } }
+    }
+    use part r0805 as RF1 {
+        placement = { placement = offset, offset = { translation = [-15.00000 mm, 0.00000 mm, 13.80000 mm] } }
+    }
+    use part r0805 as RF2 {
+        placement = { placement = offset, offset = { translation = [-15.00000 mm, -3.00000 mm, 13.80000 mm] } }
+    }
+    use part r0805 as RF3 {
+        placement = { placement = offset, offset = { translation = [-15.00000 mm, 10.00000 mm, 13.80000 mm] } }
+    }
+    use part r0805 as RG1 {
+        placement = { placement = offset, offset = { translation = [-26.54000 mm, 15.50000 mm, 13.80000 mm], rotation = { rotation = axis_angle, axis = [0, 0, 1], angle = 90.00000 deg } } }
+    }
+    use part r0805 as RG2 {
+        placement = { placement = offset, offset = { translation = [-14.54000 mm, 15.50000 mm, 13.80000 mm], rotation = { rotation = axis_angle, axis = [0, 0, 1], angle = 90.00000 deg } } }
+    }
+    use part r0805 as RG3 {
+        placement = { placement = offset, offset = { translation = [9.46000 mm, 15.50000 mm, 13.80000 mm], rotation = { rotation = axis_angle, axis = [0, 0, 1], angle = 90.00000 deg } } }
+    }
+    use part r0805 as RG4 {
+        placement = { placement = offset, offset = { translation = [21.46000 mm, 15.50000 mm, 13.80000 mm], rotation = { rotation = axis_angle, axis = [0, 0, 1], angle = 90.00000 deg } } }
+    }
+    use part r0805 as RG5 {
+        placement = { placement = offset, offset = { translation = [-8.54000 mm, -5.50000 mm, 13.80000 mm], rotation = { rotation = axis_angle, axis = [0, 0, 1], angle = 90.00000 deg } } }
+    }
+    use part r0805 as RG6 {
+        placement = { placement = offset, offset = { translation = [3.46000 mm, -5.50000 mm, 13.80000 mm], rotation = { rotation = axis_angle, axis = [0, 0, 1], angle = 90.00000 deg } } }
+    }
+    use part r0805 as RGS1 {
+        placement = { placement = offset, offset = { translation = [-24.00000 mm, 23.10000 mm, 11.45000 mm], rotation = { rotation = axis_angle, axis = [0, 0, 1], angle = 180.00000 deg } } }
+    }
+    use part r0805 as RGS2 {
+        placement = { placement = offset, offset = { translation = [-12.00000 mm, 23.10000 mm, 11.45000 mm], rotation = { rotation = axis_angle, axis = [0, 0, 1], angle = 180.00000 deg } } }
+    }
+    use part r0805 as RGS3 {
+        placement = { placement = offset, offset = { translation = [12.00000 mm, 23.10000 mm, 11.45000 mm], rotation = { rotation = axis_angle, axis = [0, 0, 1], angle = 180.00000 deg } } }
+    }
+    use part r0805 as RGS4 {
+        placement = { placement = offset, offset = { translation = [24.00000 mm, 23.10000 mm, 11.45000 mm], rotation = { rotation = axis_angle, axis = [0, 0, 1], angle = 180.00000 deg } } }
+    }
+    use part r0805 as RGS5 {
+        placement = { placement = offset, offset = { translation = [-6.00000 mm, 2.10000 mm, 11.45000 mm], rotation = { rotation = axis_angle, axis = [0, 0, 1], angle = 180.00000 deg } } }
+    }
+    use part r0805 as RGS6 {
+        placement = { placement = offset, offset = { translation = [6.00000 mm, 2.10000 mm, 11.45000 mm], rotation = { rotation = axis_angle, axis = [0, 0, 1], angle = 180.00000 deg } } }
+    }
+    use part r0603 as RK1N {
+        placement = { placement = offset, offset = { translation = [-13.21000 mm, 11.94500 mm, 13.80000 mm], rotation = { rotation = axis_angle, axis = [0, 0, 1], angle = 180.00000 deg } } }
+    }
+    use part r0603 as RK1P {
+        placement = { placement = offset, offset = { translation = [-12.46000 mm, 15.40500 mm, 13.80000 mm], rotation = { rotation = axis_angle, axis = [0, 0, 1], angle = 270.00000 deg } } }
+    }
+    use part r0603 as RK2N {
+        placement = { placement = offset, offset = { translation = [23.54000 mm, 9.64500 mm, 13.80000 mm], rotation = { rotation = axis_angle, axis = [0, 0, 1], angle = 90.00000 deg } } }
+    }
+    use part r0603 as RK2P {
+        placement = { placement = offset, offset = { translation = [22.79000 mm, 12.85500 mm, 13.80000 mm], rotation = { rotation = axis_angle, axis = [0, 0, 1], angle = 180.00000 deg } } }
+    }
+    use part r0603 as RK3N {
+        placement = { placement = offset, offset = { translation = [11.54000 mm, -11.60500 mm, 13.80000 mm], rotation = { rotation = axis_angle, axis = [0, 0, 1], angle = 90.00000 deg } } }
+    }
+    use part r0603 as RK3P {
+        placement = { placement = offset, offset = { translation = [12.29000 mm, -8.39500 mm, 13.80000 mm] } }
+    }
+    use part r2512 as RS1 {
+        placement = { placement = offset, offset = { translation = [-9.46000 mm, 13.30000 mm, 13.80000 mm], rotation = { rotation = axis_angle, axis = [0, 0, 1], angle = -90.00000 deg } } }
+    }
+    use part r2512 as RS2 {
+        placement = { placement = offset, offset = { translation = [26.54000 mm, 11.00000 mm, 13.80000 mm], rotation = { rotation = axis_angle, axis = [0, 0, 1], angle = -90.00000 deg } } }
+    }
+    use part r2512 as RS3 {
+        placement = { placement = offset, offset = { translation = [8.54000 mm, -10.00000 mm, 13.80000 mm], rotation = { rotation = axis_angle, axis = [0, 0, 1], angle = -90.00000 deg } } }
+    }
+    use part r0805 as RT1 {
+        placement = { placement = offset, offset = { translation = [33.00000 mm, 22.00000 mm, 13.80000 mm] } }
+    }
+    use part qfn as U1 {
+        placement = { placement = offset, offset = { translation = [0.00000 mm, 13.00000 mm, 13.80000 mm], rotation = { rotation = axis_angle, axis = [0, 0, 1], angle = 180.00000 deg } } }
+    }
+    use part tssop as U2 {
+        placement = { placement = offset, offset = { translation = [18.00000 mm, 4.00000 mm, 13.80000 mm] } }
+    }
+    use part tssop as U3 {
+        placement = { placement = offset, offset = { translation = [20.00000 mm, -10.00000 mm, 13.80000 mm] } }
+    }
+    use part c0805 as BR_C1 {
+        placement = { placement = offset, offset = { translation = [-15.00000 mm, -23.00000 mm, 13.80000 mm] } }
+    }
+    use part c0805 as BR_C2 {
+        placement = { placement = offset, offset = { translation = [-15.00000 mm, -28.00000 mm, 13.80000 mm] } }
+    }
+    use part c0805 as BR_C3 {
+        placement = { placement = offset, offset = { translation = [-27.00000 mm, -26.00000 mm, 13.80000 mm] } }
+    }
+    use part c0805 as BR_C4 {
+        placement = { placement = offset, offset = { translation = [-22.00000 mm, -27.00000 mm, 13.80000 mm] } }
+    }
+    use part c0805 as BR_C5 {
+        placement = { placement = offset, offset = { translation = [-19.00000 mm, -39.00000 mm, 13.80000 mm] } }
+    }
+    use part c0805 as BR_C6 {
+        placement = { placement = offset, offset = { translation = [-14.00000 mm, -38.00000 mm, 13.80000 mm] } }
+    }
+    use part c0805 as BR_C7 {
+        placement = { placement = offset, offset = { translation = [13.00000 mm, -40.00000 mm, 13.80000 mm] } }
+    }
+    use part c0805 as BR_C8 {
+        placement = { placement = offset, offset = { translation = [-1.00000 mm, -27.00000 mm, 13.80000 mm] } }
+    }
+    use part c0805 as BR_C9 {
+        placement = { placement = offset, offset = { translation = [22.00000 mm, -40.00000 mm, 13.80000 mm] } }
+    }
+    use part c0805 as BR_C10 {
+        placement = { placement = offset, offset = { translation = [-35.00000 mm, -48.00000 mm, 13.80000 mm] } }
+    }
+    use part c0805 as BR_C11 {
+        placement = { placement = offset, offset = { translation = [-40.00000 mm, -32.00000 mm, 13.80000 mm] } }
+    }
+    use part c1210 as BR_C12 {
+        placement = { placement = offset, offset = { translation = [29.00000 mm, -43.00000 mm, 13.80000 mm] } }
+    }
+    use part c0805 as BR_C13 {
+        placement = { placement = offset, offset = { translation = [4.00000 mm, -26.00000 mm, 13.80000 mm] } }
+    }
+    use part c0805 as BR_C14 {
+        placement = { placement = offset, offset = { translation = [-24.00000 mm, -57.00000 mm, 13.80000 mm] } }
+    }
+    use part c0805 as BR_C15 {
+        placement = { placement = offset, offset = { translation = [-14.00000 mm, -20.00000 mm, 13.80000 mm] } }
+    }
+    use part rectifier as BR_D1 {
+        placement = { placement = offset, offset = { translation = [34.00000 mm, -28.00000 mm, 13.80000 mm], rotation = { rotation = axis_angle, axis = [0, 0, 1], angle = 180.00000 deg } } }
+    }
+    use part kk_body as BR_J1 {
+        placement = { placement = offset, offset = { translation = [-39.00000 mm, -21.00000 mm, 13.80000 mm] } }
+    }
+    use part kk_floor as BR_J1_floor {
+        placement = { placement = offset, offset = { translation = [-39.00000 mm, -21.00000 mm, 13.80000 mm] } }
+    }
+    use part kk_contact as BR_J1_pin1 {
+        placement = { placement = offset, offset = { translation = [-39.00000 mm, -21.00000 mm, 15.80000 mm] } }
+    }
+    use part kk_contact as BR_J1_pin2 {
+        placement = { placement = offset, offset = { translation = [-35.04000 mm, -21.00000 mm, 15.80000 mm] } }
+    }
+    use part kk_body as BR_J2 {
+        placement = { placement = offset, offset = { translation = [2.00000 mm, -19.00000 mm, 13.80000 mm] } }
+    }
+    use part kk_floor as BR_J2_floor {
+        placement = { placement = offset, offset = { translation = [2.00000 mm, -19.00000 mm, 13.80000 mm] } }
+    }
+    use part kk_contact as BR_J2_pin1 {
+        placement = { placement = offset, offset = { translation = [2.00000 mm, -19.00000 mm, 15.80000 mm] } }
+    }
+    use part kk_contact as BR_J2_pin2 {
+        placement = { placement = offset, offset = { translation = [5.96000 mm, -19.00000 mm, 15.80000 mm] } }
+    }
+    use part kk_body as BR_J3 {
+        placement = { placement = offset, offset = { translation = [29.00000 mm, -17.00000 mm, 13.80000 mm] } }
+    }
+    use part kk_floor as BR_J3_floor {
+        placement = { placement = offset, offset = { translation = [29.00000 mm, -17.00000 mm, 13.80000 mm] } }
+    }
+    use part kk_contact as BR_J3_pin1 {
+        placement = { placement = offset, offset = { translation = [29.00000 mm, -17.00000 mm, 15.80000 mm] } }
+    }
+    use part kk_contact as BR_J3_pin2 {
+        placement = { placement = offset, offset = { translation = [32.96000 mm, -17.00000 mm, 15.80000 mm] } }
+    }
+    use part kk_body as BR_J4 {
+        placement = { placement = offset, offset = { translation = [-26.00000 mm, -19.00000 mm, 13.80000 mm] } }
+    }
+    use part kk_floor as BR_J4_floor {
+        placement = { placement = offset, offset = { translation = [-26.00000 mm, -19.00000 mm, 13.80000 mm] } }
+    }
+    use part kk_contact as BR_J4_pin1 {
+        placement = { placement = offset, offset = { translation = [-26.00000 mm, -19.00000 mm, 15.80000 mm] } }
+    }
+    use part kk_contact as BR_J4_pin2 {
+        placement = { placement = offset, offset = { translation = [-22.04000 mm, -19.00000 mm, 15.80000 mm] } }
+    }
+    use part header_1x2 as BR_J5 {
+        placement = { placement = offset, offset = { translation = [-39.73000 mm, -40.00000 mm, 13.80000 mm] } }
+    }
+    use part mating_pin as BR_J5_pin1 {
+        placement = { placement = offset, offset = { translation = [-41.00000 mm, -40.00000 mm, 16.30000 mm] } }
+    }
+    use part mating_pin as BR_J5_pin2 {
+        placement = { placement = offset, offset = { translation = [-38.46000 mm, -40.00000 mm, 16.30000 mm] } }
+    }
+    use part header_1x9 as BR_J6 {
+        placement = { placement = offset, offset = { translation = [-14.84000 mm, -53.00000 mm, 13.80000 mm] } }
+    }
+    use part mating_pin as BR_J6_pin1 {
+        placement = { placement = offset, offset = { translation = [-25.00000 mm, -53.00000 mm, 16.30000 mm] } }
+    }
+    use part mating_pin as BR_J6_pin2 {
+        placement = { placement = offset, offset = { translation = [-22.46000 mm, -53.00000 mm, 16.30000 mm] } }
+    }
+    use part mating_pin as BR_J6_pin3 {
+        placement = { placement = offset, offset = { translation = [-19.92000 mm, -53.00000 mm, 16.30000 mm] } }
+    }
+    use part mating_pin as BR_J6_pin4 {
+        placement = { placement = offset, offset = { translation = [-17.38000 mm, -53.00000 mm, 16.30000 mm] } }
+    }
+    use part mating_pin as BR_J6_pin5 {
+        placement = { placement = offset, offset = { translation = [-14.84000 mm, -53.00000 mm, 16.30000 mm] } }
+    }
+    use part mating_pin as BR_J6_pin6 {
+        placement = { placement = offset, offset = { translation = [-12.30000 mm, -53.00000 mm, 16.30000 mm] } }
+    }
+    use part mating_pin as BR_J6_pin7 {
+        placement = { placement = offset, offset = { translation = [-9.76000 mm, -53.00000 mm, 16.30000 mm] } }
+    }
+    use part mating_pin as BR_J6_pin8 {
+        placement = { placement = offset, offset = { translation = [-7.22000 mm, -53.00000 mm, 16.30000 mm] } }
+    }
+    use part mating_pin as BR_J6_pin9 {
+        placement = { placement = offset, offset = { translation = [-4.68000 mm, -53.00000 mm, 16.30000 mm] } }
+    }
+    use part header_1x3 as BR_J7 {
+        placement = { placement = offset, offset = { translation = [-8.46000 mm, -49.00000 mm, 13.80000 mm] } }
+    }
+    use part mating_pin as BR_J7_pin1 {
+        placement = { placement = offset, offset = { translation = [-11.00000 mm, -49.00000 mm, 16.30000 mm] } }
+    }
+    use part mating_pin as BR_J7_pin2 {
+        placement = { placement = offset, offset = { translation = [-8.46000 mm, -49.00000 mm, 16.30000 mm] } }
+    }
+    use part mating_pin as BR_J7_pin3 {
+        placement = { placement = offset, offset = { translation = [-5.92000 mm, -49.00000 mm, 16.30000 mm] } }
+    }
+    use part header_1x2 as BR_J8 {
+        placement = { placement = offset, offset = { translation = [40.27000 mm, -33.00000 mm, 13.80000 mm] } }
+    }
+    use part mating_pin as BR_J8_pin1 {
+        placement = { placement = offset, offset = { translation = [39.00000 mm, -33.00000 mm, 16.30000 mm] } }
+    }
+    use part mating_pin as BR_J8_pin2 {
+        placement = { placement = offset, offset = { translation = [41.54000 mm, -33.00000 mm, 16.30000 mm] } }
+    }
+    use part header_1x2 as BR_J9 {
+        placement = { placement = offset, offset = { translation = [-37.73000 mm, -36.00000 mm, 13.80000 mm] } }
+    }
+    use part mating_pin as BR_J9_pin1 {
+        placement = { placement = offset, offset = { translation = [-39.00000 mm, -36.00000 mm, 16.30000 mm] } }
+    }
+    use part mating_pin as BR_J9_pin2 {
+        placement = { placement = offset, offset = { translation = [-36.46000 mm, -36.00000 mm, 16.30000 mm] } }
+    }
+    use part fet_mould as BR_Q1 {
+        placement = { placement = offset, offset = { translation = [15.00000 mm, -21.00000 mm, 17.60000 mm] } }
+    }
+    use part fet_tab as BR_Q1_tab {
+        placement = { placement = offset, offset = { translation = [15.00000 mm, -18.08000 mm, 28.00000 mm], rotation = { rotation = axis_angle, axis = [1, 0, 0], angle = 90.00000 deg } } }
+    }
+    use part fet_pin as BR_Q1_lead1 {
+        placement = { placement = offset, offset = { translation = [12.46000 mm, -21.00000 mm, 13.80000 mm] } }
+    }
+    use part fet_pin as BR_Q1_lead2 {
+        placement = { placement = offset, offset = { translation = [15.00000 mm, -21.00000 mm, 13.80000 mm] } }
+    }
+    use part fet_pin as BR_Q1_lead3 {
+        placement = { placement = offset, offset = { translation = [17.54000 mm, -21.00000 mm, 13.80000 mm] } }
+    }
+    use part fet_mould as BR_Q2 {
+        placement = { placement = offset, offset = { translation = [31.00000 mm, -36.00000 mm, 17.60000 mm] } }
+    }
+    use part fet_tab as BR_Q2_tab {
+        placement = { placement = offset, offset = { translation = [31.00000 mm, -33.08000 mm, 28.00000 mm], rotation = { rotation = axis_angle, axis = [1, 0, 0], angle = 90.00000 deg } } }
+    }
+    use part fet_pin as BR_Q2_lead1 {
+        placement = { placement = offset, offset = { translation = [28.46000 mm, -36.00000 mm, 13.80000 mm] } }
+    }
+    use part fet_pin as BR_Q2_lead2 {
+        placement = { placement = offset, offset = { translation = [31.00000 mm, -36.00000 mm, 13.80000 mm] } }
+    }
+    use part fet_pin as BR_Q2_lead3 {
+        placement = { placement = offset, offset = { translation = [33.54000 mm, -36.00000 mm, 13.80000 mm] } }
+    }
+    use part sot as BR_Q3 {
+        placement = { placement = offset, offset = { translation = [-19.00000 mm, -43.00000 mm, 13.80000 mm] } }
+    }
+    use part r0805 as BR_R1 {
+        placement = { placement = offset, offset = { translation = [-9.00000 mm, -32.00000 mm, 13.80000 mm] } }
+    }
+    use part r0805 as BR_R2 {
+        placement = { placement = offset, offset = { translation = [-9.00000 mm, -35.00000 mm, 13.80000 mm] } }
+    }
+    use part r0805 as BR_R3 {
+        placement = { placement = offset, offset = { translation = [-4.00000 mm, -35.00000 mm, 13.80000 mm] } }
+    }
+    use part r0805 as BR_R4 {
+        placement = { placement = offset, offset = { translation = [4.00000 mm, -29.00000 mm, 13.80000 mm] } }
+    }
+    use part r0805 as BR_R5 {
+        placement = { placement = offset, offset = { translation = [-37.00000 mm, -27.00000 mm, 13.80000 mm] } }
+    }
+    use part r0805 as BR_R6 {
+        placement = { placement = offset, offset = { translation = [-42.00000 mm, -27.00000 mm, 13.80000 mm] } }
+    }
+    use part r0805 as BR_R7 {
+        placement = { placement = offset, offset = { translation = [-45.00000 mm, -30.00000 mm, 13.80000 mm] } }
+    }
+    use part r0805 as BR_R8 {
+        placement = { placement = offset, offset = { translation = [-44.00000 mm, -35.00000 mm, 13.80000 mm] } }
+    }
+    use part r0805 as BR_R9 {
+        placement = { placement = offset, offset = { translation = [-46.00000 mm, -38.00000 mm, 13.80000 mm] } }
+    }
+    use part r0805 as BR_R10 {
+        placement = { placement = offset, offset = { translation = [-41.00000 mm, -44.00000 mm, 13.80000 mm] } }
+    }
+    use part r0805 as BR_R11 {
+        placement = { placement = offset, offset = { translation = [-18.00000 mm, -47.00000 mm, 13.80000 mm] } }
+    }
+    use part r0805 as BR_R12 {
+        placement = { placement = offset, offset = { translation = [-9.00000 mm, -38.00000 mm, 13.80000 mm] } }
+    }
+    use part r0805 as BR_R13 {
+        placement = { placement = offset, offset = { translation = [-14.00000 mm, -41.00000 mm, 13.80000 mm] } }
+    }
+    use part r0805 as BR_R14 {
+        placement = { placement = offset, offset = { translation = [-40.00000 mm, -48.00000 mm, 13.80000 mm] } }
+    }
+    use part r0805 as BR_R15 {
+        placement = { placement = offset, offset = { translation = [11.00000 mm, -29.00000 mm, 13.80000 mm] } }
+    }
+    use part r0805 as BR_R16 {
+        placement = { placement = offset, offset = { translation = [13.00000 mm, -43.00000 mm, 13.80000 mm] } }
+    }
+    use part r0805 as BR_R17 {
+        placement = { placement = offset, offset = { translation = [-3.00000 mm, -20.00000 mm, 13.80000 mm] } }
+    }
+    use part r0805 as BR_R18 {
+        placement = { placement = offset, offset = { translation = [24.00000 mm, -23.00000 mm, 13.80000 mm] } }
+    }
+    use part r0805 as BR_R19 {
+        placement = { placement = offset, offset = { translation = [29.00000 mm, -23.00000 mm, 13.80000 mm] } }
+    }
+    use part r0805 as BR_R20 {
+        placement = { placement = offset, offset = { translation = [-8.00000 mm, -20.00000 mm, 13.80000 mm] } }
+    }
+    use part r0805 as BR_R21 {
+        placement = { placement = offset, offset = { translation = [-9.00000 mm, -45.00000 mm, 13.80000 mm] } }
+    }
+    use part r0805 as BR_R22 {
+        placement = { placement = offset, offset = { translation = [-4.00000 mm, -45.00000 mm, 13.80000 mm] } }
+    }
+    use part r0805 as BR_R23 {
+        placement = { placement = offset, offset = { translation = [-10.00000 mm, -57.00000 mm, 13.80000 mm] } }
+    }
+    use part r0805 as BR_R24 {
+        placement = { placement = offset, offset = { translation = [0.00000 mm, -53.00000 mm, 13.80000 mm] } }
+    }
+    use part r0805 as BR_R25 {
+        placement = { placement = offset, offset = { translation = [34.00000 mm, -23.00000 mm, 13.80000 mm] } }
+    }
+    use part r0805 as BR_R26 {
+        placement = { placement = offset, offset = { translation = [-19.00000 mm, -31.00000 mm, 13.80000 mm] } }
+    }
+    use part r0805 as BR_R27 {
+        placement = { placement = offset, offset = { translation = [-14.00000 mm, -44.00000 mm, 13.80000 mm] } }
+    }
+    use part r2512 as BR_RS1 {
+        placement = { placement = offset, offset = { translation = [-13.00000 mm, -16.00000 mm, 13.80000 mm] } }
+    }
+    use part so8 as BR_U1 {
+        placement = { placement = offset, offset = { translation = [-8.00000 mm, -25.00000 mm, 13.80000 mm], rotation = { rotation = axis_angle, axis = [0, 0, 1], angle = 180.00000 deg } } }
+    }
+    use part sot as BR_U2 {
+        placement = { placement = offset, offset = { translation = [-14.00000 mm, -32.00000 mm, 13.80000 mm] } }
+    }
+    use part sot as BR_U3 {
+        placement = { placement = offset, offset = { translation = [-32.00000 mm, -27.00000 mm, 13.80000 mm] } }
+    }
+    use part sot as BR_U4 {
+        placement = { placement = offset, offset = { translation = [-35.00000 mm, -32.00000 mm, 13.80000 mm] } }
+    }
+    use part sot as BR_U5 {
+        placement = { placement = offset, offset = { translation = [-19.00000 mm, -35.00000 mm, 13.80000 mm] } }
+    }
+    use part dip14 as BR_U6 {
+        placement = { placement = offset, offset = { translation = [-27.00000 mm, -39.00000 mm, 13.80000 mm] } }
+    }
+    use part dip14 as BR_U7 {
+        placement = { placement = offset, offset = { translation = [5.00000 mm, -41.00000 mm, 13.80000 mm] } }
+    }
+    use part sot as BR_U8 {
+        placement = { placement = offset, offset = { translation = [-3.00000 mm, -31.00000 mm, 13.80000 mm] } }
+    }
+    use part dip8 as BR_U9 {
+        placement = { placement = offset, offset = { translation = [19.00000 mm, -32.00000 mm, 13.80000 mm] } }
+    }
+    use part vom as BR_U10 {
+        placement = { placement = offset, offset = { translation = [42.00000 mm, -38.00000 mm, 13.80000 mm] } }
+    }
+    use part sot as BR_U11 {
+        placement = { placement = offset, offset = { translation = [-36.00000 mm, -44.00000 mm, 13.80000 mm] } }
+    }
+}

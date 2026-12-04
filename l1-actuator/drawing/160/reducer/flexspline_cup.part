@@ -1,0 +1,38 @@
+runmat 0.7
+std 1
+part flexspline_cup {
+    sketch shell on origin.xy {
+        outer = circle(center = [0.000000 mm, 0.000000 mm], radius = 50.750000 mm)
+        inner = circle(center = [0.000000 mm, 0.000000 mm], radius = 49.000000 mm)
+    }
+    feature body = extrude(profile = sketch.shell, distance = 45.500000 mm, mode = new)
+    feature diaphragm_face = plane.offset(base = origin.xy, distance = 45.500000 mm)
+    sketch diaphragm on plane.diaphragm_face {
+        outer = circle(center = [0.000000 mm, 0.000000 mm], radius = 50.750000 mm)
+        inner = circle(center = [0.000000 mm, 0.000000 mm], radius = 16.000000 mm)
+        output1 = circle(center = [25.000000 mm, 0.000000 mm], radius = 5.500000 mm)
+        output2 = circle(center = [17.677670 mm, 17.677670 mm], radius = 5.500000 mm)
+        output3 = circle(center = [0.000000 mm, 25.000000 mm], radius = 5.500000 mm)
+        output4 = circle(center = [-17.677670 mm, 17.677670 mm], radius = 5.500000 mm)
+        output5 = circle(center = [-25.000000 mm, 0.000000 mm], radius = 5.500000 mm)
+        output6 = circle(center = [-17.677670 mm, -17.677670 mm], radius = 5.500000 mm)
+        output7 = circle(center = [-0.000000 mm, -25.000000 mm], radius = 5.500000 mm)
+        output8 = circle(center = [17.677670 mm, -17.677670 mm], radius = 5.500000 mm)
+    }
+    feature web = extrude(profile = sketch.diaphragm, distance = 1.500000 mm, mode = add)
+    feature boss_face = plane.offset(base = origin.xy, distance = 47.000000 mm)
+    sketch boss on plane.boss_face {
+        outer = circle(center = [0.000000 mm, 0.000000 mm], radius = 32.000000 mm)
+        inner = circle(center = [0.000000 mm, 0.000000 mm], radius = 16.000000 mm)
+        output1 = circle(center = [25.000000 mm, 0.000000 mm], radius = 5.500000 mm)
+        output2 = circle(center = [17.677670 mm, 17.677670 mm], radius = 5.500000 mm)
+        output3 = circle(center = [0.000000 mm, 25.000000 mm], radius = 5.500000 mm)
+        output4 = circle(center = [-17.677670 mm, 17.677670 mm], radius = 5.500000 mm)
+        output5 = circle(center = [-25.000000 mm, 0.000000 mm], radius = 5.500000 mm)
+        output6 = circle(center = [-17.677670 mm, -17.677670 mm], radius = 5.500000 mm)
+        output7 = circle(center = [-0.000000 mm, -25.000000 mm], radius = 5.500000 mm)
+        output8 = circle(center = [17.677670 mm, -17.677670 mm], radius = 5.500000 mm)
+    }
+    feature boss_land = extrude(profile = sketch.boss, distance = 4.000000 mm, mode = add)
+    output flexspline_cup = { body = feature.body.body }
+}

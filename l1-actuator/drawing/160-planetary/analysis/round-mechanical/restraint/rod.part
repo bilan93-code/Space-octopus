@@ -1,0 +1,9 @@
+runmat 0.7
+std 1
+part rod {
+    sketch plan on origin.xy {
+        outer = circle(center = [0.00000 mm, 0.00000 mm], radius = 1.48000 mm)
+    }
+    feature body = extrude(profile = sketch.plan, distance = 57.400000 mm, mode = new)
+    output rod = { body = feature.body.body, material = "material.stainless_steel" }
+}

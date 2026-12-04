@@ -1,0 +1,4 @@
+phase,front_trunk_mm,inner_trunk_mm,back_trunk_mm,Q_high_source_to_motor_mOhm,Q_low_drain_to_motor_mOhm,low_source_to_shunt_mOhm
+PH_U,27.83865,27.83865,0.00000,2.67168,3.00952,0.64127
+PH_V,34.75820,34.75820,0.00000,3.16696,3.50481,0.91376
+PH_W,0.00000,67.85945,70.09410,7.08190,6.19308,0.91376

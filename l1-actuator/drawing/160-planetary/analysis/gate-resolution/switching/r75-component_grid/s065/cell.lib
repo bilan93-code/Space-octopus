@@ -1,0 +1,75 @@
+* Clean-sheet representative switching cell for the RunMat native SPICE engine.
+* Pin order: supply, PWM command, low-FET Vds, low-FET Vgs, high-FET Vgs,
+* raw shunt voltage, emulated CSA output, return, terminal instantaneous power.
+.subckt switchcell BUS CMD VDSLO VGSLO VGSHI VSH CSA RET POWER
+* Phase inductance sustains current during this single commutation.
+ILOAD SW RET DC 15
+* Bus, package and return nodes have distinct parasitic inductances.
+RBUS BUS BPRE 30m
+LBUS BPRE DH 24n
+RHD DH DHINT 5.84m
+MHI DHINT GHI SHI SHI DMOS L=1u W=1u
+DHI SHI DHINT DBODY
+CGSH GHI SHI 8.86n
+CGDH GHI DHINT 0.29n
+CDSH DHINT SHI 0.4n
+LSH SHI SW 3n
+* Gate driver off-state pulldown referred to SH at the switch node.
+RGIH GHI GHPIN 2.73
+RHON GLPIN HOUT 74.25
+DHFAST GLPIN HF DFAST
+RHFAST HF HOUT 6.732
+RDRV HOUT GHLEAD 0.2
+LCAPL GLPIN CLL 8n
+RCAPL CLL CLC 0.015
+CADDL CLC SEXT 31.35n
+VNEG NEG SEXT -1.26
+LGH GHLEAD NEG 15n
+* Active low-side driver is a bidirectional, current-limited voltage follower.
+BOUT SW OUT I={limit(max(0,(V(CMD,RET)-V(OUT,SW))/1)+min(0,(V(CMD,RET)-V(OUT,SW))/0.2),-10,10)}
+RWEAK OUT SW 10meg
+LGATE OUT GF 15n
+RGATE GF GHPIN 74.25
+DSINK GHPIN DFAST DFAST
+RFAST DFAST GF 6.732
+RGIL GLPIN GLO 2.73
+LCAPH GHPIN CHL 8n
+RCAPH CHL CHC 0.015
+CADDH CHC SW 31.35n
+RBL GLPIN SEXT 47k
+RBH GHPIN SW 47k
+CGSL GLO SL 8.86n
+CGDL GLO DL 0.29n
+CDSL DL SL 0.4n
+RLD SW DL 5.84m
+MLO DL GLO SL SL DMOS L=1u W=1u
+DLO SL DL DBODY
+LSL SL SEXT 3n
+RSH SEXT RET 10m
+* Ideal differential monitors, with reference at RET.
+EDS VDSLO RET DH SW 1
+EGS VGSLO RET GHI SHI 1
+EH VGSHI RET GLO SL 1
+ES VSH RET SEXT RET 1
+BPOWER POWER RET V={V(DH,SW)*V(DH,DHINT)/0.00584}
+* Simplified 5 V/V bipolar CSA with 54 ns pole fitted to 250 ns typical 1 percent settling.
+BCS CRAW RET V={limit(1.65+5*V(SEXT,RET),0.05,3.25)}
+RF CRAW CSA 1k
+CF CSA RET 54p
+.model DMOS NMOS(level=1 vto=1.2 kp=465 lambda=0)
+.model DBODY D(is=1n n=1.4 rs=3m tt=16n)
+.model DFAST D(is=1e-06 n=1.1 rs=.09 cjo=350p)
+VNL NLOW SW -1.26
+DNLOW NLOW NCL DFAST
+LNC NCL GHPIN 5n
+DNHIGH NEG HCL DFAST
+LHC HCL GLPIN 5n
+LLOCAL GLPIN GCLT 7.5n
+RGCLTR GCLT CLPIN7 .08
+RLOCAL CLPIN7 CLPIN8 1000000000
+LCLRET CLPIN8 NEG .5n
+CCLPIN CLPIN7 CLPIN8 20p
+LC8 CLPIN7 CSPAD 6n
+RC8 CSPAD CSDIE .07
+C8 CSDIE CLPIN8 950p
+.ends switchcell

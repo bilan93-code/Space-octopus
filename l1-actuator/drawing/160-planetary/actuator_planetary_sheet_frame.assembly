@@ -1,0 +1,8 @@
+runmat 0.7
+std 1
+// Reorient the complete service state for a native isometric looking over the open electronics bay.
+assembly actuator_planetary_sheet_frame {
+    use assembly actuator_planetary as joint {
+        placement = { placement = offset, offset = { rotation = { rotation = axis_angle, axis = [0, 1, 1], angle = 180 deg } } }
+    }
+}

@@ -1,0 +1,10 @@
+freq_kHz eta iq_A phase_peak_A phase_pp_A iq_pp_A tq_pp_Nm iq_ripple_rms_bound_A copper_ripple_upper_W fixedADC_us minActive_us rated12Arms_upper_A adverse_transient_upper_A board_rms_ceiling_A
+10 0.75 11.43177 11.53834 0.21250 0.21250 4.0895 0.10641 0.00100 23.553 0.488 22.740 17.201 10.063
+10 0.65 13.19050 13.31310 0.24447 0.24447 4.0774 0.12242 0.00133 23.446 0.563 22.740 18.960 10.063
+10kHz: 54% cap all-low edge-to-aperture 10.750us; 90% 1.750us; 54V effective net duty mismatch 1 / 2us -> 0.540 / 1.080 V before neutral subtraction.
+12 0.75 11.43177 11.52053 0.17708 0.17708 3.4079 0.08866 0.00070 19.503 0.407 21.778 16.239 10.743
+12 0.65 13.19050 13.29262 0.20372 0.20372 3.3979 0.10199 0.00092 19.414 0.469 21.778 17.998 10.743
+12kHz: 54% cap all-low edge-to-aperture 8.833us; 90% 1.333us; 54V effective net duty mismatch 1 / 2us -> 0.648 / 1.296 V before neutral subtraction.
+20 0.75 11.43177 11.48497 0.10625 0.10625 2.0447 0.05317 0.00025 11.402 0.244 19.855 14.316 12.102
+20 0.65 13.19050 13.25171 0.12223 0.12223 2.0387 0.06116 0.00033 11.348 0.282 19.855 16.075 12.102
+20kHz: 54% cap all-low edge-to-aperture 5.000us; 90% 0.500us; 54V effective net duty mismatch 1 / 2us -> 1.080 / 2.160 V before neutral subtraction.

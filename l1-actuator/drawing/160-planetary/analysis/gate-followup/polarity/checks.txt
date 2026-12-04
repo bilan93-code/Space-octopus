@@ -1,0 +1,1 @@
+61 of 64 cases solved; 3 native integration failures retained. Fixed 11.432 A path, signed shunt freewheel/active, and both channel monitors verified for both drive orientations.

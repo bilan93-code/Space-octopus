@@ -1,0 +1,1 @@
+53 component-voltage-output coupon simulations retained, including all failed windows.

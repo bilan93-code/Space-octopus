@@ -1,0 +1,1 @@
+156 references: 149 front, 7 back. Courtyard radial margin 3.8409 mm at J3. Reserved lug margin 1.7914 mm. Farthest gate 27.4476 mm.

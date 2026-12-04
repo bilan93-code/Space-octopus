@@ -1,0 +1,4 @@
+At 45 C, Rplate 0.10, Rcoil/shell 2.30: I 0.630 mode 1, brake 74.094 motor 92.445 hottest FET 90.698 shunts 88.512 driver 83.920 plate 50.831; heat 58.309 W.
+At 45 C, Rplate 0.10, Rcoil/shell 2.30: I 0.630 mode 2, brake 76.794 motor 83.434 hottest FET 70.987 shunts 80.280 driver 85.157 plate 51.829; heat 68.293 W.
+At 45 C, Rplate 0.10, Rcoil/shell 2.30: I 0.699 mode 1, brake 77.264 motor 93.114 hottest FET 90.831 shunts 88.643 driver 84.051 plate 50.960; heat 59.603 W.
+At 45 C, Rplate 0.10, Rcoil/shell 2.30: I 0.699 mode 2, brake 79.990 motor 84.084 hottest FET 71.119 shunts 80.412 driver 85.289 plate 51.960; heat 69.596 W.

@@ -1,0 +1,101 @@
+runmat 0.7
+std 1
+use "./carrier_packages.circuit"
+circuit power_carrier {
+root=main
+part "7460307"={category=connector,prefix="J",manufacturer="Wurth Elektronik",package=REDCUBE7460307,pins=[{name=P1,pad="1",type=passive},{name=P2,pad="2",type=passive},{name=P3,pad="3",type=passive},{name=P4,pad="4",type=passive},{name=P5,pad="5",type=passive},{name=P6,pad="6",type=passive},{name=P7,pad="7",type=passive},{name=P8,pad="8",type=passive}]}
+part "IRLB4030PbF"={category=transistor,prefix="Q",manufacturer="Infineon",package=TO220_IRLB4030,pins=[{name=P1,pad="1",type=passive},{name=P2,pad="2",type=passive},{name=P3,pad="3",type=passive}]}
+part "WSK25125L000DEA"={category=resistor,prefix="R",manufacturer="Vishay",package=WSK2512_5M,pins=[{name=P1,pad="1",type=passive},{name=P2,pad="2",type=passive},{name=P3,pad="3",type=passive},{name=P4,pad="4",type=passive}]}
+part "WSLP2512R0100FEA"={category=resistor,prefix="R",manufacturer="Vishay",package=WSLP2512_10M,pins=[{name=P1,pad="1",type=passive},{name=P2,pad="2",type=passive}]}
+part "C3225X7R2A105K250AB"={category=capacitor,prefix="C",manufacturer="TDK",package=MLCC1210,pins=[{name=P1,pad="1",type=passive},{name=P2,pad="2",type=passive}]}
+part "UPM2A471MHD"={category=capacitor,prefix="C",manufacturer="Nichicon",package=RADIAL16_P7_5,pins=[{name=P1,pad="1",type=passive},{name=P2,pad="2",type=passive}]}
+part "HIGH_SENSE_TAIL3"={category=connector,prefix="J",manufacturer="Project",package=LINK3,pins=[{name=P1,pad="1",type=passive},{name=P2,pad="2",type=passive},{name=P3,pad="3",type=passive}]}
+part "LOW_SENSE_TAIL2"={category=connector,prefix="J",manufacturer="Project",package=LINK2,pins=[{name=P1,pad="1",type=passive},{name=P2,pad="2",type=passive}]}
+part "RC0603JR-070RL"={category=resistor,prefix="R",manufacturer="Yageo",package=R0603,pins=[{name=P1,pad="1",type=passive},{name=P2,pad="2",type=passive}]}
+part "GATE_WITNESS"={category=connector,prefix="T",manufacturer="Project",package=LINK1,pins=[{name=P1,pad="1",type=passive}]}
+part "DRAIN_COLD_FACE"={category=connector,prefix="T",manufacturer="Project",package=PRESS8,pins=[{name=P1,pad="1",type=passive}]}
+part "SHUNT_SPLIT_COLD_FACE"={category=connector,prefix="T",manufacturer="Project",package=SPLIT_CONTACT,pins=[{name=P1,pad="1",type=passive},{name=P2,pad="2",type=passive}]}
+sheet main {
+component J1={part="7460307"}
+component J2={part="7460307"}
+component J3={part="7460307"}
+component J4={part="7460307"}
+component J5={part="7460307"}
+component Q1={part="IRLB4030PbF"}
+component Q2={part="IRLB4030PbF"}
+component RHU={part="WSK25125L000DEA"}
+component RS1={part="WSLP2512R0100FEA"}
+component C13={part="C3225X7R2A105K250AB"}
+component CB1={part="UPM2A471MHD"}
+component JHU={part="HIGH_SENSE_TAIL3"}
+component JLU={part="LOW_SENSE_TAIL2"}
+component RK1P={part="RC0603JR-070RL"}
+component RK1N={part="RC0603JR-070RL"}
+component TG1={part="GATE_WITNESS"}
+component TG2={part="GATE_WITNESS"}
+component THQ1={part="DRAIN_COLD_FACE"}
+component THQ2={part="DRAIN_COLD_FACE"}
+component THRU={part="SHUNT_SPLIT_COLD_FACE"}
+component Q3={part="IRLB4030PbF"}
+component Q4={part="IRLB4030PbF"}
+component RHV={part="WSK25125L000DEA"}
+component RS2={part="WSLP2512R0100FEA"}
+component C14={part="C3225X7R2A105K250AB"}
+component CB2={part="UPM2A471MHD"}
+component JHV={part="HIGH_SENSE_TAIL3"}
+component JLV={part="LOW_SENSE_TAIL2"}
+component RK2P={part="RC0603JR-070RL"}
+component RK2N={part="RC0603JR-070RL"}
+component TG3={part="GATE_WITNESS"}
+component TG4={part="GATE_WITNESS"}
+component THQ3={part="DRAIN_COLD_FACE"}
+component THQ4={part="DRAIN_COLD_FACE"}
+component THRV={part="SHUNT_SPLIT_COLD_FACE"}
+component Q5={part="IRLB4030PbF"}
+component Q6={part="IRLB4030PbF"}
+component RHW={part="WSK25125L000DEA"}
+component RS3={part="WSLP2512R0100FEA"}
+component C15={part="C3225X7R2A105K250AB"}
+component CB3={part="UPM2A471MHD"}
+component JHW={part="HIGH_SENSE_TAIL3"}
+component JLW={part="LOW_SENSE_TAIL2"}
+component RK3P={part="RC0603JR-070RL"}
+component RK3N={part="RC0603JR-070RL"}
+component TG5={part="GATE_WITNESS"}
+component TG6={part="GATE_WITNESS"}
+component THQ5={part="DRAIN_COLD_FACE"}
+component THQ6={part="DRAIN_COLD_FACE"}
+component THRW={part="SHUNT_SPLIT_COLD_FACE"}
+net VBUS={power_flag=true}
+connect=[net.VBUS,J1.P1,J1.P2,J1.P3,J1.P4,J1.P5,J1.P6,J1.P7,J1.P8,RHU.P1,C13.P1,CB1.P1,JHU.P3,THRU.P1,RHV.P1,C14.P1,CB2.P1,JHV.P3,THRV.P1,RHW.P1,C15.P1,CB3.P1,JHW.P3,THRW.P1]
+net GND={power_flag=true}
+connect=[net.GND,J2.P1,J2.P2,J2.P3,J2.P4,J2.P5,J2.P6,J2.P7,J2.P8,RS1.P2,C13.P2,CB1.P2,RK1N.P1,RS2.P2,C14.P2,CB2.P2,RK2N.P1,RS3.P2,C15.P2,CB3.P2,RK3N.P1]
+connect=[net.G_UH,Q1.P1,TG1.P1]
+connect=[net.DH_U,Q1.P2,RHU.P4,THQ1.P1,THRU.P2]
+connect=[net.PH_U,J3.P1,J3.P2,J3.P3,J3.P4,J3.P5,J3.P6,J3.P7,J3.P8,Q1.P3,Q2.P2,THQ2.P1]
+connect=[net.G_UL,Q2.P1,TG2.P1]
+connect=[net.LS_U,Q2.P3,RS1.P1,RK1P.P1]
+connect=[net.HKS_U_P,RHU.P2,JHU.P1]
+connect=[net.HKS_U_N,RHU.P3,JHU.P2]
+connect=[net.KS_U_P,JLU.P1,RK1P.P2]
+connect=[net.KS_U_N,JLU.P2,RK1N.P2]
+connect=[net.G_VH,Q3.P1,TG3.P1]
+connect=[net.DH_V,Q3.P2,RHV.P4,THQ3.P1,THRV.P2]
+connect=[net.PH_V,J4.P1,J4.P2,J4.P3,J4.P4,J4.P5,J4.P6,J4.P7,J4.P8,Q3.P3,Q4.P2,THQ4.P1]
+connect=[net.G_VL,Q4.P1,TG4.P1]
+connect=[net.LS_V,Q4.P3,RS2.P1,RK2P.P1]
+connect=[net.HKS_V_P,RHV.P2,JHV.P1]
+connect=[net.HKS_V_N,RHV.P3,JHV.P2]
+connect=[net.KS_V_P,JLV.P1,RK2P.P2]
+connect=[net.KS_V_N,JLV.P2,RK2N.P2]
+connect=[net.G_WH,Q5.P1,TG5.P1]
+connect=[net.DH_W,Q5.P2,RHW.P4,THQ5.P1,THRW.P2]
+connect=[net.PH_W,J5.P1,J5.P2,J5.P3,J5.P4,J5.P5,J5.P6,J5.P7,J5.P8,Q5.P3,Q6.P2,THQ6.P1]
+connect=[net.G_WL,Q6.P1,TG6.P1]
+connect=[net.LS_W,Q6.P3,RS3.P1,RK3P.P1]
+connect=[net.HKS_W_P,RHW.P2,JHW.P1]
+connect=[net.HKS_W_N,RHW.P3,JHW.P2]
+connect=[net.KS_W_P,JLW.P1,RK3P.P2]
+connect=[net.KS_W_N,JLW.P2,RK3N.P2]
+}
+}

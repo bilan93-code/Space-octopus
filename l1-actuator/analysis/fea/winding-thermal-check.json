@@ -1,0 +1,917 @@
+{
+  "contract": "assessments_v1",
+  "diagnostics": [],
+  "geometryPreviews": [
+    {
+      "geometryId": "pack",
+      "modulePath": "winding-thermal.fea",
+      "sourcePath": "winding_thermal_envelope.part"
+    }
+  ],
+  "kind": "fea",
+  "program": {
+    "executionBindings": [],
+    "executionPolicies": [],
+    "geometries": [
+      {
+        "cad_parameters": [],
+        "geometry_id": "pack",
+        "module_path": "winding-thermal.fea",
+        "parameters": [],
+        "regions": [
+          {
+            "cardinality": "exactly_one",
+            "region_id": "coil",
+            "role": "solid",
+            "selector": {
+              "kind": "name",
+              "value": "winding_thermal_envelope"
+            }
+          },
+          {
+            "cardinality": "exactly_one",
+            "region_id": "id_wall",
+            "role": "face",
+            "selector": {
+              "kind": "name",
+              "value": "inner_wall"
+            }
+          },
+          {
+            "cardinality": "exactly_one",
+            "region_id": "od_wall",
+            "role": "face",
+            "selector": {
+              "kind": "name",
+              "value": "outer_wall"
+            }
+          }
+        ],
+        "source": {
+          "authored_units": null,
+          "capabilities": {
+            "engineering_properties": false,
+            "material_candidates": false,
+            "parameters": false,
+            "persistent_ids": true,
+            "regeneration": false,
+            "topology": true
+          },
+          "content_digest": [
+            16,
+            205,
+            120,
+            34,
+            150,
+            19,
+            203,
+            185,
+            132,
+            136,
+            139,
+            213,
+            53,
+            151,
+            196,
+            144,
+            133,
+            124,
+            125,
+            67,
+            26,
+            128,
+            228,
+            253,
+            138,
+            37,
+            177,
+            7,
+            134,
+            85,
+            160,
+            115
+          ],
+          "exchange": {
+            "associations": [],
+            "capabilities": [
+              {
+                "capability": "product_structure",
+                "detail": "STEP exchange product structure inventory",
+                "disposition": "absent",
+                "evidence_entity_ids": []
+              },
+              {
+                "capability": "persistent_ids",
+                "detail": "STEP exchange persistent ids inventory",
+                "disposition": "absent",
+                "evidence_entity_ids": []
+              },
+              {
+                "capability": "parameters",
+                "detail": "STEP exchange shape parameters inventory",
+                "disposition": "absent",
+                "evidence_entity_ids": []
+              },
+              {
+                "capability": "materials",
+                "detail": "STEP exchange physical materials inventory",
+                "disposition": "absent",
+                "evidence_entity_ids": []
+              },
+              {
+                "capability": "engineering_properties",
+                "detail": "STEP exchange engineering properties inventory",
+                "disposition": "absent",
+                "evidence_entity_ids": []
+              }
+            ],
+            "engineering_properties": [],
+            "materials": [],
+            "parameters": [],
+            "persistent_ids": [],
+            "schemas": [
+              "AP242_MANAGED_MODEL_BASED_3D_ENGINEERING_MIM_LF. {1 0 10303 442 1 1 4 \n}"
+            ],
+            "unsupported": []
+          },
+          "format": "step",
+          "kind": "imported",
+          "logical_path": "winding_thermal_envelope.part",
+          "topology_digest": [
+            224,
+            85,
+            22,
+            38,
+            72,
+            204,
+            42,
+            188,
+            35,
+            115,
+            69,
+            176,
+            4,
+            95,
+            108,
+            223,
+            121,
+            253,
+            193,
+            76,
+            185,
+            13,
+            57,
+            4,
+            81,
+            109,
+            218,
+            232,
+            173,
+            136,
+            112,
+            83
+          ],
+          "unit_evidence": {
+            "contexts": [
+              {
+                "context": "STEP representation #197",
+                "source_symbol": "mm",
+                "unit": {
+                  "dimension": {
+                    "amount": 0,
+                    "current": 0,
+                    "information": 0,
+                    "length": 1,
+                    "luminous_intensity": 0,
+                    "mass": 0,
+                    "temperature": 0,
+                    "time": 0
+                  },
+                  "offset": 0.0,
+                  "scale": 0.001
+                }
+              }
+            ],
+            "status": "declared"
+          }
+        }
+      }
+    ],
+    "materials": [
+      {
+        "material": {
+          "acoustic": null,
+          "damping": null,
+          "elasticity": null,
+          "electrical": null,
+          "fluid": null,
+          "mass_density_kg_per_m3": 6100.0,
+          "material_id": "homogenized_pack",
+          "name": "homogenized_pack",
+          "plastic": null,
+          "provenance": {
+            "kind": "authored"
+          },
+          "thermal": {
+            "conductivity_w_per_mk": 0.3,
+            "expansion_coefficient_per_k": 1.8e-05,
+            "modulus_temp_coeff_per_k": 0.0,
+            "reference_temperature_k": 293.15,
+            "specific_heat_j_per_kgk": 450.0
+          }
+        },
+        "modulePath": "winding-thermal.fea"
+      }
+    ],
+    "meshes": [
+      {
+        "geometry": {
+          "geometry_id": "pack",
+          "module_path": "winding-thermal.fea"
+        },
+        "mesh_id": "pack",
+        "module_path": "winding-thermal.fea",
+        "settings": {
+          "cancellation": {
+            "maximum_checkpoint_latency_ms": 1000,
+            "maximum_work_units_between_checks": 100000
+          },
+          "deterministic_seed": 0,
+          "element_order": "tet10",
+          "limits": {
+            "maximum_elements": 10000000,
+            "maximum_nodes": 10000000,
+            "maximum_recursion_depth": 256
+          },
+          "maximum_chordal_deviation_m": 5e-05,
+          "maximum_grading_ratio": 1.3,
+          "target_edge_length_m": 0.002
+        }
+      }
+    ],
+    "models": [
+      {
+        "boundaries": [
+          {
+            "boundary_id": "inner_path",
+            "kind": {
+              "thermal_convection": {
+                "ambient_temperature": {
+                  "constant": {
+                    "kelvin": 320.6075
+                  }
+                },
+                "coefficient": {
+                  "constant": {
+                    "watts_per_square_meter_kelvin": 11.089472257
+                  }
+                }
+              }
+            },
+            "target": {
+              "geometry_id": "pack",
+              "module_path": "winding-thermal.fea",
+              "region_id": "id_wall",
+              "role": "face",
+              "source": "geometry"
+            }
+          },
+          {
+            "boundary_id": "outer_path",
+            "kind": {
+              "thermal_convection": {
+                "ambient_temperature": {
+                  "constant": {
+                    "kelvin": 320.6075
+                  }
+                },
+                "coefficient": {
+                  "constant": {
+                    "watts_per_square_meter_kelvin": 11.089472257
+                  }
+                }
+              }
+            },
+            "target": {
+              "geometry_id": "pack",
+              "module_path": "winding-thermal.fea",
+              "region_id": "od_wall",
+              "role": "face",
+              "source": "geometry"
+            }
+          }
+        ],
+        "connectors": [],
+        "constraints": [],
+        "electromagnetic": null,
+        "excitation_cases": [
+          {
+            "activation": "always",
+            "case_id": "load_case.default",
+            "excitation_ids": [
+              "load.copper_loss"
+            ]
+          }
+        ],
+        "excitations": [
+          {
+            "active_step_ids": [],
+            "combination_group": null,
+            "direction": null,
+            "distribution": "intensity_per_volume",
+            "excitation_id": "load.copper_loss",
+            "frame": "global",
+            "kind": "heat_generation",
+            "kinematics": "fixed_frame",
+            "projection": {
+              "preserve_moment": false,
+              "preserve_resultant": false,
+              "relative_tolerance": 1e-10
+            },
+            "signal_id": "load.copper_loss.value",
+            "target": {
+              "region": {
+                "geometry_id": "pack",
+                "module_path": "winding-thermal.fea",
+                "region_id": "coil",
+                "role": "solid",
+                "source": "geometry"
+              }
+            }
+          }
+        ],
+        "includes": [],
+        "initial_conditions": [],
+        "inputs": [],
+        "interfaces": [],
+        "layups": [],
+        "material_assignments": [
+          {
+            "material": {
+              "material_id": "homogenized_pack",
+              "module_path": "winding-thermal.fea",
+              "source": "declaration"
+            },
+            "target": {
+              "region": {
+                "geometry_id": "pack",
+                "module_path": "winding-thermal.fea",
+                "region_id": "coil",
+                "role": "solid",
+                "source": "geometry"
+              },
+              "role": "solid"
+            }
+          }
+        ],
+        "model_id": "conducted_heat",
+        "module_path": "winding-thermal.fea",
+        "orientations": [],
+        "parameterized_signals": [],
+        "property_assignments": [],
+        "random_excitations": [],
+        "response_spectra": [],
+        "sections": [],
+        "signals": [
+          {
+            "heat_generation_density": {
+              "evidence": {
+                "derivative_max_absolute_error": null,
+                "max_absolute_error": 0.0,
+                "max_relative_error": 0.0,
+                "sample_count": 1
+              },
+              "frame": null,
+              "precision": "real64",
+              "provenance": "authored",
+              "representation": {
+                "constant": {
+                  "scalar": {
+                    "watts_per_cubic_meter": 59803.55276
+                  }
+                }
+              },
+              "shape": "scalar",
+              "signal_id": "load.copper_loss.value"
+            }
+          }
+        ],
+        "thermal": {
+          "reference_temperature": {
+            "kelvin": 293.15
+          }
+        },
+        "thermo_mechanical": null
+      }
+    ],
+    "studies": [
+      {
+        "assessments": [
+          {
+            "assessment_id": "winding_ceiling",
+            "evidence": "authored_samples",
+            "output_id": "peak",
+            "rule": {
+              "bound": {
+                "dimension": {
+                  "amount": 0,
+                  "current": 0,
+                  "information": 0,
+                  "length": 0,
+                  "luminous_intensity": 0,
+                  "mass": 0,
+                  "temperature": 1,
+                  "time": 0
+                },
+                "value_si": 373.15
+              },
+              "kind": "maximum"
+            }
+          }
+        ],
+        "geometry": {
+          "arguments": [],
+          "definition": {
+            "geometry_id": "pack",
+            "module_path": "winding-thermal.fea"
+          }
+        },
+        "inputs": [],
+        "mesh": {
+          "mesh_id": "pack",
+          "module_path": "winding-thermal.fea"
+        },
+        "model": {
+          "arguments": [],
+          "model": {
+            "model_id": "conducted_heat",
+            "module_path": "winding-thermal.fea"
+          }
+        },
+        "module_path": "winding-thermal.fea",
+        "outputs": [
+          {
+            "expression": {
+              "kind": "analysis_field",
+              "location": "node",
+              "quantity": "temperature",
+              "step_id": "heat"
+            },
+            "output_id": "temperature",
+            "policy": {
+              "compression": "lossless",
+              "partial_access": "manifest_and_chunks",
+              "precision": null,
+              "purpose": "publication",
+              "retention": "canonical"
+            }
+          },
+          {
+            "expression": {
+              "kind": "analysis_field",
+              "location": "element",
+              "quantity": "heat_flux",
+              "step_id": "heat"
+            },
+            "output_id": "heat_flux",
+            "policy": {
+              "compression": "lossless",
+              "partial_access": "manifest_and_chunks",
+              "precision": null,
+              "purpose": "publication",
+              "retention": "canonical"
+            }
+          },
+          {
+            "expression": {
+              "kind": "spatial_reduction",
+              "reduction": "maximum",
+              "source": {
+                "kind": "analysis_field",
+                "location": "node",
+                "quantity": "temperature",
+                "step_id": "heat"
+              },
+              "target": {
+                "geometry_id": "pack",
+                "module_path": "winding-thermal.fea",
+                "region_id": "coil",
+                "role": "solid",
+                "source": "geometry"
+              },
+              "ties": "first_canonical"
+            },
+            "output_id": "peak",
+            "policy": {
+              "compression": "lossless",
+              "partial_access": "manifest_and_chunks",
+              "precision": null,
+              "purpose": "publication",
+              "retention": "canonical"
+            }
+          }
+        ],
+        "sequence": {
+          "branches": [],
+          "dependencies": [],
+          "sequence_id": "winding_hot_case.sequence",
+          "steps": [
+            {
+              "accuracy": {
+                "accuracy_plan_id": "heat.accuracy",
+                "criteria": [
+                  {
+                    "contribution": "algebraic",
+                    "criterion_id": "algebraic_residual",
+                    "evidence": "residual_bound",
+                    "mandatory": true,
+                    "target": "global_equilibrium",
+                    "tolerance": {
+                      "relative": 1e-08
+                    }
+                  }
+                ],
+                "equivalence": {
+                  "relative_tolerance": 1e-10
+                },
+                "exceeded_limit": "fail",
+                "resources": {
+                  "maximum_refinement_cycles": 0,
+                  "maximum_resident_bytes": null,
+                  "maximum_samples": 1000000,
+                  "maximum_solver_tightenings": 0,
+                  "maximum_wall_time_milliseconds": 3600000
+                },
+                "unavailable_evidence": "fail"
+              },
+              "activations": [],
+              "excitation_case_selection": "all",
+              "family": "thermal",
+              "independent_domain": "static",
+              "observations": [
+                {
+                  "field": {
+                    "complex_representation": "real",
+                    "component": "all",
+                    "cost": {
+                      "mode": "automatic"
+                    },
+                    "frame": "global",
+                    "observation_id": "temperature",
+                    "output_location": "node",
+                    "purpose": "publication",
+                    "quantity": "temperature",
+                    "recovery": "native",
+                    "reduction": null,
+                    "sampling": "final",
+                    "sign_convention": "native",
+                    "source_location": "node",
+                    "storage": {
+                      "compression": "lossless",
+                      "partial_access": "manifest_and_chunks",
+                      "precision": "real64",
+                      "retention": "canonical"
+                    },
+                    "target": "whole_model",
+                    "value_shape": "scalar"
+                  }
+                },
+                {
+                  "field": {
+                    "complex_representation": "real",
+                    "component": "all",
+                    "cost": {
+                      "mode": "automatic"
+                    },
+                    "frame": "global",
+                    "observation_id": "heat_flux",
+                    "output_location": "element",
+                    "purpose": "publication",
+                    "quantity": "heat_flux",
+                    "recovery": "native",
+                    "reduction": null,
+                    "sampling": "final",
+                    "sign_convention": "native",
+                    "source_location": "element",
+                    "storage": {
+                      "compression": "lossless",
+                      "partial_access": "manifest_and_chunks",
+                      "precision": "real64",
+                      "retention": "canonical"
+                    },
+                    "target": "whole_model",
+                    "value_shape": "vector3"
+                  }
+                },
+                {
+                  "reduction": {
+                    "complex_representation": "real",
+                    "component": "all",
+                    "cost": {
+                      "mode": "automatic"
+                    },
+                    "frame": "global",
+                    "observation_id": "peak",
+                    "output_location": "node",
+                    "purpose": "publication",
+                    "quantity": "temperature",
+                    "recovery": "native",
+                    "reduction": {
+                      "extrema_ties": "first_canonical",
+                      "series": "none",
+                      "spatial": "maximum"
+                    },
+                    "sampling": "final",
+                    "sign_convention": "native",
+                    "source_location": "node",
+                    "storage": {
+                      "compression": "lossless",
+                      "partial_access": "manifest_and_chunks",
+                      "precision": "real64",
+                      "retention": "canonical"
+                    },
+                    "target": {
+                      "spatial": {
+                        "region": {
+                          "cardinality": "one_or_more",
+                          "entity_dimension": "volume",
+                          "expected_topology": "mesh_element",
+                          "region_id": "coil"
+                        }
+                      }
+                    },
+                    "value_shape": "scalar"
+                  }
+                }
+              ],
+              "procedure": "static",
+              "restart": "fresh",
+              "settings": "none",
+              "solution_space": "direct",
+              "state_inputs": [],
+              "state_outputs": [
+                {
+                  "completeness": "complete",
+                  "kind": "thermal",
+                  "persistence": "until_dependents_complete",
+                  "state_id": "thermal"
+                }
+              ],
+              "step_id": "heat"
+            }
+          ],
+          "transitions": []
+        },
+        "study_id": "winding_hot_case"
+      }
+    ],
+    "sweeps": []
+  },
+  "revision": [
+    100,
+    209,
+    224,
+    54,
+    125,
+    46,
+    106,
+    110,
+    64,
+    177,
+    140,
+    195,
+    226,
+    231,
+    90,
+    24,
+    144,
+    103,
+    6,
+    213,
+    198,
+    203,
+    237,
+    20,
+    250,
+    189,
+    88,
+    114,
+    214,
+    56,
+    147,
+    6
+  ],
+  "rootModule": "winding-thermal.fea",
+  "roots": [
+    {
+      "id": "winding_hot_case",
+      "kind": "study"
+    }
+  ],
+  "selected": null,
+  "selection_error": null,
+  "sourceIndex": {
+    "entries": [
+      {
+        "identity": {
+          "kind": "declaration",
+          "module_path": "winding-thermal.fea",
+          "symbol": {
+            "kind": "geometry",
+            "name": "pack"
+          }
+        },
+        "location": {
+          "path": "winding-thermal.fea",
+          "span": {
+            "end": 387,
+            "start": 88
+          }
+        }
+      },
+      {
+        "identity": {
+          "kind": "declaration",
+          "module_path": "winding-thermal.fea",
+          "symbol": {
+            "kind": "material",
+            "name": "homogenized_pack"
+          }
+        },
+        "location": {
+          "path": "winding-thermal.fea",
+          "span": {
+            "end": 792,
+            "start": 507
+          }
+        }
+      },
+      {
+        "identity": {
+          "kind": "declaration",
+          "module_path": "winding-thermal.fea",
+          "symbol": {
+            "kind": "mesh",
+            "name": "pack"
+          }
+        },
+        "location": {
+          "path": "winding-thermal.fea",
+          "span": {
+            "end": 506,
+            "start": 388
+          }
+        }
+      },
+      {
+        "identity": {
+          "kind": "declaration",
+          "module_path": "winding-thermal.fea",
+          "symbol": {
+            "kind": "model",
+            "name": "conducted_heat"
+          }
+        },
+        "location": {
+          "path": "winding-thermal.fea",
+          "span": {
+            "end": 1357,
+            "start": 793
+          }
+        }
+      },
+      {
+        "identity": {
+          "kind": "declaration",
+          "module_path": "winding-thermal.fea",
+          "symbol": {
+            "kind": "study",
+            "name": "winding_hot_case"
+          }
+        },
+        "location": {
+          "path": "winding-thermal.fea",
+          "span": {
+            "end": 1828,
+            "start": 1358
+          }
+        }
+      },
+      {
+        "identity": {
+          "kind": "model_member",
+          "member_id": "copper_loss",
+          "member_kind": "load",
+          "model_id": "conducted_heat",
+          "module_path": "winding-thermal.fea"
+        },
+        "location": {
+          "path": "winding-thermal.fea",
+          "span": {
+            "end": 1021,
+            "start": 935
+          }
+        }
+      },
+      {
+        "identity": {
+          "kind": "model_member",
+          "member_id": "inner_path",
+          "member_kind": "load",
+          "model_id": "conducted_heat",
+          "module_path": "winding-thermal.fea"
+        },
+        "location": {
+          "path": "winding-thermal.fea",
+          "span": {
+            "end": 1188,
+            "start": 1026
+          }
+        }
+      },
+      {
+        "identity": {
+          "kind": "model_member",
+          "member_id": "outer_path",
+          "member_kind": "load",
+          "model_id": "conducted_heat",
+          "module_path": "winding-thermal.fea"
+        },
+        "location": {
+          "path": "winding-thermal.fea",
+          "span": {
+            "end": 1355,
+            "start": 1193
+          }
+        }
+      },
+      {
+        "identity": {
+          "kind": "study_member",
+          "member_id": "winding_ceiling",
+          "member_kind": "assessment",
+          "module_path": "winding-thermal.fea",
+          "study_id": "winding_hot_case"
+        },
+        "location": {
+          "path": "winding-thermal.fea",
+          "span": {
+            "end": 1826,
+            "start": 1727
+          }
+        }
+      },
+      {
+        "identity": {
+          "kind": "study_member",
+          "member_id": "heat_flux",
+          "member_kind": "output",
+          "module_path": "winding-thermal.fea",
+          "study_id": "winding_hot_case"
+        },
+        "location": {
+          "path": "winding-thermal.fea",
+          "span": {
+            "end": 1628,
+            "start": 1572
+          }
+        }
+      },
+      {
+        "identity": {
+          "kind": "study_member",
+          "member_id": "peak",
+          "member_kind": "output",
+          "module_path": "winding-thermal.fea",
+          "study_id": "winding_hot_case"
+        },
+        "location": {
+          "path": "winding-thermal.fea",
+          "span": {
+            "end": 1722,
+            "start": 1633
+          }
+        }
+      },
+      {
+        "identity": {
+          "kind": "study_member",
+          "member_id": "temperature",
+          "member_kind": "output",
+          "module_path": "winding-thermal.fea",
+          "study_id": "winding_hot_case"
+        },
+        "location": {
+          "path": "winding-thermal.fea",
+          "span": {
+            "end": 1567,
+            "start": 1510
+          }
+        }
+      }
+    ]
+  },
+  "status": "valid",
+  "studies": 1,
+  "sweeps": 0
+}

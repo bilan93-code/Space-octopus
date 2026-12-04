@@ -1,0 +1,11 @@
+%TF.GenerationSoftware,RunMat,runmat-circuit,0.7.2*%
+%TF.ProjectId,power_carrier,bad27489-2c51-8755-9245-07250cde5e96,CARRIER-POWER-ISSUE2*%
+%TF.SameCoordinates,Original*%
+%TF.Part,Single*%
+%TF.FileFunction,Paste,Bot*%
+%TF.FilePolarity,Positive*%
+%FSLAX46Y46*%
+%MOMM*%
+%LPD*%
+G01*
+M02*

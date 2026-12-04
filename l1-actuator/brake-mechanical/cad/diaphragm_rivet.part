@@ -1,0 +1,19 @@
+runmat 0.7
+std 1
+part diaphragm_rivet {
+    sketch rear_head on origin.xy {
+        head = circle(center = [0.000000 mm, 0.000000 mm], radius = 2.400000 mm)
+    }
+    feature body = extrude(profile = sketch.rear_head, distance = 0.600000 mm, mode = new)
+    feature zstem = plane.offset(base = origin.xy, distance = 0.600000 mm)
+    sketch stem on plane.zstem {
+        shank = circle(center = [0.000000 mm, 0.000000 mm], radius = 1.500000 mm)
+    }
+    feature shank = extrude(profile = sketch.stem, distance = 3.400000 mm, mode = add)
+    feature ztail = plane.offset(base = origin.xy, distance = 4.000000 mm)
+    sketch front_head on plane.ztail {
+        head = circle(center = [0.000000 mm, 0.000000 mm], radius = 2.400000 mm)
+    }
+    feature formed_head = extrude(profile = sketch.front_head, distance = 0.600000 mm, mode = add)
+    output diaphragm_rivet = { body = feature.body.body }
+}

@@ -1,0 +1,12 @@
+runmat 0.7
+std 1
+part kk_floor {
+    sketch plan on origin.xy {
+        base_1 = line(start = [-1.45000 mm, -2.62000 mm], end = [5.41000 mm, -2.62000 mm])
+        base_2 = line(start = [5.41000 mm, -2.62000 mm], end = [5.41000 mm, 2.62000 mm])
+        base_3 = line(start = [5.41000 mm, 2.62000 mm], end = [-1.45000 mm, 2.62000 mm])
+        base_4 = line(start = [-1.45000 mm, 2.62000 mm], end = [-1.45000 mm, -2.62000 mm])
+    }
+    feature body = extrude(profile = sketch.plan, distance = 2.000000 mm, mode = new)
+    output kk_floor = { body = feature.body.body, color = "#E1DAC5" }
+}

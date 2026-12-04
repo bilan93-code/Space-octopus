@@ -1,0 +1,6 @@
+All 120 synthetic cases and 352 native port-current combinations evaluated.
+Combined per-output allowed setpoint intervals + [12.32275,12.33207] V, signed negative [-1.56103,-1.51479] V. Total setpoint span [13.72435,14.06844] V.
+Choose +12.327 V / -1.538 V relative to each physical source, with +/-15 mV uncertainty per rail.
+Pin voltages over installed combinations + [12.16467,12.44493] V, signed negative [-1.62697,-1.28321] V, total [13.64361,13.94198] V.
+Filtered positive [12.24870,12.34551] V and negative [-1.55584,-1.46655] V. Direct span [13.64361,13.94197] V.
+Max gate-drive rail port currents 0.40817 / 2.17522 A. Largest synthetic mean demand 21.8499 mA, model KCL residual 7.152e-18 A.

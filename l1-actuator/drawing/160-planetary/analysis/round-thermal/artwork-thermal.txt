@@ -1,0 +1,4 @@
+Map 1, theta 0: FET 119.980, shunt 82.161, driver 98.067, cap 69.377, PCB 94.272, plate 62.750 C, heat 45.304 W. Hot lamina x/y -24.0/20.0, closure 1.42e-14 W.
+Map 1, theta 180: FET 119.293, shunt 84.778, driver 99.002, cap 69.015, PCB 89.518, plate 62.800 C, heat 45.312 W. Hot lamina x/y -12.0/20.0, closure 7.11e-15 W.
+Map 2, theta 0: FET 119.441, shunt 82.340, driver 97.836, cap 69.905, PCB 90.112, plate 62.722 C, heat 45.299 W. Hot lamina x/y -24.0/20.0, closure 3.55e-13 W.
+Map 2, theta 180: FET 118.881, shunt 84.814, driver 98.718, cap 69.481, PCB 86.232, plate 62.770 C, heat 45.308 W. Hot lamina x/y -12.0/20.0, closure 3.62e-13 W.

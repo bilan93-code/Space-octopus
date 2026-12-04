@@ -1,0 +1,33 @@
+runmat 0.7
+std 1
+part tbm_field_band {
+    sketch ring on origin.xy {
+        outer = circle(center = [0 mm, 0 mm], radius = 36.2500 mm)
+        bore = circle(center = [0 mm, 0 mm], radius = 32.7500 mm)
+    }
+    feature body = extrude(profile = sketch.ring, distance = 35.3600 mm, mode = new)
+    sketch edge_reliefs on origin.xy {
+        relief1 = circle(center = [36.35000 mm, 0.00000 mm], radius = 0.2800 mm)
+        relief2 = circle(center = [34.57090 mm, 11.23277 mm], radius = 0.2800 mm)
+        relief3 = circle(center = [29.40777 mm, 21.36599 mm], radius = 0.2800 mm)
+        relief4 = circle(center = [21.36599 mm, 29.40777 mm], radius = 0.2800 mm)
+        relief5 = circle(center = [11.23277 mm, 34.57090 mm], radius = 0.2800 mm)
+        relief6 = circle(center = [0.00000 mm, 36.35000 mm], radius = 0.2800 mm)
+        relief7 = circle(center = [-11.23277 mm, 34.57090 mm], radius = 0.2800 mm)
+        relief8 = circle(center = [-21.36599 mm, 29.40777 mm], radius = 0.2800 mm)
+        relief9 = circle(center = [-29.40777 mm, 21.36599 mm], radius = 0.2800 mm)
+        relief10 = circle(center = [-34.57090 mm, 11.23277 mm], radius = 0.2800 mm)
+        relief11 = circle(center = [-36.35000 mm, 0.00000 mm], radius = 0.2800 mm)
+        relief12 = circle(center = [-34.57090 mm, -11.23277 mm], radius = 0.2800 mm)
+        relief13 = circle(center = [-29.40777 mm, -21.36599 mm], radius = 0.2800 mm)
+        relief14 = circle(center = [-21.36599 mm, -29.40777 mm], radius = 0.2800 mm)
+        relief15 = circle(center = [-11.23277 mm, -34.57090 mm], radius = 0.2800 mm)
+        relief16 = circle(center = [-0.00000 mm, -36.35000 mm], radius = 0.2800 mm)
+        relief17 = circle(center = [11.23277 mm, -34.57090 mm], radius = 0.2800 mm)
+        relief18 = circle(center = [21.36599 mm, -29.40777 mm], radius = 0.2800 mm)
+        relief19 = circle(center = [29.40777 mm, -21.36599 mm], radius = 0.2800 mm)
+        relief20 = circle(center = [34.57090 mm, -11.23277 mm], radius = 0.2800 mm)
+    }
+    feature edges = extrude(profile = sketch.edge_reliefs, distance = 35.3600 mm, mode = cut)
+    output tbm_field_band = { body = feature.body.body }
+}

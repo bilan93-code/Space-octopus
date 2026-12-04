@@ -1,0 +1,10 @@
+region,centre_x_mm,centre_y_mm,available_x_mm,available_y_mm,area_mm2,provisional_max_K_per_W
+Q1-drain-only,-34.000,33.000,8,8,64,6.5
+Q2-drain-only,-17.000,33.000,8,8,64,6.5
+Q3-drain-only,9.000,33.000,8,8,64,6.5
+Q4-drain-only,26.000,33.000,8,8,64,6.5
+Q5-drain-only,-9.000,-1.000,8,8,64,6.5
+Q6-drain-only,8.000,-1.000,8,8,64,6.5
+RS-HS-1 split insulated,-34.000,47.000,9.5,6,57,8
+RS-HS-2 split insulated,9.000,47.000,9.5,6,57,8
+RS-HS-3 split insulated,-9.000,-24.000,9.5,6,57,8

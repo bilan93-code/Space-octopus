@@ -1,0 +1,12 @@
+mode 3 profile 2 sink 45 C: winding 65.74, brake 71.55, FET 78.62, shunt 72.46, electronics 94.71, capacitor 65.45, PCB 75.80, gate tile 82.70 °C; local 52.21 W, plate 62.47 °C, remaining 8.45 K.
+mode 3 profile 2 sink 43 C: winding 63.62, brake 69.41, FET 76.57, shunt 70.43, electronics 92.68, capacitor 63.41, PCB 73.76, gate tile 80.68 °C; local 52.06 W, plate 60.44 °C, remaining 10.59 K.
+mode 4 profile 2 sink 45 C: winding 72.39, brake 75.36, FET 83.69, shunt 78.54, electronics 97.66, capacitor 70.23, PCB 78.95, gate tile 85.56 °C; local 65.26 W, plate 65.37 °C, remaining 4.64 K.
+mode 4 profile 2 sink 43 C: winding 70.23, brake 73.20, FET 81.63, shunt 76.51, electronics 95.62, capacitor 68.19, PCB 76.91, gate tile 83.52 °C; local 65.07 W, plate 63.33 °C, remaining 6.80 K.
+mode 1 profile 2 sink 45 C: winding 75.35, brake 72.71, FET 94.68, shunt 83.67, electronics 96.54, capacitor 63.44, PCB 78.06, gate tile 85.24 °C; local 54.20 W, plate 65.23 °C, remaining 7.29 K.
+mode 1 profile 2 sink 43 C: winding 73.08, brake 70.50, FET 92.57, shunt 81.60, electronics 94.47, capacitor 61.38, PCB 75.99, gate tile 83.17 °C; local 53.89 W, plate 63.16 °C, remaining 9.50 K.
+mode 2 profile 2 sink 45 C: winding 84.32, brake 76.07, FET 102.76, shunt 92.48, electronics 99.67, capacitor 66.90, PCB 83.49, gate tile 88.44 °C; local 64.63 W, plate 68.62 °C, remaining 3.93 K.
+mode 2 profile 2 sink 43 C: winding 81.97, brake 73.82, FET 100.62, shunt 90.39, electronics 97.58, capacitor 64.82, PCB 81.31, gate tile 86.35 °C; local 64.21 W, plate 66.54 °C, remaining 6.18 K.
+mode 1 profile 3 sink 45 C: winding 77.04, brake 74.35, FET 95.43, shunt 84.43, electronics 97.25, capacitor 69.30, PCB 78.94, gate tile 85.95 °C; local 60.15 W, plate 65.94 °C, remaining 5.65 K.
+mode 1 profile 3 sink 43 C: winding 74.78, brake 72.14, FET 93.32, shunt 82.36, electronics 95.18, capacitor 67.24, PCB 76.87, gate tile 83.89 °C; local 59.85 W, plate 63.87 °C, remaining 7.86 K.
+mode 2 profile 3 sink 45 C: winding 87.50, brake 79.09, FET 104.10, shunt 93.82, electronics 100.95, capacitor 74.81, PCB 85.47, gate tile 89.73 °C; local 75.88 W, plate 69.88 °C, remaining 0.91 K.
+mode 2 profile 3 sink 43 C: winding 85.14, brake 76.84, FET 101.96, shunt 91.73, electronics 98.86, capacitor 72.73, PCB 83.29, gate tile 87.64 °C; local 75.46 W, plate 67.79 °C, remaining 3.16 K.

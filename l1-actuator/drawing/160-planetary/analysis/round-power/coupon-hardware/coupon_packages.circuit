@@ -1,0 +1,40 @@
+runmat 0.7
+std 1
+
+// TI DW0016B high-voltage / isolation land pattern. Dimensions in millimetres.
+footprint SOIC16_DW_WIDE = {
+    pads = [
+        { number = "1", shape = roundrect, size = [1.65, 0.60], at = [-4.8750, 4.4450], layers = smd, ratio = 0.08 },
+        { number = "2", shape = roundrect, size = [1.65, 0.60], at = [-4.8750, 3.1750], layers = smd, ratio = 0.08 },
+        { number = "3", shape = roundrect, size = [1.65, 0.60], at = [-4.8750, 1.9050], layers = smd, ratio = 0.08 },
+        { number = "4", shape = roundrect, size = [1.65, 0.60], at = [-4.8750, 0.6350], layers = smd, ratio = 0.08 },
+        { number = "5", shape = roundrect, size = [1.65, 0.60], at = [-4.8750, -0.6350], layers = smd, ratio = 0.08 },
+        { number = "6", shape = roundrect, size = [1.65, 0.60], at = [-4.8750, -1.9050], layers = smd, ratio = 0.08 },
+        { number = "7", shape = roundrect, size = [1.65, 0.60], at = [-4.8750, -3.1750], layers = smd, ratio = 0.08 },
+        { number = "8", shape = roundrect, size = [1.65, 0.60], at = [-4.8750, -4.4450], layers = smd, ratio = 0.08 },
+        { number = "9", shape = roundrect, size = [1.65, 0.60], at = [4.8750, -4.4450], layers = smd, ratio = 0.08 },
+        { number = "10", shape = roundrect, size = [1.65, 0.60], at = [4.8750, -3.1750], layers = smd, ratio = 0.08 },
+        { number = "11", shape = roundrect, size = [1.65, 0.60], at = [4.8750, -1.9050], layers = smd, ratio = 0.08 },
+        { number = "12", shape = roundrect, size = [1.65, 0.60], at = [4.8750, -0.6350], layers = smd, ratio = 0.08 },
+        { number = "13", shape = roundrect, size = [1.65, 0.60], at = [4.8750, 0.6350], layers = smd, ratio = 0.08 },
+        { number = "14", shape = roundrect, size = [1.65, 0.60], at = [4.8750, 1.9050], layers = smd, ratio = 0.08 },
+        { number = "15", shape = roundrect, size = [1.65, 0.60], at = [4.8750, 3.1750], layers = smd, ratio = 0.08 },
+        { number = "16", shape = roundrect, size = [1.65, 0.60], at = [4.8750, 4.4450], layers = smd, ratio = 0.08 }
+    ],
+    courtyard = rect([-5.95, -5.50], [5.95, 5.50]),
+    fab = [rect([-3.80, -5.25], [3.80, 5.25])],
+    silk = [circle([-4.9, 5.31], 0.15, fill = true)],
+    body = { height = 2.65, size = [7.6, 10.5] }
+}
+
+// Vishay SS14-E3/61T, SMA / DO-214AC, doc 88746. Pad 1 is the banded cathode.
+footprint SMA_DO214AC = {
+    pads = [
+        { number = "1", shape = rect, size = [1.75, 1.80], at = [-1.765, 0], layers = smd },
+        { number = "2", shape = rect, size = [1.75, 1.80], at = [1.765, 0], layers = smd }
+    ],
+    courtyard = rect([-2.94, -1.70], [2.94, 1.70]),
+    fab = [rect([-2.25, -1.395], [2.25, 1.395])],
+    silk = [line([-2.70, -1.30], [-2.70, 1.30])],
+    body = { height = 2.29, size = [4.50, 2.79] }
+}

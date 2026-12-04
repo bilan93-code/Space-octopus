@@ -1,0 +1,1 @@
+108 schematic pin-to-net assertions passed across 50 named nets.

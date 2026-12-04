@@ -1,0 +1,27 @@
+runmat 0.7
+std 1
+part reaction_plate {
+    sketch face on origin.xy {
+        outer = circle(center = [0.000000 mm, 0.000000 mm], radius = 71.000000 mm)
+        inner = circle(center = [0.000000 mm, 0.000000 mm], radius = 23.500000 mm)
+        mount1 = circle(center = [56.291651 mm, 32.500000 mm], radius = 2.750000 mm)
+        mount2 = circle(center = [0.000000 mm, 65.000000 mm], radius = 2.750000 mm)
+        mount3 = circle(center = [-56.291651 mm, 32.500000 mm], radius = 2.750000 mm)
+        mount4 = circle(center = [-56.291651 mm, -32.500000 mm], radius = 2.750000 mm)
+        mount5 = circle(center = [-0.000000 mm, -65.000000 mm], radius = 2.750000 mm)
+        mount6 = circle(center = [56.291651 mm, -32.500000 mm], radius = 2.750000 mm)
+        optical_port1 = circle(center = [44.547727 mm, 44.547727 mm], radius = 4.200000 mm)
+        optical_port2 = circle(center = [-44.547727 mm, -44.547727 mm], radius = 4.200000 mm)
+        keeper1 = circle(center = [44.860116 mm, 25.900000 mm], radius = 0.800000 mm)
+        keeper2 = circle(center = [0.000000 mm, 51.800000 mm], radius = 0.800000 mm)
+        keeper3 = circle(center = [-44.860116 mm, 25.900000 mm], radius = 0.800000 mm)
+        keeper4 = circle(center = [-44.860116 mm, -25.900000 mm], radius = 0.800000 mm)
+        keeper5 = circle(center = [-0.000000 mm, -51.800000 mm], radius = 0.800000 mm)
+        keeper6 = circle(center = [44.860116 mm, -25.900000 mm], radius = 0.800000 mm)
+        liner_key1 = circle(center = [49.100000 mm, 0.000000 mm], radius = 0.800000 mm)
+        liner_key2 = circle(center = [-24.550000 mm, 42.521847 mm], radius = 0.800000 mm)
+        liner_key3 = circle(center = [-24.550000 mm, -42.521847 mm], radius = 0.800000 mm)
+    }
+    feature body = extrude(profile = sketch.face, distance = 7.000000 mm, mode = new)
+    output reaction_plate = { body = feature.body.body }
+}

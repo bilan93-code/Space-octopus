@@ -1,0 +1,16 @@
+[
+  {
+    "path": "/workspace/l1-actuator/controller/controller.circuit",
+    "passed": true,
+    "errors": 0,
+    "warnings": 0,
+    "findings": [],
+    "measurements": [],
+    "ran": [
+      "compile",
+      "erc",
+      "review",
+      "drc"
+    ]
+  }
+]

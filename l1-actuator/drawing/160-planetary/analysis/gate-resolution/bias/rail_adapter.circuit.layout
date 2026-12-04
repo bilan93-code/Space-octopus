@@ -1,0 +1,41 @@
+runmat 0.7
+std 1
+use circuit rail_adapter
+layout rail_adapter {
+ stackup rigid { finish=ENIG
+ layer "F.Cu"={kind=copper,thickness=.035,weight=1,material=copper}
+ layer d1={kind=core,thickness=.40,material=fr4}
+ layer "B.Cu"={kind=copper,thickness=.035,weight=1,material=copper}
+ }
+ outline=[[-4.8,-1.45],[4.8,-1.45],[4.8,8.15],[-4.8,8.15]]
+ limits={clearance=.20,track=.20,via_diameter=.6,drill=.25,annular=.15,hole_to_hole=.3,copper_to_edge=.35}
+package WIRE3 = {
+ pads=[{number="1",shape=rect,layers=through,drill=.75,size=[1.55,1.55],at=[-3.3,0]},{number="2",shape=oval,layers=through,drill=.75,size=[1.55,1.55],at=[0,0]},{number="3",shape=oval,layers=through,drill=.75,size=[1.55,1.55],at=[3.3,0]}],
+ courtyard=rect([-4.15,-.85],[4.15,.85])
+}
+package CAP08 = {
+ pads=[{number="1",shape=rect,layers=smd,size=[1.05,1.4],at=[-.9,0]},{number="2",shape=rect,layers=smd,size=[1.05,1.4],at=[.9,0]}],
+ courtyard=rect([-1.55,-.85],[1.55,.85])
+}
+
+ net POS
+ net NEG
+ net SRC
+ footprint JX={package=WIRE3,at=[0,0],pads={"1"=POS,"2"=NEG,"3"=SRC}}
+ footprint JF={package=WIRE3,at=[0,6.6],pads={"1"=POS,"2"=NEG,"3"=SRC}}
+ footprint CP={package=CAP08,at=[-1.6,2.1],pads={"1"=POS,"2"=SRC}}
+ footprint CN={package=CAP08,at=[1.7,2.1],pads={"1"=NEG,"2"=SRC}}
+ footprint CH={package=CAP08,at=[-1.6,4.2],pads={"1"=POS,"2"=SRC}}
+ track POS={layer=F.Cu,width=0.80,from=[-3.300,0.000],to=[-3.300,6.600]}
+ track NEG={layer=B.Cu,width=1.00,from=[0.000,0.000],to=[0.000,6.600]}
+ track SRC={layer=B.Cu,width=1.00,from=[3.300,0.000],to=[3.300,6.600]}
+ track POS={layer=F.Cu,width=0.65,from=[-2.500,2.100],to=[-3.300,2.100]}
+ track POS={layer=F.Cu,width=0.65,from=[-2.500,4.200],to=[-3.300,4.200]}
+ track NEG={layer=F.Cu,width=0.60,from=[0.000,0.000],to=[0.800,0.800]}
+ track NEG={layer=F.Cu,width=0.60,from=[0.800,0.800],to=[0.800,2.100]}
+ track SRC={layer=F.Cu,width=0.60,from=[3.300,0.000],to=[2.600,0.700]}
+ track SRC={layer=F.Cu,width=0.60,from=[2.600,0.700],to=[2.600,2.100]}
+ track SRC={layer=F.Cu,width=0.65,from=[-0.700,2.100],to=[-0.700,4.200]}
+ track SRC={layer=F.Cu,width=0.65,from=[-0.700,4.200],to=[2.600,4.200]}
+ track SRC={layer=F.Cu,width=0.65,from=[2.600,4.200],to=[2.600,2.100]}
+}

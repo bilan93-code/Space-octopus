@@ -1,0 +1,12 @@
+runmat 0.7
+std 1
+part logic_dielectric {
+    sketch plan on origin.xy {
+        edge_1 = line(start = [-3.5000 mm, -3.5000 mm], end = [3.5000 mm, -3.5000 mm])
+        edge_2 = line(start = [3.5000 mm, -3.5000 mm], end = [3.5000 mm, 3.5000 mm])
+        edge_3 = line(start = [3.5000 mm, 3.5000 mm], end = [-3.5000 mm, 3.5000 mm])
+        edge_4 = line(start = [-3.5000 mm, 3.5000 mm], end = [-3.5000 mm, -3.5000 mm])
+    }
+    feature body = extrude(profile = sketch.plan, distance = 0.500000 mm, mode = new)
+    output logic_dielectric = { body = feature.body.body, color = "#93B6A9" }
+}

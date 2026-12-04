@@ -1,0 +1,14 @@
+runmat 0.7
+std 1
+part keeper_fastener {
+    sketch stem on origin.xy {
+        shaft = circle(center = [0.000000 mm, 0.000000 mm], radius = 0.790000 mm)
+    }
+    feature body = extrude(profile = sketch.stem, distance = 4.450000 mm, mode = new)
+    feature headbase = plane.offset(base = origin.xy, distance = 4.450000 mm)
+    sketch head on plane.headbase {
+        headrim = circle(center = [0.000000 mm, 0.000000 mm], radius = 1.800000 mm)
+    }
+    feature head_shape = extrude(profile = sketch.head, distance = 0.500000 mm, mode = add)
+    output keeper_fastener = { body = feature.body.body }
+}

@@ -1,0 +1,4 @@
+True threshold at 12000 Hz eta 0.75 angle 2: scale 1.3930128; 4deg 1.3936998; raw/101/98% relative to target-2K 0.000000000/0.3188/-0.6376 K; balance 1.85e-13 W.
+True threshold at 12000 Hz eta 0.65 angle 2: scale 1.0630777; 4deg 1.0635904; raw/101/98% relative to target-2K 0.000000000/0.2840/-0.5679 K; balance 9.95e-14 W.
+True threshold at 20000 Hz eta 0.75 angle 2: scale 0.8740288; 4deg 0.8744671; raw/101/98% relative to target-2K 0.000000000/0.3316/-0.6632 K; balance 2.13e-14 W.
+True threshold at 20000 Hz eta 0.65 angle 2: scale 0.6701596; 4deg 0.6704899; raw/101/98% relative to target-2K 0.000000000/0.2967/-0.5935 K; balance 1.71e-13 W.

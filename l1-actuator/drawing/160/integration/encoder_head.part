@@ -1,0 +1,12 @@
+runmat 0.7
+std 1
+part encoder_head {
+    sketch profile on origin.xy {
+        e1 = line(start = [-16.000000 mm, -16.000000 mm], end = [16.000000 mm, -16.000000 mm])
+        e2 = line(start = [16.000000 mm, -16.000000 mm], end = [16.000000 mm, 16.000000 mm])
+        e3 = line(start = [16.000000 mm, 16.000000 mm], end = [-16.000000 mm, 16.000000 mm])
+        e4 = line(start = [-16.000000 mm, 16.000000 mm], end = [-16.000000 mm, -16.000000 mm])
+    }
+    feature body = extrude(profile = sketch.profile, distance = 1.600000 mm, mode = new)
+    output encoder_head = { body = feature.body.body, label = "AS5047P encoder board envelope", material = "material.fiberglass", color = "#21665B" }
+}

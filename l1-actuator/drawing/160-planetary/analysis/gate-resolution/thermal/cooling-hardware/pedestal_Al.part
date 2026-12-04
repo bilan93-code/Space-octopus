@@ -1,0 +1,12 @@
+runmat 0.7
+std 1
+part pedestal_Al {
+    sketch contact on origin.xy {
+        e1 = line(start = [-1.700000 mm, -1.050000 mm], end = [1.700000 mm, -1.050000 mm])
+        e2 = line(start = [1.700000 mm, -1.050000 mm], end = [1.700000 mm, 1.050000 mm])
+        e3 = line(start = [1.700000 mm, 1.050000 mm], end = [-1.700000 mm, 1.050000 mm])
+        e4 = line(start = [-1.700000 mm, 1.050000 mm], end = [-1.700000 mm, -1.050000 mm])
+    }
+    feature base = extrude(profile = sketch.contact, distance = 6.500 mm, mode = new)
+    output pedestal_Al = { body = feature.base.body, color = "#A7B8BF" }
+}

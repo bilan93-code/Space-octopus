@@ -1,0 +1,104 @@
+runmat 0.7
+std 1
+part pot_yoke {
+    sketch back on origin.xy {
+        outer = circle(center = [0.000000 mm, 0.000000 mm], radius = 71.000000 mm)
+        inner = circle(center = [0.000000 mm, 0.000000 mm], radius = 24.000000 mm)
+        mount1 = circle(center = [56.291651 mm, 32.500000 mm], radius = 2.750000 mm)
+        mount2 = circle(center = [0.000000 mm, 65.000000 mm], radius = 2.750000 mm)
+        mount3 = circle(center = [-56.291651 mm, 32.500000 mm], radius = 2.750000 mm)
+        mount4 = circle(center = [-56.291651 mm, -32.500000 mm], radius = 2.750000 mm)
+        mount5 = circle(center = [-0.000000 mm, -65.000000 mm], radius = 2.750000 mm)
+        mount6 = circle(center = [56.291651 mm, -32.500000 mm], radius = 2.750000 mm)
+        vent1 = circle(center = [61.000000 mm, 0.000000 mm], radius = 0.900000 mm)
+        vent2 = circle(center = [30.500000 mm, 52.827550 mm], radius = 0.900000 mm)
+        vent3 = circle(center = [-30.500000 mm, 52.827550 mm], radius = 0.900000 mm)
+        vent4 = circle(center = [-61.000000 mm, 0.000000 mm], radius = 0.900000 mm)
+        vent5 = circle(center = [-30.500000 mm, -52.827550 mm], radius = 0.900000 mm)
+        vent6 = circle(center = [30.500000 mm, -52.827550 mm], radius = 0.900000 mm)
+        lead1 = circle(center = [40.085922 mm, 10.740990 mm], radius = 1.300000 mm)
+        lead2 = circle(center = [-40.085922 mm, -10.740990 mm], radius = 1.300000 mm)
+        retainer1 = circle(center = [58.921475 mm, 15.787962 mm], radius = 1.700000 mm)
+        retainer2 = circle(center = [-58.921475 mm, -15.787962 mm], radius = 1.700000 mm)
+    }
+    feature body = extrude(profile = sketch.back, distance = 10.000000 mm, mode = new)
+    sketch head_bores on origin.xy {
+        head1 = circle(center = [58.921475 mm, 15.787962 mm], radius = 3.150000 mm)
+        head2 = circle(center = [-58.921475 mm, -15.787962 mm], radius = 3.150000 mm)
+    }
+    feature recess_bolts = extrude(profile = sketch.head_bores, distance = 2.800000 mm, mode = cut)
+    feature backtop = plane.offset(base = origin.xy, distance = 10.000000 mm)
+    sketch inner on plane.backtop {
+        outer = circle(center = [0.000000 mm, 0.000000 mm], radius = 34.000000 mm)
+        inner = circle(center = [0.000000 mm, 0.000000 mm], radius = 24.000000 mm)
+    }
+    feature pole_i = extrude(profile = sketch.inner, distance = 30.000000 mm, mode = add)
+    sketch outer on plane.backtop {
+        outer = circle(center = [0.000000 mm, 0.000000 mm], radius = 55.000000 mm)
+        inner = circle(center = [0.000000 mm, 0.000000 mm], radius = 49.000000 mm)
+    }
+    feature pole_o = extrude(profile = sketch.outer, distance = 30.000000 mm, mode = add)
+    feature poletop = plane.offset(base = origin.xy, distance = 40.000000 mm)
+    sketch stop_seats on plane.poletop {
+        stop1 = circle(center = [26.500000 mm, 45.899346 mm], radius = 1.250000 mm)
+        stop2 = circle(center = [-53.000000 mm, 0.000000 mm], radius = 1.250000 mm)
+        stop3 = circle(center = [26.500000 mm, -45.899346 mm], radius = 1.250000 mm)
+    }
+    feature socket = extrude(profile = sketch.stop_seats, distance = 1.200000 mm, mode = cut, reverse)
+    sketch seat_base on plane.backtop {
+        outer = circle(center = [0.000000 mm, 0.000000 mm], radius = 71.000000 mm)
+        inner = circle(center = [0.000000 mm, 0.000000 mm], radius = 55.000000 mm)
+        mount1 = circle(center = [56.291651 mm, 32.500000 mm], radius = 2.750000 mm)
+        mount2 = circle(center = [0.000000 mm, 65.000000 mm], radius = 2.750000 mm)
+        mount3 = circle(center = [-56.291651 mm, 32.500000 mm], radius = 2.750000 mm)
+        mount4 = circle(center = [-56.291651 mm, -32.500000 mm], radius = 2.750000 mm)
+        mount5 = circle(center = [-0.000000 mm, -65.000000 mm], radius = 2.750000 mm)
+        mount6 = circle(center = [56.291651 mm, -32.500000 mm], radius = 2.750000 mm)
+        vent1 = circle(center = [61.000000 mm, 0.000000 mm], radius = 0.900000 mm)
+        vent2 = circle(center = [30.500000 mm, 52.827550 mm], radius = 0.900000 mm)
+        vent3 = circle(center = [-30.500000 mm, 52.827550 mm], radius = 0.900000 mm)
+        vent4 = circle(center = [-61.000000 mm, 0.000000 mm], radius = 0.900000 mm)
+        vent5 = circle(center = [-30.500000 mm, -52.827550 mm], radius = 0.900000 mm)
+        vent6 = circle(center = [30.500000 mm, -52.827550 mm], radius = 0.900000 mm)
+        retainer1 = circle(center = [58.921475 mm, 15.787962 mm], radius = 1.700000 mm)
+        retainer2 = circle(center = [-58.921475 mm, -15.787962 mm], radius = 1.700000 mm)
+    }
+    feature seats = extrude(profile = sketch.seat_base, distance = 13.880000 mm, mode = add)
+    feature spring_base = plane.offset(base = origin.xy, distance = 23.880000 mm)
+    sketch guide_seats on plane.spring_base {
+        guide1 = circle(center = [58.921475 mm, 15.787962 mm], radius = 4.000000 mm)
+        guide2 = circle(center = [-58.921475 mm, -15.787962 mm], radius = 4.000000 mm)
+    }
+    feature pin_bores = extrude(profile = sketch.guide_seats, distance = 12.000000 mm, mode = cut, reverse)
+    sketch cup0 on plane.spring_base {
+        rim = circle(center = [61.000000 mm, 0.000000 mm], radius = 5.900000 mm)
+        bore = circle(center = [61.000000 mm, 0.000000 mm], radius = 5.200000 mm)
+    }
+    feature seat0 = extrude(profile = sketch.cup0, distance = 3.000000 mm, mode = add)
+    sketch cup1 on plane.spring_base {
+        rim = circle(center = [30.500000 mm, 52.827550 mm], radius = 5.900000 mm)
+        bore = circle(center = [30.500000 mm, 52.827550 mm], radius = 5.200000 mm)
+    }
+    feature seat1 = extrude(profile = sketch.cup1, distance = 3.000000 mm, mode = add)
+    sketch cup2 on plane.spring_base {
+        rim = circle(center = [-30.500000 mm, 52.827550 mm], radius = 5.900000 mm)
+        bore = circle(center = [-30.500000 mm, 52.827550 mm], radius = 5.200000 mm)
+    }
+    feature seat2 = extrude(profile = sketch.cup2, distance = 3.000000 mm, mode = add)
+    sketch cup3 on plane.spring_base {
+        rim = circle(center = [-61.000000 mm, 0.000000 mm], radius = 5.900000 mm)
+        bore = circle(center = [-61.000000 mm, 0.000000 mm], radius = 5.200000 mm)
+    }
+    feature seat3 = extrude(profile = sketch.cup3, distance = 3.000000 mm, mode = add)
+    sketch cup4 on plane.spring_base {
+        rim = circle(center = [-30.500000 mm, -52.827550 mm], radius = 5.900000 mm)
+        bore = circle(center = [-30.500000 mm, -52.827550 mm], radius = 5.200000 mm)
+    }
+    feature seat4 = extrude(profile = sketch.cup4, distance = 3.000000 mm, mode = add)
+    sketch cup5 on plane.spring_base {
+        rim = circle(center = [30.500000 mm, -52.827550 mm], radius = 5.900000 mm)
+        bore = circle(center = [30.500000 mm, -52.827550 mm], radius = 5.200000 mm)
+    }
+    feature seat5 = extrude(profile = sketch.cup5, distance = 3.000000 mm, mode = add)
+    output pot_yoke = { body = feature.body.body }
+}

@@ -1,0 +1,1 @@
+Error: "analysis `edge`: operating point did not converge: source stepping stalled at 99.5430% of the sources (direct Newton, gmin stepping and source stepping all failed; 62 unknowns)"

@@ -1,0 +1,13 @@
+Rigid reversal budget at nominal geometry. All listed angles span both flanks.
+Stage   per-mesh clearance (mm)   local carrier (deg)   joint contribution (deg)
+    1                    0.1000              0.152789                   0.004775
+    2                    0.1000              0.152789                   0.023873
+    3                    0.0640              0.095493                   0.095493
+Interstage hex, 16.00 mm male across flats.
+Coupling  female across flats (mm)   local hex (deg)   joint contribution (deg)
+       1                    16.08          0.999962                   0.031249
+       2                    16.08          0.999962                   0.156244
+Gear teeth at output 0.124141 deg. Couplings at output 0.187493 deg.
+Combined full nominal reversal 0.311634 deg (18.6980 arcmin).
+Equivalent motion at 1 m radius 5.439 mm.
+Excludes input key and output fit, bearing clearance, compliance, friction, temperature and wear.

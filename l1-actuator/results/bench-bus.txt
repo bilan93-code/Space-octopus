@@ -1,0 +1,6 @@
+Chosen total output-referred inertia 115.112 kg*m^2; kinetic energy at 1 rpm 0.6312 J.
+Ideal no-sink DC-link rise, 54 V start, all kinetic energy returned: 63.52 V; indefinite driven load 23.038 W.
+100 ohm passive precharge: I0 0.540 A, initial 29.16 W, 2.467 J nominal worst one pulse, 0.675 s to <1 V mismatch.
+Ideal initial slew 0.000479 V/us; must measure at VDRAIN, TI max 2 V/us.
+Independent 56 V fixture chopper with 47 ohm load: 1.19 A and 66.72 W while on; 54->56 V stores only 0.1241 J.
+Nominal 5 A returning capacity at 42 V: 210 W.

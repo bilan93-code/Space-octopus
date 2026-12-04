@@ -1,0 +1,42 @@
+runmat 0.7
+std 1
+drawing actuator_160_views {
+    format installed = {
+        size = { size = iso, name = A3 },
+        title_block = [
+            { label = "Assembly", source = { source = literal, text = "160:1 joint actuator / bench integration" } },
+            { label = "View", source = { source = literal, text = "Installed assembly and plan view" } },
+            { label = "Drawing", source = { source = literal, text = "L1-JA-160-GA / concept" } },
+            { label = "Sheet", source = { source = sheet_number } }
+        ]
+    }
+    format expanded = {
+        size = { size = iso, name = A3 },
+        title_block = [
+            { label = "Assembly", source = { source = literal, text = "160:1 joint actuator / bench integration" } },
+            { label = "View", source = { source = literal, text = "Axial modules and electronics" } },
+            { label = "Drawing", source = { source = literal, text = "L1-JA-160-GA / concept" } },
+            { label = "Sheet", source = { source = sheet_number } }
+        ]
+    }
+    sheet "1" = { format = installed, scale = [1, 2], projection = third_angle }
+    sheet "2" = { format = expanded, scale = [1, 3], projection = third_angle }
+    view assembled = standard(orientation = isometric, sheet = "1", model = { assembly = actuator_160_sheet_frame }, at = [127, 165], scale = [1, 3], display = visible_lines)
+    view elevation = standard(orientation = top, sheet = "1", model = { assembly = actuator_160_sheet_frame }, at = [311, 171], scale = [1, 3], display = visible_lines)
+    view expanded_iso = standard(orientation = isometric, sheet = "2", model = { assembly = actuator_160_exploded_sheet_frame }, at = [141, 160], scale = [1, 3], display = visible_lines)
+    annotation ia = note(text = "INSTALLED ASSEMBLY   /   1:3", view = assembled, at = [26, 270])
+    annotation ib = note(text = "PLAN VIEW   /   1:3", view = elevation, at = [246, 270])
+    annotation xa = note(text = "EXPLODED ASSEMBLY   /   1:3", view = expanded_iso, at = [26, 270])
+    table interface = notes(rows = [
+        "Base plate 406 x 319 x 10 mm. The common shaft is the assembly Z axis. Dimensions in millimeters.",
+        "Brake material stack Z = 0 to 64.38 mm; motor envelope Z = 83 to 127.39 mm; reducer Z = 150 to 203 mm. Dimensions refer to the material stacks.",
+        "Board outline 137 x 158 mm. The bench MCU and both dump resistors mount beside the controller."
+    ], width = 172, sheet = "1", at = [25, 82])
+    table modules = notes(rows = [
+        "AXIAL ORDER   Rear encoder and magnet, custom spring-applied brake, shaft bearings, TBM2G-11526C motor, 160:1 strain-wave reducer and output flange.",
+        "STATION REFERENCE   Z = 0 is the brake back face. Exploded offsets show module order. Installed positions are on sheet 1.",
+        "JOINT REQUIREMENT   220 N m continuous at standstill and through 1 rpm. The separate parking requirement is unpowered spring holding at the output.",
+        "RATIO STUDY   At 1 rpm output the motor runs at 160 rpm. At assumed static transfer 0.75, 220 N m takes 1.83 N m motor torque and 8.08 A RMS-equivalent. An individual phase can hold 11.43 A DC.",
+        "RELEASE BASIS   Motor internals, reducer interfaces and PCB package bodies are representative. Confirm supplier drawings, load paths and physical torque and thermal results before fabrication."
+    ], width = 121, sheet = "2", at = [273, 247])
+}

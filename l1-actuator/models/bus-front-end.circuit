@@ -1,0 +1,51 @@
+runmat 0.7
+std 1
+
+// Isolated view of actual R6, R7, R8 and C9. Uses ideal source and infinite-load ADC.
+circuit busfront {
+    root = main
+    part "RC0805FR-07100KL" = {
+        category = resistor, prefix = "R", params = { resistance = "100 kohm" },
+        manufacturer = "Yageo", description = "100 kohm 1% thick film resistor", package = "R0805",
+        pins = [
+            { name = A, pad = "1", type = passive },
+            { name = B, pad = "2", type = passive }
+        ]
+    }
+    part "RC0805FR-0710KL" = {
+        category = resistor, prefix = "R", params = { resistance = "10 kohm" },
+        manufacturer = "Yageo", description = "10 kohm 1% thick film resistor", package = "R0805",
+        pins = [
+            { name = A, pad = "1", type = passive },
+            { name = B, pad = "2", type = passive }
+        ]
+    }
+    part "C0805C102J5GACTU" = {
+        category = capacitor, prefix = "C", params = { capacitance = "1 nF" },
+        manufacturer = "KEMET", description = "1 nF / 50 V C0G", package = "C0805",
+        pins = [
+            { name = A, pad = "1", type = passive },
+            { name = B, pad = "2", type = passive }
+        ]
+    }
+    sheet main {
+        component R6 = { part = "RC0805FR-07100KL", value = 100 kohm }
+        component R7 = { part = "RC0805FR-07100KL", value = 100 kohm }
+        component R8 = { part = "RC0805FR-0710KL", value = 10 kohm }
+        component C9 = { part = "C0805C102J5GACTU", value = 1 nF }
+        net VBUS = { power_flag = true }
+        net GND = { power_flag = true }
+        connect = [net.VBUS, R6.A]
+        connect = [net.DIVMID, R6.B, R7.A]
+        connect = [net.ADC_BUS, R7.B, R8.A, C9.A]
+        connect = [net.GND, R8.B, C9.B]
+    }
+    simulation busstep {
+        sheet = main
+        source VS = { p = net.VBUS, pulse = { from = 0 V, to = 54 V, delay = 1 us, rise = 0.1 us, fall = 0.1 us, width = 0.5 ms, period = 1 ms } }
+        analysis step = tran { stop = 0.15 ms, step = 0.25 us }
+        probe = [net.VBUS, net.ADC_BUS]
+        measure settled = { of = step, final = net.ADC_BUS, spec = { min = 2.56 V, max = 2.58 V } }
+        measure rise = { of = step, rise_time = net.ADC_BUS, from = 0 us, to = 100 us, spec = { min = 19 us, max = 23 us } }
+    }
+}

@@ -1,0 +1,1 @@
+462 transactions including 182 valid PWM frames, 268 faults with independent gate inhibit, 160 angular torque cases. Largest committed-carrier plus missing-frame/hardware-inhibit bound 19.6166 A, least sample setup excess 1.4412 us. Three current profiles at 12 and 20kHz, 32-bit wrap and recovery checked.

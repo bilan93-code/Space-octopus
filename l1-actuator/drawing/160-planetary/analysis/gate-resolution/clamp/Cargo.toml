@@ -1,0 +1,21 @@
+[package]
+name = "runmat-clamp-study"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[[bin]]
+name = "runmat-clamp-study"
+path = "study.rs"
+
+[dependencies]
+runmat-circuit = { path = "/workspace/runmat/crates/runmat-circuit", version = "=0.7.2" }
+runmat-circuit-spice = { path = "/workspace/runmat/crates/runmat-circuit-spice", version = "=0.7.2" }
+
+[[bin]]
+name = "runmat-clamp-wave"
+path = "wave.rs"
+
+[[bin]]
+name = "runmat-clamp-pulse"
+path = "pulse.rs"

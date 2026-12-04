@@ -1,0 +1,18 @@
+runmat 0.7
+std 1
+part planetary_output_flange {
+    sketch profile on origin.xy {
+        outer = circle(center = [0.000000 mm, 0.000000 mm], radius = 38.500000 mm)
+        bore = circle(center = [0.000000 mm, 0.000000 mm], radius = 12.500000 mm)
+        drill1 = circle(center = [28.640266 mm, 11.863186 mm], radius = 4.100000 mm)
+        drill2 = circle(center = [11.863186 mm, 28.640266 mm], radius = 4.100000 mm)
+        drill3 = circle(center = [-11.863186 mm, 28.640266 mm], radius = 4.100000 mm)
+        drill4 = circle(center = [-28.640266 mm, 11.863186 mm], radius = 4.100000 mm)
+        drill5 = circle(center = [-28.640266 mm, -11.863186 mm], radius = 4.100000 mm)
+        drill6 = circle(center = [-11.863186 mm, -28.640266 mm], radius = 4.100000 mm)
+        drill7 = circle(center = [11.863186 mm, -28.640266 mm], radius = 4.100000 mm)
+        drill8 = circle(center = [28.640266 mm, -11.863186 mm], radius = 4.100000 mm)
+    }
+    feature body = extrude(profile = sketch.profile, distance = 6.000000 mm, mode = new)
+    output planetary_output_flange = { body = feature.body.body, label = "Output adapter on Ø62 bolt circle", material = "material.titanium", color = "#59758B" }
+}

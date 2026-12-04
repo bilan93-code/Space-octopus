@@ -1,0 +1,11 @@
+{
+  "passed": false,
+  "findings": [
+    {
+      "check": "simulation",
+      "code": "simulation_failed",
+      "severity": "error",
+      "message": "switching: circuit: line 1787: `xu1.xhi.m1`: `xu1.xhi.m1`: MOSFET level 7 is not supported yet (levels 1, 2 and 3 are)"
+    }
+  ]
+}

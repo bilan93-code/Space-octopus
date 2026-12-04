@@ -1,0 +1,24 @@
+runmat 0.7
+std 1
+part winding_former {
+    sketch lower on origin.xy {
+        outer = circle(center = [0.000000 mm, 0.000000 mm], radius = 48.800000 mm)
+        inner = circle(center = [0.000000 mm, 0.000000 mm], radius = 34.200000 mm)
+        lead1 = circle(center = [40.085922 mm, 10.740990 mm], radius = 1.300000 mm)
+        lead2 = circle(center = [-40.085922 mm, -10.740990 mm], radius = 1.300000 mm)
+    }
+    feature body = extrude(profile = sketch.lower, distance = 0.350000 mm, mode = new)
+    feature flange1 = plane.offset(base = origin.xy, distance = 0.350000 mm)
+    sketch inner_wall on plane.flange1 {
+        outer = circle(center = [0.000000 mm, 0.000000 mm], radius = 34.550000 mm)
+        inner = circle(center = [0.000000 mm, 0.000000 mm], radius = 34.200000 mm)
+    }
+    feature barrel = extrude(profile = sketch.inner_wall, distance = 28.500000 mm, mode = add)
+    feature flange2 = plane.offset(base = origin.xy, distance = 28.850000 mm)
+    sketch upper on plane.flange2 {
+        outer = circle(center = [0.000000 mm, 0.000000 mm], radius = 48.800000 mm)
+        inner = circle(center = [0.000000 mm, 0.000000 mm], radius = 34.200000 mm)
+    }
+    feature rim = extrude(profile = sketch.upper, distance = 0.350000 mm, mode = add)
+    output winding_former = { body = feature.body.body }
+}

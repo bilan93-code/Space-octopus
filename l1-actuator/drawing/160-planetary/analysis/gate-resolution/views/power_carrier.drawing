@@ -1,0 +1,25 @@
+runmat 0.7
+std 1
+drawing power_carrier {
+    format layout = {
+        size = { size = iso, name = A2 },
+        title_block = [
+            { label = "Title", source = { source = literal, text = "Rear electronics / power carrier" } },
+            { label = "Drawing number", source = { source = literal, text = "L1-PC-75 / A" } },
+            { label = "Status", source = { source = literal, text = "Prototype packaging review" } },
+            { label = "Sheet", source = { source = sheet_number } }
+        ]
+    }
+    sheet "1" = { format = layout, scale = [1,1], projection = third_angle }
+    view face = standard(orientation=top, sheet="1", model={assembly=power_tiles,from="../carrier-power/mechanical/power_tiles.assembly"}, at=[151,240], scale=[1,1], display=visible_lines)
+    view iso = standard(orientation=isometric, sheet="1", model={assembly=power_tiles,from="../carrier-power/mechanical/power_tiles.assembly"}, at=[431,282], scale=[1,1], display=visible_lines)
+    view edge = standard(orientation=front, sheet="1", model={assembly=power_tiles,from="../carrier-power/mechanical/power_tiles.assembly"}, at=[431,116], scale=[1,1], display=visible_lines)
+    annotation a = note(text="COMPONENT FACE", view=face, at=[39,370])
+    annotation b = note(text="AXONOMETRIC", view=iso, at=[325,370])
+    annotation c = note(text="EDGE VIEW", view=edge, at=[325,169])
+    table scope = notes(rows=[
+        "138 mm diameter carrier. Six populated gate-driver cards serve the three motor phases.",
+        "Power components shown include the six MOSFET bodies, shunts, DC-link capacitors and board terminals.",
+        "Component bodies and gate/source pickups are placement envelopes. Motor, cold plate, harness and enclosure are outside this view."
+    ], width=215, sheet="1", at=[40,139])
+}

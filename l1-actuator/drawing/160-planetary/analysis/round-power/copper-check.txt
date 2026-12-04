@@ -1,0 +1,7 @@
+Native motor power subset: 99 track segments (632.49 total mm), 67 vias, 7 pours. Outer/inner sheets at 85C and 90% finished nominal copper: 0.34357/0.68715 mOhm/sq.
+Entry to CB1/CB2/CB3 positive back-trace section lengths = 42.46 / 40.31 / 34.44 mm (4mm wide), cumulative resistances 3.647 / 7.110 / 10.068 mOhm; plane in parallel.
+Upper FET Q1/Q3/Q5 positive supply explicit back-copper resistances = 3.417 / 10.906 / 6.586 mOhm, excluding parallel In2 sheet and contacts.
+High source->U/V/W terminal 2.672 / 3.167 / 7.082 mOhm. Low drain->U/V/W terminal 3.010 / 3.505 / 6.193 mOhm. Low source->shunt 0.641 / 0.914 / 0.914 mOhm.
+One 0.35mm/20um plated barrel full thickness resistance 1.6759 mOhm; eight ideal parallel 0.2095 mOhm, J at 20A 107.54 A/mm2. One layer 1.55mm x 63um neck J at 11.432/20A 117.1 / 204.8 A/mm2.
+Command upper FET endpoint-to-terminal phase branch drops at 11.432A: 30.5 / 36.2 / 81.0 mV.
+Phase links only, all 3 at 220Nm: DC 50%-duty vector loss 0.604..1.071 W by rotor angle (0.837W mean); low-source/shunt links add 0.072..0.090 W. Leads, shunt element, plane and terminal contact excluded.

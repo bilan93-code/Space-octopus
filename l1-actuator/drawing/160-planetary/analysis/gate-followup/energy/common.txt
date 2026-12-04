@@ -1,0 +1,4 @@
+Common-feedback all-angle: 12000 Hz eta 0.75 interval center 10 row 290, certified 1.3605036 release 1.3332935.
+Common-feedback all-angle: 12000 Hz eta 0.65 interval center 10 row 290, certified 1.0285410 release 1.0079702.
+Common-feedback all-angle: 20000 Hz eta 0.75 interval center 10 row 290, certified 0.8545234 release 0.8374329.
+Common-feedback all-angle: 20000 Hz eta 0.65 interval center 10 row 290, certified 0.6495616 release 0.6365704.

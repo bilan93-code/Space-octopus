@@ -1,0 +1,7 @@
+runmat 0.7
+std 1
+part pc_cap {sketch s on origin.xy { outside=circle(center=[0 mm,0 mm],radius=8.25 mm)
+}
+feature b=extrude(profile=sketch.s,distance=42.000 mm,mode=new)
+output pc_cap={body=feature.b.body,color="#657581"}
+}

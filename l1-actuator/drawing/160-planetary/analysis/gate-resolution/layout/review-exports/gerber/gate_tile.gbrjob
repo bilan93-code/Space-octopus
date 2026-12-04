@@ -1,0 +1,143 @@
+{
+  "DesignRules": [
+    {
+      "Layers": "All",
+      "MinLineWidth": 0.18,
+      "PadToPad": 0.19999999999999998,
+      "PadToTrack": 0.19999999999999998,
+      "TrackToTrack": 0.19999999999999998
+    }
+  ],
+  "FilesAttributes": [
+    {
+      "FileFunction": "Paste,Top",
+      "FilePolarity": "Positive",
+      "Path": "gate_tile-F_Paste.gbr"
+    },
+    {
+      "FileFunction": "Legend,Top",
+      "FilePolarity": "Positive",
+      "Path": "gate_tile-F_Silkscreen.gbr"
+    },
+    {
+      "FileFunction": "Soldermask,Top",
+      "FilePolarity": "Negative",
+      "Path": "gate_tile-F_Mask.gbr"
+    },
+    {
+      "FileFunction": "Copper,L1,Top",
+      "FilePolarity": "Positive",
+      "Path": "gate_tile-F_Cu.gbr"
+    },
+    {
+      "FileFunction": "Copper,L2,Inr",
+      "FilePolarity": "Positive",
+      "Path": "gate_tile-In1_Cu.gbr"
+    },
+    {
+      "FileFunction": "Copper,L3,Inr",
+      "FilePolarity": "Positive",
+      "Path": "gate_tile-In2_Cu.gbr"
+    },
+    {
+      "FileFunction": "Copper,L4,Bot",
+      "FilePolarity": "Positive",
+      "Path": "gate_tile-B_Cu.gbr"
+    },
+    {
+      "FileFunction": "Soldermask,Bot",
+      "FilePolarity": "Negative",
+      "Path": "gate_tile-B_Mask.gbr"
+    },
+    {
+      "FileFunction": "Legend,Bot",
+      "FilePolarity": "Positive",
+      "Path": "gate_tile-B_Silkscreen.gbr"
+    },
+    {
+      "FileFunction": "Paste,Bot",
+      "FilePolarity": "Positive",
+      "Path": "gate_tile-B_Paste.gbr"
+    },
+    {
+      "FileFunction": "Profile,NP",
+      "FilePolarity": "Positive",
+      "Path": "gate_tile-Edge_Cuts.gbr"
+    },
+    {
+      "FileFunction": "Plated,1,4,PTH",
+      "FilePolarity": "Positive",
+      "Path": "../drill/gate_tile-PTH-1-4.drl"
+    }
+  ],
+  "GeneralSpecs": {
+    "BoardThickness": 0.84,
+    "Finish": "ENIG",
+    "LayerNumber": 4,
+    "ProjectId": {
+      "GUID": "d1606021-64b9-8ede-9427-e8240373cb86",
+      "Name": "gate_tile",
+      "Revision": "GATE-TILE-75R-C8"
+    },
+    "Size": {
+      "X": 14.5,
+      "Y": 28.4
+    }
+  },
+  "Header": {
+    "GenerationSoftware": {
+      "Application": "runmat-circuit",
+      "Vendor": "RunMat",
+      "Version": "0.7.2"
+    }
+  },
+  "MaterialStackup": [
+    {
+      "Name": "F.Cu",
+      "Thickness": 0.034999999999999996,
+      "Type": "Copper"
+    },
+    {
+      "DielectricConstant": 4.3,
+      "LossTangent": 0.02,
+      "Material": "FR-4",
+      "Name": "d1",
+      "Notes": "Core",
+      "Thickness": 0.16,
+      "Type": "Dielectric"
+    },
+    {
+      "Name": "In1.Cu",
+      "Thickness": 0.034999999999999996,
+      "Type": "Copper"
+    },
+    {
+      "DielectricConstant": 4.3,
+      "LossTangent": 0.02,
+      "Material": "FR-4",
+      "Name": "d2",
+      "Notes": "Core",
+      "Thickness": 0.38,
+      "Type": "Dielectric"
+    },
+    {
+      "Name": "In2.Cu",
+      "Thickness": 0.034999999999999996,
+      "Type": "Copper"
+    },
+    {
+      "DielectricConstant": 4.3,
+      "LossTangent": 0.02,
+      "Material": "FR-4",
+      "Name": "d3",
+      "Notes": "Core",
+      "Thickness": 0.16,
+      "Type": "Dielectric"
+    },
+    {
+      "Name": "B.Cu",
+      "Thickness": 0.034999999999999996,
+      "Type": "Copper"
+    }
+  ]
+}

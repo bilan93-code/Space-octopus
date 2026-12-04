@@ -1,0 +1,17 @@
+160:1 | 1 rpm | 119.0880 kg m^2 output referred | 0.65297 J | overhauling 23.038 W.
+C 1128.0 uF, full kinetic return from 54 V -> 63.826 V. 54 to 56 V takes 5.386 ms at 220 Nm continuously driving.
+C 902.4 uF, full kinetic return from 54 V -> 66.054 V. 54 to 56 V takes 4.309 ms at 220 Nm continuously driving.
+Precharge 100 ohm +/-5% at 54 V: 0.568 A, 30.69 W initial max, 2.467 J capacitor energy, 0.748 s to 1 V mismatch.
+Additional 1.410 mA constant per can: 0.894 s to 1 V mismatch; measure startup leakage and close from measured bus differential.
+Installed DC paths 26250 ohm nominal; maximum modeled decay 54 to 5 V 106.74 s. One open bleed resistor leaves divider-only 854.0 s.
+External dump at 55.5 V, 49.35 ohm: 62.42 W. Full uniform kinetic return plus continuous load requires stop >=16.58 ms with no capacitor credit.
+10 ms uniform energy release, aged bank, 0.1 ms dump delay: pre-switch peak 56.673 V from 56.5 V.
+10 ms uniform energy release, aged bank, 1.0 ms dump delay: pre-switch peak 58.207 V from 56.5 V.
+10 ms uniform energy release, aged bank, 5.0 ms dump delay: pre-switch peak 64.584 V from 56.5 V.
+Mode 1 (hold/move/12 Arms stress), 8.0835 Arms phase, 1.7543 Arms bank, 0.7017 A at 40% share, 0.8771 A at 50%, 5.97 mV capacitive p-p, max share at 2.2 A 125.4%.
+Mode 2 (hold/move/12 Arms stress), 7.2992 Arms phase, 3.2061 Arms bank, 1.2824 A at 40% share, 1.6030 A at 50%, 22.28 mV capacitive p-p, max share at 2.2 A 68.6%.
+Mode 3 (hold/move/12 Arms stress), 12.0000 Arms phase, 5.5246 Arms bank, 2.2099 A at 40% share, 2.7623 A at 50%, 40.63 mV capacitive p-p, max share at 2.2 A 39.8%.
+Network trial 1: bulk-only 20 kHz max branch fraction 0.333; single-frequency stress projection 1.842 Arms at 12 Arms command; terminal |Z| maximum 0.290 ohm at 891.3 kHz over 10 kHz..10 MHz.
+Network trial 2: bulk-only 20 kHz max branch fraction 0.487; single-frequency stress projection 2.690 Arms at 12 Arms command; terminal |Z| maximum 0.303 ohm at 912.0 kHz over 10 kHz..10 MHz.
+Network trial 3: bulk-only 20 kHz max branch fraction 0.433; single-frequency stress projection 2.390 Arms at 12 Arms command; terminal |Z| maximum 0.195 ohm at 10000.0 kHz over 10 kHz..10 MHz.
+Measurements required: individual capacitor current spectrum, terminal impedance, stop-power waveform, dump latency and available sink, including cable/fixture and temperature.

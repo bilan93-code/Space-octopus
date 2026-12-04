@@ -1,0 +1,12 @@
+runmat 0.7
+std 1
+part qfn {
+    sketch plan on origin.xy {
+        outline_1 = line(start = [-3.00000 mm, -3.00000 mm], end = [3.00000 mm, -3.00000 mm])
+        outline_2 = line(start = [3.00000 mm, -3.00000 mm], end = [3.00000 mm, 3.00000 mm])
+        outline_3 = line(start = [3.00000 mm, 3.00000 mm], end = [-3.00000 mm, 3.00000 mm])
+        outline_4 = line(start = [-3.00000 mm, 3.00000 mm], end = [-3.00000 mm, -3.00000 mm])
+    }
+    feature body = extrude(profile = sketch.plan, distance = 0.800000 mm, mode = new)
+    output qfn = { body = feature.body.body, color = "#242D36" }
+}

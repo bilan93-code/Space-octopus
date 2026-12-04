@@ -1,0 +1,5 @@
+8192/8192 logical conditions match independent arithmetic truth oracle; 37/64 command words have a pair collision.
+High-side threshold to KILL target: 10+27+25+10+10+15=97ns. Pair collision to KILL target: 3x10 +3x10+10+10+15=95ns.
+Open JCMD asserts all inputs high. Low default PWM with 10 kOhm driver shunt and 100 kOhm detector pullup: 0.300V at 3.3V.
+Raw arm filter nominal 10kohm x 1uF on rising, 20kohm x 1uF after physical button release. 3.3V POR CT=100nF nominal delay 571.9ms.
+32768 extended release-witness cases passed. A held button across a fault cannot rearm while its debounce voltage is changing.

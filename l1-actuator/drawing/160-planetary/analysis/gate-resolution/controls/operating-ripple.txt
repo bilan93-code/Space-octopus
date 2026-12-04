@@ -1,0 +1,13 @@
+12kHz 1 rpm 11.053 A input pk, 0.7656 A phase pp upper at matched low-modulation PWM, max spread 0.12952.
+12kHz 1 rpm 12.922 A input pk, 0.7920 A phase pp upper at matched low-modulation PWM, max spread 0.13447.
+12kHz 0 rpm 12.118 A input pk, 0.1875 A phase pp upper at matched low-modulation PWM, max spread 0.02954.
+12kHz 0 rpm 13.897 A input pk, 0.2144 A phase pp upper at matched low-modulation PWM, max spread 0.03387.
+12kHz 1 rpm 11.409 A input pk, 0.7706 A phase pp upper at matched low-modulation PWM, max spread 0.13046.
+12kHz 1 rpm 13.270 A input pk, 0.7968 A phase pp upper at matched low-modulation PWM, max spread 0.13539.
+12kHz 0 rpm 12.469 A input pk, 0.1928 A phase pp upper at matched low-modulation PWM, max spread 0.03039.
+12kHz 0 rpm 14.241 A input pk, 0.2196 A phase pp upper at matched low-modulation PWM, max spread 0.03471.
+20kHz 1 rpm 11.053 A input pk, 0.4594 A phase pp upper at matched low-modulation PWM, max spread 0.12952.
+20kHz 1 rpm 12.922 A input pk, 0.4752 A phase pp upper at matched low-modulation PWM, max spread 0.13447.
+20kHz 0 rpm 12.118 A input pk, 0.1125 A phase pp upper at matched low-modulation PWM, max spread 0.02954.
+20kHz 0 rpm 13.897 A input pk, 0.1286 A phase pp upper at matched low-modulation PWM, max spread 0.03387.
+Independent 0.50us error on each of the six physical pole edges adds at most 0.4615 A to one-carrier peak-to-peak phase excursion. Calibrate each effective pole time and measure crossover and actual ripple.

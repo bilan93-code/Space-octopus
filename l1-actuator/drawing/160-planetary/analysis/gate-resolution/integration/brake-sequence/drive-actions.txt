@@ -1,0 +1,1 @@
+Issued a stationary signed hold on 4 running-state hold-only events; 11 externally supported events had zero motor command.

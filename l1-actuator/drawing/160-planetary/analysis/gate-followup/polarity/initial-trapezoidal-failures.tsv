@@ -1,0 +1,13 @@
+runs/drv8353_high_adverse_050/cell.circuit	switching: analysis `edge`: transient time step too small at t = 1.639757369227772e-5 s
+runs/drv8353_high_adverse_100/cell.circuit	switching: analysis `edge`: transient time step too small at t = 1.851492907013264e-5 s
+runs/drv8353_high_adverse_200/cell.circuit	switching: analysis `edge`: transient time step too small at t = 2.1438722864598688e-5 s
+runs/drv8353_high_pulse_050/cell.circuit	switching: analysis `edge`: transient time step too small at t = 9.192721339772654e-6 s
+runs/drv8353_high_pulse_100/cell.circuit	switching: analysis `edge`: transient time step too small at t = 1.2764130613107512e-5 s
+runs/drv8353_high_pulse_200/cell.circuit	switching: analysis `edge`: transient time step too small at t = 1.1300814973101837e-5 s
+runs/ucc21520_high_adverse_050/cell.circuit	switching: analysis `edge`: transient time step too small at t = 1.2267493376515618e-5 s
+runs/ucc21520_high_adverse_100/cell.circuit	switching: analysis `edge`: transient time step too small at t = 1.5245139476350617e-5 s
+runs/ucc21520_high_adverse_200/cell.circuit	switching: analysis `edge`: transient time step too small at t = 1.6468178694341146e-5 s
+runs/ucc21520_high_pulse_050/cell.circuit	switching: analysis `edge`: transient time step too small at t = 1.2820390080827248e-5 s
+runs/ucc21520_high_pulse_100/cell.circuit	switching: analysis `edge`: transient time step too small at t = 1.4332785696044356e-5 s
+runs/ucc21520_low_adverse_050/cell.circuit	switching: analysis `edge`: transient time step too small at t = 7.089262310114016e-7 s
+runs/ucc21520_low_adverse_100/cell.circuit	switching: analysis `edge`: transient time step too small at t = 7.213291803149587e-7 s

@@ -1,0 +1,52 @@
+runmat 0.7
+std 1
+
+// Component-specific manufacturer land patterns shared with the verified motor inverter.
+footprint TO220_IRLB4030 = {
+    pads = [
+        { number = "1", shape = rect, size = [1.9500, 2.6000], at = [-2.5400, 0.0000], layers = through, drill = 1.4 },
+        { number = "2", shape = oval, size = [1.9500, 2.6000], at = [0.0000, 0.0000], layers = through, drill = 1.4 },
+        { number = "3", shape = oval, size = [1.9500, 2.6000], at = [2.5400, 0.0000], layers = through, drill = 1.4 }
+    ],
+    courtyard = rect([-5.6500, -2.4500], [5.6500, 3.3000]),
+    silk = [circle([-4.6000, -1.6000], 0.13, fill = true)],
+    fab = [rect([-5.3350, -1.9100], [5.3350, 2.9200])],
+    body = { height = 20.7000, size = [10.6700, 4.8300] }
+}
+
+footprint WSLP2512_10M = {
+    pads = [
+        { number = "1", shape = rect, size = [1.6500, 3.6800], at = [-2.8550, 0.0000], layers = smd },
+        { number = "2", shape = rect, size = [1.6500, 3.6800], at = [2.8550, 0.0000], layers = smd }
+    ],
+    courtyard = rect([-3.9400, -2.1000], [3.9400, 2.1000]),
+    fab = [rect([-3.1750, -1.5900], [3.1750, 1.5900])],
+    body = { height = 0.8900, size = [6.3500, 3.1800] }
+}
+
+footprint REDCUBE7460307 = {
+    pads = [
+        { number = "1", shape = circle, size = [2.2000, 2.2000], at = [-3.8100, 3.8100], layers = through, drill = 1.475 },
+        { number = "2", shape = circle, size = [2.2000, 2.2000], at = [-1.2700, 3.8100], layers = through, drill = 1.475 },
+        { number = "3", shape = circle, size = [2.2000, 2.2000], at = [1.2700, 3.8100], layers = through, drill = 1.475 },
+        { number = "4", shape = circle, size = [2.2000, 2.2000], at = [3.8100, 3.8100], layers = through, drill = 1.475 },
+        { number = "5", shape = circle, size = [2.2000, 2.2000], at = [-3.8100, -3.8100], layers = through, drill = 1.475 },
+        { number = "6", shape = circle, size = [2.2000, 2.2000], at = [-1.2700, -3.8100], layers = through, drill = 1.475 },
+        { number = "7", shape = circle, size = [2.2000, 2.2000], at = [1.2700, -3.8100], layers = through, drill = 1.475 },
+        { number = "8", shape = circle, size = [2.2000, 2.2000], at = [3.8100, -3.8100], layers = through, drill = 1.475 }
+    ],
+    courtyard = rect([-7.5500, -7.5500], [7.5500, 7.5500]),
+    fab = [rect([-4.5000, -4.5000], [4.5000, 4.5000])],
+    body = { height = 10.5000, size = [9.0000, 9.0000] }
+}
+
+footprint RADIAL16_P7_5 = {
+    pads = [
+        { number = "1", shape = rect, size = [2.4000, 2.4000], at = [-3.7500, 0.0000], layers = through, drill = 1.1 },
+        { number = "2", shape = circle, size = [2.4000, 2.4000], at = [3.7500, 0.0000], layers = through, drill = 1.1 }
+    ],
+    courtyard = circle([0, 0], 8.55),
+    silk = [circle([-5.8, 2.5], 0.15, fill = true)],
+    fab = [circle([0, 0], 8)],
+    body = { height = 42, size = [16.5, 16.5] }
+}

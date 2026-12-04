@@ -1,0 +1,12 @@
+runmat 0.7
+std 1
+part rail {
+    sketch plan on origin.xy {
+        plan_1 = line(start = [-11.35000 mm, 3.52000 mm], end = [11.35000 mm, 3.52000 mm])
+        plan_2 = line(start = [11.35000 mm, 3.52000 mm], end = [11.35000 mm, 10.00000 mm])
+        plan_3 = line(start = [11.35000 mm, 10.00000 mm], end = [-11.35000 mm, 10.00000 mm])
+        plan_4 = line(start = [-11.35000 mm, 10.00000 mm], end = [-11.35000 mm, 3.52000 mm])
+    }
+    feature body = extrude(profile = sketch.plan, distance = 11.500000 mm, mode = new)
+    output rail = { body = feature.body.body, color = "#A5B5B8" }
+}

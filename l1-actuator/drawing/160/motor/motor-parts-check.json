@@ -1,0 +1,200 @@
+[
+  {
+    "counts": {
+      "bodies": 1,
+      "features": 4,
+      "published": 0,
+      "regions": 0
+    },
+    "diagnostics": [],
+    "errors": 0,
+    "features": [
+      {
+        "id": "ring",
+        "kind": "sketch",
+        "status": "regenerated"
+      },
+      {
+        "id": "body",
+        "kind": "extrude",
+        "status": "regenerated"
+      },
+      {
+        "id": "edge_reliefs",
+        "kind": "sketch",
+        "status": "regenerated"
+      },
+      {
+        "id": "edges",
+        "kind": "extrude",
+        "status": "regenerated"
+      }
+    ],
+    "fileState": "written",
+    "kind": "part",
+    "ok": true,
+    "path": "/workspace/l1-actuator/drawing/160/motor/tbm_field_band.part",
+    "summary": "/workspace/l1-actuator/drawing/160/motor/tbm_field_band.part: 0 error(s), 0 warning(s); 1 bodies, 4 features",
+    "warnings": 0
+  },
+  {
+    "counts": {
+      "bodies": 1,
+      "features": 4,
+      "published": 0,
+      "regions": 0
+    },
+    "diagnostics": [],
+    "errors": 0,
+    "features": [
+      {
+        "id": "ring",
+        "kind": "sketch",
+        "status": "regenerated"
+      },
+      {
+        "id": "body",
+        "kind": "extrude",
+        "status": "regenerated"
+      },
+      {
+        "id": "edge_reliefs",
+        "kind": "sketch",
+        "status": "regenerated"
+      },
+      {
+        "id": "edges",
+        "kind": "extrude",
+        "status": "regenerated"
+      }
+    ],
+    "fileState": "written",
+    "kind": "part",
+    "ok": true,
+    "path": "/workspace/l1-actuator/drawing/160/motor/tbm_front_end_turns.part",
+    "summary": "/workspace/l1-actuator/drawing/160/motor/tbm_front_end_turns.part: 0 error(s), 0 warning(s); 1 bodies, 4 features",
+    "warnings": 0
+  },
+  {
+    "counts": {
+      "bodies": 1,
+      "features": 2,
+      "published": 0,
+      "regions": 0
+    },
+    "diagnostics": [],
+    "errors": 0,
+    "features": [
+      {
+        "id": "ring",
+        "kind": "sketch",
+        "status": "regenerated"
+      },
+      {
+        "id": "body",
+        "kind": "extrude",
+        "status": "regenerated"
+      }
+    ],
+    "fileState": "written",
+    "kind": "part",
+    "ok": true,
+    "path": "/workspace/l1-actuator/drawing/160/motor/tbm_lead_board.part",
+    "summary": "/workspace/l1-actuator/drawing/160/motor/tbm_lead_board.part: 0 error(s), 0 warning(s); 1 bodies, 2 features",
+    "warnings": 0
+  },
+  {
+    "counts": {
+      "bodies": 1,
+      "features": 4,
+      "published": 0,
+      "regions": 0
+    },
+    "diagnostics": [],
+    "errors": 0,
+    "features": [
+      {
+        "id": "ring",
+        "kind": "sketch",
+        "status": "regenerated"
+      },
+      {
+        "id": "body",
+        "kind": "extrude",
+        "status": "regenerated"
+      },
+      {
+        "id": "edge_reliefs",
+        "kind": "sketch",
+        "status": "regenerated"
+      },
+      {
+        "id": "edges",
+        "kind": "extrude",
+        "status": "regenerated"
+      }
+    ],
+    "fileState": "written",
+    "kind": "part",
+    "ok": true,
+    "path": "/workspace/l1-actuator/drawing/160/motor/tbm_rear_end_turns.part",
+    "summary": "/workspace/l1-actuator/drawing/160/motor/tbm_rear_end_turns.part: 0 error(s), 0 warning(s); 1 bodies, 4 features",
+    "warnings": 0
+  },
+  {
+    "counts": {
+      "bodies": 1,
+      "features": 2,
+      "published": 0,
+      "regions": 0
+    },
+    "diagnostics": [],
+    "errors": 0,
+    "features": [
+      {
+        "id": "ring",
+        "kind": "sketch",
+        "status": "regenerated"
+      },
+      {
+        "id": "body",
+        "kind": "extrude",
+        "status": "regenerated"
+      }
+    ],
+    "fileState": "written",
+    "kind": "part",
+    "ok": true,
+    "path": "/workspace/l1-actuator/drawing/160/motor/tbm_rotor_yoke.part",
+    "summary": "/workspace/l1-actuator/drawing/160/motor/tbm_rotor_yoke.part: 0 error(s), 0 warning(s); 1 bodies, 2 features",
+    "warnings": 0
+  },
+  {
+    "counts": {
+      "bodies": 1,
+      "features": 2,
+      "published": 0,
+      "regions": 0
+    },
+    "diagnostics": [],
+    "errors": 0,
+    "features": [
+      {
+        "id": "ring",
+        "kind": "sketch",
+        "status": "regenerated"
+      },
+      {
+        "id": "body",
+        "kind": "extrude",
+        "status": "regenerated"
+      }
+    ],
+    "fileState": "written",
+    "kind": "part",
+    "ok": true,
+    "path": "/workspace/l1-actuator/drawing/160/motor/tbm_stator_stack.part",
+    "summary": "/workspace/l1-actuator/drawing/160/motor/tbm_stator_stack.part: 0 error(s), 0 warning(s); 1 bodies, 2 features",
+    "warnings": 0
+  }
+]

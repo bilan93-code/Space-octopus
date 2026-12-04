@@ -1,0 +1,12 @@
+runmat 0.7
+std 1
+part fet_pin {
+    sketch plan on origin.xy {
+        outline_1 = line(start = [-0.40000 mm, -0.25000 mm], end = [0.40000 mm, -0.25000 mm])
+        outline_2 = line(start = [0.40000 mm, -0.25000 mm], end = [0.40000 mm, 0.25000 mm])
+        outline_3 = line(start = [0.40000 mm, 0.25000 mm], end = [-0.40000 mm, 0.25000 mm])
+        outline_4 = line(start = [-0.40000 mm, 0.25000 mm], end = [-0.40000 mm, -0.25000 mm])
+    }
+    feature body = extrude(profile = sketch.plan, distance = 3.800000 mm, mode = new)
+    output fet_pin = { body = feature.body.body, color = "#BAC6CC" }
+}

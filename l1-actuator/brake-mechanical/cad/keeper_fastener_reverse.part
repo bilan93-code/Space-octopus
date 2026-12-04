@@ -1,0 +1,14 @@
+runmat 0.7
+std 1
+part keeper_fastener_reverse {
+    sketch head on origin.xy {
+        headrim = circle(center = [0.000000 mm, 0.000000 mm], radius = 1.800000 mm)
+    }
+    feature body = extrude(profile = sketch.head, distance = 0.500000 mm, mode = new)
+    feature headtop = plane.offset(base = origin.xy, distance = 0.500000 mm)
+    sketch stem on plane.headtop {
+        shaft = circle(center = [0.000000 mm, 0.000000 mm], radius = 0.790000 mm)
+    }
+    feature shaft = extrude(profile = sketch.stem, distance = 4.450000 mm, mode = add)
+    output keeper_fastener_reverse = { body = feature.body.body }
+}

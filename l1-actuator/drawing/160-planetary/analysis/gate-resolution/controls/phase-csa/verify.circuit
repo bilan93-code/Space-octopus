@@ -1,0 +1,40 @@
+runmat 0.7
+std 1
+circuit sense_test {
+ root = main
+ part "MODEL" = {
+ category = ic, package = "SOIC8", prefix = "U",
+ spice = { library = "channel.lib", model = csa, nodes = [P,N,REF,RAW,ADC,R] },
+ pins = [{name=P,pad="1",type=passive},{name=N,pad="2",type=passive},{name=REF,pad="3",type=passive},{name=RAW,pad="4",type=passive},{name=ADC,pad="5",type=passive},{name=R,pad="6",type=passive}]
+ }
+ sheet main {
+ component U1 = {part="MODEL"}
+ port P: passive
+ port N: passive
+ port REF: passive
+ port RAW: passive
+ port ADC: passive
+ net GND={power_flag=true}
+ connect=[net.P,port.P,U1.P]
+ connect=[net.N,port.N,U1.N]
+ connect=[net.REF,port.REF,U1.REF]
+ connect=[net.RAW,port.RAW,U1.RAW]
+ connect=[net.ADC,port.ADC,U1.ADC]
+ connect=[net.GND,U1.R]
+ }
+ simulation dc_pwm {
+ sheet=main
+ source MID={p=net.REF,dc=1.65 V}
+ source KELVIN_N={p=net.N,dc=-0.05 V}
+ source KELVIN_P={p=net.P,n=net.N,pulse={from=-0.2 V,to=0.2 V,delay=2 us,rise=10 ns,fall=10 ns,width=10 us,period=30 us}}
+ source SAMPLE={p=net.ADC,n=net.GND,current=true,pulse={from=0 A,to=5.28 mA,delay=6 us,rise=1 ns,fall=1 ns,width=4 ns,period=30 us}}
+ analysis transient=tran {stop=16 us,step=2 ns,max_step=2 ns}
+ probe=[net.RAW,net.ADC]
+ measure negative={of=transient,value=net.ADC,at=1.5 us,spec={min=0.647 V,max=0.653 V}}
+ measure positive={of=transient,value=net.ADC,at=5 us,spec={min=2.647 V,max=2.653 V}}
+ measure rising_settled={of=transient,value=net.ADC,at=3.0 us,spec={min=2.647 V,max=2.653 V}}
+ measure falling_settled={of=transient,value=net.ADC,at=13.0 us,spec={min=0.647 V,max=0.653 V}}
+ measure kick_min={of=transient,min=net.ADC,from=6 us,to=6.1 us}
+ measure kick_recovered={of=transient,value=net.ADC,at=6.5 us,spec={min=2.649 V,max=2.651 V}}
+ }
+}

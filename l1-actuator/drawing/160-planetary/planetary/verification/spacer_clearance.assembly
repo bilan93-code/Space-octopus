@@ -1,0 +1,12 @@
+runmat 0.7
+std 1
+assembly spacer_clearance {
+    use part interstage_12 from ".." as sleeve1
+    use part assembly_contents_1 as first_occupied_sweep
+    use part interstage_23 from ".." as sleeve2 {
+        placement = { placement = offset, offset = { translation = [0 mm, 0 mm, 33 mm] } }
+    }
+    use part assembly_contents_2 as second_occupied_sweep {
+        placement = { placement = offset, offset = { translation = [0 mm, 0 mm, 33 mm] } }
+    }
+}

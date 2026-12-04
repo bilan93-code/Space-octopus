@@ -1,0 +1,4 @@
+12000 Hz eta 0.75 crest 11.4318 A: reference hard pair 346.6339 uJ, raw hard cap 462.1647 uJ, delta 115.5308 uJ, 33.3294 percent of reference.
+12000 Hz eta 0.65 crest 13.1905 A: reference hard pair 401.5047 uJ, raw hard cap 404.7048 uJ, delta 3.2001 uJ, 0.7970 percent of reference.
+20000 Hz eta 0.75 crest 11.4318 A: reference hard pair 346.6339 uJ, raw hard cap 290.2826 uJ, delta -56.3513 uJ, -16.2567 percent of reference.
+20000 Hz eta 0.65 crest 13.1905 A: reference hard pair 401.5047 uJ, raw hard cap 255.5860 uJ, delta -145.9187 uJ, -36.3430 percent of reference.

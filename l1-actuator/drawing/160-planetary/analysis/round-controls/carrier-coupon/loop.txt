@@ -1,0 +1,7 @@
+freq_kHz delay_carriers modeled_corner_count crossover_Hz_range phase_margin_min_deg peak_A overshoot_A settled_error_A total_peak_A_incl_generic_half_ripple
+10 1 16 412.6..621.5 55.68 13.22417 0.03367 0.00000 18.9934, max required voltage 0.824 V
+10 2 16 412.6..621.5 33.31 13.23847 0.04797 0.00000 19.0077, max required voltage 0.825 V
+12 1 16 413.0..622.0 61.26 13.22262 0.03212 0.00000 18.0303, max required voltage 0.823 V
+12 2 16 413.0..622.0 42.60 13.23119 0.04072 0.00000 18.0389, max required voltage 0.824 V
+20 1 16 414.3..622.9 72.44 13.22068 0.03018 0.00000 16.1053, max required voltage 0.823 V
+20 2 16 414.3..622.9 61.23 13.22240 0.03190 0.00000 16.1070, max required voltage 0.823 V

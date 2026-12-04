@@ -1,0 +1,15 @@
+[
+  {
+    "path": "/workspace/l1-actuator/drawing/160-planetary/analysis/round-power/coupon-hardware/pulse_coupon.circuit",
+    "passed": true,
+    "errors": 0,
+    "warnings": 0,
+    "findings": [],
+    "measurements": [],
+    "ran": [
+      "compile",
+      "erc",
+      "review"
+    ]
+  }
+]

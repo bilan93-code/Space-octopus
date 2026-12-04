@@ -1,0 +1,10 @@
+runmat 0.7
+std 1
+part output_spindle {
+    sketch profile on origin.xy {
+        outer = circle(center = [0.000000 mm, 0.000000 mm], radius = 22.000000 mm)
+        bore = circle(center = [0.000000 mm, 0.000000 mm], radius = 13.500000 mm)
+    }
+    feature body = extrude(profile = sketch.profile, distance = 23.500000 mm, mode = new)
+    output output_spindle = { body = feature.body.body, label = "Hollow output spindle envelope", material = "material.titanium", color = "#566E83" }
+}

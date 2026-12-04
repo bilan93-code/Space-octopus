@@ -1,0 +1,14 @@
+runmat 0.7
+std 1
+part mount_screw_envelope {
+    sketch stem on origin.xy {
+        shank = circle(center = [0.000000 mm, 0.000000 mm], radius = 2.450000 mm)
+    }
+    feature body = extrude(profile = sketch.stem, distance = 75.000000 mm, mode = new)
+    feature capbase = plane.offset(base = origin.xy, distance = 75.000000 mm)
+    sketch head on plane.capbase {
+        cap = circle(center = [0.000000 mm, 0.000000 mm], radius = 4.250000 mm)
+    }
+    feature cap = extrude(profile = sketch.head, distance = 5.000000 mm, mode = add)
+    output mount_screw_envelope = { body = feature.body.body }
+}

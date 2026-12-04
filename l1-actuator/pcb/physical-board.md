@@ -1,0 +1,24 @@
+# Drive PCB mechanical and assembly review
+
+The 137 × 80 mm board carries the three-phase power stage and its analog protection. The top and bottom placement drawings show the component courtyards and references at their placed coordinates. Six gate-to-source resistors sit on the bottom face. [Top placement](../results/drive-placement-top.pdf) · [Bottom placement](../results/drive-placement-bottom.pdf) · [Six-layer trace review](../results/drive-trace-review.svg)
+
+| Feature | Design intent and review requirement |
+|---|---|
+| Layer stack | Six copper layers, 70 µm finished outer copper and 35 µm on each of four inner layers, with In1.Cu dedicated to ground. Top-to-bottom dielectric spacings are 0.16 / 0.23 / 0.70 / 0.23 / 0.16 mm. Nominal dielectric plus copper is 1.76 mm, or about 1.80 mm including masks. Require **at least 1.60 mm through the terminal region, excluding solder masks**, and obtain the manufacturer’s stack tolerance and press-fit drill agreement. |
+| Mounting | Four 3.2 mm routed clearance openings, centred 4.5 mm from each pair of edges, with 4.35 mm radius copper keepouts. Shoulder, washer and chassis tolerances require mechanical verification. Hole locations are board coordinates. |
+| MOSFET thermal interface | Q1 through Q6 are upright, with marking faces towards the lower board edge and drain tabs facing the opposite edge. Their lead rows share Y = 75 mm. From Q1 to Q6 the tab potentials are VBUS, U, VBUS, V, VBUS and W. Each mounting tab and mounting screw require electrical isolation from the common cold plate, using a qualified isolation pad, shoulder bushing or an electrically isolated clamp. Confirm isolation, clamp force, flatness, joint temperature and case-to-plate thermal performance on hardware. |
+| Bus and motor terminals | J1 is positive bus, J2 is return, and J3–J5 are U/V/W. All five are Würth 7460307 M4 terminals. Each has eight press-fit holes. The Wurth chemical-surface specification calls for Ø1.475 ±0.05 mm **finished** hole, Ø1.60 −0.03 mm tool, and 25–60 µm barrel copper. Specify that tolerance explicitly on the fabrication order. Screw/lug envelopes, strain relief, PCB support tooling and press-in procedure require review with actual parts. |
+| Bulk capacitance | CB1–CB3 are polarized, D16 × 40 mm nominal, 7.5 mm pitch. Pad 1 is positive. Confirm capacitor polarity, can vent clearance, spacing, staking/retention and mechanical shock loads before operation. The Nichicon PM parts are a bench selection. |
+| Gate driver | U1 uses TI’s 6 × 6 mm RTA0040B, 0.5 mm pitch, 0.60 × 0.22 mm signal lands at 5.80 mm opposing centre spacing and a 4.15 mm exposed pad. Review the stencil with the assembler. The native package expresses a single reduced exposed-pad aperture. TI illustrates segmented paste and a thermal-via pattern. Twelve Ø0.25-drill, Ø0.55-land thermal vias connect the exposed pad to ground. Specify resin fill, planarization and cap plating for vias in solderable lands, including signal escape vias where applicable. Require segmented EP paste, solder-volume review and test-assembly X-ray inspection. |
+| Current detection | Shunts RS1–RS3 are Vishay WSLP 2512, 10 mΩ. The manufacturer land dimensions used are 1.65 × 3.68 mm with a 4.06 mm gap. Each 0 Ω Kelvin link references one side of the shunt, permitting power and sense connectivity to be checked as distinct nets. Validate switching noise and phase-current gain in the assembled hardware. |
+
+## Land-pattern sources
+
+`generate_land_patterns.m` calculates pad coordinates and emits `land_patterns.circuit` in RunMat. It reproduces six drawings specific to the selected packages. The remaining packages use RunMat's standard generators. The physical board includes its own resolved pad geometry. Its placement database includes 89 parts and 309 physical pads, including the intentionally unused comparator output.
+
+- Texas Instruments DRV8353, RTA0040B package outline and example board/stencil layouts. [TI datasheet](https://www.ti.com/lit/ds/symlink/drv8353.pdf)
+- Infineon IRLB4030PbF, TO-220AB, page 8. [Infineon datasheet](https://www.infineon.com/assets/row/public/documents/24/49/infineon-irlb4030-datasheet-en.pdf)
+- Vishay WSLP, document 30122, resistance-specific solder pad table. [Vishay datasheet](https://www.vishay.com/docs/30122/wslp.pdf)
+- Würth Elektronik REDCUBE 7460307, chemical-surface finished hole and support tooling specification. [Würth drawing](https://www.we-online.com/components/products/datasheet/7460307.pdf)
+- Littelfuse SMBJ54A, DO-214AA land pattern and cathode mark. [Littelfuse datasheet](https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e)
+- Nichicon PM, UPM2A471MHD row and radial lead dimensions. [Nichicon datasheet](https://www.nichicon.co.jp/english/series_items/catalog_pdf/e-upm.pdf)

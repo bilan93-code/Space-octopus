@@ -1,0 +1,16 @@
+runmat 0.7
+std 1
+part bay_skid {
+    sketch block on origin.xy {
+        e1 = line(start = [-35.000000 mm, -94.000000 mm], end = [35.000000 mm, -94.000000 mm])
+        e2 = line(start = [35.000000 mm, -94.000000 mm], end = [35.000000 mm, -63.000000 mm])
+        e3 = line(start = [35.000000 mm, -63.000000 mm], end = [-35.000000 mm, -63.000000 mm])
+        e4 = line(start = [-35.000000 mm, -63.000000 mm], end = [-35.000000 mm, -94.000000 mm])
+    }
+    feature body = extrude(profile = sketch.block, distance = 64 mm, mode = new)
+    sketch seat on origin.xy {
+        saddle_clearance = circle(center = [0.000000 mm, 0.000000 mm], radius = 78.050000 mm)
+    }
+    feature clear = extrude(profile = sketch.seat, distance = 64 mm, mode = cut)
+    output bay_skid = { body = feature.body.body, label = "Electronics chassis saddle envelope", material = "material.6061_aluminum", color = "#7B93A1" }
+}

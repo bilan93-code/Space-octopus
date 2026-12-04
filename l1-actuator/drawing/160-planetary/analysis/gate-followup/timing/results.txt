@@ -1,0 +1,6 @@
+52 successful commutations. Largest forward simultaneous intrinsic channel current: DRV 15.78561 A (weak sink), 2.34908 A (2A typical strong added); coupon 0.00000 A. Latest coupon 4.5 V crossing 2845.2 ns after own rising command midpoint.
+For 1% 30.1k and interpolation of 0.8..1.2 prescribed slope: 238.39..364.81ns programmed DT. TI only tests 10/20/50k. For independently enforced external 400ns, opposite propagation skew bound 19ns gives >=381ns at 12V table conditions.
+12kHz spread 0.54, shortest ideal leg pulse 19.167us; remaining above 4.5V after 400ns input blank, 6ns PWD and max modeled build 15.915us.
+12kHz spread 0.90, shortest ideal leg pulse 4.167us; remaining above 4.5V after 400ns input blank, 6ns PWD and max modeled build 0.915us.
+20kHz spread 0.54, shortest ideal leg pulse 11.500us; remaining above 4.5V after 400ns input blank, 6ns PWD and max modeled build 8.249us.
+20kHz spread 0.90, shortest ideal leg pulse 2.500us; remaining above 4.5V after 400ns input blank, 6ns PWD and max modeled build -0.751us.

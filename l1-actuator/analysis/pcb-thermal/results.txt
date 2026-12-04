@@ -1,0 +1,28 @@
+Conduction screen. Plate 45.0 C, laminate-only motor and brake stage heat 7.74 W.
+Q1-Q6 total 11.88 W, 0.642 W of this assigned to laminate.
+Settled plate solve. Values are laminate cell temperatures, deg C.
+Cell mm  contact                     film  load        max     shunt     driver   energy error (W)
+    5.0  mounts only                 0.6   locked   296.31    285.24     296.31     1.15e-14
+    5.0  mounts only                 0.6   moving   292.41    262.68     292.41     9.77e-15
+    5.0  mounts only                 1.0   locked   204.24    197.68     204.24     3.73e-14
+    5.0  mounts only                 1.0   moving   201.86    183.99     201.86     3.11e-14
+    5.0  dielectric-only strips      0.6   locked   115.60     93.84     115.60     9.77e-15
+    5.0  dielectric-only strips      0.6   moving   115.15     80.71     115.15     5.33e-15
+    5.0  dielectric-only strips      1.0   locked   100.47     86.44     100.47     1.15e-14
+    5.0  dielectric-only strips      1.0   moving   100.02     77.32     100.02     2.66e-15
+    5.0  target-conductance strips   0.6   locked    67.63     57.25      65.65     5.33e-15
+    5.0  target-conductance strips   0.6   moving    67.42     51.93      65.64     7.99e-15
+    5.0  target-conductance strips   1.0   locked    62.11     55.51      62.11     7.11e-15
+    5.0  target-conductance strips   1.0   moving    62.09     51.24      62.09     3.55e-15
+    2.5  mounts only                 0.6   locked   295.23    281.83     295.23     2.41e-13
+    2.5  mounts only                 0.6   moving   290.91    259.89     290.91     2.56e-13
+    2.5  mounts only                 1.0   locked   203.52    195.53     203.52     7.55e-14
+    2.5  mounts only                 1.0   moving   200.90    182.22     200.90     7.82e-14
+    2.5  dielectric-only strips      0.6   locked   115.20     93.81     115.20        4e-14
+    2.5  dielectric-only strips      0.6   moving   114.55     80.61     114.55     3.55e-14
+    2.5  dielectric-only strips      1.0   locked   100.18     86.40     100.18     3.82e-14
+    2.5  dielectric-only strips      1.0   moving    99.57     77.31      99.57     2.66e-14
+    2.5  target-conductance strips   0.6   locked    66.55     57.15      66.13     1.42e-14
+    2.5  target-conductance strips   0.6   moving    66.37     51.83      66.09     1.78e-14
+    2.5  target-conductance strips   1.0   locked    62.26     55.47      62.26     1.33e-14
+    2.5  target-conductance strips   1.0   moving    62.21     51.15      62.21     8.88e-16

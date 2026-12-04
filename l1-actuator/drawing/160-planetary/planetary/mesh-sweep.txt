@@ -1,0 +1,10 @@
+S1 24/36/96 m 1.25 b 12: ratio 5.00000, (Ns+Nr)/3 40, center 37.500, planet tip-to-tip gap 17.452 mm.
+Nominal involute transverse contact ratio sun/planet 1.6472, ring/planet 1.9324. Full pitch backlash 0.1000 mm.
+121 phase stations incl repeat, five points per chord. Minimum signed radial separation (mm), sun/planet 0.11143, reverse 0.12157, planet/ring 0.10835 (positive clear).
+S2 24/36/96 m 1.25 b 18: ratio 5.00000, (Ns+Nr)/3 40, center 37.500, planet tip-to-tip gap 17.452 mm.
+Nominal involute transverse contact ratio sun/planet 1.6472, ring/planet 1.9324. Full pitch backlash 0.1000 mm.
+121 phase stations incl repeat, five points per chord. Minimum signed radial separation (mm), sun/planet 0.11143, reverse 0.12157, planet/ring 0.10835 (positive clear).
+S3 30/66/162 m 0.80 b 26: ratio 6.40000, (Ns+Nr)/3 64, center 38.400, planet tip-to-tip gap 12.111 mm.
+Nominal involute transverse contact ratio sun/planet 1.7263, ring/planet 1.9417. Full pitch backlash 0.0640 mm.
+121 phase stations incl repeat, five points per chord. Minimum signed radial separation (mm), sun/planet 0.07768, reverse 0.08736, planet/ring 0.07623 (positive clear).
+Fixed rings, two rigid interstage couplings, output and input rotate in same direction. Net ratio 5 x 5 x 6.4 = 160.

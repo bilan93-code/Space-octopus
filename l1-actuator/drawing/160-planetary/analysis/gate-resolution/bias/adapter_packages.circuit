@@ -1,0 +1,10 @@
+runmat 0.7
+std 1
+footprint WIRE3 = {
+ pads=[{number="1",shape=rect,layers=through,drill=.75,size=[1.55,1.55],at=[-3.3,0]},{number="2",shape=oval,layers=through,drill=.75,size=[1.55,1.55],at=[0,0]},{number="3",shape=oval,layers=through,drill=.75,size=[1.55,1.55],at=[3.3,0]}],
+ courtyard=rect([-4.15,-.85],[4.15,.85])
+}
+footprint CAP08 = {
+ pads=[{number="1",shape=rect,layers=smd,size=[1.05,1.4],at=[-.9,0]},{number="2",shape=rect,layers=smd,size=[1.05,1.4],at=[.9,0]}],
+ courtyard=rect([-1.55,-.85],[1.55,.85])
+}

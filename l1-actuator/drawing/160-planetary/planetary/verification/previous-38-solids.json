@@ -1,0 +1,161 @@
+[
+  {
+    "counts": {
+      "mates": 0,
+      "occurrences": 44,
+      "prototypes": 26
+    },
+    "diagnostics": [
+      {
+        "cause": "root",
+        "message": "/workspace/l1-actuator/drawing/160-planetary/planetary/interstage_12.part: the operation produced an invalid shape (FACE: BRepCheck status 22)",
+        "range": {
+          "column": 1,
+          "end": 0,
+          "line": 1,
+          "path": "/workspace/l1-actuator/drawing/160-planetary/planetary/planetary_160.assembly",
+          "start": 0
+        },
+        "severity": "error"
+      },
+      {
+        "cause": "root",
+        "message": "/workspace/l1-actuator/drawing/160-planetary/planetary/interstage_23.part: the operation produced an invalid shape (FACE: BRepCheck status 22)",
+        "range": {
+          "column": 1,
+          "end": 0,
+          "line": 1,
+          "path": "/workspace/l1-actuator/drawing/160-planetary/planetary/planetary_160.assembly",
+          "start": 0
+        },
+        "severity": "error"
+      },
+      {
+        "cause": "root",
+        "message": "29 item(s) of `/workspace/l1-actuator/drawing/160-planetary/planetary/planetary_160.assembly` have no lock entry; their ids are derived from their paths and change if they are renamed (run `lock.update`)",
+        "range": {
+          "column": 1,
+          "end": 0,
+          "line": 1,
+          "path": "/workspace/l1-actuator/drawing/160-planetary/planetary/planetary_160.assembly",
+          "start": 0
+        },
+        "severity": "info"
+      },
+      {
+        "cause": "root",
+        "message": "5 item(s) of `/workspace/l1-actuator/drawing/160-planetary/planetary/stage1_mesh.assembly` have no lock entry; their ids are derived from their paths and change if they are renamed (run `lock.update`)",
+        "range": {
+          "column": 1,
+          "end": 0,
+          "line": 1,
+          "path": "/workspace/l1-actuator/drawing/160-planetary/planetary/planetary_160.assembly",
+          "start": 0
+        },
+        "severity": "info"
+      },
+      {
+        "cause": "root",
+        "message": "5 item(s) of `/workspace/l1-actuator/drawing/160-planetary/planetary/stage2_mesh.assembly` have no lock entry; their ids are derived from their paths and change if they are renamed (run `lock.update`)",
+        "range": {
+          "column": 1,
+          "end": 0,
+          "line": 1,
+          "path": "/workspace/l1-actuator/drawing/160-planetary/planetary/planetary_160.assembly",
+          "start": 0
+        },
+        "severity": "info"
+      },
+      {
+        "cause": "root",
+        "message": "5 item(s) of `/workspace/l1-actuator/drawing/160-planetary/planetary/stage3_mesh.assembly` have no lock entry; their ids are derived from their paths and change if they are renamed (run `lock.update`)",
+        "range": {
+          "column": 1,
+          "end": 0,
+          "line": 1,
+          "path": "/workspace/l1-actuator/drawing/160-planetary/planetary/planetary_160.assembly",
+          "start": 0
+        },
+        "severity": "info"
+      },
+      {
+        "cause": "root",
+        "code": "cad.asm.unlocked",
+        "id": 0,
+        "message": "29 item(s) of `/workspace/l1-actuator/drawing/160-planetary/planetary/planetary_160.assembly` have no lock entry; their ids are derived from their paths and change if they are renamed (run `lock.update`)",
+        "range": {
+          "column": 1,
+          "end": 4567,
+          "line": 3,
+          "path": "/workspace/l1-actuator/drawing/160-planetary/planetary/planetary_160.assembly",
+          "start": 17
+        },
+        "severity": "info",
+        "subject": "document"
+      },
+      {
+        "cause": "root",
+        "code": "cad.asm.unlocked",
+        "id": 1,
+        "message": "5 item(s) of `/workspace/l1-actuator/drawing/160-planetary/planetary/stage1_mesh.assembly` have no lock entry; their ids are derived from their paths and change if they are renamed (run `lock.update`)",
+        "range": {
+          "column": 1,
+          "end": 4567,
+          "line": 3,
+          "path": "/workspace/l1-actuator/drawing/160-planetary/planetary/planetary_160.assembly",
+          "start": 17
+        },
+        "severity": "info",
+        "subject": "document"
+      },
+      {
+        "cause": "root",
+        "code": "cad.asm.unlocked",
+        "id": 2,
+        "message": "5 item(s) of `/workspace/l1-actuator/drawing/160-planetary/planetary/stage2_mesh.assembly` have no lock entry; their ids are derived from their paths and change if they are renamed (run `lock.update`)",
+        "range": {
+          "column": 1,
+          "end": 4567,
+          "line": 3,
+          "path": "/workspace/l1-actuator/drawing/160-planetary/planetary/planetary_160.assembly",
+          "start": 17
+        },
+        "severity": "info",
+        "subject": "document"
+      },
+      {
+        "cause": "root",
+        "code": "cad.asm.unlocked",
+        "id": 3,
+        "message": "5 item(s) of `/workspace/l1-actuator/drawing/160-planetary/planetary/stage3_mesh.assembly` have no lock entry; their ids are derived from their paths and change if they are renamed (run `lock.update`)",
+        "range": {
+          "column": 1,
+          "end": 4567,
+          "line": 3,
+          "path": "/workspace/l1-actuator/drawing/160-planetary/planetary/planetary_160.assembly",
+          "start": 17
+        },
+        "severity": "info",
+        "subject": "document"
+      }
+    ],
+    "errors": 2,
+    "fileState": "written",
+    "interference": {
+      "problems": [],
+      "result": {
+        "candidates": 105,
+        "clearance": 0.0,
+        "errors": [],
+        "overlaps": [],
+        "parts": 38
+      },
+      "summary": "38 parts checked · 0 overlapping pairs"
+    },
+    "kind": "assembly",
+    "ok": false,
+    "path": "/workspace/l1-actuator/drawing/160-planetary/planetary/planetary_160.assembly",
+    "summary": "/workspace/l1-actuator/drawing/160-planetary/planetary/planetary_160.assembly: 2 error(s), 0 warning(s); 44 occurrences, 26 prototypes",
+    "warnings": 0
+  }
+]

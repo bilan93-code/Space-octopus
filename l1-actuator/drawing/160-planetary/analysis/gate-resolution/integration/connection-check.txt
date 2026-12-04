@@ -1,0 +1,3 @@
+37 brake nets with identical ordered pin lists; 67 original brake component references and part numbers preserved.
+Passed all six driver populations, signed bias rails, Kelvin source returns, clamp networks, PWM pairs, inhibit fanout, three phase ADC ports, three protected bridge feeds and their differential taps.
+Verified isolated +5-V monitor ICs have bypass returns to floating VBUS. Monitored arm, isolated fixture health and timer break connect through the specified pins.

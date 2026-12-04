@@ -1,0 +1,9 @@
+Source fault: onset 1.80 A, ceiling 2.00 A, cutoff 10.0 us, whole-event source charge <= 23.81 uC.
+Post-onset source ceiling 0.5040 mJ; whole-event source budget 0.600 mJ.
+Whole-event charging, inductive, total fixture energy allocations: 0.600 + 0.350 + 0.050 = 1.000 mJ.
+Maximum explicitly verified charged C downstream 1.1023 uF, including C15 0.110 uF; remaining 0.9923 uF. Cable L ceiling 25.00 uH at 2 A.
+Disconnected cap test: path 2.0 uH, initial 0.00 A gives C <= 0.013 uF for 2.0 A; C15 alone (110 nF) lossless upper 5.910 A.
+Disconnected cap test: path 2.0 uH, initial 1.68 A gives C <= 0.004 uF for 2.0 A; C15 alone (110 nF) lossless upper 6.144 A.
+Disconnected cap test: path 20.0 uH, initial 0.00 A gives C <= 0.126 uF for 2.0 A; C15 alone (110 nF) lossless upper 1.869 A.
+Disconnected cap test: path 20.0 uH, initial 1.68 A gives C <= 0.037 uF for 2.0 A; C15 alone (110 nF) lossless upper 2.513 A.
+Ballasted remote harness short: Rmin 13.167 ohm, I <= 1.91388 A, P <= 48.230 W. 11 mH maximum magnetic energy 20.146 mJ.

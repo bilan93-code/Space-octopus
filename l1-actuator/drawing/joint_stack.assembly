@@ -1,0 +1,13 @@
+runmat 0.7
+std 1
+assembly joint_stack {
+    use assembly brake_applied from "../brake-mechanical/cad" as brake
+    use part envelope as motor_envelope {
+        configuration = { select = inputs, values = { outer = 115.04 mm, inner = 57.52 mm, axial = 44.39 mm } }
+        placement = { placement = offset, offset = { translation = [0 mm, 0 mm, 83 mm] } }
+    }
+    use part envelope as reducer_envelope {
+        configuration = { select = inputs, values = { outer = 135 mm, inner = 14 mm, axial = 53 mm } }
+        placement = { placement = offset, offset = { translation = [0 mm, 0 mm, 150 mm] } }
+    }
+}

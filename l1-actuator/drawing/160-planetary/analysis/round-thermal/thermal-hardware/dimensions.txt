@@ -1,0 +1,7 @@
+U2: (18.000,4.000) mm
+U3: (20.000,-10.000) mm
+BR_U8: (-3.000,-31.000) mm
+CB1: (-19.000,40.000) mm
+CB2: (18.000,40.000) mm
+CB3: (45.000,22.000) mm
+Cap new relief Ø4.2 vs 2.4 square extremity, nominal 0.403 mm radial metal-to-land corner clearance. Net shoe face 83.89 mm2.

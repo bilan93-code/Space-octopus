@@ -1,0 +1,10 @@
+runmat 0.7
+std 1
+part encoder_shell {
+    sketch profile on origin.xy {
+        outer = circle(center = [0.000000 mm, 0.000000 mm], radius = 78.000000 mm)
+        bore = circle(center = [0.000000 mm, 0.000000 mm], radius = 72.000000 mm)
+    }
+    feature body = extrude(profile = sketch.profile, distance = 26.000000 mm, mode = new)
+    output encoder_shell = { body = feature.body.body, label = "Encoder and harness chamber", material = "material.6061_aluminum", color = "#647D90" }
+}

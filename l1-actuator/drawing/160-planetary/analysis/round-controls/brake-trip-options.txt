@@ -1,0 +1,20 @@
+Series 1 mode 0 population chopper min trough 0.52308, max peak 0.69878 A
+Series 1 mode 1 population chopper min trough 1.42518, max peak 1.76153 A
+Series 1, R26 12.7k: earliest 1.69279, max incl 20mV+25us 2.02353; own peak separation 0.05568 A
+Series 1, R26 13.0k: earliest 1.68812, max incl 20mV+25us 2.01844; own peak separation 0.05101 A
+Series 1, R26 13.3k: earliest 1.68348, max incl 20mV+25us 2.01339; own peak separation 0.04637 A
+Series 1, R26 13.7k: earliest 1.67732, max incl 20mV+25us 2.00668; own peak separation 0.04021 A
+Series 1, R26 14.0k: earliest 1.67273, max incl 20mV+25us 2.00168; own peak separation 0.03562 A
+Series 1, R26 14.3k: earliest 1.66817, max incl 20mV+25us 1.99671; own peak separation 0.03106 A
+Series 1, R26 14.7k: earliest 1.66212, max incl 20mV+25us 1.99012; own peak separation 0.02501 A
+Series 1, R26 15.0k: earliest 1.65761, max incl 20mV+25us 1.98521; own peak separation 0.02051 A
+Series 2 mode 0 population chopper min trough 0.52935, max peak 0.69156 A
+Series 2 mode 1 population chopper min trough 1.43147, max peak 1.75433 A
+Series 2, R26 12.7k: earliest 1.71299, max incl 20mV+25us 2.00079; own peak separation 0.06946 A
+Series 2, R26 13.0k: earliest 1.70827, max incl 20mV+25us 1.99576; own peak separation 0.06474 A
+Series 2, R26 13.3k: earliest 1.70357, max incl 20mV+25us 1.99076; own peak separation 0.06004 A
+Series 2, R26 13.7k: earliest 1.69734, max incl 20mV+25us 1.98413; own peak separation 0.05381 A
+Series 2, R26 14.0k: earliest 1.69270, max incl 20mV+25us 1.97919; own peak separation 0.04917 A
+Series 2, R26 14.3k: earliest 1.68808, max incl 20mV+25us 1.97428; own peak separation 0.04455 A
+Series 2, R26 14.7k: earliest 1.68196, max incl 20mV+25us 1.96777; own peak separation 0.03843 A
+Series 2, R26 15.0k: earliest 1.67740, max incl 20mV+25us 1.96291; own peak separation 0.03387 A

@@ -1,0 +1,18 @@
+All 3 direct, independent per-phase additive error 0.192527 A -> q/vector <= 0.256703 A (projection 1.33333). 2 measured plus inferred C: 0.385055 A (projection 2.00000), max pure-q fractional gain ratio 1.154701.
+For a standalone 0.050 A q-offset budget, maximum residual per direct channel 0.03750 A (three) or 0.02500 A (two). Equal simultaneous zero offset cancels only with all three measured.
+Published cmd 11.761, true torque q upper-error lower bound 11.39915 vs need 11.43177 A. Sufficient command 11.79391 A; conservative true crest 12.11117 A.
+Published cmd 13.562, true torque q upper-error lower bound 13.18425 vs need 13.19050 A. Sufficient command 13.56831 A; conservative true crest 13.89448 A.
+Moving Ireq 7.3433 Arms, 10.38499 A peak q -> minimum command 10.73781 A and maximum true vector 11.04976 A, excluding separate tracking and PWM ripple.
+Moving Ireq 8.6439 Arms, 12.22432 A peak q -> minimum command 12.59352 A and maximum true vector 12.91480 A, excluding separate tracking and PWM ripple.
+Qualified three-channel plus tracking allocation case 1: cmd 11.800 A, measured phase additive <=0.125A, measured dq tracking-vector norm <=0.085A, unified bound 0.25167, q floor 11.44287A vs 11.43177A required, true vector <=12.11223A.
+Qualified three-channel plus tracking allocation case 2: cmd 13.570 A, measured phase additive <=0.125A, measured dq tracking-vector norm <=0.085A, unified bound 0.25167, q floor 13.19724A vs 13.19050A required, true vector <=13.89112A.
+Qualified three-channel plus tracking allocation case 3: cmd 10.740 A, measured phase additive <=0.125A, measured dq tracking-vector norm <=0.085A, unified bound 0.25167, q floor 10.39223A vs 10.38499A required, true vector <=11.04690A.
+Qualified three-channel plus tracking allocation case 4: cmd 12.600 A, measured phase additive <=0.125A, measured dq tracking-vector norm <=0.085A, unified bound 0.25167, q floor 12.23581A vs 12.22432A required, true vector <=12.91625A.
+Axis-resolved torque qualification case 1: |phase additive|<=0.085 A, |q tracking|<=0.075 A, |d tracking|<=0.720 A, true q floor 11.44394 vs 11.43177 A required, true vector <=12.07049 A.
+Axis-resolved torque qualification case 2: |phase additive|<=0.085 A, |q tracking|<=0.075 A, |d tracking|<=0.720 A, true q floor 13.19833 vs 13.19050 A required, true vector <=13.84655 A.
+Axis-resolved torque qualification case 3: |phase additive|<=0.085 A, |q tracking|<=0.075 A, |d tracking|<=0.720 A, true q floor 10.39329 vs 10.38499 A required, true vector <=11.00731 A.
+Axis-resolved torque qualification case 4: |phase additive|<=0.085 A, |q tracking|<=0.075 A, |d tracking|<=0.720 A, true q floor 12.23689 vs 12.22432 A required, true vector <=12.87313 A.
+Broad-sensor candidate 1: command 12.000, |phase additive|<=0.192527A, |q track|<=0.095, |d track|<=1.150, true q floor 11.44042 vs 11.43177 required, upper true vector 12.46859 A.
+Broad-sensor candidate 2: command 13.770, |phase additive|<=0.192527A, |q track|<=0.095, |d track|<=1.150, true q floor 13.19483 vs 13.19050 required, upper true vector 14.24052 A.
+Broad-sensor candidate 3: command 10.940, |phase additive|<=0.192527A, |q track|<=0.095, |d track|<=1.150, true q floor 10.38976 vs 10.38499 required, upper true vector 11.40851 A.
+Broad-sensor candidate 4: command 12.800, |phase additive|<=0.192527A, |q track|<=0.095, |d track|<=1.150, true q floor 12.23338 vs 12.22432 required, upper true vector 13.26923 A.

@@ -1,0 +1,4 @@
+J=10 kgm2, 220Nm overrun at 1rpm, 22.76ms onset: 0.463 degrees before friction, 2.616 degrees total, 10.10J brake work.
+J=10 kgm2, 220Nm overrun at 1rpm, 69.19ms onset: 3.432 degrees before friction, 13.280 degrees total, 51.04J brake work.
+J=10 kgm2, 220Nm overrun at 1rpm, 79.19ms onset: 4.427 degrees before friction, 16.643 degrees total, 63.96J brake work.
+12 solved corners satisfy kinetic energy + load work. No finite arrest under constant positive overrun if measured output sliding brake torque <=220 Nm.

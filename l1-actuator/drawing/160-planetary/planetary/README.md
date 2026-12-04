@@ -1,0 +1,41 @@
+# Three-stage 160:1 planetary reducer
+
+The motor drives the first sun. Each stationary internal ring reacts torque into the housing. The carrier drives the next sun through an integral 16 mm across-flats hex on the next sun and a 16.08 mm female hex in the previous carrier. The third carrier drives the output. The result is **5 × 5 × 6.4 = 160:1**, with the output turning in the same direction as the motor. These are custom prototype gears. [Native assembly](planetary_160.assembly) · [AP242 STEP assembly](planetary_160.step) · [Output-stage transverse mesh](stage3-mesh.svg)
+
+| Stage | Sun / planet / ring | Module | Face width | Pitch diameters, sun / planet / ring | Planet center radius | Axial tooth stations |
+|---|---|---:|---:|---|---:|---|
+| 1 | 24 / 36 / 96 | 1.25 mm | 12 mm | 30 / 45 / 120 mm | 37.5 mm | 5–17 mm |
+| 2 | 24 / 36 / 96 | 1.25 mm | 18 mm | 30 / 45 / 120 mm | 37.5 mm | 32–50 mm |
+| 3 | 30 / 66 / 162 | 0.80 mm | 26 mm | 24 / 52.8 / 129.6 mm | 38.4 mm | 70–96 mm |
+
+Each fixed-ring stage has three planets on 120° stations. Tooth counts satisfy ring = sun + 2 × planet and (sun + ring) / 3 is an integer at every stage. Both sun and ring teeth are centered on +X in the assembly datum. Each planet’s teeth are shifted by half of one planet pitch. All tooth counts are individually divisible by three, so the three planets share the same absolute phase. The pin pattern, motor keyway and output mounting circle have separate clocking requirements.
+
+## Mechanical interfaces
+
+Dimensions are nominal. Z0 is at the motor-side input hub, global Z150 in the parent assembly. The reducer occupies **Ø150 × 113 mm**. The first fixed ring begins at Z5 and the output face is at Z113.
+
+| Component | Geometry |
+|---|---|
+| Input | Ø14 H7 design bore through a 17 mm hub and first sun, 5 mm axial keyway, roof radius 9.3 mm. Input hub OD22 occupies Z0–5. Mating shaft insertion ends by Z16.8. The proposed nominal fit requires measured manufactured parts and an axial retention detail. |
+| Reaction housing | All fixed rings share an Ø150 OD and eight Ø5.5 bores on Ø142 PCD, first hole on +X. Two stationary sleeves extend from Z17–32 and Z50–70. The fixed rear housing must clear the Ø108 rotating first-carrier cheek at Z1.5–4.5. The thin material at the sleeve bolt bores needs local bearing, preload and manufacturing checks. |
+| Planet support | Three carriers have two cheeks joined by three integral spacer columns. The planets run on Ø10 / 12 / 16 mm pins in the respective stages. Bushing envelopes are Ø15 / 18 / 24 with 0.035 mm nominal radial journal clearance. The rings and suns are centered nominally for checking. Select the bearing technology, lubrication and axial retention before setting manufacturing fits. |
+| Interstage support | Ø24 integral upstream journals locate in stationary transverse webs. The radial-bearing envelopes have 24.04 mm bores and outside diameters of 40 and 44 mm. The idealized internal radial-bearing envelopes do not define commercially selected bearings or a thrust-preload arrangement. |
+| Output | The third carrier has an Ø80 h6 bearing register over Z105–113 and an Ø32 H7 pilot. Eight M8 tapped locations on Ø62 PCD start at 22.5° from +X, clocked away from the three planet pins. The model shows Ø6.8 tap drills, 8 mm deep. Verify axial load, thread engagement, shoulder, fits and the external supported output adapter. |
+
+## Teeth, motion and qualification
+
+Every sun, planet and ring has a 20° pressure-angle, zero-shift involute profile sampled on four radial stations per active flank. The CAD connects these points with straight segments. Tooth addendum is one module and standard dedendum is 1.25 modules. Each flank is thinned by 0.02 module at the pitch circle, giving nominal full transverse pitch-line backlash of 0.100 mm on stages 1–2 and 0.064 mm on stage 3. Tip and root lands are chordal. Root transitions use straight radial segments where necessary. Procurement requires actual cutter-generated roots, intentional tip and lead relief, backlash tolerance, surface finish, heat treatment and inspection specifications. [RunMat generator](build_planetary.m)
+
+The independent RunMat sweep advances the sun through one full relative tooth pitch at 121 stations in the rotating carrier frame. It applies the corresponding motion of the planet and ring and checks five points per CAD chord. The minimum positive **radial** separation is 0.108 mm on stages 1–2 and 0.076 mm on stage 3. Adjacent planet tip envelopes have 17.45 and 12.11 mm clearance. Theoretical conjugate transverse contact ratios are 1.65 / 1.93 (external / internal) on stages 1–2 and 1.73 / 1.94 on stage 3. Sampled rotation and unloaded contact ratios cannot establish loaded transmission error or endurance. [Motion and geometry results](mesh-sweep.txt) · [Independent full-edge check at the installed datum](tooth-edge-check.txt)
+
+At the installed datum, the separate native edge-to-edge calculation reads the emitted .part coordinates, tests segment crossings and computes the minimum Euclidean separation. Across all nine planets there are zero crossings. Minimum physical unloaded distances to the sun/ring are 0.054544/0.042666 mm on stages 1–2 and 0.035031/0.028749 mm on stage 3. Native exact-solid interference on the output gearset checked five parts against seven bounding-box candidates, finding zero overlapping pairs, errors or warnings. The above clearances are small enough that tolerance accumulation, pin deflection, carrier bending and lubricant films require separate assessment. [Exact output-stage interference](stage3-interference.json)
+
+The released 40-solid assembly passes native regeneration with zero errors and warnings. An earlier full interference run checked the other 38 unchanged solids and 105 candidate pairs with zero overlaps; the original two interstage sleeves were omitted after a failed shape check. The released sleeves have a 136 mm clear barrel bore. Both now regenerate cleanly and pass exact interference against conservative stepped solids enclosing the adjacent gears, carriers, pins and bearing envelopes. Inside each stationary web the relevant full radius is 20 or 22 mm. Elsewhere, the gauge radius is 67.7 mm. This combines the unchanged-body and corrected-sleeve checks. [Released assembly regeneration](native-check.json) · [Earlier 38-solid record](verification/previous-38-solids.json) · [Corrected sleeves and bounding solids](verification/spacer-clearance.json)
+
+The concept uses carburizing-grade steel as the candidate for the primary gears. Bearing selection, shaft retention, actual load sharing, tooth grinding, housing stiffness, fracture and fatigue margin, debris containment, thermal expansion and vacuum-lubricant life require engineering and tests. The final stage load calculation estimates up to 9.5 kN on one planet pin in the 440 N·m static proof sensitivity. The external bearing and housing must also support the attached arm. [Stage load study](../analysis/README.md)
+
+## Views and regeneration
+
+The full native assembly contains three gearsets, three connected carriers, nine planet pins, nine bushing envelopes, two stationary interstage webs and two radial-bearing envelopes. The STEP records repeated part instances through the assembly hierarchy. The service section cuts away half of each fixed ring and stationary interstage sleeve at Y = +0.47 mm while preserving nominal tooth positions. The exploded view separates nominal instance groupings in +Z for identification. The separate output-stage view reveals the true 30/66/162 tooth counts without carrier obstruction. [Service section](planetary_cutaway.assembly) · [Exploded](planetary_exploded.assembly) · [Open output-stage view](stage3_mesh.assembly)
+
+Run `runmat --offline build_planetary.m` in this directory to generate each part and assembly, then `runmat --offline build_cutaway.m` for the section view. Run `runmat --offline check_mesh.m`, `runmat --offline check_tooth_edges.m` and `runmat --offline draw_mesh.m` for independent geometry evidence and the sectional inspection graphic. Use `runmat --offline check --interference --json planetary_160.assembly` to check the full nominal solid assembly and `runmat --offline design export planetary_160.assembly --format step --out .` to regenerate the STEP.

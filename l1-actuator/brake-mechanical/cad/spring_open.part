@@ -1,0 +1,506 @@
+runmat 0.7
+std 1
+part spring_open {
+    feature s0 = plane.three_point(a = point(3.90000 mm, 0.00000 mm, 0.90000 mm), b = point(4.90000 mm, 0.00000 mm, 0.90000 mm), c = point(3.90000 mm, -0.07583 mm, 1.90000 mm))
+    sketch w0 on plane.s0 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s1 = plane.three_point(a = point(3.60313 mm, 1.49247 mm, 1.01613 mm), b = point(4.52701 mm, 1.87515 mm, 1.01613 mm), c = point(3.63215 mm, 1.42241 mm, 2.01613 mm))
+    sketch w1 on plane.s1 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s2 = plane.three_point(a = point(2.75772 mm, 2.75772 mm, 1.13226 mm), b = point(3.46482 mm, 3.46482 mm, 1.13226 mm), c = point(2.81133 mm, 2.70410 mm, 2.13226 mm))
+    sketch w2 on plane.s2 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s3 = plane.three_point(a = point(1.49247 mm, 3.60313 mm, 1.24839 mm), b = point(1.87515 mm, 4.52701 mm, 1.24839 mm), c = point(1.56252 mm, 3.57411 mm, 2.24839 mm))
+    sketch w3 on plane.s3 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s4 = plane.three_point(a = point(0.00000 mm, 3.90000 mm, 1.36452 mm), b = point(0.00000 mm, 4.90000 mm, 1.36452 mm), c = point(0.07583 mm, 3.90000 mm, 2.36452 mm))
+    sketch w4 on plane.s4 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s5 = plane.three_point(a = point(-1.49247 mm, 3.60313 mm, 1.48065 mm), b = point(-1.87515 mm, 4.52701 mm, 1.48065 mm), c = point(-1.42241 mm, 3.63215 mm, 2.48065 mm))
+    sketch w5 on plane.s5 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s6 = plane.three_point(a = point(-2.75772 mm, 2.75772 mm, 1.59677 mm), b = point(-3.46482 mm, 3.46482 mm, 1.59677 mm), c = point(-2.70410 mm, 2.81133 mm, 2.59677 mm))
+    sketch w6 on plane.s6 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s7 = plane.three_point(a = point(-3.60313 mm, 1.49247 mm, 1.71290 mm), b = point(-4.52701 mm, 1.87515 mm, 1.71290 mm), c = point(-3.57411 mm, 1.56252 mm, 2.71290 mm))
+    sketch w7 on plane.s7 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s8 = plane.three_point(a = point(-3.90000 mm, 0.00000 mm, 1.82903 mm), b = point(-4.90000 mm, 0.00000 mm, 1.82903 mm), c = point(-3.90000 mm, 0.07583 mm, 2.82903 mm))
+    sketch w8 on plane.s8 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s9 = plane.three_point(a = point(-3.60313 mm, -1.49247 mm, 1.94516 mm), b = point(-4.52701 mm, -1.87515 mm, 1.94516 mm), c = point(-3.63215 mm, -1.42241 mm, 2.94516 mm))
+    sketch w9 on plane.s9 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s10 = plane.three_point(a = point(-2.75772 mm, -2.75772 mm, 2.06129 mm), b = point(-3.46482 mm, -3.46482 mm, 2.06129 mm), c = point(-2.81133 mm, -2.70410 mm, 3.06129 mm))
+    sketch w10 on plane.s10 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s11 = plane.three_point(a = point(-1.49247 mm, -3.60313 mm, 2.17742 mm), b = point(-1.87515 mm, -4.52701 mm, 2.17742 mm), c = point(-1.56252 mm, -3.57411 mm, 3.17742 mm))
+    sketch w11 on plane.s11 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s12 = plane.three_point(a = point(-0.00000 mm, -3.90000 mm, 2.29355 mm), b = point(-0.00000 mm, -4.90000 mm, 2.29355 mm), c = point(-0.07583 mm, -3.90000 mm, 3.29355 mm))
+    sketch w12 on plane.s12 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s13 = plane.three_point(a = point(1.49247 mm, -3.60313 mm, 2.40968 mm), b = point(1.87515 mm, -4.52701 mm, 2.40968 mm), c = point(1.42241 mm, -3.63215 mm, 3.40968 mm))
+    sketch w13 on plane.s13 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s14 = plane.three_point(a = point(2.75772 mm, -2.75772 mm, 2.52581 mm), b = point(3.46482 mm, -3.46482 mm, 2.52581 mm), c = point(2.70410 mm, -2.81133 mm, 3.52581 mm))
+    sketch w14 on plane.s14 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s15 = plane.three_point(a = point(3.60313 mm, -1.49247 mm, 2.64194 mm), b = point(4.52701 mm, -1.87515 mm, 2.64194 mm), c = point(3.57411 mm, -1.56252 mm, 3.64194 mm))
+    sketch w15 on plane.s15 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s16 = plane.three_point(a = point(3.90000 mm, -0.00000 mm, 2.75806 mm), b = point(4.90000 mm, -0.00000 mm, 2.75806 mm), c = point(3.90000 mm, -0.07583 mm, 3.75806 mm))
+    sketch w16 on plane.s16 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s17 = plane.three_point(a = point(3.60313 mm, 1.49247 mm, 2.87419 mm), b = point(4.52701 mm, 1.87515 mm, 2.87419 mm), c = point(3.63215 mm, 1.42241 mm, 3.87419 mm))
+    sketch w17 on plane.s17 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s18 = plane.three_point(a = point(2.75772 mm, 2.75772 mm, 2.99032 mm), b = point(3.46482 mm, 3.46482 mm, 2.99032 mm), c = point(2.81133 mm, 2.70410 mm, 3.99032 mm))
+    sketch w18 on plane.s18 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s19 = plane.three_point(a = point(1.49247 mm, 3.60313 mm, 3.10645 mm), b = point(1.87515 mm, 4.52701 mm, 3.10645 mm), c = point(1.56252 mm, 3.57411 mm, 4.10645 mm))
+    sketch w19 on plane.s19 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s20 = plane.three_point(a = point(0.00000 mm, 3.90000 mm, 3.22258 mm), b = point(0.00000 mm, 4.90000 mm, 3.22258 mm), c = point(0.07583 mm, 3.90000 mm, 4.22258 mm))
+    sketch w20 on plane.s20 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s21 = plane.three_point(a = point(-1.49247 mm, 3.60313 mm, 3.33871 mm), b = point(-1.87515 mm, 4.52701 mm, 3.33871 mm), c = point(-1.42241 mm, 3.63215 mm, 4.33871 mm))
+    sketch w21 on plane.s21 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s22 = plane.three_point(a = point(-2.75772 mm, 2.75772 mm, 3.45484 mm), b = point(-3.46482 mm, 3.46482 mm, 3.45484 mm), c = point(-2.70410 mm, 2.81133 mm, 4.45484 mm))
+    sketch w22 on plane.s22 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s23 = plane.three_point(a = point(-3.60313 mm, 1.49247 mm, 3.57097 mm), b = point(-4.52701 mm, 1.87515 mm, 3.57097 mm), c = point(-3.57411 mm, 1.56252 mm, 4.57097 mm))
+    sketch w23 on plane.s23 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s24 = plane.three_point(a = point(-3.90000 mm, 0.00000 mm, 3.68710 mm), b = point(-4.90000 mm, 0.00000 mm, 3.68710 mm), c = point(-3.90000 mm, 0.07583 mm, 4.68710 mm))
+    sketch w24 on plane.s24 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s25 = plane.three_point(a = point(-3.60313 mm, -1.49247 mm, 3.80323 mm), b = point(-4.52701 mm, -1.87515 mm, 3.80323 mm), c = point(-3.63215 mm, -1.42241 mm, 4.80323 mm))
+    sketch w25 on plane.s25 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s26 = plane.three_point(a = point(-2.75772 mm, -2.75772 mm, 3.91935 mm), b = point(-3.46482 mm, -3.46482 mm, 3.91935 mm), c = point(-2.81133 mm, -2.70410 mm, 4.91935 mm))
+    sketch w26 on plane.s26 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s27 = plane.three_point(a = point(-1.49247 mm, -3.60313 mm, 4.03548 mm), b = point(-1.87515 mm, -4.52701 mm, 4.03548 mm), c = point(-1.56252 mm, -3.57411 mm, 5.03548 mm))
+    sketch w27 on plane.s27 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s28 = plane.three_point(a = point(-0.00000 mm, -3.90000 mm, 4.15161 mm), b = point(-0.00000 mm, -4.90000 mm, 4.15161 mm), c = point(-0.07583 mm, -3.90000 mm, 5.15161 mm))
+    sketch w28 on plane.s28 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s29 = plane.three_point(a = point(1.49247 mm, -3.60313 mm, 4.26774 mm), b = point(1.87515 mm, -4.52701 mm, 4.26774 mm), c = point(1.42241 mm, -3.63215 mm, 5.26774 mm))
+    sketch w29 on plane.s29 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s30 = plane.three_point(a = point(2.75772 mm, -2.75772 mm, 4.38387 mm), b = point(3.46482 mm, -3.46482 mm, 4.38387 mm), c = point(2.70410 mm, -2.81133 mm, 5.38387 mm))
+    sketch w30 on plane.s30 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s31 = plane.three_point(a = point(3.60313 mm, -1.49247 mm, 4.50000 mm), b = point(4.52701 mm, -1.87515 mm, 4.50000 mm), c = point(3.57411 mm, -1.56252 mm, 5.50000 mm))
+    sketch w31 on plane.s31 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s32 = plane.three_point(a = point(3.90000 mm, -0.00000 mm, 4.61613 mm), b = point(4.90000 mm, -0.00000 mm, 4.61613 mm), c = point(3.90000 mm, -0.07583 mm, 5.61613 mm))
+    sketch w32 on plane.s32 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s33 = plane.three_point(a = point(3.60313 mm, 1.49247 mm, 4.73226 mm), b = point(4.52701 mm, 1.87515 mm, 4.73226 mm), c = point(3.63215 mm, 1.42241 mm, 5.73226 mm))
+    sketch w33 on plane.s33 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s34 = plane.three_point(a = point(2.75772 mm, 2.75772 mm, 4.84839 mm), b = point(3.46482 mm, 3.46482 mm, 4.84839 mm), c = point(2.81133 mm, 2.70410 mm, 5.84839 mm))
+    sketch w34 on plane.s34 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s35 = plane.three_point(a = point(1.49247 mm, 3.60313 mm, 4.96452 mm), b = point(1.87515 mm, 4.52701 mm, 4.96452 mm), c = point(1.56252 mm, 3.57411 mm, 5.96452 mm))
+    sketch w35 on plane.s35 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s36 = plane.three_point(a = point(0.00000 mm, 3.90000 mm, 5.08065 mm), b = point(0.00000 mm, 4.90000 mm, 5.08065 mm), c = point(0.07583 mm, 3.90000 mm, 6.08065 mm))
+    sketch w36 on plane.s36 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s37 = plane.three_point(a = point(-1.49247 mm, 3.60313 mm, 5.19677 mm), b = point(-1.87515 mm, 4.52701 mm, 5.19677 mm), c = point(-1.42241 mm, 3.63215 mm, 6.19677 mm))
+    sketch w37 on plane.s37 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s38 = plane.three_point(a = point(-2.75772 mm, 2.75772 mm, 5.31290 mm), b = point(-3.46482 mm, 3.46482 mm, 5.31290 mm), c = point(-2.70410 mm, 2.81133 mm, 6.31290 mm))
+    sketch w38 on plane.s38 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s39 = plane.three_point(a = point(-3.60313 mm, 1.49247 mm, 5.42903 mm), b = point(-4.52701 mm, 1.87515 mm, 5.42903 mm), c = point(-3.57411 mm, 1.56252 mm, 6.42903 mm))
+    sketch w39 on plane.s39 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s40 = plane.three_point(a = point(-3.90000 mm, 0.00000 mm, 5.54516 mm), b = point(-4.90000 mm, 0.00000 mm, 5.54516 mm), c = point(-3.90000 mm, 0.07583 mm, 6.54516 mm))
+    sketch w40 on plane.s40 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s41 = plane.three_point(a = point(-3.60313 mm, -1.49247 mm, 5.66129 mm), b = point(-4.52701 mm, -1.87515 mm, 5.66129 mm), c = point(-3.63215 mm, -1.42241 mm, 6.66129 mm))
+    sketch w41 on plane.s41 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s42 = plane.three_point(a = point(-2.75772 mm, -2.75772 mm, 5.77742 mm), b = point(-3.46482 mm, -3.46482 mm, 5.77742 mm), c = point(-2.81133 mm, -2.70410 mm, 6.77742 mm))
+    sketch w42 on plane.s42 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s43 = plane.three_point(a = point(-1.49247 mm, -3.60313 mm, 5.89355 mm), b = point(-1.87515 mm, -4.52701 mm, 5.89355 mm), c = point(-1.56252 mm, -3.57411 mm, 6.89355 mm))
+    sketch w43 on plane.s43 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s44 = plane.three_point(a = point(-0.00000 mm, -3.90000 mm, 6.00968 mm), b = point(-0.00000 mm, -4.90000 mm, 6.00968 mm), c = point(-0.07583 mm, -3.90000 mm, 7.00968 mm))
+    sketch w44 on plane.s44 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s45 = plane.three_point(a = point(1.49247 mm, -3.60313 mm, 6.12581 mm), b = point(1.87515 mm, -4.52701 mm, 6.12581 mm), c = point(1.42241 mm, -3.63215 mm, 7.12581 mm))
+    sketch w45 on plane.s45 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s46 = plane.three_point(a = point(2.75772 mm, -2.75772 mm, 6.24194 mm), b = point(3.46482 mm, -3.46482 mm, 6.24194 mm), c = point(2.70410 mm, -2.81133 mm, 7.24194 mm))
+    sketch w46 on plane.s46 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s47 = plane.three_point(a = point(3.60313 mm, -1.49247 mm, 6.35806 mm), b = point(4.52701 mm, -1.87515 mm, 6.35806 mm), c = point(3.57411 mm, -1.56252 mm, 7.35806 mm))
+    sketch w47 on plane.s47 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s48 = plane.three_point(a = point(3.90000 mm, -0.00000 mm, 6.47419 mm), b = point(4.90000 mm, -0.00000 mm, 6.47419 mm), c = point(3.90000 mm, -0.07583 mm, 7.47419 mm))
+    sketch w48 on plane.s48 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s49 = plane.three_point(a = point(3.60313 mm, 1.49247 mm, 6.59032 mm), b = point(4.52701 mm, 1.87515 mm, 6.59032 mm), c = point(3.63215 mm, 1.42241 mm, 7.59032 mm))
+    sketch w49 on plane.s49 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s50 = plane.three_point(a = point(2.75772 mm, 2.75772 mm, 6.70645 mm), b = point(3.46482 mm, 3.46482 mm, 6.70645 mm), c = point(2.81133 mm, 2.70410 mm, 7.70645 mm))
+    sketch w50 on plane.s50 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s51 = plane.three_point(a = point(1.49247 mm, 3.60313 mm, 6.82258 mm), b = point(1.87515 mm, 4.52701 mm, 6.82258 mm), c = point(1.56252 mm, 3.57411 mm, 7.82258 mm))
+    sketch w51 on plane.s51 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s52 = plane.three_point(a = point(-0.00000 mm, 3.90000 mm, 6.93871 mm), b = point(-0.00000 mm, 4.90000 mm, 6.93871 mm), c = point(0.07583 mm, 3.90000 mm, 7.93871 mm))
+    sketch w52 on plane.s52 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s53 = plane.three_point(a = point(-1.49247 mm, 3.60313 mm, 7.05484 mm), b = point(-1.87515 mm, 4.52701 mm, 7.05484 mm), c = point(-1.42241 mm, 3.63215 mm, 8.05484 mm))
+    sketch w53 on plane.s53 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s54 = plane.three_point(a = point(-2.75772 mm, 2.75772 mm, 7.17097 mm), b = point(-3.46482 mm, 3.46482 mm, 7.17097 mm), c = point(-2.70410 mm, 2.81133 mm, 8.17097 mm))
+    sketch w54 on plane.s54 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s55 = plane.three_point(a = point(-3.60313 mm, 1.49247 mm, 7.28710 mm), b = point(-4.52701 mm, 1.87515 mm, 7.28710 mm), c = point(-3.57411 mm, 1.56252 mm, 8.28710 mm))
+    sketch w55 on plane.s55 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s56 = plane.three_point(a = point(-3.90000 mm, 0.00000 mm, 7.40323 mm), b = point(-4.90000 mm, 0.00000 mm, 7.40323 mm), c = point(-3.90000 mm, 0.07583 mm, 8.40323 mm))
+    sketch w56 on plane.s56 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s57 = plane.three_point(a = point(-3.60313 mm, -1.49247 mm, 7.51935 mm), b = point(-4.52701 mm, -1.87515 mm, 7.51935 mm), c = point(-3.63215 mm, -1.42241 mm, 8.51935 mm))
+    sketch w57 on plane.s57 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s58 = plane.three_point(a = point(-2.75772 mm, -2.75772 mm, 7.63548 mm), b = point(-3.46482 mm, -3.46482 mm, 7.63548 mm), c = point(-2.81133 mm, -2.70410 mm, 8.63548 mm))
+    sketch w58 on plane.s58 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s59 = plane.three_point(a = point(-1.49247 mm, -3.60313 mm, 7.75161 mm), b = point(-1.87515 mm, -4.52701 mm, 7.75161 mm), c = point(-1.56252 mm, -3.57411 mm, 8.75161 mm))
+    sketch w59 on plane.s59 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s60 = plane.three_point(a = point(-0.00000 mm, -3.90000 mm, 7.86774 mm), b = point(-0.00000 mm, -4.90000 mm, 7.86774 mm), c = point(-0.07583 mm, -3.90000 mm, 8.86774 mm))
+    sketch w60 on plane.s60 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s61 = plane.three_point(a = point(1.49247 mm, -3.60313 mm, 7.98387 mm), b = point(1.87515 mm, -4.52701 mm, 7.98387 mm), c = point(1.42241 mm, -3.63215 mm, 8.98387 mm))
+    sketch w61 on plane.s61 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s62 = plane.three_point(a = point(2.75772 mm, -2.75772 mm, 8.10000 mm), b = point(3.46482 mm, -3.46482 mm, 8.10000 mm), c = point(2.70410 mm, -2.81133 mm, 9.10000 mm))
+    sketch w62 on plane.s62 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s63 = plane.three_point(a = point(3.60313 mm, -1.49247 mm, 8.21613 mm), b = point(4.52701 mm, -1.87515 mm, 8.21613 mm), c = point(3.57411 mm, -1.56252 mm, 9.21613 mm))
+    sketch w63 on plane.s63 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s64 = plane.three_point(a = point(3.90000 mm, -0.00000 mm, 8.33226 mm), b = point(4.90000 mm, -0.00000 mm, 8.33226 mm), c = point(3.90000 mm, -0.07583 mm, 9.33226 mm))
+    sketch w64 on plane.s64 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s65 = plane.three_point(a = point(3.60313 mm, 1.49247 mm, 8.44839 mm), b = point(4.52701 mm, 1.87515 mm, 8.44839 mm), c = point(3.63215 mm, 1.42241 mm, 9.44839 mm))
+    sketch w65 on plane.s65 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s66 = plane.three_point(a = point(2.75772 mm, 2.75772 mm, 8.56452 mm), b = point(3.46482 mm, 3.46482 mm, 8.56452 mm), c = point(2.81133 mm, 2.70410 mm, 9.56452 mm))
+    sketch w66 on plane.s66 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s67 = plane.three_point(a = point(1.49247 mm, 3.60313 mm, 8.68065 mm), b = point(1.87515 mm, 4.52701 mm, 8.68065 mm), c = point(1.56252 mm, 3.57411 mm, 9.68065 mm))
+    sketch w67 on plane.s67 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s68 = plane.three_point(a = point(-0.00000 mm, 3.90000 mm, 8.79677 mm), b = point(-0.00000 mm, 4.90000 mm, 8.79677 mm), c = point(0.07583 mm, 3.90000 mm, 9.79677 mm))
+    sketch w68 on plane.s68 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s69 = plane.three_point(a = point(-1.49247 mm, 3.60313 mm, 8.91290 mm), b = point(-1.87515 mm, 4.52701 mm, 8.91290 mm), c = point(-1.42241 mm, 3.63215 mm, 9.91290 mm))
+    sketch w69 on plane.s69 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s70 = plane.three_point(a = point(-2.75772 mm, 2.75772 mm, 9.02903 mm), b = point(-3.46482 mm, 3.46482 mm, 9.02903 mm), c = point(-2.70410 mm, 2.81133 mm, 10.02903 mm))
+    sketch w70 on plane.s70 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s71 = plane.three_point(a = point(-3.60313 mm, 1.49247 mm, 9.14516 mm), b = point(-4.52701 mm, 1.87515 mm, 9.14516 mm), c = point(-3.57411 mm, 1.56252 mm, 10.14516 mm))
+    sketch w71 on plane.s71 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s72 = plane.three_point(a = point(-3.90000 mm, 0.00000 mm, 9.26129 mm), b = point(-4.90000 mm, 0.00000 mm, 9.26129 mm), c = point(-3.90000 mm, 0.07583 mm, 10.26129 mm))
+    sketch w72 on plane.s72 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s73 = plane.three_point(a = point(-3.60313 mm, -1.49247 mm, 9.37742 mm), b = point(-4.52701 mm, -1.87515 mm, 9.37742 mm), c = point(-3.63215 mm, -1.42241 mm, 10.37742 mm))
+    sketch w73 on plane.s73 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s74 = plane.three_point(a = point(-2.75772 mm, -2.75772 mm, 9.49355 mm), b = point(-3.46482 mm, -3.46482 mm, 9.49355 mm), c = point(-2.81133 mm, -2.70410 mm, 10.49355 mm))
+    sketch w74 on plane.s74 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s75 = plane.three_point(a = point(-1.49247 mm, -3.60313 mm, 9.60968 mm), b = point(-1.87515 mm, -4.52701 mm, 9.60968 mm), c = point(-1.56252 mm, -3.57411 mm, 10.60968 mm))
+    sketch w75 on plane.s75 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s76 = plane.three_point(a = point(-0.00000 mm, -3.90000 mm, 9.72581 mm), b = point(-0.00000 mm, -4.90000 mm, 9.72581 mm), c = point(-0.07583 mm, -3.90000 mm, 10.72581 mm))
+    sketch w76 on plane.s76 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s77 = plane.three_point(a = point(1.49247 mm, -3.60313 mm, 9.84194 mm), b = point(1.87515 mm, -4.52701 mm, 9.84194 mm), c = point(1.42241 mm, -3.63215 mm, 10.84194 mm))
+    sketch w77 on plane.s77 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s78 = plane.three_point(a = point(2.75772 mm, -2.75772 mm, 9.95806 mm), b = point(3.46482 mm, -3.46482 mm, 9.95806 mm), c = point(2.70410 mm, -2.81133 mm, 10.95806 mm))
+    sketch w78 on plane.s78 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s79 = plane.three_point(a = point(3.60313 mm, -1.49247 mm, 10.07419 mm), b = point(4.52701 mm, -1.87515 mm, 10.07419 mm), c = point(3.57411 mm, -1.56252 mm, 11.07419 mm))
+    sketch w79 on plane.s79 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s80 = plane.three_point(a = point(3.90000 mm, -0.00000 mm, 10.19032 mm), b = point(4.90000 mm, -0.00000 mm, 10.19032 mm), c = point(3.90000 mm, -0.07583 mm, 11.19032 mm))
+    sketch w80 on plane.s80 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s81 = plane.three_point(a = point(3.60313 mm, 1.49247 mm, 10.30645 mm), b = point(4.52701 mm, 1.87515 mm, 10.30645 mm), c = point(3.63215 mm, 1.42241 mm, 11.30645 mm))
+    sketch w81 on plane.s81 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s82 = plane.three_point(a = point(2.75772 mm, 2.75772 mm, 10.42258 mm), b = point(3.46482 mm, 3.46482 mm, 10.42258 mm), c = point(2.81133 mm, 2.70410 mm, 11.42258 mm))
+    sketch w82 on plane.s82 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s83 = plane.three_point(a = point(1.49247 mm, 3.60313 mm, 10.53871 mm), b = point(1.87515 mm, 4.52701 mm, 10.53871 mm), c = point(1.56252 mm, 3.57411 mm, 11.53871 mm))
+    sketch w83 on plane.s83 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s84 = plane.three_point(a = point(-0.00000 mm, 3.90000 mm, 10.65484 mm), b = point(-0.00000 mm, 4.90000 mm, 10.65484 mm), c = point(0.07583 mm, 3.90000 mm, 11.65484 mm))
+    sketch w84 on plane.s84 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s85 = plane.three_point(a = point(-1.49247 mm, 3.60313 mm, 10.77097 mm), b = point(-1.87515 mm, 4.52701 mm, 10.77097 mm), c = point(-1.42241 mm, 3.63215 mm, 11.77097 mm))
+    sketch w85 on plane.s85 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s86 = plane.three_point(a = point(-2.75772 mm, 2.75772 mm, 10.88710 mm), b = point(-3.46482 mm, 3.46482 mm, 10.88710 mm), c = point(-2.70410 mm, 2.81133 mm, 11.88710 mm))
+    sketch w86 on plane.s86 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s87 = plane.three_point(a = point(-3.60313 mm, 1.49247 mm, 11.00323 mm), b = point(-4.52701 mm, 1.87515 mm, 11.00323 mm), c = point(-3.57411 mm, 1.56252 mm, 12.00323 mm))
+    sketch w87 on plane.s87 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s88 = plane.three_point(a = point(-3.90000 mm, 0.00000 mm, 11.11935 mm), b = point(-4.90000 mm, 0.00000 mm, 11.11935 mm), c = point(-3.90000 mm, 0.07583 mm, 12.11935 mm))
+    sketch w88 on plane.s88 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s89 = plane.three_point(a = point(-3.60313 mm, -1.49247 mm, 11.23548 mm), b = point(-4.52701 mm, -1.87515 mm, 11.23548 mm), c = point(-3.63215 mm, -1.42241 mm, 12.23548 mm))
+    sketch w89 on plane.s89 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s90 = plane.three_point(a = point(-2.75772 mm, -2.75772 mm, 11.35161 mm), b = point(-3.46482 mm, -3.46482 mm, 11.35161 mm), c = point(-2.81133 mm, -2.70410 mm, 12.35161 mm))
+    sketch w90 on plane.s90 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s91 = plane.three_point(a = point(-1.49247 mm, -3.60313 mm, 11.46774 mm), b = point(-1.87515 mm, -4.52701 mm, 11.46774 mm), c = point(-1.56252 mm, -3.57411 mm, 12.46774 mm))
+    sketch w91 on plane.s91 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s92 = plane.three_point(a = point(-0.00000 mm, -3.90000 mm, 11.58387 mm), b = point(-0.00000 mm, -4.90000 mm, 11.58387 mm), c = point(-0.07583 mm, -3.90000 mm, 12.58387 mm))
+    sketch w92 on plane.s92 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s93 = plane.three_point(a = point(1.49247 mm, -3.60313 mm, 11.70000 mm), b = point(1.87515 mm, -4.52701 mm, 11.70000 mm), c = point(1.42241 mm, -3.63215 mm, 12.70000 mm))
+    sketch w93 on plane.s93 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s94 = plane.three_point(a = point(2.75772 mm, -2.75772 mm, 11.81613 mm), b = point(3.46482 mm, -3.46482 mm, 11.81613 mm), c = point(2.70410 mm, -2.81133 mm, 12.81613 mm))
+    sketch w94 on plane.s94 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s95 = plane.three_point(a = point(3.60313 mm, -1.49247 mm, 11.93226 mm), b = point(4.52701 mm, -1.87515 mm, 11.93226 mm), c = point(3.57411 mm, -1.56252 mm, 12.93226 mm))
+    sketch w95 on plane.s95 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s96 = plane.three_point(a = point(3.90000 mm, -0.00000 mm, 12.04839 mm), b = point(4.90000 mm, -0.00000 mm, 12.04839 mm), c = point(3.90000 mm, -0.07583 mm, 13.04839 mm))
+    sketch w96 on plane.s96 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s97 = plane.three_point(a = point(3.60313 mm, 1.49247 mm, 12.16452 mm), b = point(4.52701 mm, 1.87515 mm, 12.16452 mm), c = point(3.63215 mm, 1.42241 mm, 13.16452 mm))
+    sketch w97 on plane.s97 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s98 = plane.three_point(a = point(2.75772 mm, 2.75772 mm, 12.28065 mm), b = point(3.46482 mm, 3.46482 mm, 12.28065 mm), c = point(2.81133 mm, 2.70410 mm, 13.28065 mm))
+    sketch w98 on plane.s98 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s99 = plane.three_point(a = point(1.49247 mm, 3.60313 mm, 12.39677 mm), b = point(1.87515 mm, 4.52701 mm, 12.39677 mm), c = point(1.56252 mm, 3.57411 mm, 13.39677 mm))
+    sketch w99 on plane.s99 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s100 = plane.three_point(a = point(-0.00000 mm, 3.90000 mm, 12.51290 mm), b = point(-0.00000 mm, 4.90000 mm, 12.51290 mm), c = point(0.07583 mm, 3.90000 mm, 13.51290 mm))
+    sketch w100 on plane.s100 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s101 = plane.three_point(a = point(-1.49247 mm, 3.60313 mm, 12.62903 mm), b = point(-1.87515 mm, 4.52701 mm, 12.62903 mm), c = point(-1.42241 mm, 3.63215 mm, 13.62903 mm))
+    sketch w101 on plane.s101 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s102 = plane.three_point(a = point(-2.75772 mm, 2.75772 mm, 12.74516 mm), b = point(-3.46482 mm, 3.46482 mm, 12.74516 mm), c = point(-2.70410 mm, 2.81133 mm, 13.74516 mm))
+    sketch w102 on plane.s102 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s103 = plane.three_point(a = point(-3.60313 mm, 1.49247 mm, 12.86129 mm), b = point(-4.52701 mm, 1.87515 mm, 12.86129 mm), c = point(-3.57411 mm, 1.56252 mm, 13.86129 mm))
+    sketch w103 on plane.s103 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s104 = plane.three_point(a = point(-3.90000 mm, -0.00000 mm, 12.97742 mm), b = point(-4.90000 mm, -0.00000 mm, 12.97742 mm), c = point(-3.90000 mm, 0.07583 mm, 13.97742 mm))
+    sketch w104 on plane.s104 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s105 = plane.three_point(a = point(-3.60313 mm, -1.49247 mm, 13.09355 mm), b = point(-4.52701 mm, -1.87515 mm, 13.09355 mm), c = point(-3.63215 mm, -1.42241 mm, 14.09355 mm))
+    sketch w105 on plane.s105 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s106 = plane.three_point(a = point(-2.75772 mm, -2.75772 mm, 13.20968 mm), b = point(-3.46482 mm, -3.46482 mm, 13.20968 mm), c = point(-2.81133 mm, -2.70410 mm, 14.20968 mm))
+    sketch w106 on plane.s106 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s107 = plane.three_point(a = point(-1.49247 mm, -3.60313 mm, 13.32581 mm), b = point(-1.87515 mm, -4.52701 mm, 13.32581 mm), c = point(-1.56252 mm, -3.57411 mm, 14.32581 mm))
+    sketch w107 on plane.s107 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s108 = plane.three_point(a = point(-0.00000 mm, -3.90000 mm, 13.44194 mm), b = point(-0.00000 mm, -4.90000 mm, 13.44194 mm), c = point(-0.07583 mm, -3.90000 mm, 14.44194 mm))
+    sketch w108 on plane.s108 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s109 = plane.three_point(a = point(1.49247 mm, -3.60313 mm, 13.55806 mm), b = point(1.87515 mm, -4.52701 mm, 13.55806 mm), c = point(1.42241 mm, -3.63215 mm, 14.55806 mm))
+    sketch w109 on plane.s109 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s110 = plane.three_point(a = point(2.75772 mm, -2.75772 mm, 13.67419 mm), b = point(3.46482 mm, -3.46482 mm, 13.67419 mm), c = point(2.70410 mm, -2.81133 mm, 14.67419 mm))
+    sketch w110 on plane.s110 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s111 = plane.three_point(a = point(3.60313 mm, -1.49247 mm, 13.79032 mm), b = point(4.52701 mm, -1.87515 mm, 13.79032 mm), c = point(3.57411 mm, -1.56252 mm, 14.79032 mm))
+    sketch w111 on plane.s111 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s112 = plane.three_point(a = point(3.90000 mm, -0.00000 mm, 13.90645 mm), b = point(4.90000 mm, -0.00000 mm, 13.90645 mm), c = point(3.90000 mm, -0.07583 mm, 14.90645 mm))
+    sketch w112 on plane.s112 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s113 = plane.three_point(a = point(3.60313 mm, 1.49247 mm, 14.02258 mm), b = point(4.52701 mm, 1.87515 mm, 14.02258 mm), c = point(3.63215 mm, 1.42241 mm, 15.02258 mm))
+    sketch w113 on plane.s113 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s114 = plane.three_point(a = point(2.75772 mm, 2.75772 mm, 14.13871 mm), b = point(3.46482 mm, 3.46482 mm, 14.13871 mm), c = point(2.81133 mm, 2.70410 mm, 15.13871 mm))
+    sketch w114 on plane.s114 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s115 = plane.three_point(a = point(1.49247 mm, 3.60313 mm, 14.25484 mm), b = point(1.87515 mm, 4.52701 mm, 14.25484 mm), c = point(1.56252 mm, 3.57411 mm, 15.25484 mm))
+    sketch w115 on plane.s115 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s116 = plane.three_point(a = point(-0.00000 mm, 3.90000 mm, 14.37097 mm), b = point(-0.00000 mm, 4.90000 mm, 14.37097 mm), c = point(0.07583 mm, 3.90000 mm, 15.37097 mm))
+    sketch w116 on plane.s116 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s117 = plane.three_point(a = point(-1.49247 mm, 3.60313 mm, 14.48710 mm), b = point(-1.87515 mm, 4.52701 mm, 14.48710 mm), c = point(-1.42241 mm, 3.63215 mm, 15.48710 mm))
+    sketch w117 on plane.s117 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s118 = plane.three_point(a = point(-2.75772 mm, 2.75772 mm, 14.60323 mm), b = point(-3.46482 mm, 3.46482 mm, 14.60323 mm), c = point(-2.70410 mm, 2.81133 mm, 15.60323 mm))
+    sketch w118 on plane.s118 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s119 = plane.three_point(a = point(-3.60313 mm, 1.49247 mm, 14.71935 mm), b = point(-4.52701 mm, 1.87515 mm, 14.71935 mm), c = point(-3.57411 mm, 1.56252 mm, 15.71935 mm))
+    sketch w119 on plane.s119 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s120 = plane.three_point(a = point(-3.90000 mm, 0.00000 mm, 14.83548 mm), b = point(-4.90000 mm, 0.00000 mm, 14.83548 mm), c = point(-3.90000 mm, 0.07583 mm, 15.83548 mm))
+    sketch w120 on plane.s120 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s121 = plane.three_point(a = point(-3.60313 mm, -1.49247 mm, 14.95161 mm), b = point(-4.52701 mm, -1.87515 mm, 14.95161 mm), c = point(-3.63215 mm, -1.42241 mm, 15.95161 mm))
+    sketch w121 on plane.s121 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s122 = plane.three_point(a = point(-2.75772 mm, -2.75772 mm, 15.06774 mm), b = point(-3.46482 mm, -3.46482 mm, 15.06774 mm), c = point(-2.81133 mm, -2.70410 mm, 16.06774 mm))
+    sketch w122 on plane.s122 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s123 = plane.three_point(a = point(-1.49247 mm, -3.60313 mm, 15.18387 mm), b = point(-1.87515 mm, -4.52701 mm, 15.18387 mm), c = point(-1.56252 mm, -3.57411 mm, 16.18387 mm))
+    sketch w123 on plane.s123 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature s124 = plane.three_point(a = point(-0.00000 mm, -3.90000 mm, 15.30000 mm), b = point(-0.00000 mm, -4.90000 mm, 15.30000 mm), c = point(-0.07583 mm, -3.90000 mm, 16.30000 mm))
+    sketch w124 on plane.s124 {
+        p = circle(center = [0 mm, 0 mm], radius = 0.9 mm)
+    }
+    feature body = loft(profiles = [sketch.w0, sketch.w1, sketch.w2, sketch.w3, sketch.w4, sketch.w5, sketch.w6, sketch.w7, sketch.w8, sketch.w9, sketch.w10, sketch.w11, sketch.w12, sketch.w13, sketch.w14, sketch.w15, sketch.w16, sketch.w17, sketch.w18, sketch.w19, sketch.w20, sketch.w21, sketch.w22, sketch.w23, sketch.w24, sketch.w25, sketch.w26, sketch.w27, sketch.w28, sketch.w29, sketch.w30, sketch.w31, sketch.w32, sketch.w33, sketch.w34, sketch.w35, sketch.w36, sketch.w37, sketch.w38, sketch.w39, sketch.w40, sketch.w41, sketch.w42, sketch.w43, sketch.w44, sketch.w45, sketch.w46, sketch.w47, sketch.w48, sketch.w49, sketch.w50, sketch.w51, sketch.w52, sketch.w53, sketch.w54, sketch.w55, sketch.w56, sketch.w57, sketch.w58, sketch.w59, sketch.w60, sketch.w61, sketch.w62, sketch.w63, sketch.w64, sketch.w65, sketch.w66, sketch.w67, sketch.w68, sketch.w69, sketch.w70, sketch.w71, sketch.w72, sketch.w73, sketch.w74, sketch.w75, sketch.w76, sketch.w77, sketch.w78, sketch.w79, sketch.w80, sketch.w81, sketch.w82, sketch.w83, sketch.w84, sketch.w85, sketch.w86, sketch.w87, sketch.w88, sketch.w89, sketch.w90, sketch.w91, sketch.w92, sketch.w93, sketch.w94, sketch.w95, sketch.w96, sketch.w97, sketch.w98, sketch.w99, sketch.w100, sketch.w101, sketch.w102, sketch.w103, sketch.w104, sketch.w105, sketch.w106, sketch.w107, sketch.w108, sketch.w109, sketch.w110, sketch.w111, sketch.w112, sketch.w113, sketch.w114, sketch.w115, sketch.w116, sketch.w117, sketch.w118, sketch.w119, sketch.w120, sketch.w121, sketch.w122, sketch.w123, sketch.w124])
+    output spring_open = { body = feature.body.body }
+}

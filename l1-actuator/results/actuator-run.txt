@@ -1,0 +1,14 @@
+L1 ACTUATOR / TBM2G-11526C / screen, not qualification
+220 Nm from zero through 1.0 output rpm | bus 42/48/54 V | 12.0 Arms budget
+Worst hot Kt 0.22680 Nm/Arms; Rll upper 0.07515 ohm at -20 C and 0.11821 ohm at 100 C
+Output 23.038 W while moving; gearbox loss 7.679 W at 0.75 efficiency; at rest both shaft powers are zero
+Minimum ideal ratio from drive current and static transfer 107.780:1
+Ratio  MotorRPM  ElecHz  Tm_move_Nm  I_move_Arms  I_hold_Arms  Iphase_max_A  Cu_hold_at100_W  Tstand_C  Tmove_C
+   80       80   13.33       3.667       16.167       16.167        22.864           46.345    186.66   101.30
+  100      100   16.67       2.933       12.934       12.934        18.291           29.661    121.45    78.55
+  120      120   20.00       2.444       10.778       10.778        15.242           20.598     93.93    67.46
+120:1 steady hold: measured hotspot-to-baseplate effective K/W must be <= 2.670 at 20.598 W of copper loss (no other heat).
+With the 2x trial multiplier, equivalent mean thermal-path budget <= 1.335 K/W. Extra heat through that same path <= 2.129 W.
+Trial stator thermal limit 11.321 Arms; predicted steady hold limit 231.09 Nm; minimum static transfer 0.7140, all conditional on the thermal model.
+At 1 rpm output: EMF 2.257 + resistive 1.103 + reactive 0.549 = 3.910 V line-line RMS upper sum at tabulated constants, vs 29.698 V ideal at minimum bus.
+Continuous revolutions upper scenario: 2629800 output and 315576000 motor over 43830 hours at 1 rpm output.

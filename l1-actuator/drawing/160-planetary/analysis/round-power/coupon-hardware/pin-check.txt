@@ -1,0 +1,1 @@
+22 unique fitted manufacturer parts, 44 references, 128 physical lands across 21 named nets; 3 intentional NC pins. Every other pin appears exactly once.

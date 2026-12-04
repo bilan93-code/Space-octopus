@@ -1,0 +1,12 @@
+runmat 0.7
+std 1
+part nucleo_soc {
+    sketch profile on origin.xy {
+        e1 = line(start = [127.000000 mm, -87.400000 mm], end = [142.000000 mm, -87.400000 mm])
+        e2 = line(start = [142.000000 mm, -87.400000 mm], end = [142.000000 mm, -85.800000 mm])
+        e3 = line(start = [142.000000 mm, -85.800000 mm], end = [127.000000 mm, -85.800000 mm])
+        e4 = line(start = [127.000000 mm, -85.800000 mm], end = [127.000000 mm, -87.400000 mm])
+    }
+    feature body = extrude(profile = sketch.profile, distance = 15.000000 mm, mode = new)
+    output nucleo_soc = { body = feature.body.body, label = "STM32G474 package envelope", material = "material.plastic", color = "#1C3442" }
+}

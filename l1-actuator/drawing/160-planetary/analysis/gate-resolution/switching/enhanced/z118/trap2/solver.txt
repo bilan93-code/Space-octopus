@@ -1,0 +1,1 @@
+Error: "analysis `edge`: transient time step too small at t = 5.877382179735318e-6 s"

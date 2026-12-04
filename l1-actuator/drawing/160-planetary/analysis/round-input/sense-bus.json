@@ -1,0 +1,31 @@
+[
+  {
+    "path": "/workspace/l1-actuator/models/bus-front-end.circuit",
+    "passed": true,
+    "errors": 0,
+    "warnings": 0,
+    "findings": [],
+    "measurements": [
+      {
+        "simulation": "busstep",
+        "name": "rise",
+        "value": 0.0000209217855427161,
+        "unit": "s",
+        "pass": true
+      },
+      {
+        "simulation": "busstep",
+        "name": "settled",
+        "value": 2.571428156944385,
+        "unit": "V",
+        "pass": true
+      }
+    ],
+    "ran": [
+      "compile",
+      "erc",
+      "review",
+      "simulation:busstep"
+    ]
+  }
+]

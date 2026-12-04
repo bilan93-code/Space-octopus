@@ -1,0 +1,10 @@
+runmat 0.7
+std 1
+part check_final_journal {
+    sketch profile on origin.xy {
+        outer = circle(center = [0.000000 mm, 0.000000 mm], radius = 40.000000 mm)
+        bore = circle(center = [0.000000 mm, 0.000000 mm], radius = 16.000000 mm)
+    }
+    feature body = extrude(profile = sketch.profile, distance = 8.000000 mm, mode = new)
+    output check_final_journal = { body = feature.body.body, label = "Check only: final bearing register envelope", material = "material.steel", color = "#51687A" }
+}

@@ -1,0 +1,1 @@
+PASS: start, slew, 64 shaft-angle/direction vectors, duty headroom, overcurrent, bus, sensor and explicit rearm tests.

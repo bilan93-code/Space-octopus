@@ -1,0 +1,9 @@
+runmat 0.7
+std 1
+part probe_carrier {
+    sketch barrel on origin.xy {
+        od = circle(center = [0.000000 mm, 0.000000 mm], radius = 3.980000 mm)
+    }
+    feature body = extrude(profile = sketch.barrel, distance = 20.000000 mm, mode = new)
+    output probe_carrier = { body = feature.body.body }
+}

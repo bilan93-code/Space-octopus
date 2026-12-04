@@ -1,0 +1,12 @@
+Ideal broadside h 0.16 mm / w 0.8 mm / run 15 mm: 3.770 nH.
+Ideal broadside h 0.16 mm / w 0.8 mm / run 25 mm: 6.283 nH.
+Ideal broadside h 0.16 mm / w 0.8 mm / run 35 mm: 8.796 nH.
+Ideal broadside h 0.16 mm / w 1.2 mm / run 15 mm: 2.513 nH.
+Ideal broadside h 0.16 mm / w 1.2 mm / run 25 mm: 4.189 nH.
+Ideal broadside h 0.16 mm / w 1.2 mm / run 35 mm: 5.864 nH.
+Shared-source slope 0.10 A/ns: 1.000 nH produces 0.10 V.
+Shared-source slope 0.25 A/ns: 0.400 nH produces 0.10 V.
+Shared-source slope 1.00 A/ns: 0.100 nH produces 0.10 V.
+Gate current change 0.3 A in 8 ns: 2.667 nH produces 0.10 V.
+Gate current change 0.3 A in 20 ns: 6.667 nH produces 0.10 V.
+10 mohm shunt at 11.432/20 A: 114.32 / 200.00 mV, static burden excluded from gate-to-SP differential.

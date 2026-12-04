@@ -1,0 +1,4 @@
+phase,positive_cap_feed_mm,drain_feed_mm,phase_crossbar_mm,low_source_mm,forward_pcb_mm,plane_return_chord_mm,projected_area_mm2,phase_terminal_branch_mm,R_forward_mohm_85C,R_terminal_mohm_85C,L_close_nH,L_mid_nH,L_remote_nH,L_distant_nH,headroom_to_24nH_close,headroom_to_24nH_mid
+U,4.6400,19.0330,21.6600,7.7406,53.0735,21.7357,541.2689,19.5796,5.55903,0.90901,4.0390,5.4333,13.1779,18.0357,19.9610,18.5667
+V,3.2400,19.0330,21.6600,7.7406,51.6735,22.7906,531.0279,26.1062,5.23838,1.21202,3.8966,5.2440,12.7452,17.4641,20.1034,18.7560
+W,3.2400,12.0626,20.1477,7.5726,43.0229,31.8524,248.3630,55.8274,4.62525,2.89363,3.4012,4.5705,11.0228,15.0289,20.5988,19.4295

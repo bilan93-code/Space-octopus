@@ -1,0 +1,100 @@
+runmat 0.7
+std 1
+assembly actuator_with_rear_pcb {
+    use part fixture_base from "integration" as frame {
+        placement = { placement = offset, offset = { translation = [0.000000 mm, 0.000000 mm, -112.000000 mm] } }
+    }
+    use part bay_skid from "integration" as rear_bay_chassis_saddle {
+        placement = { placement = offset, offset = { translation = [0.000000 mm, 0.000000 mm, -104.000000 mm] } }
+    }
+    use part rear_bay_section from "integration" as rear_housing_section {
+        placement = { placement = offset, offset = { translation = [0.000000 mm, 0.000000 mm, -104.000000 mm] } }
+    }
+    use part encoder_section from "integration" as encoder_housing_section {
+        placement = { placement = offset, offset = { translation = [0.000000 mm, 0.000000 mm, -36.000000 mm] } }
+    }
+    use part pcb_transfer_flange from "integration" as cold_plate_ring {
+        placement = { placement = offset, offset = { translation = [0.000000 mm, 0.000000 mm, -40.000000 mm] } }
+    }
+    use part encoder_front_flange from "integration" as harness_chamber_flange {
+        placement = { placement = offset, offset = { translation = [0.000000 mm, 0.000000 mm, -10.000000 mm] } }
+    }
+    use assembly rear_pcb_candidate as rear_pcb {
+        placement = { placement = offset, offset = { translation = [0.000000 mm, 0.000000 mm, -40.000000 mm], rotation = { rotation = axis_angle, axis = [0, 1, 0], angle = 180 deg } } }
+    }
+    use part encoder_shelf from "integration" as encoder_support {
+        placement = { placement = offset, offset = { translation = [0.000000 mm, 0.000000 mm, -32.100000 mm] } }
+    }
+    use part encoder_foot from "integration" as encoder_foot {
+        placement = { placement = offset, offset = { translation = [0.000000 mm, 0.000000 mm, -32.100000 mm] } }
+    }
+    use part encoder_head from "../160/integration" as encoder {
+        placement = { placement = offset, offset = { translation = [0.000000 mm, 0.000000 mm, -28.900000 mm] } }
+    }
+    use part encoder_ic from "../160/integration" as encoder_chip {
+        placement = { placement = offset, offset = { translation = [0.000000 mm, 0.000000 mm, -27.300000 mm] } }
+    }
+    use part angle_magnet from "../160/integration" as angle_magnet {
+        placement = { placement = offset, offset = { translation = [0.000000 mm, 0.000000 mm, -25.500000 mm] } }
+    }
+    use part brake_mount from "../160/integration" as brake_support {
+        placement = { placement = offset, offset = { translation = [0.000000 mm, 0.000000 mm, -6.000000 mm] } }
+    }
+    use assembly brake_applied from "../../brake-mechanical/cad" as parking_brake {
+        placement = { placement = offset, offset = { translation = [0.000000 mm, 0.000000 mm, -0.000000 mm] } }
+    }
+    use part rear_input_bearing from "../160/integration" as bearing_rear {
+        placement = { placement = offset, offset = { translation = [0.000000 mm, 0.000000 mm, 75.000000 mm] } }
+    }
+    use part rear_shaft_mount from "../160/integration" as bearing_rear_support {
+        placement = { placement = offset, offset = { translation = [0.000000 mm, 0.000000 mm, 75.000000 mm] } }
+    }
+    use part planetary_input_shaft from "integration" as input_shaft {
+        placement = { placement = offset, offset = { translation = [0.000000 mm, 0.000000 mm, -22.500000 mm] } }
+    }
+    use part rotor_carrier from "../160/integration" as carrier {
+        placement = { placement = offset, offset = { translation = [-0.000000 mm, 0.000000 mm, 90.000000 mm] } }
+    }
+    use assembly tbm11526c from "../160/motor" as motor {
+        placement = { placement = offset, offset = { translation = [0.000000 mm, 0.000000 mm, 83.000000 mm] } }
+    }
+    use part motor_clamp from "../160/integration" as rear_clamp {
+        placement = { placement = offset, offset = { translation = [0.000000 mm, 0.000000 mm, 92.000000 mm] } }
+    }
+    use part motor_clamp from "../160/integration" as front_clamp {
+        placement = { placement = offset, offset = { translation = [0.000000 mm, 0.000000 mm, 109.000000 mm] } }
+    }
+    use part motor_saddle from "../160/integration" as rear_saddle {
+        placement = { placement = offset, offset = { translation = [0.000000 mm, 0.000000 mm, 92.000000 mm] } }
+    }
+    use part motor_saddle from "../160/integration" as front_saddle {
+        placement = { placement = offset, offset = { translation = [0.000000 mm, 0.000000 mm, 109.000000 mm] } }
+    }
+    use part front_input_bearing from "../160/integration" as bearing_front {
+        placement = { placement = offset, offset = { translation = [0.000000 mm, 0.000000 mm, 132.000000 mm] } }
+    }
+    use part front_shaft_mount from "../160/integration" as bearing_front_support {
+        placement = { placement = offset, offset = { translation = [0.000000 mm, 0.000000 mm, 132.000000 mm] } }
+    }
+    use part fixed_ring_mount from "integration" as gearbox_reaction_mount {
+        placement = { placement = offset, offset = { translation = [0.000000 mm, 0.000000 mm, 150.000000 mm] } }
+    }
+    use assembly planetary_160 from "planetary" as planetary {
+        placement = { placement = offset, offset = { translation = [0.000000 mm, 0.000000 mm, 150.000000 mm] } }
+    }
+    use part output_bearing from "integration" as bearing_output {
+        placement = { placement = offset, offset = { translation = [0.000000 mm, 0.000000 mm, 255.000000 mm] } }
+    }
+    use part output_mount from "integration" as bearing_output_support {
+        placement = { placement = offset, offset = { translation = [0.000000 mm, 0.000000 mm, 255.000000 mm] } }
+    }
+    use part output_pilot from "integration" as pilot {
+        placement = { placement = offset, offset = { translation = [0.000000 mm, 0.000000 mm, 260.500000 mm] } }
+    }
+    use part planetary_output_flange from "integration" as flange {
+        placement = { placement = offset, offset = { translation = [0.000000 mm, 0.000000 mm, 263.000000 mm] } }
+    }
+    use part output_spindle from "../160/integration" as load_output {
+        placement = { placement = offset, offset = { translation = [0.000000 mm, 0.000000 mm, 269.000000 mm] } }
+    }
+}

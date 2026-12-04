@@ -1,0 +1,21 @@
+runmat 0.7
+std 1
+part rotor_disc {
+    sketch disc on origin.xy {
+        outer = circle(center = [0.000000 mm, 0.000000 mm], radius = 50.000000 mm)
+        inner = circle(center = [0.000000 mm, 0.000000 mm], radius = 21.500000 mm)
+        outer_rivet1 = circle(center = [22.083648 mm, 12.750000 mm], radius = 1.550000 mm)
+        outer_rivet2 = circle(center = [0.000000 mm, 25.500000 mm], radius = 1.550000 mm)
+        outer_rivet3 = circle(center = [-22.083648 mm, 12.750000 mm], radius = 1.550000 mm)
+        outer_rivet4 = circle(center = [-22.083648 mm, -12.750000 mm], radius = 1.550000 mm)
+        outer_rivet5 = circle(center = [-0.000000 mm, -25.500000 mm], radius = 1.550000 mm)
+        outer_rivet6 = circle(center = [22.083648 mm, -12.750000 mm], radius = 1.550000 mm)
+    }
+    feature body = extrude(profile = sketch.disc, distance = 3.000000 mm, mode = new)
+    sketch diaphragm_relief on origin.xy {
+        outer = circle(center = [0.000000 mm, 0.000000 mm], radius = 24.100000 mm)
+        inner = circle(center = [0.000000 mm, 0.000000 mm], radius = 21.200000 mm)
+    }
+    feature clear_web = extrude(profile = sketch.diaphragm_relief, distance = 0.300000 mm, mode = cut)
+    output rotor_disc = { body = feature.body.body }
+}

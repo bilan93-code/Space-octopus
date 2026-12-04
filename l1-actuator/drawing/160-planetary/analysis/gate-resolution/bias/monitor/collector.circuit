@@ -1,0 +1,45 @@
+runmat 0.7
+std 1
+
+use "./monitor_packages.circuit"
+circuit collector {
+ root=main
+ part "GRM188R71H104KA93D"={params={capacitance="100 nF"},category=capacitor,prefix="C",package=S06,pins=[{name=A,pad="1",type=passive},{name=B,pad="2",type=passive}]}
+ part "M20-9990345"={category=connector,prefix="J",package=H3,pins=[{name=P1,pad="1",type=passive},{name=P2,pad="2",type=passive},{name=P3,pad="3",type=passive}]}
+ part "RC0603FR-07100KL"={params={resistance="100 kohm"},category=resistor,prefix="R",package=S06,pins=[{name=A,pad="1",type=passive},{name=B,pad="2",type=passive}]}
+ part "SN74HC21DR"={category=ic,prefix="U",package=SO14,pins=[{name=A1,pad="1",type=input},{name=B1,pad="2",type=input},{name=NC3,pad="3",type=no_connect},{name=C1,pad="4",type=input},{name=D1,pad="5",type=input},{name=Y1,pad="6",type=output},{name=GND,pad="7",type=power_in},{name=Y2,pad="8",type=output},{name=A2,pad="9",type=input},{name=B2,pad="10",type=input},{name=NC11,pad="11",type=no_connect},{name=C2,pad="12",type=input},{name=D2,pad="13",type=input},{name=VCC,pad="14",type=power_in}]}
+ part "SN74LVC1G08DBVR"={category=ic,prefix="U",package=SOT5,pins=[{name=A,pad="1",type=input},{name=B,pad="2",type=input},{name=GND,pad="3",type=power_in},{name=Y,pad="4",type=output},{name=VCC,pad="5",type=power_in}]}
+ sheet main {
+  component J_UH={part="M20-9990345"}
+  component RP_UH={part="RC0603FR-07100KL"}
+  component J_UL={part="M20-9990345"}
+  component RP_UL={part="RC0603FR-07100KL"}
+  component J_VH={part="M20-9990345"}
+  component RP_VH={part="RC0603FR-07100KL"}
+  component J_VL={part="M20-9990345"}
+  component RP_VL={part="RC0603FR-07100KL"}
+  component J_WH={part="M20-9990345"}
+  component RP_WH={part="RC0603FR-07100KL"}
+  component J_WL={part="M20-9990345"}
+  component RP_WL={part="RC0603FR-07100KL"}
+  component JOUT={part="M20-9990345"}
+  component R_OUT={part="RC0603FR-07100KL"}
+  component U_GROUP={part="SN74HC21DR"}
+  component C_GROUP={part="GRM188R71H104KA93D"}
+  component U_ALL={part="SN74LVC1G08DBVR"}
+  component C_ALL={part="GRM188R71H104KA93D"}
+  connect=[net.ALL_RAILS_GOOD,JOUT.P3,R_OUT.A,U_ALL.Y]
+  net GND_LOGIC={power_flag=true}
+  connect=[net.GND_LOGIC,J_UH.P2,RP_UH.B,J_UL.P2,RP_UL.B,J_VH.P2,RP_VH.B,J_VL.P2,RP_VL.B,J_WH.P2,RP_WH.B,J_WL.P2,RP_WL.B,JOUT.P2,R_OUT.B,U_GROUP.GND,C_GROUP.B,U_ALL.GND,C_ALL.B]
+  connect=[net.GOOD_UH,J_UH.P3,RP_UH.A,U_GROUP.A1]
+  connect=[net.GOOD_UL,J_UL.P3,RP_UL.A,U_GROUP.B1]
+  connect=[net.GOOD_VH,J_VH.P3,RP_VH.A,U_GROUP.C1]
+  connect=[net.GOOD_VL,J_VL.P3,RP_VL.A,U_GROUP.A2]
+  connect=[net.GOOD_WH,J_WH.P3,RP_WH.A,U_GROUP.B2]
+  connect=[net.GOOD_WL,J_WL.P3,RP_WL.A,U_GROUP.C2]
+  connect=[net.G_A,U_GROUP.Y1,U_ALL.A]
+  connect=[net.G_B,U_GROUP.Y2,U_ALL.B]
+  net LOGIC3V3={power_flag=true}
+  connect=[net.LOGIC3V3,J_UH.P1,J_UL.P1,J_VH.P1,J_VL.P1,J_WH.P1,J_WL.P1,JOUT.P1,U_GROUP.D1,U_GROUP.D2,U_GROUP.VCC,C_GROUP.A,U_ALL.VCC,C_ALL.A]
+ }
+}

@@ -1,0 +1,23 @@
+runmat 0.7
+std 1
+part wave_generator {
+    sketch hub on origin.xy {
+        outer = circle(center = [0.000000 mm, 0.000000 mm], radius = 16.000000 mm)
+        inner = circle(center = [0.000000 mm, 0.000000 mm], radius = 7.000000 mm)
+    }
+    feature body = extrude(profile = sketch.hub, distance = 29.700000 mm, mode = new)
+    feature cam_face = plane.offset(base = origin.xy, distance = 7.000000 mm)
+    sketch cam on plane.cam_face {
+        outer = ellipse(center = [0 mm, 0 mm], major = 44.650000 mm, minor = 43.250000 mm, angle = 0 deg)
+        bore = circle(center = [0.000000 mm, 0.000000 mm], radius = 7.000000 mm)
+    }
+    feature elliptic_cam = extrude(profile = sketch.cam, distance = 11.000000 mm, mode = add)
+    sketch keyway on origin.xy {
+        k1 = line(start = [-2.500000 mm, 5.000000 mm], end = [2.500000 mm, 5.000000 mm])
+        k2 = line(start = [2.500000 mm, 5.000000 mm], end = [2.500000 mm, 9.300000 mm])
+        k3 = line(start = [2.500000 mm, 9.300000 mm], end = [-2.500000 mm, 9.300000 mm])
+        k4 = line(start = [-2.500000 mm, 9.300000 mm], end = [-2.500000 mm, 5.000000 mm])
+    }
+    feature key_cut = extrude(profile = sketch.keyway, distance = 29.700000 mm, mode = cut)
+    output wave_generator = { body = feature.body.body }
+}

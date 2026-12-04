@@ -1,0 +1,12 @@
+runmat 0.7
+std 1
+part sot {
+    sketch plan on origin.xy {
+        outline_1 = line(start = [-0.80000 mm, -1.45000 mm], end = [0.80000 mm, -1.45000 mm])
+        outline_2 = line(start = [0.80000 mm, -1.45000 mm], end = [0.80000 mm, 1.45000 mm])
+        outline_3 = line(start = [0.80000 mm, 1.45000 mm], end = [-0.80000 mm, 1.45000 mm])
+        outline_4 = line(start = [-0.80000 mm, 1.45000 mm], end = [-0.80000 mm, -1.45000 mm])
+    }
+    feature body = extrude(profile = sketch.plan, distance = 1.100000 mm, mode = new)
+    output sot = { body = feature.body.body, color = "#242D36" }
+}

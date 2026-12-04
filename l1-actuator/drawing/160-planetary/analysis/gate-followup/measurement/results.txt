@@ -1,0 +1,51 @@
+Synthetic sensitivities, no bench readings. Vbus 54.0 V, phase 11.432 A, carrier 20000 Hz.
+CMRR: 40 dB -> 0.5400 V apparent for 54 V common-mode step.
+CMRR: 50 dB -> 0.1708 V apparent for 54 V common-mode step.
+CMRR: 60 dB -> 0.0540 V apparent for 54 V common-mode step.
+CMRR: 70 dB -> 0.0171 V apparent for 54 V common-mode step.
+Maximum 50mV of CM error at 54V requires 60.67 dB at switching edge frequencies.
+Differencing two channels with 0.10 V/ns edge, 0.05 ns mismatch: 0.005 V feedthrough.
+Differencing two channels with 0.10 V/ns edge, 0.25 ns mismatch: 0.025 V feedthrough.
+Differencing two channels with 0.10 V/ns edge, 1.00 ns mismatch: 0.100 V feedthrough.
+Differencing two channels with 0.50 V/ns edge, 0.05 ns mismatch: 0.025 V feedthrough.
+Differencing two channels with 0.50 V/ns edge, 0.25 ns mismatch: 0.125 V feedthrough.
+Differencing two channels with 0.50 V/ns edge, 1.00 ns mismatch: 0.500 V feedthrough.
+Differencing two channels with 2.00 V/ns edge, 0.05 ns mismatch: 0.100 V feedthrough.
+Differencing two channels with 2.00 V/ns edge, 0.25 ns mismatch: 0.500 V feedthrough.
+Differencing two channels with 2.00 V/ns edge, 1.00 ns mismatch: 2.000 V feedthrough.
+L=0.25 nH, di/dt 0.1 A/ns: 0.025 V; at 10mOhm, 2.50 A apparent.
+L=1.00 nH, di/dt 0.1 A/ns: 0.100 V; at 10mOhm, 10.00 A apparent.
+L=3.00 nH, di/dt 0.1 A/ns: 0.300 V; at 10mOhm, 30.00 A apparent.
+L=0.25 nH, di/dt 0.5 A/ns: 0.125 V; at 10mOhm, 12.50 A apparent.
+L=1.00 nH, di/dt 0.5 A/ns: 0.500 V; at 10mOhm, 50.00 A apparent.
+L=3.00 nH, di/dt 0.5 A/ns: 1.500 V; at 10mOhm, 150.00 A apparent.
+L=0.25 nH, di/dt 1.0 A/ns: 0.250 V; at 10mOhm, 25.00 A apparent.
+L=1.00 nH, di/dt 1.0 A/ns: 1.000 V; at 10mOhm, 100.00 A apparent.
+L=3.00 nH, di/dt 1.0 A/ns: 3.000 V; at 10mOhm, 300.00 A apparent.
+For 5mV inductive error in a 10mOhm shunt at 0.5 A/ns, uncorrected residual L must be <=10 pH.
+Example gate absolute U 0.149 V; observed off maximum <=0.351 V, observed full VGS min >=-2.851 V/max <=13.851 V, settled >=4.649 V.
+Pair monotone-edge skew sensitivity upper at 0.25 ns: 0.309 uJ, 0.0062 W/stream at 20kHz.
+Pair monotone-edge skew sensitivity upper at 0.50 ns: 0.617 uJ, 0.0123 W/stream at 20kHz.
+Pair monotone-edge skew sensitivity upper at 1.00 ns: 1.235 uJ, 0.0247 W/stream at 20kHz.
+Pair monotone-edge skew sensitivity upper at 2.00 ns: 2.469 uJ, 0.0494 W/stream at 20kHz.
+Pair monotone-edge skew sensitivity upper at 5.00 ns: 6.173 uJ, 0.1235 W/stream at 20kHz.
+Synthetic 100ns turn-on integral 10.2887 uJ (analytic 10.2888 uJ).
+Synthetic turn-on skew -2 ns: energy 9.6837 uJ, change -0.6051 uJ.
+Synthetic turn-on skew -1 ns: energy 9.9831 uJ, change -0.3056 uJ.
+Synthetic turn-on skew +0.5 ns: energy 10.4438 uJ, change +0.1551 uJ.
+Synthetic turn-on skew +1 ns: energy 10.6005 uJ, change +0.3117 uJ.
+Synthetic turn-on skew +2 ns: energy 10.9183 uJ, change +0.6296 uJ.
+Illustrative triangular 4 A extra for 50 ns: 100.0 nC, supply work scale 5.40 uJ/edge or 0.108 W/leg at 20kHz.
+Measured threshold-gap 1 ns, 1ns common timing + 0.15V/0.05 V/ns per crossing: worst lower bound -6.0 ns.
+Measured threshold-gap 7 ns, 1ns common timing + 0.15V/0.05 V/ns per crossing: worst lower bound 0.0 ns.
+Measured threshold-gap 15 ns, 1ns common timing + 0.15V/0.05 V/ns per crossing: worst lower bound 8.0 ns.
+20k all-leg reference 244.484 uJ: illustrative absolute offset 14.847, skew 1.235, window/repeat 1.5 uJ, gain 3.02%; observed <=220.25 uJ if these bounds are proven.
+20k all-leg reference 253.184 uJ: illustrative absolute offset 14.847, skew 1.235, window/repeat 1.5 uJ, gain 3.02%; observed <=228.70 uJ if these bounds are proven.
+Carrier 10kHz: 10uJ/unmodeled hard-pair contributes 0.10 W/device stream, 0.30 W for 3 such equal streams.
+Carrier 12kHz: 10uJ/unmodeled hard-pair contributes 0.12 W/device stream, 0.36 W for 3 such equal streams.
+Carrier 20kHz: 10uJ/unmodeled hard-pair contributes 0.20 W/device stream, 0.60 W for 3 such equal streams.
+Energy balance: nominal reactor at rated current 19.6036 mJ; 0.1 A endpoint change 344.460 uJ. 10mV endpoint shift of 470uF at 54V 253.823 uJ.
+Synthetic paired case 1: peak bound [0.000,0.175] A, positive excess charge [0.00,19.20] nC, within stated detection limits.
+Synthetic paired case 2: peak bound [3.883,4.195] A, positive excess charge [87.97,121.39] nC, excess relative to control.
+Synthetic paired case 3: peak bound [0.283,0.577] A, positive excess charge [0.41,29.42] nC, unresolved.
+Model charge scales: IRLB4030 typical Qrr 88/130 nC at vendor 110A, 85V, 100A/us, 25/125degC; vendor Qoss(80V) is 91.2 nC, Eoss(80V) 2.432 uJ from 80V effective capacitances, both per device.

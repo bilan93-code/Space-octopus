@@ -1,0 +1,7 @@
+Select 0  chopper trough 0.5766 A, peak 0.6228 A, mean 0.5997 A
+Select 1  chopper trough 1.5720 A, peak 1.6182 A, mean 1.5951 A
+Nominal latched overcurrent 1.882 A, current transducer 0.600 V/A
+Lockout UV24 19.87 V / UV12 9.30 V
+Stored 18.25 J, 2A clamp node 97.8 V before ringing, per resistor peak 71.4 W at 2 A.
+Equivalent 25 J / 9.125 H fixture peak 97.8 W per resistor. Test with separate calibrated pulser.
+Linearized worst-gap L/R time constant 0.233 s; 5% current tail 0.699 s (not mechanical closure).

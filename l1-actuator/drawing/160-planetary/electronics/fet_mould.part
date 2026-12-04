@@ -1,0 +1,12 @@
+runmat 0.7
+std 1
+part fet_mould {
+    sketch plan on origin.xy {
+        outline_1 = line(start = [-5.33500 mm, -1.91000 mm], end = [5.33500 mm, -1.91000 mm])
+        outline_2 = line(start = [5.33500 mm, -1.91000 mm], end = [5.33500 mm, 2.92000 mm])
+        outline_3 = line(start = [5.33500 mm, 2.92000 mm], end = [-5.33500 mm, 2.92000 mm])
+        outline_4 = line(start = [-5.33500 mm, 2.92000 mm], end = [-5.33500 mm, -1.91000 mm])
+    }
+    feature body = extrude(profile = sketch.plan, distance = 10.400000 mm, mode = new)
+    output fet_mould = { body = feature.body.body, color = "#242D36" }
+}

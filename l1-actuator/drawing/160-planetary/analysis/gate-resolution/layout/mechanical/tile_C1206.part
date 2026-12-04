@@ -1,0 +1,11 @@
+runmat 0.7
+std 1
+part tile_C1206 { sketch s on origin.xy {
+ e1=line(start=[-1.6000 mm,-0.8000 mm],end=[1.6000 mm,-0.8000 mm])
+ e2=line(start=[1.6000 mm,-0.8000 mm],end=[1.6000 mm,0.8000 mm])
+ e3=line(start=[1.6000 mm,0.8000 mm],end=[-1.6000 mm,0.8000 mm])
+ e4=line(start=[-1.6000 mm,0.8000 mm],end=[-1.6000 mm,-0.8000 mm])
+ }
+ feature b=extrude(profile=sketch.s,distance=1.8000 mm,mode=new)
+ output tile_C1206={body=feature.b.body,color="#71685d"}
+}

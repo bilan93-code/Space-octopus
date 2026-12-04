@@ -1,0 +1,24 @@
+One FET tab, film er 3.0, 0.6mm: planar C 1.756 pF, current at 2 V/ns 3.512 mA per switching tab.
+One FET tab, film er 6.0, 0.6mm: planar C 3.512 pF, current at 2 V/ns 7.023 mA per switching tab.
+Coupling  100 pF, 0.2 V/ns: 0.020 A pulse, 5.40 nC/edge, 10 nH bond with 10 ns current rise -> 0.020 V.
+Coupling  100 pF, 1.0 V/ns: 0.100 A pulse, 5.40 nC/edge, 10 nH bond with 10 ns current rise -> 0.100 V.
+Coupling  100 pF, 2.0 V/ns: 0.200 A pulse, 5.40 nC/edge, 10 nH bond with 10 ns current rise -> 0.200 V.
+Coupling  500 pF, 0.2 V/ns: 0.100 A pulse, 27.00 nC/edge, 10 nH bond with 10 ns current rise -> 0.100 V.
+Coupling  500 pF, 1.0 V/ns: 0.500 A pulse, 27.00 nC/edge, 10 nH bond with 10 ns current rise -> 0.500 V.
+Coupling  500 pF, 2.0 V/ns: 1.000 A pulse, 27.00 nC/edge, 10 nH bond with 10 ns current rise -> 1.000 V.
+Coupling 2000 pF, 0.2 V/ns: 0.400 A pulse, 108.00 nC/edge, 10 nH bond with 10 ns current rise -> 0.400 V.
+Coupling 2000 pF, 1.0 V/ns: 2.000 A pulse, 108.00 nC/edge, 10 nH bond with 10 ns current rise -> 2.000 V.
+Coupling 2000 pF, 2.0 V/ns: 4.000 A pulse, 108.00 nC/edge, 10 nH bond with 10 ns current rise -> 4.000 V.
+11.432 A in  50 ns, shared/mutual L 0.1 nH -> 22.86 mV edge, single-pole tau <=3.289 us to 5mV in 5us.
+11.432 A in  50 ns, shared/mutual L 0.5 nH -> 114.32 mV edge, single-pole tau <=1.598 us to 5mV in 5us.
+11.432 A in  50 ns, shared/mutual L 2.0 nH -> 457.28 mV edge, single-pole tau <=1.107 us to 5mV in 5us.
+11.432 A in 100 ns, shared/mutual L 0.1 nH -> 11.43 mV edge, single-pole tau <=6.046 us to 5mV in 5us.
+11.432 A in 100 ns, shared/mutual L 0.5 nH -> 57.16 mV edge, single-pole tau <=2.052 us to 5mV in 5us.
+11.432 A in 100 ns, shared/mutual L 2.0 nH -> 228.64 mV edge, single-pole tau <=1.308 us to 5mV in 5us.
+11.432 A in 200 ns, shared/mutual L 0.1 nH -> 5.72 mV edge, single-pole tau <=37.360 us to 5mV in 5us.
+11.432 A in 200 ns, shared/mutual L 0.5 nH -> 28.58 mV edge, single-pole tau <=2.868 us to 5mV in 5us.
+11.432 A in 200 ns, shared/mutual L 2.0 nH -> 114.32 mV edge, single-pole tau <=1.598 us to 5mV in 5us.
+54 V, 20 kHz, 100 pF fully charged/discharged: 0.017 W across three phases.
+54 V, 20 kHz, 500 pF fully charged/discharged: 0.087 W across three phases.
+54 V, 20 kHz, 2000 pF fully charged/discharged: 0.350 W across three phases.
+At 1 A common-mode current, 5 mV across shared resistance corresponds to 5.00 milliohm.

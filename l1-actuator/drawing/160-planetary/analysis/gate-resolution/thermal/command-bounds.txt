@@ -1,0 +1,10 @@
+Mode 1 eta 0.750000: existing cap 11.432 Apk supports 220.004 Nm ideal, 213.097 Nm with error allocation; requested guarded 11.800 Apk.
+Mode 1 eta 0.650000: existing cap 11.432 Apk supports 190.671 Nm ideal, 184.684 Nm with error allocation; requested guarded 13.570 Apk.
+Mode 2 eta 0.830584: existing cap 11.432 Apk supports 242.314 Nm ideal, 234.664 Nm with error allocation; requested guarded 10.740 Apk.
+Mode 2 eta 0.704969: existing cap 11.432 Apk supports 205.667 Nm ideal, 199.174 Nm with error allocation; requested guarded 12.600 Apk.
+Alternate tile strap copper 21.37 K/W, isolator bulk 2.78 K/W, left within 40K/W tile deliverable 15.85 K/W; ideal first-order capacitance 4.25 pF. Real contact/creepage/common-mode tests required.
+Drain neck 2.003 plus spread 0.763 K/W, spare to 3.0 0.234; through-plane Cu 0.185 + Al 0.608 + insulator 0.781 K/W, spare to 3.5 1.926.
+Stepped coin head extra bounding lateral path 1.3798 mm, 1.20×0.60 mm cross section per polarity: 2.457 K/W common. Residual for contacts, element and solder with this added 1.120 K/W.
+Actual 3.4x2.1mm split pads and new through-inserts: through-Cu 0.577 Al 2.726 AlN 0.280 two films 0.840 K/W; spare to 8.0 including element, solder and contacts 3.577.
+25um plated twelve and six 0.32mm holes alone 14.194/28.389 K/W; cold-side 70um trace segments 73.260+53.280=126.540 K/W. Larger lead barrel and board spreading are parallel. Plated-only sensitivity 125K/W drain-to-land and 25K/W shunt element-to-plate.
+Enhanced junction-to-rail 2.5 K/W target: junction-case 0.4, AlN 0.126, two interface films 0.840, remaining 1.133. Pair of solid 6mm Cu posts 17mm long 0.771 K/W, remaining 0.729 for joints/spreading to 1.5.

@@ -1,0 +1,83 @@
+[
+  {
+    "counts": {
+      "mates": 0,
+      "occurrences": 151,
+      "prototypes": 18
+    },
+    "diagnostics": [
+      {
+        "cause": "root",
+        "message": "102 item(s) of `/workspace/l1-actuator/drawing/160-planetary/analysis/gate-resolution/carrier-power/mechanical/gate_tile_assy.assembly` have no lock entry; their ids are derived from their paths and change if they are renamed (run `lock.update`)",
+        "range": {
+          "column": 1,
+          "end": 0,
+          "line": 1,
+          "path": "/workspace/l1-actuator/drawing/160-planetary/analysis/gate-resolution/carrier-power/mechanical/power_tiles.assembly",
+          "start": 0
+        },
+        "severity": "info"
+      },
+      {
+        "cause": "root",
+        "message": "49 item(s) of `/workspace/l1-actuator/drawing/160-planetary/analysis/gate-resolution/carrier-power/mechanical/power_tiles.assembly` have no lock entry; their ids are derived from their paths and change if they are renamed (run `lock.update`)",
+        "range": {
+          "column": 1,
+          "end": 0,
+          "line": 1,
+          "path": "/workspace/l1-actuator/drawing/160-planetary/analysis/gate-resolution/carrier-power/mechanical/power_tiles.assembly",
+          "start": 0
+        },
+        "severity": "info"
+      },
+      {
+        "cause": "root",
+        "code": "cad.asm.unlocked",
+        "id": 0,
+        "message": "102 item(s) of `/workspace/l1-actuator/drawing/160-planetary/analysis/gate-resolution/carrier-power/mechanical/gate_tile_assy.assembly` have no lock entry; their ids are derived from their paths and change if they are renamed (run `lock.update`)",
+        "range": {
+          "column": 1,
+          "end": 8488,
+          "line": 3,
+          "path": "/workspace/l1-actuator/drawing/160-planetary/analysis/gate-resolution/carrier-power/mechanical/power_tiles.assembly",
+          "start": 17
+        },
+        "severity": "info",
+        "subject": "document"
+      },
+      {
+        "cause": "root",
+        "code": "cad.asm.unlocked",
+        "id": 1,
+        "message": "49 item(s) of `/workspace/l1-actuator/drawing/160-planetary/analysis/gate-resolution/carrier-power/mechanical/power_tiles.assembly` have no lock entry; their ids are derived from their paths and change if they are renamed (run `lock.update`)",
+        "range": {
+          "column": 1,
+          "end": 8488,
+          "line": 3,
+          "path": "/workspace/l1-actuator/drawing/160-planetary/analysis/gate-resolution/carrier-power/mechanical/power_tiles.assembly",
+          "start": 17
+        },
+        "severity": "info",
+        "subject": "document"
+      }
+    ],
+    "errors": 0,
+    "fileState": "written",
+    "interference": {
+      "problems": [],
+      "result": {
+        "candidates": 36,
+        "clearance": 0.0,
+        "errors": [],
+        "overlaps": [],
+        "parts": 144
+      },
+      "summary": "144 parts checked · 0 overlapping pairs"
+    },
+    "kind": "assembly",
+    "ok": true,
+    "path": "/workspace/l1-actuator/drawing/160-planetary/analysis/gate-resolution/carrier-power/mechanical/power_tiles.assembly",
+    "summary": "/workspace/l1-actuator/drawing/160-planetary/analysis/gate-resolution/carrier-power/mechanical/power_tiles.assembly: 0 error(s), 0 warning(s); 151 occurrences, 18 prototypes",
+    "warnings": 0
+  }
+]

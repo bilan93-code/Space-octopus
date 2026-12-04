@@ -1,0 +1,7 @@
+device,drive_pin,return_pin,forward_trace_mm,return_driver_trace_mm,pickoff_trace_mm,shared_source_power_trace_mm,forward_plus_return_trace_mm,forward_vias,return_vias,forward_vertical_mm,return_vertical_mm,forward_return_mean_nearest_mm,forward_return_peak_nearest_mm,fraction_forward_outside_1mm,polygon_signed_projected_area_magnitude_mm2,remaining_forward_plane_gap_mm
+Q1,6,7,50.5789,26.7172,0.0000,0.0000,77.2962,4,1,5.9100,1.6900,4.3375,7.4754,0.9081,103.6690,0.7900
+Q2,8,9,37.7001,18.5715,1.5970,3.8450,61.7137,3,2,2.4250,2.9550,3.6577,9.3739,0.8541,54.3307,2.9900
+Q3,15,14,15.4394,23.0727,0.0000,0.0000,38.5121,2,1,2.9550,1.2125,4.5018,7.3750,0.8879,78.2204,0.5000
+Q4,13,12,36.1508,34.0656,1.6033,6.1450,77.9647,2,2,2.9550,3.3800,2.1982,5.0800,0.6957,2.9525,0.0000
+Q5,16,17,47.9308,41.9786,0.0000,0.0000,89.9093,2,2,3.3800,2.1675,8.3754,17.2539,0.9357,392.1507,0.7900
+Q6,18,19,56.3718,60.6960,1.6994,6.1450,124.9122,2,5,2.4250,5.3800,8.8890,13.8151,0.9540,338.6301,10.0500

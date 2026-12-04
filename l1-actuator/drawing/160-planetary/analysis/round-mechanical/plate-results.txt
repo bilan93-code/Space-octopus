@@ -1,0 +1,139 @@
+Solid clamped disk validation for q=1 Pa: Ritz 3.550482687e-08 m, exact 3.550482688e-08 m, relative error 4.88e-15.
+PCB bare 65.36 g at 4.425 kg/m2; estimated packages 104.50 g, incl cans 42.0, terminals 30.0, n=156. Cu coverage=55%.
+  CB1 at (-19.0, 40.0) mm: 14.0 g.
+  CB2 at ( 18.0, 40.0) mm: 14.0 g.
+  CB3 at ( 45.0, 22.0) mm: 14.0 g.
+  J1 at (-49.0, 15.0) mm: 6.0 g.
+  J2 at (-48.0, -7.0) mm: 6.0 g.
+  J3 at (-37.0, 40.0) mm: 6.0 g.
+  J4 at (  0.0, 51.0) mm: 6.0 g.
+  J5 at ( 37.0, 40.0) mm: 6.0 g.
+
+CASE 1 E=20.0 GPa, damping=3.0%, board-coupled 169.9 g, rigid-can rotation=0.
+p= 6 f1..3 177.53 417.12 456.30 Hz, |w|20g 0.2625 mm, off-feature strain 154.3 ue, max mount reaction 7.80 N.
+p= 8 f1..3 175.69 397.51 436.47 Hz, |w|20g 0.2652 mm, off-feature strain 185.0 ue, max mount reaction 7.80 N.
+p=10 f1..3 175.46 391.89 430.93 Hz, |w|20g 0.2662 mm, off-feature strain 193.2 ue, max mount reaction 7.80 N.
+p=12 f1..3 175.27 389.85 429.51 Hz, |w|20g 0.2667 mm, off-feature strain 187.3 ue, max mount reaction 7.80 N.
+20-2000 Hz base 14.12 grms: max relative 3sigma 1.111 mm, off-feature directional strain 3sigma 706 ue; local normal can accel 1sigma 27.8/29.4/23.3 g. Effective mass <=2kHz 94.1%.
+Peak sampled 3sigma directional strain at (+0,+60) mm, +0 degrees to PCB X.
+p=14 independent refinement, f1 175.07 Hz, 3sigma 1.113 mm and 676.8 ue; strain shift vs p=12 -4.08%.
+
+CASE 2 E=16.0 GPa, damping=2.0%, board-coupled 227.9 g, rigid-can rotation=1.
+p= 6 f1..3 123.00 220.44 285.40 Hz, |w|20g 0.4102 mm, off-feature strain 253.9 ue, max mount reaction 11.22 N.
+p= 8 f1..3 121.33 206.10 266.89 Hz, |w|20g 0.4146 mm, off-feature strain 314.7 ue, max mount reaction 11.22 N.
+p=10 f1..3 120.96 202.26 257.80 Hz, |w|20g 0.4164 mm, off-feature strain 334.8 ue, max mount reaction 11.21 N.
+p=12 f1..3 120.58 199.75 254.02 Hz, |w|20g 0.4173 mm, off-feature strain 324.5 ue, max mount reaction 11.21 N.
+20-2000 Hz base 14.12 grms: max relative 3sigma 1.702 mm, off-feature directional strain 3sigma 1396 ue; local normal can accel 1sigma 23.8/28.6/25.9 g. Effective mass <=2kHz 95.6%.
+Peak sampled 3sigma directional strain at (+5,+30) mm, +90 degrees to PCB X.
+p=14 independent refinement, f1 120.31 Hz, 3sigma 1.699 mm and 1482.5 ue; strain shift vs p=12 +6.17%.
+
+CASE 3 E=24.0 GPa, damping=5.0%, board-coupled 147.9 g, rigid-can rotation=0.
+p= 6 f1..3 202.09 507.56 535.85 Hz, |w|20g 0.1957 mm, off-feature strain 112.5 ue, max mount reaction 6.35 N.
+p= 8 f1..3 200.25 484.45 511.49 Hz, |w|20g 0.1977 mm, off-feature strain 131.0 ue, max mount reaction 6.35 N.
+p=10 f1..3 200.04 478.04 505.90 Hz, |w|20g 0.1984 mm, off-feature strain 135.9 ue, max mount reaction 6.34 N.
+p=12 f1..3 199.86 475.82 504.31 Hz, |w|20g 0.1988 mm, off-feature strain 132.4 ue, max mount reaction 6.34 N.
+20-2000 Hz base 14.12 grms: max relative 3sigma 0.682 mm, off-feature directional strain 3sigma 416 ue; local normal can accel 1sigma 21.6/22.0/20.3 g. Effective mass <=2kHz 93.3%.
+Peak sampled 3sigma directional strain at (+0,+5) mm, +45 degrees to PCB X.
+
+CASE 4 E=20.0 GPa, damping=3.0%, board-coupled 169.9 g, rigid-can rotation=0.
+2 existing thermal-post sites, 1.00 MN/m transverse stiffness each.
+p= 6 f1..3 427.91 446.49 526.04 Hz, |w|20g 0.0264 mm, off-feature strain 72.3 ue, max mount reaction 5.18 N.
+p= 8 f1..3 403.46 424.87 501.86 Hz, |w|20g 0.0341 mm, off-feature strain 90.1 ue, max mount reaction 5.22 N.
+p=10 f1..3 394.79 418.50 492.54 Hz, |w|20g 0.0367 mm, off-feature strain 100.6 ue, max mount reaction 5.24 N.
+p=12 f1..3 392.44 416.52 489.83 Hz, |w|20g 0.0373 mm, off-feature strain 100.4 ue, max mount reaction 5.25 N.
+20-2000 Hz base 14.12 grms: max relative 3sigma 0.256 mm, off-feature directional strain 3sigma 624 ue; local normal can accel 1sigma 36.3/34.3/47.5 g. Effective mass <=2kHz 91.7%.
+Peak sampled 3sigma directional strain at (+40,+30) mm, +90 degrees to PCB X.
+Guide reaction per station 20g range 5.73..7.08 N, random 3sigma maximum 32.76 N.
+
+CASE 5 E=16.0 GPa, damping=2.0%, board-coupled 227.9 g, rigid-can rotation=1.
+2 existing thermal-post sites, 1.00 MN/m transverse stiffness each.
+p= 6 f1..3 219.23 304.94 331.61 Hz, |w|20g 0.0465 mm, off-feature strain 137.3 ue, max mount reaction 7.95 N.
+p= 8 f1..3 205.12 276.01 297.01 Hz, |w|20g 0.0597 mm, off-feature strain 161.9 ue, max mount reaction 7.99 N.
+p=10 f1..3 201.13 262.20 279.14 Hz, |w|20g 0.0638 mm, off-feature strain 179.4 ue, max mount reaction 8.01 N.
+p=12 f1..3 198.63 257.54 270.35 Hz, |w|20g 0.0648 mm, off-feature strain 180.9 ue, max mount reaction 8.02 N.
+20-2000 Hz base 14.12 grms: max relative 3sigma 0.332 mm, off-feature directional strain 3sigma 1307 ue; local normal can accel 1sigma 24.5/26.2/48.8 g. Effective mass <=2kHz 93.0%.
+Peak sampled 3sigma directional strain at (+55,+15) mm, -45 degrees to PCB X.
+Guide reaction per station 20g range 7.79..8.35 N, random 3sigma maximum 42.36 N.
+
+CASE 6 E=16.0 GPa, damping=2.0%, board-coupled 227.9 g, rigid-can rotation=1.
+2 existing thermal-post sites, 0.25 MN/m transverse stiffness each.
+p= 6 f1..3 218.76 284.71 309.14 Hz, |w|20g 0.0578 mm, off-feature strain 142.2 ue, max mount reaction 8.15 N.
+p= 8 f1..3 204.85 261.20 283.13 Hz, |w|20g 0.0703 mm, off-feature strain 167.9 ue, max mount reaction 8.18 N.
+p=10 f1..3 200.87 250.35 268.42 Hz, |w|20g 0.0742 mm, off-feature strain 181.4 ue, max mount reaction 8.20 N.
+p=12 f1..3 198.38 244.80 263.65 Hz, |w|20g 0.0753 mm, off-feature strain 187.4 ue, max mount reaction 8.20 N.
+20-2000 Hz base 14.12 grms: max relative 3sigma 0.463 mm, off-feature directional strain 3sigma 1407 ue; local normal can accel 1sigma 25.5/30.2/43.1 g. Effective mass <=2kHz 95.4%.
+Peak sampled 3sigma directional strain at (+20,+30) mm, +90 degrees to PCB X.
+Guide reaction per station 20g range 7.51..7.73 N, random 3sigma maximum 37.07 N.
+
+CASE 7 E=16.0 GPa, damping=2.0%, board-coupled 227.9 g, rigid-can rotation=1.
+2 existing thermal-post sites, 4.00 MN/m transverse stiffness each.
+p= 6 f1..3 219.43 310.94 340.77 Hz, |w|20g 0.0438 mm, off-feature strain 135.8 ue, max mount reaction 7.90 N.
+p= 8 f1..3 205.19 278.75 301.87 Hz, |w|20g 0.0565 mm, off-feature strain 161.2 ue, max mount reaction 7.93 N.
+p=10 f1..3 201.18 264.26 285.55 Hz, |w|20g 0.0607 mm, off-feature strain 178.7 ue, max mount reaction 7.95 N.
+p=12 f1..3 198.69 260.12 275.63 Hz, |w|20g 0.0619 mm, off-feature strain 179.2 ue, max mount reaction 7.97 N.
+20-2000 Hz base 14.12 grms: max relative 3sigma 0.355 mm, off-feature directional strain 3sigma 1381 ue; local normal can accel 1sigma 23.0/25.8/51.6 g. Effective mass <=2kHz 92.0%.
+Peak sampled 3sigma directional strain at (+55,+15) mm, -45 degrees to PCB X.
+Guide reaction per station 20g range 7.74..8.63 N, random 3sigma maximum 54.33 N.
+
+CASE 8 E=20.0 GPa, damping=3.0%, board-coupled 169.9 g, rigid-can rotation=0.
+6 existing thermal-post sites, 1.00 MN/m transverse stiffness each.
+p= 6 f1..3 498.88 575.48 618.34 Hz, |w|20g 0.0213 mm, off-feature strain 47.6 ue, max mount reaction 2.97 N.
+p= 8 f1..3 482.60 521.81 601.39 Hz, |w|20g 0.0272 mm, off-feature strain 61.7 ue, max mount reaction 2.90 N.
+p=10 f1..3 472.53 509.16 594.08 Hz, |w|20g 0.0272 mm, off-feature strain 63.4 ue, max mount reaction 2.93 N.
+p=12 f1..3 466.18 502.27 589.00 Hz, |w|20g 0.0275 mm, off-feature strain 63.5 ue, max mount reaction 2.94 N.
+20-2000 Hz base 14.12 grms: max relative 3sigma 0.209 mm, off-feature directional strain 3sigma 447 ue; local normal can accel 1sigma 30.6/33.3/33.9 g. Effective mass <=2kHz 86.0%.
+Peak sampled 3sigma directional strain at (+10,-25) mm, +90 degrees to PCB X.
+Guide reaction per station 20g range 1.03..5.07 N, random 3sigma maximum 25.37 N.
+p=14 independent refinement, f1 464.27 Hz, 3sigma 0.209 mm and 439.0 ue; strain shift vs p=12 -1.80%.
+
+CASE 9 E=16.0 GPa, damping=2.0%, board-coupled 227.9 g, rigid-can rotation=1.
+6 existing thermal-post sites, 1.00 MN/m transverse stiffness each.
+p= 6 f1..3 249.14 353.63 480.50 Hz, |w|20g 0.0289 mm, off-feature strain 74.4 ue, max mount reaction 4.66 N.
+p= 8 f1..3 236.96 308.43 441.47 Hz, |w|20g 0.0361 mm, off-feature strain 107.0 ue, max mount reaction 4.60 N.
+p=10 f1..3 228.59 289.19 431.11 Hz, |w|20g 0.0352 mm, off-feature strain 108.6 ue, max mount reaction 4.67 N.
+p=12 f1..3 223.41 282.83 411.54 Hz, |w|20g 0.0355 mm, off-feature strain 104.0 ue, max mount reaction 4.71 N.
+20-2000 Hz base 14.12 grms: max relative 3sigma 0.294 mm, off-feature directional strain 3sigma 927 ue; local normal can accel 1sigma 37.4/36.9/44.9 g. Effective mass <=2kHz 90.9%.
+Peak sampled 3sigma directional strain at (+55,+15) mm, -45 degrees to PCB X.
+Guide reaction per station 20g range 1.31..7.45 N, random 3sigma maximum 41.67 N.
+p=14 independent refinement, f1 220.76 Hz, 3sigma 0.269 mm and 993.4 ue; strain shift vs p=12 +7.18%.
+
+CASE 10 E=16.0 GPa, damping=2.0%, board-coupled 179.9 g, rigid-can rotation=1.
+6 existing thermal-post sites, 1.00 MN/m transverse stiffness each.
+p= 6 f1..3 365.60 476.26 497.97 Hz, |w|20g 0.0277 mm, off-feature strain 71.7 ue, max mount reaction 4.70 N.
+p= 8 f1..3 352.59 445.19 469.14 Hz, |w|20g 0.0345 mm, off-feature strain 93.0 ue, max mount reaction 4.72 N.
+p=10 f1..3 344.06 433.76 459.45 Hz, |w|20g 0.0346 mm, off-feature strain 101.5 ue, max mount reaction 4.77 N.
+p=12 f1..3 339.74 425.85 453.27 Hz, |w|20g 0.0352 mm, off-feature strain 104.3 ue, max mount reaction 4.79 N.
+20-2000 Hz base 14.12 grms: max relative 3sigma 0.271 mm, off-feature directional strain 3sigma 621 ue; local normal can accel 1sigma 24.5/23.3/48.4 g. Effective mass <=2kHz 84.8%.
+Peak sampled 3sigma directional strain at (-55,+20) mm, +45 degrees to PCB X.
+Guide reaction per station 20g range 0.20..5.26 N, random 3sigma maximum 24.45 N.
+
+CASE 11 E=16.0 GPa, damping=5.0%, board-coupled 179.9 g, rigid-can rotation=1.
+6 existing thermal-post sites, 1.00 MN/m transverse stiffness each.
+p= 6 f1..3 365.60 476.26 497.97 Hz, |w|20g 0.0277 mm, off-feature strain 71.7 ue, max mount reaction 4.70 N.
+p= 8 f1..3 352.59 445.19 469.14 Hz, |w|20g 0.0345 mm, off-feature strain 93.0 ue, max mount reaction 4.72 N.
+p=10 f1..3 344.06 433.76 459.45 Hz, |w|20g 0.0346 mm, off-feature strain 101.5 ue, max mount reaction 4.77 N.
+p=12 f1..3 339.74 425.85 453.27 Hz, |w|20g 0.0352 mm, off-feature strain 104.3 ue, max mount reaction 4.79 N.
+20-2000 Hz base 14.12 grms: max relative 3sigma 0.168 mm, off-feature directional strain 3sigma 434 ue; local normal can accel 1sigma 19.2/18.6/31.3 g. Effective mass <=2kHz 84.8%.
+Peak sampled 3sigma directional strain at (-55,+20) mm, +45 degrees to PCB X.
+Guide reaction per station 20g range 0.20..5.26 N, random 3sigma maximum 16.69 N.
+
+CASE 12 E=16.0 GPa, damping=5.0%, board-coupled 137.9 g, rigid-can rotation=1.
+6 existing thermal-post sites, 1.00 MN/m transverse stiffness each.
+p= 6 f1..3 423.28 512.10 556.07 Hz, |w|20g 0.0251 mm, off-feature strain 54.8 ue, max mount reaction 2.75 N.
+p= 8 f1..3 407.13 475.98 527.91 Hz, |w|20g 0.0322 mm, off-feature strain 65.7 ue, max mount reaction 2.73 N.
+p=10 f1..3 399.06 461.59 517.39 Hz, |w|20g 0.0329 mm, off-feature strain 64.9 ue, max mount reaction 2.76 N.
+p=12 f1..3 394.97 452.96 511.95 Hz, |w|20g 0.0335 mm, off-feature strain 69.1 ue, max mount reaction 2.77 N.
+20-2000 Hz base 14.12 grms: max relative 3sigma 0.151 mm, off-feature directional strain 3sigma 332 ue; local normal can accel 1sigma 19.4/19.5/29.1 g. Effective mass <=2kHz 80.2%.
+Peak sampled 3sigma directional strain at (+5,-25) mm, +90 degrees to PCB X.
+Guide reaction per station 20g range 0.19..3.53 N, random 3sigma maximum 14.79 N.
+
+CASE 13 E=16.0 GPa, damping=2.0%, board-coupled 139.9 g, rigid-can rotation=1.
+6 existing thermal-post sites, 1.00 MN/m transverse stiffness each.
+p= 6 f1..3 420.34 510.00 553.00 Hz, |w|20g 0.0252 mm, off-feature strain 55.0 ue, max mount reaction 2.84 N.
+p= 8 f1..3 404.51 474.16 524.88 Hz, |w|20g 0.0323 mm, off-feature strain 65.8 ue, max mount reaction 2.83 N.
+p=10 f1..3 396.41 459.87 514.46 Hz, |w|20g 0.0330 mm, off-feature strain 64.9 ue, max mount reaction 2.85 N.
+p=12 f1..3 392.32 451.29 508.98 Hz, |w|20g 0.0336 mm, off-feature strain 69.2 ue, max mount reaction 2.87 N.
+20-2000 Hz base 14.12 grms: max relative 3sigma 0.223 mm, off-feature directional strain 3sigma 491 ue; local normal can accel 1sigma 23.7/24.7/42.1 g. Effective mass <=2kHz 80.5%.
+Peak sampled 3sigma directional strain at (+0,+60) mm, +0 degrees to PCB X.
+Guide reaction per station 20g range 0.20..3.52 N, random 3sigma maximum 22.93 N.
+p=14 independent refinement, f1 390.95 Hz, 3sigma 0.223 mm and 474.1 ue; strain shift vs p=12 -3.48%.

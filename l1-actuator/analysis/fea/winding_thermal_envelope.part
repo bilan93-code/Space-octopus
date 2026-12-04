@@ -1,0 +1,12 @@
+runmat 0.7
+std 1
+part winding_thermal_envelope {
+    sketch section on origin.xy {
+        outer = circle(center = [0.000000 mm, 0.000000 mm], radius = 47.260000 mm)
+        inner = circle(center = [0.000000 mm, 0.000000 mm], radius = 35.740000 mm)
+    }
+    feature body = extrude(profile = sketch.section, distance = 27.360000 mm, mode = new)
+    region inner_wall : face = { select = [feature.body.face.side(section.inner)], expect = exactly_one }
+    region outer_wall : face = { select = [feature.body.face.side(section.outer)], expect = exactly_one }
+    output winding_thermal_envelope = { body = feature.body.body }
+}

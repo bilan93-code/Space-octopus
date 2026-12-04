@@ -1,0 +1,5 @@
+PCB-to-plate series G RS1..3, U1, BR_RS1 (W/K): 0.03881 0.03881 0.03881 0.04856 0.00375 
+Vertical copper-only G RS1..3, U1, BR_RS1 (W/K): 0.05105 0.05105 0.05105 0.05616 0.00000 
+Routed-via sensitivity mode 0, 4mm mesh: 45.311 45.311 49.341 58.200 51.467 53.018 74.256 46.479 3.111 3.000 45.311 45.311 47.791 ; max energy residual 6e-14 W
+Routed-via sensitivity mode 1, 4mm mesh: 69.238 91.427 92.512 93.417 100.683 72.631 95.158 55.191 32.525 14.926 55.193 50.667 71.971 ; max energy residual 4.33e-13 W
+Routed-via sensitivity mode 2, 4mm mesh: 62.899 91.797 75.202 81.185 98.667 70.197 91.209 54.549 34.794 13.760 55.527 53.470 65.109 ; max energy residual 3.06e-13 W

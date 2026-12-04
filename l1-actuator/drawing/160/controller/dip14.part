@@ -1,0 +1,12 @@
+runmat 0.7
+std 1
+part dip14 {
+    sketch plan on origin.xy {
+        outline_1 = line(start = [-3.20000 mm, -9.45000 mm], end = [3.20000 mm, -9.45000 mm])
+        outline_2 = line(start = [3.20000 mm, -9.45000 mm], end = [3.20000 mm, 9.45000 mm])
+        outline_3 = line(start = [3.20000 mm, 9.45000 mm], end = [-3.20000 mm, 9.45000 mm])
+        outline_4 = line(start = [-3.20000 mm, 9.45000 mm], end = [-3.20000 mm, -9.45000 mm])
+    }
+    feature body = extrude(profile = sketch.plan, distance = 4.000000 mm, mode = new)
+    output dip14 = { body = feature.body.body, color = "#242D36" }
+}

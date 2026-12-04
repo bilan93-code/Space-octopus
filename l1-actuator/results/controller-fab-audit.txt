@@ -1,0 +1,20 @@
+Integrated actuator controller fabrication audit
+
+Result: PASS. Findings: None.
+
+• 156 unique centroids (150 top, 6 bottom). All designators appear exactly once in the assembly position CSV and the consolidated BOM. Each exported package name, X/Y position, rotation modulo 360 degrees, and board side matches its native placement. Maximum positional discrepancy 0.00000 mm. Maximum angular discrepancy 0.00000 degrees. The drive provides 89 components and the brake section 67.
+
+• Independently reconstructed 308 drive pin-to-pad net assignments from the drive pin map and cross-checked its schematic. Reconstructed 193 brake pin-to-pad net assignments using its schematic component declarations and physical pin numbers. The integrated controller deliberately names the brake block's GND net GND_BRAKE.
+
+• The source blocks, integrated schematic, integrated layout, and exported IPC-D-356A netlist agree on all 501 assigned (reference, pad, net) triples across 101 nets. The IPC file has 816 contact records including 315 via records. Unassigned physical pads are outside this connectivity comparison.
+
+• Six copper plots F.Cu, In1.Cu, In2.Cu, In3.Cu, In4.Cu and B.Cu appear in native stack order. Their Gerber X2 FileFunction headers agree with the six indexed job-file entries, and all six plots contain artwork and a Gerber termination record. The job reports 1.80 mm nominal finished thickness.
+
+Scope: exported design data, component placements and named pad connectivity. Bare-board electrical testing and fabrication/assembly acceptance require physical samples.
+
+Audited files (SHA-256)
+086bf8c2838e1ed101f382303bda325f8fcd7832037b07079cb1cee24a22b610  controller/controller.circuit
+27e20b5a060dabcb09c2f83df2e8295ee8f6d684988e05115618d122e70004db  controller/controller.circuit.layout
+151532535c22347a853e32de1af0d276867ca3024c69136b6480bff8675b3374  controller/fab/assembly/controller-pos.csv
+b487d50af8d9df4352f05d6592296f751ed9da1db89218835b1c2448655c1433  controller/fab/netlist/controller.ipc
+bdbe1aeea3748a457d0da8e038743152248b5bf083b0d151b72549c0a8a783a1  controller/fab/gerber/controller.gbrjob

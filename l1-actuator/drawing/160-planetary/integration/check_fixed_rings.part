@@ -1,0 +1,10 @@
+runmat 0.7
+std 1
+part check_fixed_rings {
+    sketch profile on origin.xy {
+        outer = circle(center = [0.000000 mm, 0.000000 mm], radius = 75.000000 mm)
+        bore = circle(center = [0.000000 mm, 0.000000 mm], radius = 68.000000 mm)
+    }
+    feature body = extrude(profile = sketch.profile, distance = 91.000000 mm, mode = new)
+    output check_fixed_rings = { body = feature.body.body, label = "Check only: fixed ring and spacer envelope", material = "material.steel", color = "#51687A" }
+}

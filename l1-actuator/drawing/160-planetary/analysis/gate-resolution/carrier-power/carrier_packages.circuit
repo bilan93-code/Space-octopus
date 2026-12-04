@@ -1,0 +1,65 @@
+runmat 0.7
+std 1
+
+// Component-specific manufacturer land patterns shared with the verified motor inverter.
+footprint TO220_IRLB4030 = {
+    pads = [
+        { number = "1", shape = rect, size = [1.9500, 2.6000], at = [-2.5400, 0.0000], layers = through, drill = 1.4 },
+        { number = "2", shape = oval, size = [1.9500, 2.6000], at = [0.0000, 0.0000], layers = through, drill = 1.4 },
+        { number = "3", shape = oval, size = [1.9500, 2.6000], at = [2.5400, 0.0000], layers = through, drill = 1.4 }
+    ],
+    courtyard = rect([-5.6500, -2.4500], [5.6500, 3.3000]),
+    silk = [circle([-4.6000, -1.6000], 0.13, fill = true)],
+    fab = [rect([-5.3350, -1.9100], [5.3350, 2.9200])],
+    body = { height = 20.7000, size = [10.6700, 4.8300] }
+}
+
+footprint WSLP2512_10M = {
+    pads = [
+        { number = "1", shape = rect, size = [1.6500, 3.6800], at = [-2.8550, 0.0000], layers = smd },
+        { number = "2", shape = rect, size = [1.6500, 3.6800], at = [2.8550, 0.0000], layers = smd }
+    ],
+    courtyard = rect([-3.9400, -2.1000], [3.9400, 2.1000]),
+    fab = [rect([-3.1750, -1.5900], [3.1750, 1.5900])],
+    body = { height = 0.8900, size = [6.3500, 3.1800] }
+}
+
+footprint REDCUBE7460307 = {
+    pads = [
+        { number = "1", shape = circle, size = [2.2000, 2.2000], at = [-3.8100, 3.8100], layers = through, drill = 1.475 },
+        { number = "2", shape = circle, size = [2.2000, 2.2000], at = [-1.2700, 3.8100], layers = through, drill = 1.475 },
+        { number = "3", shape = circle, size = [2.2000, 2.2000], at = [1.2700, 3.8100], layers = through, drill = 1.475 },
+        { number = "4", shape = circle, size = [2.2000, 2.2000], at = [3.8100, 3.8100], layers = through, drill = 1.475 },
+        { number = "5", shape = circle, size = [2.2000, 2.2000], at = [-3.8100, -3.8100], layers = through, drill = 1.475 },
+        { number = "6", shape = circle, size = [2.2000, 2.2000], at = [-1.2700, -3.8100], layers = through, drill = 1.475 },
+        { number = "7", shape = circle, size = [2.2000, 2.2000], at = [1.2700, -3.8100], layers = through, drill = 1.475 },
+        { number = "8", shape = circle, size = [2.2000, 2.2000], at = [3.8100, -3.8100], layers = through, drill = 1.475 }
+    ],
+    courtyard = rect([-7.5500, -7.5500], [7.5500, 7.5500]),
+    fab = [rect([-4.5000, -4.5000], [4.5000, 4.5000])],
+    body = { height = 10.5000, size = [9.0000, 9.0000] }
+}
+
+footprint RADIAL16_P7_5 = {
+    pads = [
+        { number = "1", shape = rect, size = [2.4000, 2.4000], at = [-3.7500, 0.0000], layers = through, drill = 1.1 },
+        { number = "2", shape = circle, size = [2.4000, 2.4000], at = [3.7500, 0.0000], layers = through, drill = 1.1 }
+    ],
+    courtyard = circle([0, 0], 8.55),
+    silk = [circle([-5.8, 2.5], 0.15, fill = true)],
+    fab = [circle([0, 0], 8)],
+    body = { height = 42, size = [16.5, 16.5] }
+}
+
+footprint WSK2512_5M = {
+ pads=[{number="1",shape=rect,layers=smd,at=[2.985,-.635],size=[2.29,2.03]},{number="2",shape=rect,layers=smd,at=[3.28,1.27],size=[1.70,.76]},{number="3",shape=rect,layers=smd,at=[-3.28,-1.27],size=[1.70,.76]},{number="4",shape=rect,layers=smd,at=[-2.985,.635],size=[2.29,2.03]}],
+ courtyard=rect([-4.4,-1.9],[4.4,1.9]),body={size=[6.35,3.18],height=.89}
+}
+
+footprint MLCC1210={ pads=[{number="1",shape=rect,layers=smd,at=[-1.425,0],size=[1.260,2.710]},{number="2",shape=rect,layers=smd,at=[1.425,0],size=[1.260,2.710]}],courtyard=rect([-2.310,-1.610],[2.310,1.610]),body={size=[3.200,2.500],height=2.500}}
+footprint R0603={ pads=[{number="1",shape=rect,layers=smd,at=[-0.750,0],size=[0.800,0.950]},{number="2",shape=rect,layers=smd,at=[0.750,0],size=[0.800,0.950]}],courtyard=rect([-1.400,-0.700],[1.400,0.700]),body={size=[1.600,0.800],height=0.550}}
+footprint PRESS8={pads=[{number="1",shape=rect,layers=smd,at=[0,0],size=[8,8],mask=true,paste=false}],courtyard=rect([-4,-4],[4,4])}
+footprint SPLIT_CONTACT={pads=[{number="1",shape=rect,layers=smd,at=[0,1.76],size=[3.40,2.10],mask=true,paste=false},{number="2",shape=rect,layers=smd,at=[0,-1.76],size=[3.40,2.10],mask=true,paste=false}],courtyard=rect([-1.85,-2.95],[1.85,2.95])}
+footprint LINK1={pads=[{number="1",shape=rect,layers=smd,at=[0.000,0],size=[1.10,1.5]}],courtyard=rect([-0.700,-.95],[0.700,.95])}
+footprint LINK2={pads=[{number="1",shape=rect,layers=smd,at=[-0.850,0],size=[1.10,1.5]},{number="2",shape=rect,layers=smd,at=[0.850,0],size=[1.10,1.5]}],courtyard=rect([-1.550,-.95],[1.550,.95])}
+footprint LINK3={pads=[{number="1",shape=rect,layers=smd,at=[-1.700,0],size=[1.10,1.5]},{number="2",shape=rect,layers=smd,at=[0.000,0],size=[1.10,1.5]},{number="3",shape=rect,layers=smd,at=[1.700,0],size=[1.10,1.5]}],courtyard=rect([-2.400,-.95],[2.400,.95])}

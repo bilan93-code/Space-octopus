@@ -1,0 +1,5 @@
+Board area 14957.1 mm2, or 69.1% of the earlier rectangular outline.
+Radial clearances: 2.00 mm PCB-to-cold-plate rim, 3.00 mm cold-plate edge-to-housing.
+Axial allowances: 8.20 mm tallest component-to-rear cover; 7.90 mm nearest encoder mount-to-cold plate.
+Axial separation of shaft tip and PCB module: 17.50 mm. No through-shaft board opening.
+Nominal geometry screen. Reserve actual vent and cable termination clearances.

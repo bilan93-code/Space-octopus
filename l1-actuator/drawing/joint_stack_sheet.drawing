@@ -1,0 +1,17 @@
+runmat 0.7
+std 1
+drawing joint_stack_sheet {
+    format a3 = {
+        size = { size = iso, name = A3 },
+        title_block = [
+            { label = "Title", source = { source = literal, text = "Coaxial mechanical references" } },
+            { label = "Drawing number", source = { source = literal, text = "L1-JOINT-IA-001 / CAD supplement" } },
+            { label = "Status", source = { source = literal, text = "Integration study, ref. only" } },
+            { label = "Sheet", source = { source = sheet_number } }
+        ]
+    }
+    sheet "1" = { format = a3, scale = [1, 2], projection = third_angle }
+    view side = standard(orientation = front, sheet = "1", model = { assembly = joint_stack }, at = [115, 160], display = visible_lines)
+    view iso = standard(orientation = isometric, sheet = "1", model = { assembly = joint_stack }, at = [300, 160], display = visible_lines)
+    table refs = notes(rows = ["BRAKE: B0 NATIVE ASSEMBLY, SPRING APPLIED.", "MOTOR: COLLAR ENCLOSES THE VENDOR MOTOR, 115.04 MAX OD X 44.39 MAX.", "GEAR: SYMBOLIC ENVELOPE OD 135 X 53. STANDARD INPUT BORE 14.", "Z = 83 AND 150 ARE ILLUSTRATIVE MODULE STATIONS FROM THE BRAKE BACK FACE."], width = 206, sheet = "1", at = [18, 272])
+}

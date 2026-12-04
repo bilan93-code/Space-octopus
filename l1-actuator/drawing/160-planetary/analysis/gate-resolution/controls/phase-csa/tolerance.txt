@@ -1,0 +1,3 @@
+3840 DC corners: output 0.29661..3.01399 V, OPA input common-mode -0.01224..0.56173 V for up to ±26 A, low Kelvin return ±75mV and shunt ±2%. Raw uncalibrated worst current indication error 1.2799 A.
+Shared half-reference nominal load 0.412 mA, 12bit ADC LSB 0.01612 A/count, predicted white noise 2.071 mA RMS, six sigma 12.424 mA (power/EMI and ADC excluded).
+Unit-qualified zero 0.030 A, gain 0.5% x 20, ADC incl quantization 4.5counts = 0.07253A, pickup/noise 0.030A and settling 0.060A give 0.29253 A worst additive vs 0.300A control allocation.

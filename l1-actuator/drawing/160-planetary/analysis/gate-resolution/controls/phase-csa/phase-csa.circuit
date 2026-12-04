@@ -1,0 +1,84 @@
+runmat 0.7
+std 1
+use "./footprints.circuit"
+circuit phase_csa {
+ root = main
+ part "OPA320AIDBVR" = { category = ic, prefix = "U", manufacturer = "Texas Instruments", package = SOT5, datasheet = "https://www.ti.com/lit/ds/symlink/opa320.pdf", pins = [{ name = OUT, pad = "1", type = output },{ name = AG, pad = "2", type = power_in },{ name = PLUS, pad = "3", type = input },{ name = NEG, pad = "4", type = input },{ name = VP, pad = "5", type = power_in }] }
+ part "TNPW08052K00BEEA" = { category = resistor, prefix = "R", manufacturer = "Vishay", package = BR0805, params = { resistance = "2 kohm" }, pins = [ { name = A, pad = "1", type = passive }, { name = B, pad = "2", type = passive } ] }
+ part "TNPW080510K0BEEA" = { category = resistor, prefix = "R", manufacturer = "Vishay", package = BR0805, params = { resistance = "10 kohm" }, pins = [ { name = A, pad = "1", type = passive }, { name = B, pad = "2", type = passive } ] }
+ part "RC0805FR-07100RL" = { category = resistor, prefix = "R", manufacturer = "Yageo", package = BR0805, params = { resistance = "100 ohm" }, pins = [ { name = A, pad = "1", type = passive }, { name = B, pad = "2", type = passive } ] }
+ part "C0805C102J5GACTU" = { category = capacitor, prefix = "C", manufacturer = "KEMET", package = BR0805, params = { capacitance = "1 nF" }, pins = [ { name = A, pad = "1", type = passive }, { name = B, pad = "2", type = passive } ] }
+ part "C0805C104K5RACTU" = { category = capacitor, prefix = "C", manufacturer = "KEMET", package = BR0805, params = { capacitance = "100 nF" }, pins = [ { name = A, pad = "1", type = passive }, { name = B, pad = "2", type = passive } ] }
+ part "C0805C105K8RACTU" = { category = capacitor, prefix = "C", manufacturer = "KEMET", package = BR0805, params = { capacitance = "1 uF" }, pins = [ { name = A, pad = "1", type = passive }, { name = B, pad = "2", type = passive } ] }
+ sheet main {
+ component AU = { part = "OPA320AIDBVR" }
+ component RU1 = { part = "TNPW08052K00BEEA" }
+ component RU2 = { part = "TNPW080510K0BEEA" }
+ component RU3 = { part = "TNPW08052K00BEEA" }
+ component RU4 = { part = "TNPW080510K0BEEA" }
+ component RU5 = { part = "RC0805FR-07100RL" }
+ component CU1 = { part = "C0805C102J5GACTU" }
+ component CU2 = { part = "C0805C104K5RACTU" }
+ connect = [net.KS_U_P,port.KS_U_P,RU1.A]
+ connect = [net.KS_U_N,port.KS_U_N,RU3.A]
+ connect = [net.SUM_POS_U,RU1.B,RU2.A,AU.PLUS]
+ connect = [net.SUM_NEG_U,RU3.B,RU4.A,AU.NEG]
+ connect = [net.CSA_U,port.CSA_U,AU.OUT,RU4.B,RU5.A]
+ connect = [net.ADC_U,port.ADC_U,RU5.B,CU1.A]
+ component AV = { part = "OPA320AIDBVR" }
+ component RV1 = { part = "TNPW08052K00BEEA" }
+ component RV2 = { part = "TNPW080510K0BEEA" }
+ component RV3 = { part = "TNPW08052K00BEEA" }
+ component RV4 = { part = "TNPW080510K0BEEA" }
+ component RV5 = { part = "RC0805FR-07100RL" }
+ component CV1 = { part = "C0805C102J5GACTU" }
+ component CV2 = { part = "C0805C104K5RACTU" }
+ connect = [net.KS_V_P,port.KS_V_P,RV1.A]
+ connect = [net.KS_V_N,port.KS_V_N,RV3.A]
+ connect = [net.SUM_POS_V,RV1.B,RV2.A,AV.PLUS]
+ connect = [net.SUM_NEG_V,RV3.B,RV4.A,AV.NEG]
+ connect = [net.CSA_V,port.CSA_V,AV.OUT,RV4.B,RV5.A]
+ connect = [net.ADC_V,port.ADC_V,RV5.B,CV1.A]
+ component AW = { part = "OPA320AIDBVR" }
+ component RW1 = { part = "TNPW08052K00BEEA" }
+ component RW2 = { part = "TNPW080510K0BEEA" }
+ component RW3 = { part = "TNPW08052K00BEEA" }
+ component RW4 = { part = "TNPW080510K0BEEA" }
+ component RW5 = { part = "RC0805FR-07100RL" }
+ component CW1 = { part = "C0805C102J5GACTU" }
+ component CW2 = { part = "C0805C104K5RACTU" }
+ connect = [net.KS_W_P,port.KS_W_P,RW1.A]
+ connect = [net.KS_W_N,port.KS_W_N,RW3.A]
+ connect = [net.SUM_POS_W,RW1.B,RW2.A,AW.PLUS]
+ connect = [net.SUM_NEG_W,RW3.B,RW4.A,AW.NEG]
+ connect = [net.CSA_W,port.CSA_W,AW.OUT,RW4.B,RW5.A]
+ connect = [net.ADC_W,port.ADC_W,RW5.B,CW1.A]
+ port VDDA3V3 : passive
+ port AGND : passive
+ port REF_HALF : passive
+ port KS_U_P : passive
+ port KS_U_N : passive
+ port CSA_U : passive
+ port ADC_U : passive
+ port KS_V_P : passive
+ port KS_V_N : passive
+ port CSA_V : passive
+ port ADC_V : passive
+ port KS_W_P : passive
+ port KS_W_N : passive
+ port CSA_W : passive
+ port ADC_W : passive
+ component AR = { part = "OPA320AIDBVR" }
+ component RR1 = { part = "TNPW080510K0BEEA" }
+ component RR2 = { part = "TNPW080510K0BEEA" }
+ component CR1 = { part = "C0805C104K5RACTU" }
+ component CR2 = { part = "C0805C104K5RACTU" }
+ component CR3 = { part = "C0805C105K8RACTU" }
+ net VDDA3V3 = { power_flag = true }
+ net AGND = { power_flag = true }
+ connect = [net.VDDA3V3,port.VDDA3V3,AR.VP,RR1.A,CR2.A,CR3.A,AU.VP,CU2.A,AV.VP,CV2.A,AW.VP,CW2.A]
+ connect = [net.AGND,port.AGND,AR.AG,RR2.B,CR1.B,CR2.B,CR3.B,AU.AG,CU1.B,CU2.B,AV.AG,CV1.B,CV2.B,AW.AG,CW1.B,CW2.B]
+ connect = [net.HALFDIV,RR1.B,RR2.A,CR1.A,AR.PLUS]
+ connect = [net.REF_HALF,port.REF_HALF,AR.OUT,AR.NEG,RU2.B,RV2.B,RW2.B]
+ }
+}

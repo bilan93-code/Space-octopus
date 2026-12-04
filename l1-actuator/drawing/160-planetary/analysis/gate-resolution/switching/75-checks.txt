@@ -1,0 +1,19 @@
+operating 352/352 MOS/terminal/shunt screens. Quiet die -2.835802..0.419753 V; quiet lead -2.073260..-0.201867 V. Peak hard/quiet VDS 61.075867/54.633702 V. Shunt -16.43085..17.34864 A. Forward overlap 0 A.
+  clamp sink 0: IC pin7 minus pin8 min -0.423785 V max 1.058302 V; 158/176 drop below absolute -0.30 V.
+  clamp sink 1: IC pin7 minus pin8 min -0.185775 V max 0.151484 V; 0/176 drop below absolute -0.30 V.
+layout_grid 216/216 MOS/terminal/shunt screens. Quiet die -2.834495..0.384210 V; quiet lead -2.138165..-0.204200 V. Peak hard/quiet VDS 62.171339/54.293538 V. Shunt -1.73641..16.38596 A. Forward overlap 0 A.
+  clamp sink 0: IC pin7 minus pin8 min -0.562177 V max 1.064311 V; 108/108 drop below absolute -0.30 V.
+  clamp sink 1: IC pin7 minus pin8 min -0.197136 V max 0.157248 V; 0/108 drop below absolute -0.30 V.
+component_grid 96/96 MOS/terminal/shunt screens. Quiet die -2.842708..0.430025 V; quiet lead -2.191873..-0.228196 V. Peak hard/quiet VDS 61.743111/58.337084 V. Shunt -16.43960..17.60548 A. Forward overlap 0 A.
+  clamp sink 0: IC pin7 minus pin8 min -0.680216 V max 1.046536 V; 48/48 drop below absolute -0.30 V.
+  clamp sink 1: IC pin7 minus pin8 min -0.183233 V max 0.142161 V; 0/48 drop below absolute -0.30 V.
+energy_grid 132/132 MOS/terminal/shunt screens. Quiet die -2.347267..0.430441 V; quiet lead -1.653668..-0.229468 V. Peak hard/quiet VDS 61.080875/54.617046 V. Shunt -16.43296..17.35094 A. Forward overlap 0 A.
+  clamp sink 0: IC pin7 minus pin8 min -0.465627 V max 1.030727 V; 60/66 drop below absolute -0.30 V.
+  clamp sink 1: IC pin7 minus pin8 min -0.183197 V max 0.131514 V; 0/66 drop below absolute -0.30 V.
+zero_grid 24/24 MOS/terminal/shunt screens. Quiet die -1.472558..0.139317 V; quiet lead -1.574896..-0.232835 V. Peak hard/quiet VDS 54.562706/54.964944 V. Shunt -0.16037..0.19443 A. Forward overlap 0 A.
+  clamp sink 0: IC pin7 minus pin8 min -0.028031 V max 1.027384 V; 0/12 drop below absolute -0.30 V.
+  clamp sink 1: IC pin7 minus pin8 min -0.001732 V max 0.102234 V; 0/12 drop below absolute -0.30 V.
+rail_corner 132/132 MOS/terminal/shunt screens. Quiet die -2.855923..0.009610 V; quiet lead -2.073284..-0.619130 V. Peak hard/quiet VDS 61.754861/54.600303 V. Shunt -16.60931..17.30666 A. Forward overlap 0 A.
+  clamp sink 0: IC pin7 minus pin8 min -0.486581 V max 1.030991 V; 60/66 drop below absolute -0.30 V.
+  clamp sink 1: IC pin7 minus pin8 min -0.209693 V max 0.126374 V; 0/66 drop below absolute -0.30 V.
+Peak nonzero phase time to 4.5 V 3.069013 us and 6 V 3.938013 us. Maximum steady credit guard 0.79076941 uJ.

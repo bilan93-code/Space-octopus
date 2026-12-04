@@ -1,0 +1,16 @@
+runmat 0.7
+std 1
+part kk_body {
+    sketch plan on origin.xy {
+        external_1 = line(start = [-2.10000 mm, -3.75000 mm], end = [6.06000 mm, -3.75000 mm])
+        external_2 = line(start = [6.06000 mm, -3.75000 mm], end = [6.06000 mm, 3.75000 mm])
+        external_3 = line(start = [6.06000 mm, 3.75000 mm], end = [-2.10000 mm, 3.75000 mm])
+        external_4 = line(start = [-2.10000 mm, 3.75000 mm], end = [-2.10000 mm, -3.75000 mm])
+        cavity_1 = line(start = [-1.45000 mm, -2.62000 mm], end = [5.41000 mm, -2.62000 mm])
+        cavity_2 = line(start = [5.41000 mm, -2.62000 mm], end = [5.41000 mm, 2.62000 mm])
+        cavity_3 = line(start = [5.41000 mm, 2.62000 mm], end = [-1.45000 mm, 2.62000 mm])
+        cavity_4 = line(start = [-1.45000 mm, 2.62000 mm], end = [-1.45000 mm, -2.62000 mm])
+    }
+    feature body = extrude(profile = sketch.plan, distance = 8.500000 mm, mode = new)
+    output kk_body = { body = feature.body.body, color = "#E1DAC5" }
+}

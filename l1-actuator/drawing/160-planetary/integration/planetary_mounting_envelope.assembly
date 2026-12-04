@@ -1,0 +1,16 @@
+runmat 0.7
+std 1
+assembly planetary_mounting_envelope {
+    use part check_fixed_rings from "." as fixed_housing {
+        placement = { placement = offset, offset = { translation = [0.000000 mm, 0.000000 mm, 5.000000 mm] } }
+    }
+    use part check_case_input from "." as input_bore {
+        placement = { placement = offset, offset = { translation = [0.000000 mm, 0.000000 mm, 0.000000 mm] } }
+    }
+    use part check_s1_cheek from "." as input_cheek {
+        placement = { placement = offset, offset = { translation = [0.000000 mm, 0.000000 mm, 1.500000 mm] } }
+    }
+    use part check_final_journal from "." as output_register {
+        placement = { placement = offset, offset = { translation = [0.000000 mm, 0.000000 mm, 105.000000 mm] } }
+    }
+}

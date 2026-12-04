@@ -1,0 +1,10 @@
+runmat 0.7
+std 1
+part s2_bush {
+    sketch profile on origin.xy {
+        outer = circle(center = [0.0000000 mm, 0.0000000 mm], radius = 9.0000000 mm)
+        bore = circle(center = [0.0000000 mm, 0.0000000 mm], radius = 6.0350000 mm)
+    }
+    feature body = extrude(profile = sketch.profile, distance = 18.0000000 mm, mode = new)
+    output s2_bush = { body = feature.body.body, material = "material.steel", color = "#B5A46E" }
+}

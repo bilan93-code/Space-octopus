@@ -1,0 +1,5 @@
+Gate paths in each of six identical slices, PCB track centerlines, package pad gap excluded.
+Direct IC active clamp path 5.182 mm XY plus 0.000 mm vertical. Shared HF return via C4: 4.769 mm XY plus 0.805 mm vertical. Total 9.951 mm trace XY.
+Active turn-on via 75 ohms 6.812 mm XY plus 0.000 mm vertical. Shared HF return via C4: 4.769 mm XY plus 0.805 mm vertical. Total 11.582 mm trace XY.
+Fast discharge via SS14 and 6.8 ohms 17.363 mm XY plus 0.390 mm vertical. Shared HF return via C4: 4.769 mm XY plus 0.805 mm vertical. Total 22.133 mm trace XY.
+Active clamp, ideal source/IC/cap pad-chord closure: 14.985 mm2 top-view enclosed area.

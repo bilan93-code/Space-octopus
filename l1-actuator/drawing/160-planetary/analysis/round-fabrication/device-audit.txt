@@ -1,0 +1,2 @@
+Verified TI DRV8353S names and circuit nets on all 41 pads, all 40 perimeter pad orientations and pitches, 4.15 mm exposed pad, G-D-S nets for 8 MOSFETs, four shunt polarities, 3 bulk capacitor and two diode polarities, photovoltaic coupler polarity, and 40 press-fit net assignments.
+40 finished press-fit holes, 1.475 mm nominal, 2.20 mm copper lands and 0.3625 mm nominal radial annulus. Minimum wall-to-courtyard 5.202 mm (J1.4 to D1), wall-to-profile >=8.384 mm, wall-to-cutout 8.544 mm; Wurth minimum 3.0 mm.

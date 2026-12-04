@@ -1,0 +1,360 @@
+runmat 0.7
+std 1
+
+use "./power_packages.circuit"
+use "./coupon_packages.circuit"
+
+// Laboratory double-pulse coupon, one physical half bridge. DISABLE high is safe.
+// J5 and J6 are independent split supplies. Their midpoints meet the respective FET source leads.
+circuit pulse_coupon {
+    root = main
+
+    part "UCC21520DW" = {
+        category = ic, prefix = "U",
+        manufacturer = "Texas Instruments", description = "Isolated dual voltage-output gate driver, primary active-high disable",
+        package = SOIC16_DW_WIDE,
+        datasheet = "https://www.ti.com/lit/ds/symlink/ucc21520.pdf",
+        pins = [
+            { name = INA, pad = "1", type = input },
+            { name = INB, pad = "2", type = input },
+            { name = VCCI3, pad = "3", type = power_in },
+            { name = GND, pad = "4", type = power_in },
+            { name = DISABLE, pad = "5", type = input },
+            { name = DT, pad = "6", type = passive },
+            { name = NC7, pad = "7", type = no_connect },
+            { name = VCCI8, pad = "8", type = power_in },
+            { name = VSSB, pad = "9", type = power_in },
+            { name = OUTB, pad = "10", type = output },
+            { name = VDDB, pad = "11", type = power_in },
+            { name = NC12, pad = "12", type = no_connect },
+            { name = NC13, pad = "13", type = no_connect },
+            { name = VSSA, pad = "14", type = power_in },
+            { name = OUTA, pad = "15", type = output },
+            { name = VDDA, pad = "16", type = power_in }
+        ]
+    }
+
+    part "IRLB4030PbF" = {
+        category = transistor, prefix = "Q",
+        manufacturer = "Infineon", description = "100 V N-channel TO-220, tab electrically tied to drain",
+        package = TO220_IRLB4030,
+        datasheet = "https://www.infineon.com/assets/row/public/documents/24/49/infineon-irlb4030-datasheet-en.pdf",
+        pins = [
+            { name = G, pad = "1", type = input },
+            { name = D, pad = "2", type = passive },
+            { name = S, pad = "3", type = passive }
+        ]
+    }
+
+    part "SS14-E3/61T" = {
+        category = diode, prefix = "D",
+        manufacturer = "Vishay", description = "40 V 1 A Schottky, cathode band pad 1",
+        package = SMA_DO214AC,
+        datasheet = "https://www.vishay.com/docs/88746/ss12.pdf",
+        pins = [
+            { name = K, pad = "1", type = passive },
+            { name = A, pad = "2", type = passive }
+        ]
+    }
+
+    part "WSLP2512R0100FEA" = {
+        category = resistor, prefix = "R",
+        manufacturer = "Vishay", description = "10 mOhm 1 percent shunt, two-terminal land Kelvin taps",
+        package = WSLP2512_10M,
+        params = { resistance = "0.01 ohm" },
+        datasheet = "https://www.vishay.com/docs/30122/wslp.pdf",
+        pins = [
+            { name = HIGH, pad = "1", type = passive },
+            { name = LOW, pad = "2", type = passive }
+        ]
+    }
+
+    part "7460307" = {
+        category = connector, prefix = "J",
+        manufacturer = "Wurth Elektronik", description = "M4 REDCUBE, all eight posts at same potential",
+        package = REDCUBE7460307,
+        datasheet = "https://www.we-online.com/components/products/datasheet/7460307.pdf",
+        pins = [
+            { name = P1, pad = "1", type = passive },
+            { name = P2, pad = "2", type = passive },
+            { name = P3, pad = "3", type = passive },
+            { name = P4, pad = "4", type = passive },
+            { name = P5, pad = "5", type = passive },
+            { name = P6, pad = "6", type = passive },
+            { name = P7, pad = "7", type = passive },
+            { name = P8, pad = "8", type = passive }
+        ]
+    }
+
+    part "M20-9990245" = {
+        category = connector, prefix = "J",
+        manufacturer = "Harwin", description = "2.54 mm 2-way through-hole header, marked pin one",
+        package = "PinHeader1x02",
+        datasheet = "https://www.harwin.com/products/M20-9990245",
+        pins = [
+            { name = P1, pad = "1", type = passive },
+            { name = P2, pad = "2", type = passive }
+        ]
+    }
+
+    part "M20-9990345" = {
+        category = connector, prefix = "J",
+        manufacturer = "Harwin", description = "2.54 mm 3-way through-hole header, marked pin one",
+        package = "PinHeader1x03",
+        datasheet = "https://www.harwin.com/products/M20-9990345",
+        pins = [
+            { name = P1, pad = "1", type = passive },
+            { name = P2, pad = "2", type = passive },
+            { name = P3, pad = "3", type = passive }
+        ]
+    }
+
+    part "M20-9990645" = {
+        category = connector, prefix = "J",
+        manufacturer = "Harwin", description = "2.54 mm 6-way through-hole header, marked pin one",
+        package = "PinHeader1x06",
+        datasheet = "https://www.harwin.com/products/M20-9990645",
+        pins = [
+            { name = P1, pad = "1", type = passive },
+            { name = P2, pad = "2", type = passive },
+            { name = P3, pad = "3", type = passive },
+            { name = P4, pad = "4", type = passive },
+            { name = P5, pad = "5", type = passive },
+            { name = P6, pad = "6", type = passive }
+        ]
+    }
+
+    part "RC1206FR-07180RL" = {
+        category = resistor, prefix = "R",
+        manufacturer = "Yageo", description = "180 ohm 1 percent 0.25 W nominal gate turn-on",
+        package = "R1206",
+        params = { resistance = "180 ohm" },
+        pins = [
+            { name = A, pad = "1", type = passive },
+            { name = B, pad = "2", type = passive }
+        ]
+    }
+
+    part "RC1206FR-0710RL" = {
+        category = resistor, prefix = "R",
+        manufacturer = "Yageo", description = "10 ohm 1 percent 0.25 W nominal gate discharge",
+        package = "R1206",
+        params = { resistance = "10 ohm" },
+        pins = [
+            { name = A, pad = "1", type = passive },
+            { name = B, pad = "2", type = passive }
+        ]
+    }
+
+    part "RC0805FR-0747KL" = {
+        category = resistor, prefix = "R",
+        manufacturer = "Yageo", description = "47 kohm gate-to-source bleed",
+        package = "R0805",
+        params = { resistance = "47 kohm" },
+        pins = [
+            { name = A, pad = "1", type = passive },
+            { name = B, pad = "2", type = passive }
+        ]
+    }
+
+    part "RC0805FR-074K7L" = {
+        category = resistor, prefix = "R",
+        manufacturer = "Yageo", description = "4.7 kohm active-high disable default",
+        package = "R0805",
+        params = { resistance = "4.7 kohm" },
+        pins = [
+            { name = A, pad = "1", type = passive },
+            { name = B, pad = "2", type = passive }
+        ]
+    }
+
+    part "RC0805FR-0730K1L" = {
+        category = resistor, prefix = "R",
+        manufacturer = "Yageo", description = "30.1 kohm 1 percent dead-time setting",
+        package = "R0805",
+        params = { resistance = "30.1 kohm" },
+        pins = [
+            { name = A, pad = "1", type = passive },
+            { name = B, pad = "2", type = passive }
+        ]
+    }
+
+    part "RC0805FR-0710KL" = {
+        category = resistor, prefix = "R",
+        manufacturer = "Yageo", description = "10 kohm input pulldown",
+        package = "R0805",
+        params = { resistance = "10 kohm" },
+        pins = [
+            { name = A, pad = "1", type = passive },
+            { name = B, pad = "2", type = passive }
+        ]
+    }
+
+    part "RC1206FR-0710KL" = {
+        category = resistor, prefix = "R",
+        manufacturer = "Yageo", description = "10 kohm 1 percent 0.25 W nominal DC bus bleed",
+        package = "R1206",
+        params = { resistance = "10 kohm" },
+        pins = [
+            { name = A, pad = "1", type = passive },
+            { name = B, pad = "2", type = passive }
+        ]
+    }
+
+    part "C0805C104K5RACTU" = {
+        category = capacitor, prefix = "C",
+        manufacturer = "KEMET", description = "100 nF 50 V X7R local bypass",
+        package = "C0805",
+        params = { capacitance = "100 nF" },
+        pins = [
+            { name = A, pad = "1", type = passive },
+            { name = B, pad = "2", type = passive }
+        ]
+    }
+
+    part "C0805C105K4RACTU" = {
+        category = capacitor, prefix = "C",
+        manufacturer = "KEMET", description = "1 uF 16 V X7R logic decoupling",
+        package = "C0805",
+        params = { capacitance = "1 uF" },
+        pins = [
+            { name = A, pad = "1", type = passive },
+            { name = B, pad = "2", type = passive }
+        ]
+    }
+
+    part "C0805C101J5GACTU" = {
+        category = capacitor, prefix = "C",
+        manufacturer = "KEMET", description = "100 pF 50 V C0G dead-time pin",
+        package = "C0805",
+        params = { capacitance = "100 pF" },
+        pins = [
+            { name = A, pad = "1", type = passive },
+            { name = B, pad = "2", type = passive }
+        ]
+    }
+
+    part "C0805C102J5GACTU" = {
+        category = capacitor, prefix = "C",
+        manufacturer = "KEMET", description = "1 nF 50 V C0G inhibit pin",
+        package = "C0805",
+        params = { capacitance = "1 nF" },
+        pins = [
+            { name = A, pad = "1", type = passive },
+            { name = B, pad = "2", type = passive }
+        ]
+    }
+
+    part "C1206C225K3RACTU" = {
+        category = capacitor, prefix = "C",
+        manufacturer = "KEMET", description = "2.2 uF 25 V X7R isolated-side supply",
+        package = "C1206",
+        params = { capacitance = "2.2 uF" },
+        pins = [
+            { name = A, pad = "1", type = passive },
+            { name = B, pad = "2", type = passive }
+        ]
+    }
+
+    part "C3225X7R2A105K250AB" = {
+        category = capacitor, prefix = "C",
+        manufacturer = "TDK", description = "1 uF 100 V X7R local DC bus commutation",
+        package = "C1210",
+        params = { capacitance = "1 uF" },
+        pins = [
+            { name = A, pad = "1", type = passive },
+            { name = B, pad = "2", type = passive }
+        ]
+    }
+
+    part "UPM2A471MHD" = {
+        category = capacitor, prefix = "C",
+        manufacturer = "Nichicon", description = "470 uF 100 V radial electrolytic, pad one positive",
+        package = RADIAL16_P7_5,
+        params = { capacitance = "470 uF" },
+        datasheet = "https://www.nichicon.co.jp/english/series_items/catalog_pdf/e-upm.pdf",
+        pins = [
+            { name = PLUS, pad = "1", type = passive },
+            { name = MINUS, pad = "2", type = passive }
+        ]
+    }
+
+    sheet main {
+        component U1 = { part = "UCC21520DW" }
+        component Q1 = { part = "IRLB4030PbF" }
+        component Q2 = { part = "IRLB4030PbF" }
+        component D1 = { part = "SS14-E3/61T" }
+        component D2 = { part = "SS14-E3/61T" }
+        component D3 = { part = "SS14-E3/61T" }
+        component D4 = { part = "SS14-E3/61T" }
+        component RS1 = { part = "WSLP2512R0100FEA" }
+        component J1 = { part = "7460307" }
+        component J2 = { part = "7460307" }
+        component J3 = { part = "7460307" }
+        component J4 = { part = "M20-9990645" }
+        component J5 = { part = "M20-9990345" }
+        component J6 = { part = "M20-9990345" }
+        component J7 = { part = "M20-9990245" }
+        component J8 = { part = "M20-9990245" }
+        component J9 = { part = "M20-9990245" }
+        component J10 = { part = "M20-9990245" }
+        component J11 = { part = "M20-9990245" }
+        component RG1 = { part = "RC1206FR-07180RL" }
+        component RG3 = { part = "RC1206FR-07180RL" }
+        component RG2 = { part = "RC1206FR-0710RL" }
+        component RG4 = { part = "RC1206FR-0710RL" }
+        component RGS1 = { part = "RC0805FR-0747KL" }
+        component RGS2 = { part = "RC0805FR-0747KL" }
+        component R1 = { part = "RC0805FR-074K7L" }
+        component R2 = { part = "RC0805FR-0730K1L" }
+        component R3 = { part = "RC0805FR-0710KL" }
+        component R4 = { part = "RC0805FR-0710KL" }
+        component RB1 = { part = "RC1206FR-0710KL" }
+        component RB2 = { part = "RC1206FR-0710KL" }
+        component C1 = { part = "C0805C104K5RACTU" }
+        component C5 = { part = "C0805C104K5RACTU" }
+        component C7 = { part = "C0805C104K5RACTU" }
+        component C8 = { part = "C0805C104K5RACTU" }
+        component C10 = { part = "C0805C104K5RACTU" }
+        component C2 = { part = "C0805C105K4RACTU" }
+        component C3 = { part = "C0805C101J5GACTU" }
+        component C4 = { part = "C0805C102J5GACTU" }
+        component C6 = { part = "C1206C225K3RACTU" }
+        component C9 = { part = "C1206C225K3RACTU" }
+        component C11 = { part = "C3225X7R2A105K250AB" }
+        component C12 = { part = "C3225X7R2A105K250AB" }
+        component CB1 = { part = "UPM2A471MHD" }
+
+        net LOGIC_3V3 = { power_flag = true }
+        net GND_LOGIC = { power_flag = true }
+        net BUS_P = { power_flag = true }
+        net BUS_RETURN = { power_flag = true }
+        net A_POS = { power_flag = true }
+        net GND_A_NEG = { power_flag = true }
+        net B_POS = { power_flag = true }
+        net GND_B_NEG = { power_flag = true }
+
+        connect = [net.BUS_P, Q1.D, C11.A, C12.A, CB1.PLUS, RB1.A, J10.P1, J1.P1, J1.P2, J1.P3, J1.P4, J1.P5, J1.P6, J1.P7, J1.P8]
+        connect = [net.BUS_RETURN, RS1.LOW, C11.B, C12.B, CB1.MINUS, RB2.B, J9.P2, J10.P2, J2.P1, J2.P2, J2.P3, J2.P4, J2.P5, J2.P6, J2.P7, J2.P8]
+        connect = [net.SW, Q1.S, Q2.D, J5.P2, C7.A, RGS1.B, J7.P2, J11.P1, J3.P1, J3.P2, J3.P3, J3.P4, J3.P5, J3.P6, J3.P7, J3.P8]
+        connect = [net.LOW_SOURCE, Q2.S, RS1.HIGH, RGS2.B, J6.P2, C10.A, J8.P2, J9.P1, J11.P2]
+        connect = [net.BLEED_MID, RB1.B, RB2.A]
+        connect = [net.LOGIC_3V3, J4.P1, U1.VCCI3, U1.VCCI8, C1.A, C2.A, R1.A]
+        connect = [net.GND_LOGIC, J4.P2, J4.P6, U1.GND, C1.B, C2.B, C3.B, C4.B, R2.B, R3.B, R4.B]
+        connect = [net.PWM_H, J4.P3, U1.INA, R3.A]
+        connect = [net.PWM_L, J4.P4, U1.INB, R4.A]
+        connect = [net.DISABLE, J4.P5, U1.DISABLE, R1.B, C4.A]
+        connect = [net.DT, U1.DT, R2.A, C3.A]
+        connect = [net.A_POS, J5.P1, U1.VDDA, C5.A, C6.A]
+        connect = [net.GND_A_NEG, J5.P3, U1.VSSA, C5.B, C6.B, C7.B, D2.A]
+        connect = [net.OUTA, U1.OUTA, RG1.A, RG2.B]
+        connect = [net.A_DISCHARGE, D1.K, RG2.A]
+        connect = [net.GH, Q1.G, D1.A, D2.K, RG1.B, RGS1.A, J7.P1]
+        connect = [net.B_POS, J6.P1, U1.VDDB, C8.A, C9.A]
+        connect = [net.GND_B_NEG, J6.P3, U1.VSSB, C8.B, C9.B, C10.B, D4.A]
+        connect = [net.OUTB, U1.OUTB, RG3.A, RG4.B]
+        connect = [net.B_DISCHARGE, D3.K, RG4.A]
+        connect = [net.GL, Q2.G, D3.A, D4.K, RG3.B, RGS2.A, J8.P1]
+        // TI DW package pads 7, 12 and 13 are specified as internally unconnected.
+    }
+}

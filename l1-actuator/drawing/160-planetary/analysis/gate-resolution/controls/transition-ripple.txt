@@ -1,0 +1,3 @@
+172800 signed take-up speed, current, rotor, motor, and bus cases: matched 0.3747 App + calibrated physical edge residual 0.4615 = 0.8363 App, vs 1.3500 App allocation; max ideal voltage spread 0.06032.
+Adverse true carrier-averaged vector 14.24052 A plus half the full 1.3500 App allocation yields 14.91552 A vs 15.0 A switch-event ceiling.
+One-sided allowance using half the matched centered ripple and the FULL independent edge-error swing, with unproved centering of the latter: 0.64890 A vs 0.675 A. Peak including adverse vector 14.88942 A.

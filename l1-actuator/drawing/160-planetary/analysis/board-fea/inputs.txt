@@ -1,0 +1,1 @@
+Nominal populated mass 0.16986 kg, disk area 0.01477145 m^2, uniform density 6388.45 kg/m^3; 20 g pressure 2255.374 Pa, area integral 33.31515 N.

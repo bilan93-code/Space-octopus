@@ -1,0 +1,1 @@
+Worst full-window steady-conduction credit correction 0.716428 uJ. Explicit full-load pin-precharge zero-current maxima hard 2.797334 quiet 4.287582 uJ.

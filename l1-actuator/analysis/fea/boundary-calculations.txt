@@ -1,0 +1,6 @@
+Torque 4.889 Nm: guide 80.147541 N, equivalent end deflection EB 0.006787 mm, Timoshenko 0.007308 mm, nominal root stress 34.341 MPa.
+Torque 7.036 Nm: guide 115.344262 N, equivalent end deflection EB 0.009768 mm, Timoshenko 0.010517 mm, nominal root stress 49.422 MPa.
+Torque 30.000 Nm: guide 491.803279 N, equivalent end deflection EB 0.041648 mm, Timoshenko 0.044844 mm, nominal root stress 210.726 MPa.
+Isolated 27.20 mm exposed guide: first Euler-Bernoulli flexural frequency 7618.8 Hz (shear, rotary inertia and root compliance excluded).
+Winding volume 8.21857527e-05 m3, heat 4.915 W, generation 59803.552760 W/m3, h 11.089472257 W/m2/K, steel 320.607500 K (single coil only), peak radius 41.1449 mm.
+Analytical radial annulus temperature 81.8625 degC; inner/outer heat 2.1361 / 2.7789 W; calibrated case-to-hotspot 7.0000 K/W.

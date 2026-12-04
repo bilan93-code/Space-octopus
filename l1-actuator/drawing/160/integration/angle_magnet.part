@@ -1,0 +1,9 @@
+runmat 0.7
+std 1
+part angle_magnet {
+    sketch profile on origin.xy {
+        outer = circle(center = [0.000000 mm, 0.000000 mm], radius = 5.500000 mm)
+    }
+    feature body = extrude(profile = sketch.profile, distance = 3.000000 mm, mode = new)
+    output angle_magnet = { body = feature.body.body, label = "Angle magnet envelope", material = "material.steel", color = "#354657" }
+}

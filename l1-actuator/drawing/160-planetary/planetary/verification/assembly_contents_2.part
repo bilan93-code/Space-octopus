@@ -1,0 +1,19 @@
+runmat 0.7
+std 1
+part assembly_contents_2 {
+    sketch cross1 on origin.xy {
+        envelope = circle(center = [0 mm, 0 mm], radius = 67.700000 mm)
+    }
+    feature body = extrude(profile = sketch.cross1, distance = 7.000000 mm, mode = new)
+    feature level2 = plane.offset(base = origin.xy, distance = 7.000000 mm)
+    sketch cross2 on plane.level2 {
+        envelope = circle(center = [0 mm, 0 mm], radius = 22.000000 mm)
+    }
+    feature step2 = extrude(profile = sketch.cross2, distance = 6.000000 mm, mode = add)
+    feature level3 = plane.offset(base = origin.xy, distance = 13.000000 mm)
+    sketch cross3 on plane.level3 {
+        envelope = circle(center = [0 mm, 0 mm], radius = 67.700000 mm)
+    }
+    feature step3 = extrude(profile = sketch.cross3, distance = 7.000000 mm, mode = add)
+    output assembly_contents_2 = { body = feature.body.body }
+}

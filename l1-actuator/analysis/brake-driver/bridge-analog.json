@@ -1,0 +1,52 @@
+[
+  {
+    "path": "/workspace/l1-actuator/analysis/brake-driver/bridge-sense.circuit",
+    "passed": true,
+    "errors": 0,
+    "warnings": 0,
+    "findings": [],
+    "measurements": [
+      {
+        "simulation": "signed_current",
+        "name": "filter",
+        "value": 1.0325456433584736e-7,
+        "unit": "s",
+        "pass": true
+      },
+      {
+        "simulation": "signed_current",
+        "name": "lower",
+        "value": 0.4470297029702971,
+        "unit": "V",
+        "pass": true
+      },
+      {
+        "simulation": "signed_current",
+        "name": "minus20",
+        "value": 0.6499999999999996,
+        "unit": "V",
+        "pass": true
+      },
+      {
+        "simulation": "signed_current",
+        "name": "plus20",
+        "value": 2.649999998841418,
+        "unit": "V",
+        "pass": true
+      },
+      {
+        "simulation": "signed_current",
+        "name": "upper",
+        "value": 2.852970297029703,
+        "unit": "V",
+        "pass": true
+      }
+    ],
+    "ran": [
+      "compile",
+      "erc",
+      "review",
+      "simulation:signed_current"
+    ]
+  }
+]

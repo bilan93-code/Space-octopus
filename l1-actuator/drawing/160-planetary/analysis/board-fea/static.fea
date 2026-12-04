@@ -1,0 +1,32 @@
+geometry disk {
+    file = "./disk.part"
+    region laminate : solid { select name "disk"; expect exactly_one }
+    region upper : face { select name "upper"; expect exactly_one }
+    region m1 : face { select name "seat_1"; expect exactly_one }
+    region m2 : face { select name "seat_2"; expect exactly_one }
+    region m3 : face { select name "seat_3"; expect exactly_one }
+    region m4 : face { select name "seat_4"; expect exactly_one }
+    region m5 : face { select name "seat_5"; expect exactly_one }
+    region m6 : face { select name "seat_6"; expect exactly_one }
+}
+mesh disk on geometry.disk { tetrahedra { order = quadratic; target_size = 0.9 mm; maximum_deviation = 0.04 mm } }
+material populated { mass_density = 6388.44785 kg/m^3
+    elastic { youngs_modulus = 20 GPa; poisson_ratio = 0.15 } }
+model coupon {
+    assign material.populated to geometry.disk.region.laminate
+    constraint seat1 { structural.fixed { target = geometry.disk.region.m1 } }
+    constraint seat2 { structural.fixed { target = geometry.disk.region.m2 } }
+    constraint seat3 { structural.fixed { target = geometry.disk.region.m3 } }
+    constraint seat4 { structural.fixed { target = geometry.disk.region.m4 } }
+    constraint seat5 { structural.fixed { target = geometry.disk.region.m5 } }
+    constraint seat6 { structural.fixed { target = geometry.disk.region.m6 } }
+    load twenty_g { pressure on geometry.disk.region.upper = 2255.373794 Pa }
+}
+study board_review {
+    geometry = geometry.disk
+    model = model.coupon
+    mesh = mesh.disk
+    analysis deflect { structural static {} }
+    output displacement = analysis.deflect.field.node.displacement
+    output vm = analysis.deflect.field.element.von_mises_stress
+}

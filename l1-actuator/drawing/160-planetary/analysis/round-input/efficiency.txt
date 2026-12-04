@@ -1,0 +1,9 @@
+Mechanical output at 220 Nm and 1 rpm 23.0383 W; 0 W at standstill.
+Heat case 8, mode 0: rejected 3.111 W, board allocation 3.000 W, joint mechanical 0.000 W, modeled total DC input 3.111 W.
+Heat case 8, mode 1: rejected 32.536 W, board allocation 14.936 W, joint mechanical 0.000 W, modeled total DC input 32.536 W.
+Heat case 8, mode 2: rejected 34.803 W, board allocation 13.769 W, joint mechanical 23.038 W, modeled total DC input 57.841 W, DC-to-joint efficiency 39.83 percent.
+Heat case 9, mode 0: rejected 3.111 W, board allocation 3.000 W, joint mechanical 0.000 W, modeled total DC input 3.111 W.
+Heat case 9, mode 1: rejected 46.661 W, board allocation 24.345 W, joint mechanical 0.000 W, modeled total DC input 46.661 W.
+Heat case 9, mode 2: rejected 53.083 W, board allocation 22.594 W, joint mechanical 23.038 W, modeled total DC input 76.121 W, DC-to-joint efficiency 30.27 percent.
+Case 8 uses original modeled paths and nominal transfer. Case 9 combines thermal changes with adverse load and loss assumptions.
+These are modeled system totals from all included rails, including auxiliary allocation. Test rig power, unknown harness loss and any new gate-bias rail losses need metering.

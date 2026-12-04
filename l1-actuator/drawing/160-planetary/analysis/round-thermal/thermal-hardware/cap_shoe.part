@@ -1,0 +1,14 @@
+runmat 0.7
+std 1
+part cap_shoe {
+    sketch plan on origin.xy {
+        edge_1 = line(start = [-6.2000 mm, -4.5000 mm], end = [6.2000 mm, -4.5000 mm])
+        edge_2 = line(start = [6.2000 mm, -4.5000 mm], end = [6.2000 mm, 4.5000 mm])
+        edge_3 = line(start = [6.2000 mm, 4.5000 mm], end = [-6.2000 mm, 4.5000 mm])
+        edge_4 = line(start = [-6.2000 mm, 4.5000 mm], end = [-6.2000 mm, -4.5000 mm])
+        lead_1 = circle(center = [-3.75 mm, 0 mm], radius = 2.1 mm)
+        lead_2 = circle(center = [3.75 mm, 0 mm], radius = 2.1 mm)
+    }
+    feature body = extrude(profile = sketch.plan, distance = 6.500000 mm, mode = new)
+    output cap_shoe = { body = feature.body.body, color = "#A9B6BF" }
+}

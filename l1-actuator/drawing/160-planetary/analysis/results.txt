@@ -1,0 +1,29 @@
+GEOMETRY  sun/planet/ring fixed ring, 3 evenly spaced planets, 20 deg zero shift.
+S1 24/36/96, ratio 5.000, module 1.25 b 12.0; pitch diameters 30.00/45.00/120.00; centers 37.50; min planet-tip clearance 17.452; index 40; contact ratios external/internal 1.647/1.932; ring root radial rim 13.44 (4.78 tooth depths before holes).
+S2 24/36/96, ratio 5.000, module 1.25 b 18.0; pitch diameters 30.00/45.00/120.00; centers 37.50; min planet-tip clearance 17.452; index 40; contact ratios external/internal 1.647/1.932; ring root radial rim 13.44 (4.78 tooth depths before holes).
+S3 30/66/162, ratio 6.400, module 0.80 b 26.0; pitch diameters 24.00/52.80/129.60; centers 38.40; min planet-tip clearance 12.111; index 64; contact ratios external/internal 1.726/1.942; ring root radial rim 9.20 (5.11 tooth depths before holes).
+MOVING rated case, eta=0.94 per stage (unverified)
+S3 sun 6.40 rpm / 36.569 Nm -> carrier 1.00 rpm / 220.000 Nm; housing reaction 183.431 Nm; loss 1.471 W. Pin bearing speed 2.455 rpm, 6.455 million revs in 43830 h.
+S2 sun 32.00 rpm / 7.781 Nm -> carrier 6.40 rpm / 36.569 Nm; housing reaction 28.788 Nm; loss 1.564 W. Pin bearing speed 17.067 rpm, 44.882 million revs in 43830 h.
+S1 sun 160.00 rpm / 1.655 Nm -> carrier 32.00 rpm / 7.781 Nm; housing reaction 6.125 Nm; loss 1.664 W. Pin bearing speed 85.333 rpm, 224.410 million revs in 43830 h.
+TOOTH AND PIN SCREEN K_gamma=1.40 and K_application=1.25; one tooth pair assumed per loaded planet.
+Output 220Nm S1 per planet Ft 64.4 N, peak line pressure 261.0/130.5 MPa ext/int, Lewis sun/planet 11.8/10.6 MPa; pin force <=137 N, simply supported bending 5.6 MPa / defl 0.0001 mm; ball-equivalent required C 833 N if sustained.
+Output 220Nm S2 per planet Ft 302.6 N, peak line pressure 462.0/231.0 MPa ext/int, Lewis sun/planet 36.9/33.3 MPa; pin force <=644 N, simply supported bending 20.9 MPa / defl 0.0007 mm; ball-equivalent required C 2289 N if sustained.
+Output 220Nm S3 per planet Ft 1777.7 N, peak line pressure 973.2/418.8 MPa ext/int, Lewis sun/planet 220.1/194.0 MPa; pin force <=3784 N, simply supported bending 70.6 MPa / defl 0.0032 mm; ball-equivalent required C 7045 N if sustained.
+Output 440Nm S1 per planet Ft 128.8 N, peak line pressure 369.1/184.6 MPa ext/int, Lewis sun/planet 23.6/21.2 MPa; pin force <=274 N, simply supported bending 11.2 MPa / defl 0.0002 mm; ball-equivalent required C 1665 N if sustained.
+Output 440Nm S2 per planet Ft 605.2 N, peak line pressure 653.4/326.7 MPa ext/int, Lewis sun/planet 73.8/66.5 MPa; pin force <=1288 N, simply supported bending 41.8 MPa / defl 0.0013 mm; ball-equivalent required C 4577 N if sustained.
+Output 440Nm S3 per planet Ft 3555.3 N, peak line pressure 1376.3/592.3 MPa ext/int, Lewis sun/planet 440.2/388.0 MPa; pin force <=7567 N, simply supported bending 141.1 MPa / defl 0.0063 mm; ball-equivalent required C 14089 N if sustained.
+MOTOR / THERMAL & STATIC BRAKE SENSITIVITIES
+Moving eta stage 0.890 total 0.7050: motor 1.950 Nm / 8.600 Arms; gear heat 9.642 W; hot winding Cu 13.114 W.
+Moving eta stage 0.920 total 0.7787: motor 1.766 Nm / 7.786 Arms; gear heat 6.548 W; hot winding Cu 10.748 W.
+Moving eta stage 0.940 total 0.8306: motor 1.655 Nm / 7.299 Arms; gear heat 4.699 W; hot winding Cu 9.447 W.
+Moving eta stage 0.960 total 0.8847: motor 1.554 Nm / 6.852 Arms; gear heat 3.001 W; hot winding Cu 8.326 W.
+Moving eta stage 0.980 total 0.9412: motor 1.461 Nm / 6.441 Arms; gear heat 1.439 W; hot winding Cu 7.357 W.
+Static floor 0.55: powered 11.023 Arms, peak leg 15.589 A, hot Cu 21.545 W; motor-side 2x brake proof 5.000 Nm / 7.036Nm candidate ratio 1.407.
+Static floor 0.65: powered 9.327 Arms, peak leg 13.191 A, hot Cu 15.426 W; motor-side 2x brake proof 4.231 Nm / 7.036Nm candidate ratio 1.663.
+Static floor 0.75: powered 8.083 Arms, peak leg 11.432 A, hot Cu 11.586 W; motor-side 2x brake proof 3.667 Nm / 7.036Nm candidate ratio 1.919.
+Static floor 0.85: powered 7.132 Arms, peak leg 10.087 A, hot Cu 9.020 W; motor-side 2x brake proof 3.235 Nm / 7.036Nm candidate ratio 2.175.
+440 Nm static external proof; stage 3 tooth and pin envelopes.
+Static S3 transfer 0.9086, input 75.669 Nm, Ft 3678.4 N, ext Hertz 1399.9 MPa, sun Lewis 455.4 MPa; pin force <=7829 N.
+Static S3 transfer 0.7500, input 91.667 Nm, Ft 4456.0 N, ext Hertz 1540.8 MPa, sun Lewis 551.7 MPa; pin force <=9484 N.
+Reducer carrier + annulus reactions, assembly fits, rated life, vacuum friction and dropout cannot be certified from nominal pitch geometry.

@@ -1,0 +1,3 @@
+enhanced: 176 / 176 finite complete. Quiet die range -2.590239..0.441665 V. Quiet lead -1.806650..-0.883340 V. Active die -1.647644..10.611885 V. VDS hard/quiet 61.106340/54.695326 V; shunt -16.4334..17.4907 A; max clamp current 0.3241, min -0.3862 A.
+proof: 108 / 108 finite complete. Quiet die range -2.590510..0.399116 V. Quiet lead -1.830097..-1.040989 V. Active die -1.647644..10.384129 V. VDS hard/quiet 62.206484/54.357910 V; shunt -1.7449..16.5270 A; max clamp current 0.4000, min -0.4302 A.
+14 matched 100 MOhm/Gear numerical sensitivity controls: max |delta| 0.366423/0.0322177 V quiet extrema, 0.710205/2.64273 uJ hard/quiet positive pair, 25.7898 V hard VDS.

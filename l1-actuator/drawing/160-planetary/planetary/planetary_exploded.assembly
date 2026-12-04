@@ -1,0 +1,76 @@
+runmat 0.7
+std 1
+assembly planetary_exploded {
+    use assembly stage1_mesh as s1_gearset {
+        placement = { placement = offset, offset = { translation = [0.0000000 mm, 0.0000000 mm, 5.0000000 mm] } }
+    }
+    use part s1_carrier as s1_cage {
+        placement = { placement = offset, offset = { translation = [0.0000000 mm, 0.0000000 mm, 43.5000000 mm] } }
+    }
+    use part s1_pin as s1_pin_1 {
+        placement = { placement = offset, offset = { translation = [37.5000000 mm, 0.0000000 mm, 66.6000000 mm] } }
+    }
+    use part s1_bush as s1_bush_1 {
+        placement = { placement = offset, offset = { translation = [37.5000000 mm, 0.0000000 mm, 5.0000000 mm] } }
+    }
+    use part s1_pin as s1_pin_2 {
+        placement = { placement = offset, offset = { translation = [-18.7500000 mm, 32.4759526 mm, 66.6000000 mm] } }
+    }
+    use part s1_bush as s1_bush_2 {
+        placement = { placement = offset, offset = { translation = [-18.7500000 mm, 32.4759526 mm, 5.0000000 mm] } }
+    }
+    use part s1_pin as s1_pin_3 {
+        placement = { placement = offset, offset = { translation = [-18.7500000 mm, -32.4759526 mm, 66.6000000 mm] } }
+    }
+    use part s1_bush as s1_bush_3 {
+        placement = { placement = offset, offset = { translation = [-18.7500000 mm, -32.4759526 mm, 5.0000000 mm] } }
+    }
+    use assembly stage2_mesh as s2_gearset {
+        placement = { placement = offset, offset = { translation = [0.0000000 mm, 0.0000000 mm, 122.0000000 mm] } }
+    }
+    use part s2_carrier as s2_cage {
+        placement = { placement = offset, offset = { translation = [0.0000000 mm, 0.0000000 mm, 159.0000000 mm] } }
+    }
+    use part s2_pin as s2_pin_1 {
+        placement = { placement = offset, offset = { translation = [37.5000000 mm, 0.0000000 mm, 182.1000000 mm] } }
+    }
+    use part s2_bush as s2_bush_1 {
+        placement = { placement = offset, offset = { translation = [37.5000000 mm, 0.0000000 mm, 122.0000000 mm] } }
+    }
+    use part s2_pin as s2_pin_2 {
+        placement = { placement = offset, offset = { translation = [-18.7500000 mm, 32.4759526 mm, 182.1000000 mm] } }
+    }
+    use part s2_bush as s2_bush_2 {
+        placement = { placement = offset, offset = { translation = [-18.7500000 mm, 32.4759526 mm, 122.0000000 mm] } }
+    }
+    use part s2_pin as s2_pin_3 {
+        placement = { placement = offset, offset = { translation = [-18.7500000 mm, -32.4759526 mm, 182.1000000 mm] } }
+    }
+    use part s2_bush as s2_bush_3 {
+        placement = { placement = offset, offset = { translation = [-18.7500000 mm, -32.4759526 mm, 122.0000000 mm] } }
+    }
+    use assembly stage3_mesh as s3_gearset {
+        placement = { placement = offset, offset = { translation = [0.0000000 mm, 0.0000000 mm, 250.0000000 mm] } }
+    }
+    use part s3_carrier as s3_cage {
+        placement = { placement = offset, offset = { translation = [0.0000000 mm, 0.0000000 mm, 285.0000000 mm] } }
+    }
+    use part s3_pin as s3_pin_1 {
+        placement = { placement = offset, offset = { translation = [38.4000000 mm, 0.0000000 mm, 308.1000000 mm] } }
+    }
+    use part s3_bush as s3_bush_1 {
+        placement = { placement = offset, offset = { translation = [38.4000000 mm, 0.0000000 mm, 250.0000000 mm] } }
+    }
+    use part s3_pin as s3_pin_2 {
+        placement = { placement = offset, offset = { translation = [-19.2000000 mm, 33.2553755 mm, 308.1000000 mm] } }
+    }
+    use part s3_bush as s3_bush_2 {
+        placement = { placement = offset, offset = { translation = [-19.2000000 mm, 33.2553755 mm, 250.0000000 mm] } }
+    }
+    use part s3_pin as s3_pin_3 {
+        placement = { placement = offset, offset = { translation = [-19.2000000 mm, -33.2553755 mm, 308.1000000 mm] } }
+    }
+    use part s3_bush as s3_bush_3 {
+        placement = { placement = offset, offset = { translation = [-19.2000000 mm, -33.2553755 mm, 250.0000000 mm] } }
+    }
+}

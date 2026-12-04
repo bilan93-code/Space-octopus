@@ -1,0 +1,12 @@
+runmat 0.7
+std 1
+part dump_body {
+    sketch profile on origin.xy {
+        e1 = line(start = [196.000000 mm, -91.000000 mm], end = [237.000000 mm, -91.000000 mm])
+        e2 = line(start = [237.000000 mm, -91.000000 mm], end = [237.000000 mm, -70.000000 mm])
+        e3 = line(start = [237.000000 mm, -70.000000 mm], end = [196.000000 mm, -70.000000 mm])
+        e4 = line(start = [196.000000 mm, -70.000000 mm], end = [196.000000 mm, -91.000000 mm])
+    }
+    feature body = extrude(profile = sketch.profile, distance = 74.000000 mm, mode = new)
+    output dump_body = { body = feature.body.body, label = "68 ohm RH100 resistor body envelope", material = "material.6061_aluminum", color = "#B48B41" }
+}

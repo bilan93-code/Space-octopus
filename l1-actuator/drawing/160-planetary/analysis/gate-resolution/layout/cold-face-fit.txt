@@ -1,0 +1,1 @@
+9 cold-face candidate rectangles are mutually separated by at least 7.000 mm. Minimum radial margin inside diameter 138 mm is 5.742 mm. Minimum distance from rectangle edge to any of the 18 MOSFET lead axes is 4.000 mm.

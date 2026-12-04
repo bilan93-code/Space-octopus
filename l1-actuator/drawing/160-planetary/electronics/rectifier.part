@@ -1,0 +1,12 @@
+runmat 0.7
+std 1
+part rectifier {
+    sketch plan on origin.xy {
+        outline_1 = line(start = [-4.75000 mm, -2.60000 mm], end = [4.75000 mm, -2.60000 mm])
+        outline_2 = line(start = [4.75000 mm, -2.60000 mm], end = [4.75000 mm, 2.60000 mm])
+        outline_3 = line(start = [4.75000 mm, 2.60000 mm], end = [-4.75000 mm, 2.60000 mm])
+        outline_4 = line(start = [-4.75000 mm, 2.60000 mm], end = [-4.75000 mm, -2.60000 mm])
+    }
+    feature body = extrude(profile = sketch.plan, distance = 5.200000 mm, mode = new)
+    output rectifier = { body = feature.body.body, color = "#242D36" }
+}

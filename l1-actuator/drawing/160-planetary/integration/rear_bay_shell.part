@@ -1,0 +1,10 @@
+runmat 0.7
+std 1
+part rear_bay_shell {
+    sketch profile on origin.xy {
+        outer = circle(center = [0.000000 mm, 0.000000 mm], radius = 78.000000 mm)
+        bore = circle(center = [0.000000 mm, 0.000000 mm], radius = 74.000000 mm)
+    }
+    feature body = extrude(profile = sketch.profile, distance = 64.000000 mm, mode = new)
+    output rear_bay_shell = { body = feature.body.body, label = "Circular rear electronics housing", material = "material.6061_aluminum", color = "#354F66" }
+}

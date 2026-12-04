@@ -1,0 +1,9 @@
+runmat 0.7
+std 1
+part cap_sleeve {
+    sketch plan on origin.xy {
+        od = circle(center = [0.00000 mm, 0.00000 mm], radius = 8.00000 mm)
+    }
+    feature body = extrude(profile = sketch.plan, distance = 39.200000 mm, mode = new)
+    output cap_sleeve = { body = feature.body.body, color = "#304B55" }
+}

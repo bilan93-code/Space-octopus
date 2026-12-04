@@ -1,0 +1,23 @@
+[
+  {
+    "path": "/workspace/l1-actuator/drawing/160-planetary/analysis/gate-followup/polarity/euler/drv8353_low_adverse_100/cell.circuit",
+    "passed": false,
+    "errors": 1,
+    "warnings": 0,
+    "findings": [
+      {
+        "check": "simulation",
+        "code": "simulation_failed",
+        "severity": "error",
+        "message": "switching: analysis `edge`: transient time step too small at t = 6.949183683524603e-5 s"
+      }
+    ],
+    "measurements": [],
+    "ran": [
+      "compile",
+      "erc",
+      "review",
+      "simulation:switching"
+    ]
+  }
+]

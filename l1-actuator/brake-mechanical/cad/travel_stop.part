@@ -1,0 +1,9 @@
+runmat 0.7
+std 1
+part travel_stop {
+    sketch stop on origin.xy {
+        outside = circle(center = [0.000000 mm, 0.000000 mm], radius = 1.246000 mm)
+    }
+    feature body = extrude(profile = sketch.stop, distance = 1.280000 mm, mode = new)
+    output travel_stop = { body = feature.body.body }
+}

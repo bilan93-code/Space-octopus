@@ -1,0 +1,11 @@
+runmat 0.7
+std 1
+part pc_r { sketch s on origin.xy {
+e1=line(start=[-0.8000 mm,-0.4000 mm],end=[0.8000 mm,-0.4000 mm])
+e2=line(start=[0.8000 mm,-0.4000 mm],end=[0.8000 mm,0.4000 mm])
+e3=line(start=[0.8000 mm,0.4000 mm],end=[-0.8000 mm,0.4000 mm])
+e4=line(start=[-0.8000 mm,0.4000 mm],end=[-0.8000 mm,-0.4000 mm])
+}
+feature b=extrude(profile=sketch.s,distance=0.550 mm,mode=new)
+output pc_r={body=feature.b.body,color="#666b6c"}
+}

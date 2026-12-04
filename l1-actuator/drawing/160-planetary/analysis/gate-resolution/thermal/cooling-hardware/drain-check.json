@@ -1,0 +1,60 @@
+[
+  {
+    "counts": {
+      "bodies": 1,
+      "features": 8,
+      "published": 0,
+      "regions": 0
+    },
+    "diagnostics": [],
+    "errors": 0,
+    "features": [
+      {
+        "id": "land",
+        "kind": "sketch",
+        "status": "regenerated"
+      },
+      {
+        "id": "base",
+        "kind": "extrude",
+        "status": "regenerated"
+      },
+      {
+        "id": "p1",
+        "kind": "plane",
+        "status": "regenerated"
+      },
+      {
+        "id": "through",
+        "kind": "sketch",
+        "status": "regenerated"
+      },
+      {
+        "id": "boss",
+        "kind": "extrude",
+        "status": "regenerated"
+      },
+      {
+        "id": "p2",
+        "kind": "plane",
+        "status": "regenerated"
+      },
+      {
+        "id": "collector",
+        "kind": "sketch",
+        "status": "regenerated"
+      },
+      {
+        "id": "head",
+        "kind": "extrude",
+        "status": "regenerated"
+      }
+    ],
+    "fileState": "written",
+    "kind": "part",
+    "ok": true,
+    "path": "/workspace/l1-actuator/drawing/160-planetary/analysis/gate-resolution/thermal/cooling-hardware/drain_insert.part",
+    "summary": "/workspace/l1-actuator/drawing/160-planetary/analysis/gate-resolution/thermal/cooling-hardware/drain_insert.part: 0 error(s), 0 warning(s); 1 bodies, 8 features",
+    "warnings": 0
+  }
+]

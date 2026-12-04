@@ -1,0 +1,51 @@
+runmat 0.7
+std 1
+part s2_carrier {
+    sketch forward on origin.xy {
+        rim = circle(center = [0.0000000 mm, 0.0000000 mm], radius = 54.0000000 mm)
+        input = circle(center = [0.0000000 mm, 0.0000000 mm], radius = 13.0000000 mm)
+        pin1 = circle(center = [37.5000000 mm, 0.0000000 mm], radius = 6.0000000 mm)
+        pin2 = circle(center = [-18.7500000 mm, 32.4759526 mm], radius = 6.0000000 mm)
+        pin3 = circle(center = [-18.7500000 mm, -32.4759526 mm], radius = 6.0000000 mm)
+        light1 = circle(center = [12.0000000 mm, 20.7846097 mm], radius = 7.0000000 mm)
+        light2 = circle(center = [-24.0000000 mm, 0.0000000 mm], radius = 7.0000000 mm)
+        light3 = circle(center = [12.0000000 mm, -20.7846097 mm], radius = 7.0000000 mm)
+    }
+    feature body = extrude(profile = sketch.forward, distance = 4.0000000 mm, mode = new)
+    feature bridgeface = plane.offset(base = origin.xy, distance = 4.0000000 mm)
+    sketch bridges on plane.bridgeface {
+        column1 = circle(center = [20.0000000 mm, 34.6410162 mm], radius = 5.0000000 mm)
+        column2 = circle(center = [-40.0000000 mm, 0.0000000 mm], radius = 5.0000000 mm)
+        column3 = circle(center = [20.0000000 mm, -34.6410162 mm], radius = 5.0000000 mm)
+    }
+    feature columns = extrude(profile = sketch.bridges, distance = 20.0000000 mm, mode = add)
+    feature outputplate = plane.offset(base = origin.xy, distance = 24.0000000 mm)
+    sketch aft on plane.outputplate {
+        rim = circle(center = [0.0000000 mm, 0.0000000 mm], radius = 54.0000000 mm)
+        coupling1 = line(start = [9.2837923 mm, 0.0000000 mm], end = [4.6418962 mm, 8.0400000 mm])
+        coupling2 = line(start = [4.6418962 mm, 8.0400000 mm], end = [-4.6418962 mm, 8.0400000 mm])
+        coupling3 = line(start = [-4.6418962 mm, 8.0400000 mm], end = [-9.2837923 mm, 0.0000000 mm])
+        coupling4 = line(start = [-9.2837923 mm, 0.0000000 mm], end = [-4.6418962 mm, -8.0400000 mm])
+        coupling5 = line(start = [-4.6418962 mm, -8.0400000 mm], end = [4.6418962 mm, -8.0400000 mm])
+        coupling6 = line(start = [4.6418962 mm, -8.0400000 mm], end = [9.2837923 mm, 0.0000000 mm])
+        pin1 = circle(center = [37.5000000 mm, 0.0000000 mm], radius = 6.0000000 mm)
+        pin2 = circle(center = [-18.7500000 mm, 32.4759526 mm], radius = 6.0000000 mm)
+        pin3 = circle(center = [-18.7500000 mm, -32.4759526 mm], radius = 6.0000000 mm)
+        light1 = circle(center = [12.0000000 mm, 20.7846097 mm], radius = 7.0000000 mm)
+        light2 = circle(center = [-24.0000000 mm, 0.0000000 mm], radius = 7.0000000 mm)
+        light3 = circle(center = [12.0000000 mm, -20.7846097 mm], radius = 7.0000000 mm)
+    }
+    feature back = extrude(profile = sketch.aft, distance = 6.0000000 mm, mode = add)
+    feature journal_face = plane.offset(base = origin.xy, distance = 30.0000000 mm)
+    sketch journal on plane.journal_face {
+        journal = circle(center = [0.0000000 mm, 0.0000000 mm], radius = 12.0000000 mm)
+        drive1 = line(start = [9.2837923 mm, 0.0000000 mm], end = [4.6418962 mm, 8.0400000 mm])
+        drive2 = line(start = [4.6418962 mm, 8.0400000 mm], end = [-4.6418962 mm, 8.0400000 mm])
+        drive3 = line(start = [-4.6418962 mm, 8.0400000 mm], end = [-9.2837923 mm, 0.0000000 mm])
+        drive4 = line(start = [-9.2837923 mm, 0.0000000 mm], end = [-4.6418962 mm, -8.0400000 mm])
+        drive5 = line(start = [-4.6418962 mm, -8.0400000 mm], end = [4.6418962 mm, -8.0400000 mm])
+        drive6 = line(start = [4.6418962 mm, -8.0400000 mm], end = [9.2837923 mm, 0.0000000 mm])
+    }
+    feature journal_land = extrude(profile = sketch.journal, distance = 6.0000000 mm, mode = add)
+    output s2_carrier = { body = feature.body.body, material = "material.steel", color = "#527A76" }
+}

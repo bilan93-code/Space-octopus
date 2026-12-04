@@ -1,0 +1,14 @@
+runmat 0.7
+std 1
+part tile_laminate { sketch s on origin.xy {
+ e1=line(start=[-6.3000 mm,-11.2000 mm],end=[8.2000 mm,-11.2000 mm])
+ e2=line(start=[8.2000 mm,-11.2000 mm],end=[8.2000 mm,17.2000 mm])
+ e3=line(start=[8.2000 mm,17.2000 mm],end=[-6.3000 mm,17.2000 mm])
+ e4=line(start=[-6.3000 mm,17.2000 mm],end=[-6.3000 mm,-11.2000 mm])
+ h1=circle(center=[0.0000 mm,0.0000 mm],radius=0.7000 mm)
+ h2=circle(center=[2.5400 mm,0.0000 mm],radius=1.0000 mm)
+ h3=circle(center=[5.0800 mm,0.0000 mm],radius=0.7000 mm)
+ }
+ feature b=extrude(profile=sketch.s,distance=0.8400 mm,mode=new)
+ output tile_laminate={body=feature.b.body,color="#125235"}
+}

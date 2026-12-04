@@ -1,0 +1,57 @@
+runmat 0.7
+std 1
+use "./tile_packages.circuit"
+circuit gate_tile {
+ root = main
+ part "UCC5350MCDR" = { category = integrated_circuit, prefix = "U", manufacturer = "Texas Instruments", package = TID, pins = [{name=P1, pad="1", type=power_in},{name=P2, pad="2", type=input},{name=P3, pad="3", type=input},{name=P4, pad="4", type=power_in},{name=P5, pad="5", type=power_in},{name=P6, pad="6", type=output},{name=P7, pad="7", type=passive},{name=P8, pad="8", type=power_in}] }
+ part "RC1206FR-0775RL" = { category = resistor, prefix = "R", manufacturer = "Yageo", package = R12, pins = [{name=P1, pad="1", type=passive},{name=P2, pad="2", type=passive}] }
+ part "RC0805FR-076R8L" = { category = resistor, prefix = "R", manufacturer = "Yageo", package = S08, pins = [{name=P1, pad="1", type=passive},{name=P2, pad="2", type=passive}] }
+ part "RC0805FR-0747KL" = { category = resistor, prefix = "R", manufacturer = "Yageo", package = S08, pins = [{name=P1, pad="1", type=passive},{name=P2, pad="2", type=passive}] }
+ part "SS14-E3/61T" = { category = diode, prefix = "D", manufacturer = "Vishay", package = SMA, pins = [{name=P1, pad="1", type=passive},{name=P2, pad="2", type=passive}] }
+ part "GRM21BR71H104KA01L" = { category = capacitor, prefix = "C", manufacturer = "Murata", package = S08, pins = [{name=P1, pad="1", type=passive},{name=P2, pad="2", type=passive}] }
+ part "GRM21BR71E225KA73L" = { category = capacitor, prefix = "C", manufacturer = "Murata", package = S08, pins = [{name=P1, pad="1", type=passive},{name=P2, pad="2", type=passive}] }
+ part "PRIMARY_SOLDER_TAILS" = { category = connector, prefix = "J", manufacturer = "Project", package = LOGIC4, pins = [{name=P1, pad="1", type=passive},{name=P2, pad="2", type=passive},{name=P3, pad="3", type=passive},{name=P4, pad="4", type=passive}] }
+ part "ISOLATED_SOLDER_TAILS" = { category = connector, prefix = "J", manufacturer = "Project", package = BIAS3, pins = [{name=P1, pad="1", type=passive},{name=P2, pad="2", type=passive},{name=P3, pad="3", type=passive}] }
+ part "IRLB4030_GATE_SOURCE_PICKOFF" = { category = connector, prefix = "J", manufacturer = "Project", package = LEADS, pins = [{name=P1, pad="1", type=passive},{name=P2, pad="2", type=passive}] }
+ part "GRM31CR71A226KE15L" = { category = capacitor, prefix = "C", manufacturer = "Murata", package = C1206, pins = [{name=P1, pad="1", type=passive},{name=P2, pad="2", type=passive}] }
+ part "GRM32ER71E226KE15L" = { category = capacitor, prefix = "C", manufacturer = "Murata", package = C1210, pins = [{name=P1, pad="1", type=passive},{name=P2, pad="2", type=passive}] }
+ part "C1206C333J5GACTU" = { category = capacitor, prefix = "C", manufacturer = "KEMET", package = C1206, pins = [{name=P1, pad="1", type=passive},{name=P2, pad="2", type=passive}] }
+ part "RC0805FR-0710KL" = { category = resistor, prefix = "R", manufacturer = "Yageo", package = S08, pins = [{name=P1, pad="1", type=passive},{name=P2, pad="2", type=passive}] }
+ part "GRM1885C1H102JA01D" = { category = capacitor, prefix = "C", manufacturer = "Murata", package = C0603, pins = [{name=P1, pad="1", type=passive},{name=P2, pad="2", type=passive}] }
+ sheet main {
+ component U1 = {part="UCC5350MCDR"}
+ component RON = {part="RC1206FR-0775RL"}
+ component ROFF = {part="RC0805FR-076R8L"}
+ component RGS = {part="RC0805FR-0747KL"}
+ component D1 = {part="SS14-E3/61T"}
+ component D2 = {part="SS14-E3/61T"}
+ component C1 = {part="GRM21BR71H104KA01L"}
+ component C2 = {part="GRM21BR71H104KA01L"}
+ component C3 = {part="GRM21BR71E225KA73L"}
+ component C4 = {part="GRM21BR71H104KA01L"}
+ component J1 = {part="PRIMARY_SOLDER_TAILS"}
+ component J2 = {part="ISOLATED_SOLDER_TAILS"}
+ component J3 = {part="IRLB4030_GATE_SOURCE_PICKOFF"}
+ component C5 = {part="GRM31CR71A226KE15L"}
+ component C6 = {part="GRM32ER71E226KE15L"}
+ component C7 = {part="C1206C333J5GACTU"}
+ component R1 = {part="RC0805FR-0710KL"}
+ component R2 = {part="RC0805FR-0710KL"}
+ component C8 = {part="GRM1885C1H102JA01D"}
+ net VCC1 = {power_flag=true}
+ connect = [net.VCC1,U1.P1,C1.P1,J1.P1,R2.P2]
+ connect = [net.PWM,U1.P2,J1.P2,R1.P1]
+ connect = [net.INHIBIT,U1.P3,J1.P3,R2.P1]
+ net GND_LOGIC = {power_flag=true}
+ connect = [net.GND_LOGIC,U1.P4,C1.P2,J1.P4,R1.P2]
+ net VPOS = {power_flag=true}
+ connect = [net.VPOS,U1.P5,C2.P1,C3.P1,J2.P1,C6.P1]
+ connect = [net.OUT,U1.P6,RON.P1,ROFF.P2]
+ connect = [net.GATE,U1.P7,RON.P2,RGS.P1,D1.P2,D2.P1,J3.P1,C7.P1,C8.P1]
+ net GND_VEE = {power_flag=true}
+ connect = [net.GND_VEE,U1.P8,D2.P2,C2.P2,C3.P2,C4.P2,J2.P2,C5.P2,C8.P2]
+ connect = [net.DISCH,ROFF.P1,D1.P1]
+ net KSOURCE = {power_flag=true}
+ connect = [net.KSOURCE,RGS.P2,C4.P1,J2.P3,J3.P2,C5.P1,C6.P2,C7.P2]
+ }
+}

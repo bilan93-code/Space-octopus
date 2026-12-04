@@ -1,0 +1,5 @@
+OC_HI and OC_LO nominal reference Rth 2602.3 ohm, bypass 1nF each, nominal RC 2.602 us.
+0.1 pF coupling x54V edge: 5.40 mV ideal reference kick, 0.108 A at 50mV/A, IF the 1nF capacitor is effective at the input pin.
+0.5 pF coupling x54V edge: 26.99 mV ideal reference kick, 0.540 A at 50mV/A, IF the 1nF capacitor is effective at the input pin.
+1.0 pF coupling x54V edge: 53.95 mV ideal reference kick, 1.079 A at 50mV/A, IF the 1nF capacitor is effective at the input pin.
+5.0 pF coupling x54V edge: 268.66 mV ideal reference kick, 5.373 A at 50mV/A, IF the 1nF capacitor is effective at the input pin.

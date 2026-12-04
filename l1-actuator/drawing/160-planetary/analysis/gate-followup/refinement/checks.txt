@@ -1,0 +1,1 @@
+All 24 unique 1ns trajectories solved. All direct-observer fields finite. Maximum difference in 10 shared observables vs independent native CLI: 4.992e-13 (mixed V/A/uJ). 14/24 meet intrinsic and lead gate screens, and 11/24 also meet the corresponding 12kHz hard-device-only budget.

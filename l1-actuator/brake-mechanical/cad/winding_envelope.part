@@ -1,0 +1,10 @@
+runmat 0.7
+std 1
+part winding_envelope {
+    sketch section on origin.xy {
+        outer = circle(center = [0.000000 mm, 0.000000 mm], radius = 47.260000 mm)
+        inner = circle(center = [0.000000 mm, 0.000000 mm], radius = 35.740000 mm)
+    }
+    feature body = extrude(profile = sketch.section, distance = 27.360000 mm, mode = new)
+    output winding_envelope = { body = feature.body.body }
+}

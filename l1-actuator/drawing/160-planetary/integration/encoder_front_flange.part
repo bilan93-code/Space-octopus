@@ -1,0 +1,16 @@
+runmat 0.7
+std 1
+part encoder_front_flange {
+    sketch profile on origin.xy {
+        outer = circle(center = [0.000000 mm, 0.000000 mm], radius = 78.000000 mm)
+        bore = circle(center = [0.000000 mm, 0.000000 mm], radius = 59.500000 mm)
+        drill1 = circle(center = [56.291651 mm, 32.500000 mm], radius = 3.200000 mm)
+        drill2 = circle(center = [0.000000 mm, 65.000000 mm], radius = 3.200000 mm)
+        drill3 = circle(center = [-56.291651 mm, 32.500000 mm], radius = 3.200000 mm)
+        drill4 = circle(center = [-56.291651 mm, -32.500000 mm], radius = 3.200000 mm)
+        drill5 = circle(center = [-0.000000 mm, -65.000000 mm], radius = 3.200000 mm)
+        drill6 = circle(center = [56.291651 mm, -32.500000 mm], radius = 3.200000 mm)
+    }
+    feature body = extrude(profile = sketch.profile, distance = 4.000000 mm, mode = new)
+    output encoder_front_flange = { body = feature.body.body, label = "Rear bay adapter to brake frame", material = "material.6061_aluminum", color = "#8FA4AF" }
+}

@@ -1,0 +1,8 @@
+Case 8, actual pour outline model, 4mm PCB median/mean/min/max effective copper: 48.0 / 44.7 / 11.2 / 132.0 um.
+Case 8, mode 0: 45.311 45.311 49.485 58.786 51.653 54.034 75.823 46.504 3.111 3.000 45.311 45.311 47.873 ; max energy residual 6e-14 W
+Case 8, mode 1: 69.239 91.428 92.900 94.426 101.548 76.130 97.534 55.266 32.536 14.936 55.195 50.668 72.204 ; max energy residual 2.42e-13 W
+Case 8, mode 2: 62.900 91.798 75.534 82.104 99.514 73.232 93.451 54.624 34.803 13.769 55.528 53.471 65.313 ; max energy residual 1.21e-13 W
+Case 9, actual pour outline model, 4mm PCB median/mean/min/max effective copper: 48.0 / 44.7 / 11.2 / 132.0 um.
+Case 9, mode 0: 45.311 45.311 46.875 48.810 47.722 47.224 56.595 46.775 3.111 3.000 45.311 45.311 46.636 ; max energy residual 1.11e-14 W
+Case 9, mode 1: 77.348 72.212 101.513 87.468 97.835 69.877 87.549 61.577 46.661 24.345 58.495 52.737 77.456 ; max energy residual 2.91e-13 W
+Case 9, mode 2: 69.933 73.636 79.780 75.283 97.088 80.445 76.396 60.554 53.083 22.594 59.864 58.750 69.841 ; max energy residual 8.53e-14 W

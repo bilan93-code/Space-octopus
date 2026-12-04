@@ -1,0 +1,1 @@
+Passive local nodes/ports min response 0.100000000 K/W; all PCB cells min response 0.100000000 K/W; inverse residual 4.66e-15. Interval systems also pass positive-definite Cholesky checks.

@@ -1,0 +1,26 @@
+% Recover allowable four-quadrant source setpoints from fitted rail networks.
+a=dlmread('rail-sweep.csv',',',1,0);
+r=dlmread('selected-traces.csv',',',1,1);
+m=dlmread('monitor-live.csv',',',1,1);
+th=dlmread('monitor-thresholds.csv',',',1,0);
+assert(size(a,1)==120 && size(r,1)>=320 && size(m,1)==size(r,1));
+assert(all(all(r(:,1:3)==m(:,1:3))) && all(isfinite(r(:))) && all(isfinite(m(:))));
+B=.015; sp0=12.330;sn0=-1.541;
+v=[a(a(:,2)>=5,4:9);r(:,4:9)]/1000;
+z=dlmread('synthetic-monitor.csv',',',1,0);assert(size(z,1)==40);
+fil=[m(:,4:9);sp0+z(:,4)-B,sp0+z(:,5)+B,sn0+z(:,6)-B,sn0+z(:,7)+B,sp0-sn0+z(:,8)-2*B,sp0-sn0+z(:,9)+2*B];
+lp=max(12.15-min(v(:,1))+B,sp0+th(1,3)-min(fil(:,1)));
+hp=min(12.45-max(v(:,2))-B,sp0+th(2,2)-max(fil(:,2)));
+ln=max(-1.65-min(v(:,3))+B,sn0+th(3,3)-min(fil(:,3)));
+hn=min(-1.26-max(v(:,4))-B,sn0+th(4,2)-max(fil(:,4)));
+dl=(sp0-sn0)+th(5,3)-min(fil(:,5));
+dh=(sp0-sn0)+th(6,2)-max(fil(:,6));
+fprintf('All %d synthetic cases and %d native port-current combinations evaluated.\n',size(a,1),size(r,1));
+fprintf('Combined per-output allowed setpoint intervals + [%.5f,%.5f] V, signed negative [%.5f,%.5f] V. Total setpoint span [%.5f,%.5f] V.\n',lp,hp,ln,hn,dl,dh);
+assert(lp<hp && ln<hn);
+sp=round(1000*(lp+hp)/2)/1000;sn=round(1000*(ln+hn)/2)/1000;
+fprintf('Choose +%.3f V / %.3f V relative to each physical source, with +/-15 mV uncertainty per rail.\n',sp,sn);
+assert(sp>lp && sp<hp && sn>ln && sn<hn && sp-sn>dl && sp-sn<dh);
+fprintf('Pin voltages over installed combinations + [%.5f,%.5f] V, signed negative [%.5f,%.5f] V, total [%.5f,%.5f] V.\n',sp+min(v(:,1))-B,sp+max(v(:,2))+B,sn+min(v(:,3))-B,sn+max(v(:,4))+B,sp-sn+min(v(:,5))-2*B,sp-sn+max(v(:,6))+2*B);
+fprintf('Filtered positive [%.5f,%.5f] V and negative [%.5f,%.5f] V. Direct span [%.5f,%.5f] V.\n',min(fil(:,1))+sp-sp0,max(fil(:,2))+sp-sp0,min(fil(:,3))+sn-sn0,max(fil(:,4))+sn-sn0,min(fil(:,5))+sp-sp0-sn+sn0,max(fil(:,6))+sp-sp0-sn+sn0);
+fprintf('Max gate-drive rail port currents %.5f / %.5f A. Largest synthetic mean demand %.4f mA, model KCL residual %.4g A.\n',max(r(:,12)),max(r(:,13)),max(max(a(:,10:11))),max(r(:,15)));

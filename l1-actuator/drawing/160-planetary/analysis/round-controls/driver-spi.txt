@@ -1,0 +1,9 @@
+Diagnostic COAST-only writes. Read back 11 data bits separately after each write.
+addr 0x02, write 0x1484, read 0x9000, expected data 0x484
+addr 0x03, write 0x1B03, read 0x9800, expected data 0x303
+addr 0x02, write 0x1484, read 0x9000, expected data 0x484
+addr 0x04, write 0x2303, read 0xA000, expected data 0x303
+addr 0x05, write 0x2A05, read 0xA800, expected data 0x205
+addr 0x06, write 0x3200, read 0xB000, expected data 0x200
+addr 0x03, write 0x1E03, read 0x9800, expected data 0x603
+Verified 5 normal readbacks and detection of 55 single-bit data faults. Read fault status 0x8000/0x8800 and keep all actuators inhibited.

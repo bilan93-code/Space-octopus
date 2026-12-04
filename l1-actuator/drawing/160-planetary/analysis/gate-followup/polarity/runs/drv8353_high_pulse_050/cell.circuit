@@ -1,0 +1,91 @@
+runmat 0.7
+std 1
+// Analysis-only ports expose differential waveforms at the transistor die and shunt.
+circuit switching_cell {
+    root = main
+    part "SWITCH_CELL" = {
+        category = integrated_circuit, prefix = "U", package = "SOIC14",
+        manufacturer = "Project", description = "Instrumented numerical cell",
+        spice = { library = "cell.lib", model = switchcell, nodes = [BUS,CMD,VDSH,VDSL,VGSH,VGSL,IHI,ILO,CROSS,VSH,CSA,ILMAG,POWER,RET] },
+        pins = [
+            {name = BUS, pad = "1", type = passive},
+            {name = CMD, pad = "2", type = passive},
+            {name = VDSH, pad = "3", type = passive},
+            {name = VDSL, pad = "4", type = passive},
+            {name = VGSH, pad = "5", type = passive},
+            {name = VGSL, pad = "6", type = passive},
+            {name = IHI, pad = "7", type = passive},
+            {name = ILO, pad = "8", type = passive},
+            {name = CROSS, pad = "9", type = passive},
+            {name = VSH, pad = "10", type = passive},
+            {name = CSA, pad = "11", type = passive},
+            {name = ILMAG, pad = "12", type = passive},
+            {name = POWER, pad = "13", type = passive},
+            {name = RET, pad = "14", type = passive}
+        ]
+    }
+    sheet main {
+        component U1 = {part = "SWITCH_CELL"}
+        net BUS = {power_flag = true}
+        net GND = {power_flag = true}
+        connect = [net.GND, U1.BUS]
+        connect = [net.BUS, U1.RET]
+        port CMD : passive
+        connect = [net.CMD, port.CMD, U1.CMD]
+        port VDSH : passive
+        connect = [net.VDSH, port.VDSH, U1.VDSH]
+        port VDSL : passive
+        connect = [net.VDSL, port.VDSL, U1.VDSL]
+        port VGSH : passive
+        connect = [net.VGSH, port.VGSH, U1.VGSH]
+        port VGSL : passive
+        connect = [net.VGSL, port.VGSL, U1.VGSL]
+        port IHI : passive
+        connect = [net.IHI, port.IHI, U1.IHI]
+        port ILO : passive
+        connect = [net.ILO, port.ILO, U1.ILO]
+        port CROSS : passive
+        connect = [net.CROSS, port.CROSS, U1.CROSS]
+        port VSH : passive
+        connect = [net.VSH, port.VSH, U1.VSH]
+        port CSA : passive
+        connect = [net.CSA, port.CSA, U1.CSA]
+        port ILMAG : passive
+        connect = [net.ILMAG, port.ILMAG, U1.ILMAG]
+        port POWER : passive
+        connect = [net.POWER, port.POWER, U1.POWER]
+    }
+    simulation switching {
+        sheet = main
+        source VBUS = { p = net.BUS, dc = -54 V }
+        option method = gear
+        option itl4 = 100
+        source DRIVER = {p = net.CMD, n = net.BUS, pwl = [[0.00000 us, 0 V], [0.20000 us, 0 V], [0.20800 us, 12 V], [64.60000 us, 12 V], [64.60800 us, 0 V], [69.60000 us, 0 V], [69.60800 us, 12 V], [75.60000 us, 12 V], [75.60800 us, 0 V], [79.20000 us, 0 V]]}
+        analysis edge = tran {stop = 79.2 us, step = 0.5 ns, max_step = 0.5 ns}
+        measure active_vgs_max = {of = edge, max = net.VGSH, from = 69.5 us, to = 79.2 us}
+        measure active_vgs_min = {of = edge, min = net.VGSH, from = 69.5 us, to = 79.2 us}
+        measure off_vgs_max = {of = edge, max = net.VGSL, from = 69.5 us, to = 79.2 us}
+        measure off_vgs_min = {of = edge, min = net.VGSL, from = 69.5 us, to = 79.2 us}
+        measure active_vds_max = {of = edge, max = net.VDSH, from = 69.5 us, to = 79.2 us}
+        measure off_vds_max = {of = edge, max = net.VDSL, from = 69.5 us, to = 79.2 us}
+        measure overlap_peak = {of = edge, max = net.CROSS, from = 69.5 us, to = 79.2 us}
+        measure overlap_avg = {of = edge, average = net.CROSS, from = 69.5 us, to = 79.2 us}
+        measure CSA_min = {of = edge, min = net.CSA, from = 69.5 us, to = 79.2 us}
+        measure CSA_max = {of = edge, max = net.CSA, from = 69.5 us, to = 79.2 us}
+        measure SHUNT_min = {of = edge, min = net.VSH, from = 69.5 us, to = 79.2 us}
+        measure SHUNT_max = {of = edge, max = net.VSH, from = 69.5 us, to = 79.2 us}
+        measure phase_edge = {of = edge, value = net.ILMAG, at = 69.52 us}
+        measure phase_on = {of = edge, value = net.ILMAG, at = 74.4 us}
+        measure phase_off = {of = edge, value = net.ILMAG, at = 78.4 us}
+        measure high_on = {of = edge, value = net.IHI, at = 74.4 us}
+        measure low_on = {of = edge, value = net.ILO, at = 74.4 us}
+        measure high_free = {of = edge, value = net.IHI, at = 69.52 us}
+        measure low_free = {of = edge, value = net.ILO, at = 69.52 us}
+        measure shunt_free = {of = edge, value = net.VSH, at = 69.52 us}
+        measure shunt_on = {of = edge, value = net.VSH, at = 74.4 us}
+        measure CSA_free = {of = edge, value = net.CSA, at = 69.52 us}
+        measure CSA_on = {of = edge, value = net.CSA, at = 74.4 us}
+        measure VDS_on = {of = edge, value = net.VDSH, at = 74.4 us}
+        measure energy_proxy = {of = edge, average = net.POWER, from = 69.5 us, to = 79.2 us}
+    }
+}

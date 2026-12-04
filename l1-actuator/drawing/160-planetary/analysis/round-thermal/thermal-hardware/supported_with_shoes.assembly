@@ -1,0 +1,6 @@
+runmat 0.7
+std 1
+assembly supported_with_shoes {
+    use assembly round_supported from "../../round-mechanical/restraint" as supported_controller
+    use assembly additional_shoes as thermal_shoes
+}

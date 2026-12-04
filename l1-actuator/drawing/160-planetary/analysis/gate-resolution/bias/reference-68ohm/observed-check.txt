@@ -1,0 +1,1 @@
+16 native current histories across both switching directions, two device positions and two feed impedances.

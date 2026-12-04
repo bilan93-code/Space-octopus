@@ -1,0 +1,1320 @@
+runmat 0.7
+std 1
+use circuit brake_driver
+layout brake_driver {
+    stackup main {
+        finish = ENIG
+        layer "F.Cu" = { kind = copper, thickness = 0.07, weight = 2, material = copper }
+        layer prepreg1 = { kind = prepreg, thickness = 0.180, material = fr4 }
+        layer "In1.Cu" = { kind = copper, thickness = 0.035, weight = 1, material = copper }
+        layer core = { kind = core, thickness = 1.030, material = fr4 }
+        layer "In2.Cu" = { kind = copper, thickness = 0.035, weight = 1, material = copper }
+        layer prepreg2 = { kind = prepreg, thickness = 0.180, material = fr4 }
+        layer "B.Cu" = { kind = copper, thickness = 0.07, weight = 2, material = copper }
+    }
+    outline = [[0,0],[110,0],[110,75],[0,75]]
+    limits = { capability = standard, clearance = 0.22, track = 0.20, copper_to_edge = 0.5 }
+    net BR_V3V3
+    net GND
+    net BR_AUX12
+    net BR_ARM_BTN
+    net BR_ADC
+    net BR_SUP24
+    net BR_DUMP
+    net BR_SW
+    net BR_FUSED24
+    net BR_COIL_P
+    net BR_REQUEST
+    net BR_PULL
+    net BR_E
+    net BR_R
+    net BR_ARMED
+    net BR_ESW
+    net BR_RSW
+    net BR_STOP_SRC
+    net BR_CLR_N
+    net BR_Q1_GATE
+    net BR_Q2_GATE
+    net BR_NREQ
+    net BR_REF
+    net BR_THR
+    net BR_CHOP
+    net BR_UV24
+    net BR_UV12
+    net BR_RUN
+    net BR_PERMIT
+    net BR_GATE_DR
+    net BR_PVDR
+    net BR_PVLED
+    net BR_CS
+    net BR_TRIP
+    net BR_REF24
+    net BR_REF12
+    net BR_CLK
+    footprint BR_C1 = { package = BR0805, at = [34, 56], pads = { "1" = BR_V3V3, "2" = GND } }
+    footprint BR_C2 = { package = BR0805, at = [35, 46], pads = { "1" = BR_V3V3, "2" = GND } }
+    footprint BR_C3 = { package = BR0805, at = [18, 51], pads = { "1" = BR_V3V3, "2" = GND } }
+    footprint BR_C4 = { package = BR0805, at = [18, 42], pads = { "1" = BR_V3V3, "2" = GND } }
+    footprint BR_C5 = { package = BR0805, at = [28, 34], pads = { "1" = BR_V3V3, "2" = GND } }
+    footprint BR_C6 = { package = BR0805, at = [28, 31.5], pads = { "1" = BR_V3V3, "2" = GND } }
+    footprint BR_C7 = { package = BR0805, at = [65, 32], pads = { "1" = BR_V3V3, "2" = GND } }
+    footprint BR_C8 = { package = BR0805, at = [51, 47], pads = { "1" = BR_V3V3, "2" = GND } }
+    footprint BR_C9 = { package = BR0805, at = [83.4, 39.7], pads = { "1" = BR_AUX12, "2" = GND } }
+    footprint BR_C10 = { package = BR0805, at = [12, 21], pads = { "1" = BR_V3V3, "2" = GND } }
+    footprint BR_C11 = { package = BR0805, at = [10, 30.5], pads = { "1" = BR_ARM_BTN, "2" = GND } }
+    footprint BR_C12 = { package = C1210, at = [88, 39.7], pads = { "1" = BR_AUX12, "2" = GND } }
+    footprint BR_C13 = { package = BR0805, at = [51, 51], pads = { "1" = BR_ADC, "2" = GND } }
+    footprint BR_C14 = { package = BR0805, at = [21, 10], pads = { "1" = BR_V3V3, "2" = GND } }
+    footprint BR_C15 = { package = BR0805, at = [35, 61], pads = { "1" = BR_SUP24, "2" = GND } }
+    footprint BR_D1 = { package = DO201, at = [78, 67], rotation = 180, pads = { "1" = BR_DUMP, "2" = BR_SW } }
+    footprint BR_J1 = { package = KK2, at = [5, 63], pads = { "1" = BR_FUSED24, "2" = GND } }
+    footprint BR_J2 = { package = KK2, at = [55, 64], pads = { "1" = BR_COIL_P, "2" = BR_SW } }
+    footprint BR_J3 = { package = KK2, at = [98, 67], pads = { "1" = BR_DUMP, "2" = BR_SUP24 } }
+    footprint BR_J4 = { package = KK2, at = [21, 63], pads = { "1" = BR_FUSED24, "2" = BR_SUP24 } }
+    footprint BR_J5 = { package = H2, at = [3, 28.5], pads = { "1" = BR_V3V3, "2" = BR_ARM_BTN } }
+    footprint BR_J6 = { package = H9, at = [5, 6], pads = { "1" = BR_V3V3, "2" = GND, "3" = BR_REQUEST, "4" = BR_PULL, "5" = BR_ADC, "6" = BR_E, "7" = BR_R, "8" = BR_ARMED, "9" = GND } }
+    footprint BR_J7 = { package = H3, at = [39, 6], pads = { "1" = BR_ESW, "2" = GND, "3" = BR_RSW } }
+    footprint BR_J8 = { package = H2, at = [98, 41], pads = { "1" = BR_AUX12, "2" = GND } }
+    footprint BR_J9 = { package = H2, at = [5, 34], pads = { "1" = BR_STOP_SRC, "2" = BR_CLR_N } }
+    footprint BR_Q1 = { package = TO220, at = [69, 59], pads = { "1" = BR_Q1_GATE, "2" = BR_SW, "3" = GND } }
+    footprint BR_Q2 = { package = TO220, at = [85, 55], pads = { "1" = BR_Q2_GATE, "2" = BR_DUMP, "3" = BR_SUP24 } }
+    footprint BR_Q3 = { package = SOT3, at = [29, 22], pads = { "1" = BR_REQUEST, "2" = GND, "3" = BR_NREQ } }
+    footprint BR_R1 = { package = BR0805, at = [41, 42], pads = { "1" = BR_REF, "2" = BR_THR } }
+    footprint BR_R2 = { package = BR0805, at = [42, 38], pads = { "1" = BR_PULL, "2" = BR_THR } }
+    footprint BR_R3 = { package = BR0805, at = [48, 38], pads = { "1" = BR_THR, "2" = GND } }
+    footprint BR_R4 = { package = BR0805, at = [53, 42], pads = { "1" = BR_CHOP, "2" = BR_THR } }
+    footprint BR_R5 = { package = BR0805, at = [7, 56], pads = { "1" = BR_SUP24, "2" = BR_UV24 } }
+    footprint BR_R6 = { package = BR0805, at = [10, 52], pads = { "1" = BR_UV24, "2" = GND } }
+    footprint BR_R7 = { package = BR0805, at = [7, 44], pads = { "1" = BR_AUX12, "2" = BR_UV12 } }
+    footprint BR_R8 = { package = BR0805, at = [9, 40], pads = { "1" = BR_UV12, "2" = GND } }
+    footprint BR_R9 = { package = BR0805, at = [5, 38], pads = { "1" = BR_V3V3, "2" = BR_STOP_SRC } }
+    footprint BR_R10 = { package = BR0805, at = [11, 35], pads = { "1" = BR_CLR_N, "2" = GND } }
+    footprint BR_R11 = { package = BR0805, at = [31, 18], pads = { "1" = BR_REQUEST, "2" = GND } }
+    footprint BR_R12 = { package = BR0805, at = [41, 33], pads = { "1" = BR_PULL, "2" = GND } }
+    footprint BR_R13 = { package = BR0805, at = [32, 26], pads = { "1" = BR_NREQ, "2" = BR_V3V3 } }
+    footprint BR_R14 = { package = BR0805, at = [7, 19], pads = { "1" = BR_ARM_BTN, "2" = GND } }
+    footprint BR_R15 = { package = BR0805, at = [68, 40], pads = { "1" = BR_RUN, "2" = GND } }
+    footprint BR_R16 = { package = BR0805, at = [68, 35], pads = { "1" = BR_PERMIT, "2" = GND } }
+    footprint BR_R17 = { package = BR0805, at = [64, 54], pads = { "1" = BR_GATE_DR, "2" = BR_Q1_GATE } }
+    footprint BR_R18 = { package = BR0805, at = [68, 52], pads = { "1" = BR_Q1_GATE, "2" = GND } }
+    footprint BR_R19 = { package = BR0805, at = [84, 46], pads = { "1" = BR_PVDR, "2" = BR_PVLED } }
+    footprint BR_R20 = { package = BR0805, at = [46, 49], pads = { "1" = BR_CS, "2" = BR_ADC } }
+    footprint BR_R21 = { package = BR0805, at = [41, 13], pads = { "1" = BR_V3V3, "2" = BR_E } }
+    footprint BR_R22 = { package = BR0805, at = [46, 13], pads = { "1" = BR_V3V3, "2" = BR_R } }
+    footprint BR_R23 = { package = BR0805, at = [40, 9], pads = { "1" = BR_E, "2" = BR_ESW } }
+    footprint BR_R24 = { package = BR0805, at = [47, 9], pads = { "1" = BR_R, "2" = BR_RSW } }
+    footprint BR_R25 = { package = BR0805, at = [94, 53], pads = { "1" = BR_Q2_GATE, "2" = BR_SUP24 } }
+    footprint BR_R26 = { package = BR0805, at = [31, 43], pads = { "1" = BR_REF, "2" = BR_TRIP } }
+    footprint BR_R27 = { package = BR0805, at = [30, 39], pads = { "1" = BR_TRIP, "2" = GND } }
+    footprint BR_RS1 = { package = R2512, at = [44, 63], pads = { "1" = BR_SUP24, "2" = BR_COIL_P } }
+    footprint BR_U1 = { package = SO8, at = [43, 54], rotation = 180, pads = { "1" = BR_COIL_P, "2" = GND, "3" = GND, "5" = BR_CS, "6" = BR_V3V3, "7" = GND, "8" = BR_SUP24 } }
+    footprint BR_U2 = { package = SOT6, at = [35, 42], pads = { "1" = BR_CLR_N, "2" = GND, "3" = BR_TRIP, "4" = BR_CS, "5" = BR_REF, "6" = BR_V3V3 } }
+    footprint BR_U3 = { package = SOT6, at = [14, 49], pads = { "1" = BR_CLR_N, "2" = GND, "3" = BR_UV24, "4" = BR_REF24, "5" = BR_REF24, "6" = BR_V3V3 } }
+    footprint BR_U4 = { package = SOT6, at = [14, 41], pads = { "1" = BR_CLR_N, "2" = GND, "3" = BR_UV12, "4" = BR_REF12, "5" = BR_REF12, "6" = BR_V3V3 } }
+    footprint BR_U5 = { package = SOT3, at = [24, 36], pads = { "1" = BR_CLR_N, "2" = GND, "3" = BR_V3V3 } }
+    footprint BR_U6 = { package = DIP14, at = [20, 23], pads = { "1" = BR_CLR_N, "10" = BR_V3V3, "11" = GND, "12" = GND, "13" = BR_V3V3, "14" = BR_V3V3, "2" = BR_NREQ, "3" = BR_CLK, "4" = BR_V3V3, "5" = BR_ARMED, "7" = GND } }
+    footprint BR_U7 = { package = DIP14, at = [58, 26], pads = { "1" = BR_ARMED, "10" = GND, "12" = GND, "13" = GND, "14" = BR_V3V3, "2" = BR_REQUEST, "3" = BR_PERMIT, "4" = BR_PERMIT, "5" = BR_CHOP, "6" = BR_RUN, "7" = GND, "9" = GND } }
+    footprint BR_U8 = { package = SOT5, at = [49, 43], pads = { "1" = BR_CHOP, "2" = GND, "3" = BR_THR, "4" = BR_CS, "5" = BR_V3V3 } }
+    footprint BR_U9 = { package = DIP8, at = [76, 42], pads = { "2" = BR_RUN, "3" = GND, "4" = BR_PERMIT, "5" = BR_PVDR, "6" = BR_AUX12, "7" = BR_GATE_DR } }
+    footprint BR_U10 = { package = VOM4, at = [95.5, 48], pads = { "1" = BR_PVLED, "2" = GND, "3" = BR_SUP24, "4" = BR_Q2_GATE } }
+    footprint BR_U11 = { package = SOT5, at = [9, 24], pads = { "2" = BR_ARM_BTN, "3" = GND, "4" = BR_CLK, "5" = BR_V3V3 } }
+    package BR0805 = {
+        pads = [
+            { number = "1", shape = rect, size = [1.05, 1.4], at = [-0.95, 0], layers = smd },
+            { number = "2", shape = rect, size = [1.05, 1.4], at = [0.95, 0], layers = smd }
+        ],
+        courtyard = rect([-1.65, -0.95], [1.65, 0.95])
+    }
+    package C1210 = {
+        pads = [
+            { number = "1", shape = rect, size = [1.4, 2.55], at = [-1.45, 0], layers = smd },
+            { number = "2", shape = rect, size = [1.4, 2.55], at = [1.45, 0], layers = smd }
+        ],
+        courtyard = rect([-2.35, -1.55], [2.35, 1.55])
+    }
+    package DO201 = {
+        pads = [
+            { number = "1", shape = rect, size = [2.5, 2.5], at = [-7.62, 0], layers = through, drill = 1.65 },
+            { number = "2", shape = oval, size = [2.5, 2.5], at = [7.62, 0], layers = through, drill = 1.65 }
+        ],
+        courtyard = rect([-9.1, -3.1], [9.1, 3.1])
+    }
+    package KK2 = {
+        pads = [
+            { number = "1", shape = rect, size = [2.4, 2.4], at = [0, 0], layers = through, drill = 1.5 },
+            { number = "2", shape = oval, size = [2.4, 2.4], at = [3.96, 0], layers = through, drill = 1.5 }
+        ],
+        courtyard = rect([-2.4, -4.1], [6.36, 4.1])
+    }
+    package H2 = {
+        pads = [
+            { number = "1", shape = rect, size = [1.75, 1.75], at = [0, 0], layers = through, drill = 1 },
+            { number = "2", shape = oval, size = [1.75, 1.75], at = [2.54, 0], layers = through, drill = 1 }
+        ],
+        courtyard = rect([-1.55, -1.55], [4.09, 1.55])
+    }
+    package H9 = {
+        pads = [
+            { number = "1", shape = rect, size = [1.75, 1.75], at = [0, 0], layers = through, drill = 1 },
+            { number = "2", shape = oval, size = [1.75, 1.75], at = [2.54, 0], layers = through, drill = 1 },
+            { number = "3", shape = oval, size = [1.75, 1.75], at = [5.08, 0], layers = through, drill = 1 },
+            { number = "4", shape = oval, size = [1.75, 1.75], at = [7.62, 0], layers = through, drill = 1 },
+            { number = "5", shape = oval, size = [1.75, 1.75], at = [10.16, 0], layers = through, drill = 1 },
+            { number = "6", shape = oval, size = [1.75, 1.75], at = [12.7, 0], layers = through, drill = 1 },
+            { number = "7", shape = oval, size = [1.75, 1.75], at = [15.24, 0], layers = through, drill = 1 },
+            { number = "8", shape = oval, size = [1.75, 1.75], at = [17.78, 0], layers = through, drill = 1 },
+            { number = "9", shape = oval, size = [1.75, 1.75], at = [20.32, 0], layers = through, drill = 1 }
+        ],
+        courtyard = rect([-1.55, -1.55], [21.87, 1.55])
+    }
+    package H3 = {
+        pads = [
+            { number = "1", shape = rect, size = [1.75, 1.75], at = [0, 0], layers = through, drill = 1 },
+            { number = "2", shape = oval, size = [1.75, 1.75], at = [2.54, 0], layers = through, drill = 1 },
+            { number = "3", shape = oval, size = [1.75, 1.75], at = [5.08, 0], layers = through, drill = 1 }
+        ],
+        courtyard = rect([-1.55, -1.55], [6.63, 1.55])
+    }
+    package TO220 = {
+        pads = [
+            { number = "1", shape = rect, size = [1.95, 2.6], at = [-2.54, 0], layers = through, drill = 1.4 },
+            { number = "2", shape = oval, size = [1.95, 2.6], at = [0, 0], layers = through, drill = 1.4 },
+            { number = "3", shape = oval, size = [1.95, 2.6], at = [2.54, 0], layers = through, drill = 1.4 }
+        ],
+        courtyard = rect([-5.65, -3.4], [5.65, 3.4])
+    }
+    package SOT3 = {
+        pads = [
+            { number = "1", shape = rect, size = [1, 0.65], at = [-1, 0.95], layers = smd },
+            { number = "2", shape = rect, size = [1, 0.65], at = [-1, -0.95], layers = smd },
+            { number = "3", shape = rect, size = [1, 0.65], at = [1, 0], layers = smd }
+        ],
+        courtyard = rect([-1.8, -1.7], [1.8, 1.7])
+    }
+    package R2512 = {
+        pads = [
+            { number = "1", shape = rect, size = [1.65, 3.68], at = [-2.85, 0], layers = smd },
+            { number = "2", shape = rect, size = [1.65, 3.68], at = [2.85, 0], layers = smd }
+        ],
+        courtyard = rect([-3.94, -2.1], [3.94, 2.1])
+    }
+    package SO8 = {
+        pads = [
+            { number = "1", shape = rect, size = [1.7, 0.65], at = [-2.65, 1.905], layers = smd },
+            { number = "2", shape = rect, size = [1.7, 0.65], at = [-2.65, 0.635], layers = smd },
+            { number = "3", shape = rect, size = [1.7, 0.65], at = [-2.65, -0.635], layers = smd },
+            { number = "4", shape = rect, size = [1.7, 0.65], at = [-2.65, -1.905], layers = smd },
+            { number = "5", shape = rect, size = [1.7, 0.65], at = [2.65, -1.905], layers = smd },
+            { number = "6", shape = rect, size = [1.7, 0.65], at = [2.65, -0.635], layers = smd },
+            { number = "7", shape = rect, size = [1.7, 0.65], at = [2.65, 0.635], layers = smd },
+            { number = "8", shape = rect, size = [1.7, 0.65], at = [2.65, 1.905], layers = smd }
+        ],
+        courtyard = rect([-3.8, -2.85], [3.8, 2.85])
+    }
+    package SOT6 = {
+        pads = [
+            { number = "1", shape = rect, size = [1, 0.6], at = [-1.25, 0.95], layers = smd },
+            { number = "2", shape = rect, size = [1, 0.6], at = [-1.25, 0], layers = smd },
+            { number = "3", shape = rect, size = [1, 0.6], at = [-1.25, -0.95], layers = smd },
+            { number = "4", shape = rect, size = [1, 0.6], at = [1.25, -0.95], layers = smd },
+            { number = "5", shape = rect, size = [1, 0.6], at = [1.25, 0], layers = smd },
+            { number = "6", shape = rect, size = [1, 0.6], at = [1.25, 0.95], layers = smd }
+        ],
+        courtyard = rect([-2, -1.7], [2, 1.7])
+    }
+    package DIP14 = {
+        pads = [
+            { number = "1", shape = rect, size = [1.65, 1.65], at = [-3.81, 7.62], layers = through, drill = 0.9 },
+            { number = "2", shape = oval, size = [1.65, 1.65], at = [-3.81, 5.08], layers = through, drill = 0.9 },
+            { number = "3", shape = oval, size = [1.65, 1.65], at = [-3.81, 2.54], layers = through, drill = 0.9 },
+            { number = "4", shape = oval, size = [1.65, 1.65], at = [-3.81, 0], layers = through, drill = 0.9 },
+            { number = "5", shape = oval, size = [1.65, 1.65], at = [-3.81, -2.54], layers = through, drill = 0.9 },
+            { number = "6", shape = oval, size = [1.65, 1.65], at = [-3.81, -5.08], layers = through, drill = 0.9 },
+            { number = "7", shape = oval, size = [1.65, 1.65], at = [-3.81, -7.62], layers = through, drill = 0.9 },
+            { number = "8", shape = oval, size = [1.65, 1.65], at = [3.81, -7.62], layers = through, drill = 0.9 },
+            { number = "9", shape = oval, size = [1.65, 1.65], at = [3.81, -5.08], layers = through, drill = 0.9 },
+            { number = "10", shape = oval, size = [1.65, 1.65], at = [3.81, -2.54], layers = through, drill = 0.9 },
+            { number = "11", shape = oval, size = [1.65, 1.65], at = [3.81, 0], layers = through, drill = 0.9 },
+            { number = "12", shape = oval, size = [1.65, 1.65], at = [3.81, 2.54], layers = through, drill = 0.9 },
+            { number = "13", shape = oval, size = [1.65, 1.65], at = [3.81, 5.08], layers = through, drill = 0.9 },
+            { number = "14", shape = oval, size = [1.65, 1.65], at = [3.81, 7.62], layers = through, drill = 0.9 }
+        ],
+        courtyard = rect([-5, -10.1], [5, 10.1])
+    }
+    package SOT5 = {
+        pads = [
+            { number = "1", shape = rect, size = [1, 0.6], at = [-1.25, 0.95], layers = smd },
+            { number = "2", shape = rect, size = [1, 0.6], at = [-1.25, 0], layers = smd },
+            { number = "3", shape = rect, size = [1, 0.6], at = [-1.25, -0.95], layers = smd },
+            { number = "4", shape = rect, size = [1, 0.6], at = [1.25, -0.95], layers = smd },
+            { number = "5", shape = rect, size = [1, 0.6], at = [1.25, 0.95], layers = smd }
+        ],
+        courtyard = rect([-2, -1.7], [2, 1.7])
+    }
+    package DIP8 = {
+        pads = [
+            { number = "1", shape = rect, size = [1.65, 1.65], at = [-3.81, 3.81], layers = through, drill = 0.9 },
+            { number = "2", shape = oval, size = [1.65, 1.65], at = [-3.81, 1.27], layers = through, drill = 0.9 },
+            { number = "3", shape = oval, size = [1.65, 1.65], at = [-3.81, -1.27], layers = through, drill = 0.9 },
+            { number = "4", shape = oval, size = [1.65, 1.65], at = [-3.81, -3.81], layers = through, drill = 0.9 },
+            { number = "5", shape = oval, size = [1.65, 1.65], at = [3.81, -3.81], layers = through, drill = 0.9 },
+            { number = "6", shape = oval, size = [1.65, 1.65], at = [3.81, -1.27], layers = through, drill = 0.9 },
+            { number = "7", shape = oval, size = [1.65, 1.65], at = [3.81, 1.27], layers = through, drill = 0.9 },
+            { number = "8", shape = oval, size = [1.65, 1.65], at = [3.81, 3.81], layers = through, drill = 0.9 }
+        ],
+        courtyard = rect([-5, -5.6], [5, 5.6])
+    }
+    package VOM4 = {
+        pads = [
+            { number = "1", shape = rect, size = [1.15, 0.9], at = [-3.125, 1.27], layers = smd },
+            { number = "2", shape = rect, size = [1.15, 0.9], at = [-3.125, -1.27], layers = smd },
+            { number = "3", shape = rect, size = [1.15, 0.9], at = [3.125, -1.27], layers = smd },
+            { number = "4", shape = rect, size = [1.15, 0.9], at = [3.125, 1.27], layers = smd }
+        ],
+        courtyard = rect([-4.15, -2.7], [4.15, 2.7])
+    }
+    track GND = { layer = B.Cu, width = 1.2, from = [8.96, 63], to = [8.96, 71] }
+    track GND = { layer = B.Cu, width = 1.2, from = [8.96, 71], to = [74, 71] }
+    track GND = { layer = B.Cu, width = 1.2, from = [74, 71], to = [74, 64.5] }
+    track GND = { layer = B.Cu, width = 1.2, from = [74, 64.5], to = [71.54, 62] }
+    track GND = { layer = B.Cu, width = 1.2, from = [71.54, 62], to = [71.54, 59] }
+    track BR_FUSED24 = { layer = F.Cu, width = 1.2, from = [5, 63], to = [5, 69] }
+    track BR_FUSED24 = { layer = F.Cu, width = 1.2, from = [5, 69], to = [21, 69] }
+    track BR_FUSED24 = { layer = F.Cu, width = 1.2, from = [21, 69], to = [21, 63] }
+    track BR_SUP24 = { layer = F.Cu, width = 1.2, from = [24.96, 63], to = [41.15, 63] }
+    track BR_COIL_P = { layer = F.Cu, width = 1.2, from = [46.85, 63], to = [53, 63] }
+    track BR_COIL_P = { layer = F.Cu, width = 1.2, from = [53, 63], to = [55, 64] }
+    track BR_SW = { layer = F.Cu, width = 1.2, from = [58.96, 64], to = [63.96, 69] }
+    track BR_SW = { layer = F.Cu, width = 1.2, from = [63.96, 69], to = [66, 69] }
+    track BR_SW = { layer = F.Cu, width = 1.2, from = [66, 69], to = [69, 66] }
+    track BR_SW = { layer = F.Cu, width = 1.2, from = [69, 66], to = [69, 59] }
+    track BR_SW = { layer = F.Cu, width = 1.2, from = [69, 66], to = [70.38, 67] }
+    track BR_DUMP = { layer = F.Cu, width = 1.2, from = [85, 55], to = [85, 65] }
+    track BR_DUMP = { layer = F.Cu, width = 1.2, from = [85, 65], to = [85.62, 67] }
+    track BR_DUMP = { layer = B.Cu, width = 1.2, from = [85.62, 67], to = [87.62, 69] }
+    track BR_DUMP = { layer = B.Cu, width = 1.2, from = [87.62, 69], to = [96, 69] }
+    track BR_DUMP = { layer = B.Cu, width = 1.2, from = [96, 69], to = [98, 67] }
+    track BR_SUP24 = { layer = F.Cu, width = 1.2, from = [87.54, 55], to = [90.54, 58] }
+    track BR_SUP24 = { layer = F.Cu, width = 1.2, from = [90.54, 58], to = [99.96, 58] }
+    track BR_SUP24 = { layer = F.Cu, width = 1.2, from = [99.96, 58], to = [101.96, 60] }
+    track BR_SUP24 = { layer = F.Cu, width = 1.2, from = [101.96, 60], to = [101.96, 67] }
+    track BR_SUP24 = { layer = B.Cu, width = 1.2, from = [24.96, 63], to = [30, 58] }
+    track BR_SUP24 = { layer = B.Cu, width = 1.2, from = [30, 58], to = [39, 58] }
+    track BR_SUP24 = { layer = B.Cu, width = 1.2, from = [39, 58], to = [45, 52] }
+    track BR_SUP24 = { layer = B.Cu, width = 1.2, from = [45, 52], to = [68, 52] }
+    track BR_SUP24 = { layer = B.Cu, width = 1.2, from = [68, 52], to = [72, 48] }
+    track BR_SUP24 = { layer = B.Cu, width = 1.2, from = [72, 48], to = [84.54, 48] }
+    track BR_SUP24 = { layer = B.Cu, width = 1.2, from = [84.54, 48], to = [87.54, 51] }
+    track BR_SUP24 = { layer = B.Cu, width = 1.2, from = [87.54, 51], to = [87.54, 55] }
+    track BR_COIL_P = { layer = F.Cu, width = 0.25, from = [46.85, 63], to = [48.5, 61] }
+    track BR_COIL_P = { layer = F.Cu, width = 0.25, from = [48.5, 61], to = [48.5, 52.095] }
+    track BR_COIL_P = { layer = F.Cu, width = 0.25, from = [48.5, 52.095], to = [45.65, 52.095] }
+    track BR_SUP24 = { layer = F.Cu, width = 0.25, from = [41.15, 63], to = [39.5, 61] }
+    track BR_SUP24 = { layer = F.Cu, width = 0.25, from = [39.5, 61], to = [39.5, 57] }
+    track BR_SUP24 = { layer = F.Cu, width = 0.25, from = [39.5, 57], to = [38, 55.5] }
+    track BR_SUP24 = { layer = F.Cu, width = 0.25, from = [38, 55.5], to = [38, 52.095] }
+    track BR_SUP24 = { layer = F.Cu, width = 0.25, from = [38, 52.095], to = [40.35, 52.095] }
+    track BR_REF24 = { layer = F.Cu, width = 0.25, from = [15.25, 48.05], to = [15.25, 49] }
+    track BR_REF12 = { layer = F.Cu, width = 0.25, from = [15.25, 40.05], to = [15.25, 41] }
+    track GND = { layer = F.Cu, width = 0.25, from = [45.65, 53.365], to = [45.65, 54.635] }
+    track BR_V3V3 = { layer = F.Cu, width = 0.25, from = [17.05, 42], to = [16.55, 41.95] }
+    track BR_V3V3 = { layer = F.Cu, width = 0.25, from = [16.55, 41.95], to = [15.25, 41.95] }
+    track BR_V3V3 = { layer = F.Cu, width = 0.25, from = [17.05, 51], to = [16.55, 50.3] }
+    track BR_V3V3 = { layer = F.Cu, width = 0.25, from = [16.55, 50.3], to = [16.45, 50.2] }
+    track BR_V3V3 = { layer = F.Cu, width = 0.25, from = [16.45, 50.2], to = [15.75, 50.2] }
+    track BR_V3V3 = { layer = F.Cu, width = 0.25, from = [15.75, 50.2], to = [15.25, 49.95] }
+    track BR_V3V3 = { layer = F.Cu, width = 0.25, from = [27.05, 34], to = [27.05, 31.5] }
+    track GND = { layer = F.Cu, width = 0.25, from = [28.95, 34], to = [28.95, 31.5] }
+    track BR_V3V3 = { layer = F.Cu, width = 0.25, from = [23.81, 28.08], to = [23.81, 30.62] }
+    track GND = { layer = F.Cu, width = 0.25, from = [23.81, 23], to = [23.81, 25.54] }
+    track GND = { layer = F.Cu, width = 0.25, from = [61.81, 20.92], to = [61.81, 23.46] }
+    track GND = { layer = F.Cu, width = 0.25, from = [61.81, 28.54], to = [61.81, 31.08] }
+    track BR_PERMIT = { layer = F.Cu, width = 0.25, from = [54.19, 28.54], to = [54.19, 26] }
+    track BR_TRIP = { layer = F.Cu, width = 0.25, from = [31.95, 43], to = [32.45, 42.3] }
+    track BR_TRIP = { layer = F.Cu, width = 0.25, from = [32.45, 42.3], to = [32.45, 41.95] }
+    track BR_TRIP = { layer = F.Cu, width = 0.25, from = [32.45, 41.95], to = [33.25, 41.15] }
+    track BR_TRIP = { layer = F.Cu, width = 0.25, from = [33.25, 41.15], to = [33.75, 41.05] }
+    track BR_CLR_N = { layer = F.Cu, width = 0.25, from = [7.54, 34], to = [8.34, 34.35] }
+    track BR_CLR_N = { layer = F.Cu, width = 0.25, from = [8.34, 34.35], to = [8.64, 34.65] }
+    track BR_CLR_N = { layer = F.Cu, width = 0.25, from = [8.64, 34.65], to = [9.54, 34.65] }
+    track BR_CLR_N = { layer = F.Cu, width = 0.25, from = [9.54, 34.65], to = [10.05, 35] }
+    track BR_V3V3 = { layer = F.Cu, width = 0.25, from = [64.05, 32], to = [63.55, 32.65] }
+    track BR_V3V3 = { layer = F.Cu, width = 0.25, from = [63.55, 32.65], to = [62.6, 33.6] }
+    track BR_V3V3 = { layer = F.Cu, width = 0.25, from = [62.6, 33.6], to = [61.81, 33.62] }
+    track BR_AUX12 = { layer = F.Cu, width = 0.25, from = [82.45, 39.7], to = [81.95, 40.4] }
+    track BR_AUX12 = { layer = F.Cu, width = 0.25, from = [81.95, 40.4], to = [80.55, 40.4] }
+    track BR_AUX12 = { layer = F.Cu, width = 0.25, from = [80.55, 40.4], to = [79.81, 40.73] }
+    track BR_V3V3 = { layer = F.Cu, width = 0.25, from = [27.05, 34], to = [26.55, 34.7] }
+    track BR_V3V3 = { layer = F.Cu, width = 0.25, from = [26.55, 34.7], to = [25.5, 35.75] }
+    track BR_V3V3 = { layer = F.Cu, width = 0.25, from = [25.5, 35.75], to = [25, 36] }
+    track BR_Q1_GATE = { layer = F.Cu, width = 0.25, from = [64.95, 54], to = [65.45, 53.3] }
+    track BR_Q1_GATE = { layer = F.Cu, width = 0.25, from = [65.45, 53.3], to = [66.55, 52.2] }
+    track BR_Q1_GATE = { layer = F.Cu, width = 0.25, from = [66.55, 52.2], to = [67.05, 52] }
+    track GND = { layer = F.Cu, width = 0.25, from = [9.95, 40], to = [10.45, 40.7] }
+    track GND = { layer = F.Cu, width = 0.25, from = [10.45, 40.7], to = [12.05, 40.7] }
+    track GND = { layer = F.Cu, width = 0.25, from = [12.05, 40.7], to = [12.25, 40.9] }
+    track GND = { layer = F.Cu, width = 0.25, from = [12.25, 40.9], to = [12.75, 41] }
+    track BR_V3V3 = { layer = F.Cu, width = 0.25, from = [50.05, 47], to = [50.25, 46.3] }
+    track BR_V3V3 = { layer = F.Cu, width = 0.25, from = [50.25, 46.3], to = [50.25, 43.95] }
+    track GND = { layer = F.Cu, width = 0.25, from = [68.95, 40], to = [69.45, 40.7] }
+    track GND = { layer = F.Cu, width = 0.25, from = [69.45, 40.7], to = [71.4, 40.7] }
+    track GND = { layer = F.Cu, width = 0.25, from = [71.4, 40.7], to = [72.19, 40.73] }
+    track BR_V3V3 = { layer = F.Cu, width = 0.25, from = [27.05, 31.5], to = [26.55, 30.8] }
+    track BR_V3V3 = { layer = F.Cu, width = 0.25, from = [26.55, 30.8], to = [24.6, 30.8] }
+    track BR_V3V3 = { layer = F.Cu, width = 0.25, from = [24.6, 30.8], to = [23.81, 30.62] }
+    track GND = { layer = F.Cu, width = 0.25, from = [10.95, 52], to = [11.45, 51.3] }
+    track GND = { layer = F.Cu, width = 0.25, from = [11.45, 51.3], to = [11.45, 49.9] }
+    track GND = { layer = F.Cu, width = 0.25, from = [11.45, 49.9], to = [12.25, 49.1] }
+    track GND = { layer = F.Cu, width = 0.25, from = [12.25, 49.1], to = [12.75, 49] }
+    track BR_ESW = { layer = F.Cu, width = 0.25, from = [39, 6], to = [40.45, 7.45] }
+    track BR_ESW = { layer = F.Cu, width = 0.25, from = [40.45, 7.45], to = [40.45, 8.3] }
+    track BR_ESW = { layer = F.Cu, width = 0.25, from = [40.45, 8.3], to = [40.95, 9] }
+    track BR_ADC = { layer = F.Cu, width = 0.25, from = [50.05, 51], to = [49.55, 50.3] }
+    track BR_ADC = { layer = F.Cu, width = 0.25, from = [49.55, 50.3], to = [48.3, 50.3] }
+    track BR_ADC = { layer = F.Cu, width = 0.25, from = [48.3, 50.3], to = [47.45, 49.45] }
+    track BR_ADC = { layer = F.Cu, width = 0.25, from = [47.45, 49.45], to = [46.95, 49] }
+    track BR_V3V3 = { layer = F.Cu, width = 0.25, from = [34.05, 46], to = [34.55, 45.3] }
+    track BR_V3V3 = { layer = F.Cu, width = 0.25, from = [34.55, 45.3], to = [36.25, 43.6] }
+    track BR_V3V3 = { layer = F.Cu, width = 0.25, from = [36.25, 43.6], to = [36.25, 42.95] }
+    track BR_REF = { layer = F.Cu, width = 0.25, from = [40.05, 42], to = [36.25, 42] }
+    track GND = { layer = F.Cu, width = 0.25, from = [51.95, 47], to = [51.95, 51] }
+    track BR_UV12 = { layer = F.Cu, width = 0.25, from = [7.95, 44], to = [8.05, 43.3] }
+    track BR_UV12 = { layer = F.Cu, width = 0.25, from = [8.05, 43.3], to = [8.05, 40] }
+    track BR_V3V3 = { layer = F.Cu, width = 0.25, from = [11.05, 21], to = [11.15, 21.7] }
+    track BR_V3V3 = { layer = F.Cu, width = 0.25, from = [11.15, 21.7], to = [11.15, 24.05] }
+    track BR_V3V3 = { layer = F.Cu, width = 0.25, from = [11.15, 24.05], to = [10.25, 24.95] }
+    track BR_ARM_BTN = { layer = F.Cu, width = 0.25, from = [9.05, 30.5], to = [8.55, 29.8] }
+    track BR_ARM_BTN = { layer = F.Cu, width = 0.25, from = [8.55, 29.8], to = [7, 29.8] }
+    track BR_ARM_BTN = { layer = F.Cu, width = 0.25, from = [7, 29.8], to = [6.2, 29] }
+    track BR_ARM_BTN = { layer = F.Cu, width = 0.25, from = [6.2, 29], to = [5.54, 28.5] }
+    track GND = { layer = F.Cu, width = 0.25, from = [7.95, 19], to = [7.75, 19.7] }
+    track GND = { layer = F.Cu, width = 0.25, from = [7.75, 19.7], to = [7.75, 23.05] }
+    track BR_AUX12 = { layer = F.Cu, width = 0.25, from = [82.45, 39.7], to = [82.95, 40.4] }
+    track BR_AUX12 = { layer = F.Cu, width = 0.25, from = [82.95, 40.4], to = [83.35, 40.8] }
+    track BR_AUX12 = { layer = F.Cu, width = 0.25, from = [83.35, 40.8], to = [85.3, 40.8] }
+    track BR_AUX12 = { layer = F.Cu, width = 0.25, from = [85.3, 40.8], to = [85.85, 40.25] }
+    track BR_AUX12 = { layer = F.Cu, width = 0.25, from = [85.85, 40.25], to = [86.55, 39.7] }
+    track BR_R = { layer = F.Cu, width = 0.25, from = [46.95, 13], to = [46.45, 12.3] }
+    track BR_R = { layer = F.Cu, width = 0.25, from = [46.45, 12.3], to = [46.45, 9.7] }
+    track BR_R = { layer = F.Cu, width = 0.25, from = [46.45, 9.7], to = [46.05, 9] }
+    track BR_THR = { layer = F.Cu, width = 0.25, from = [42.95, 38], to = [47.05, 38] }
+    track GND = { layer = F.Cu, width = 0.25, from = [30.95, 39], to = [31.45, 39.7] }
+    track GND = { layer = F.Cu, width = 0.25, from = [31.45, 39.7], to = [33.75, 39.7] }
+    track GND = { layer = F.Cu, width = 0.25, from = [33.75, 39.7], to = [34.65, 40.6] }
+    track GND = { layer = F.Cu, width = 0.25, from = [34.65, 40.6], to = [34.65, 41.5] }
+    track GND = { layer = F.Cu, width = 0.25, from = [34.65, 41.5], to = [34.25, 41.9] }
+    track GND = { layer = F.Cu, width = 0.25, from = [34.25, 41.9], to = [33.75, 42] }
+    track BR_THR = { layer = F.Cu, width = 0.25, from = [47.05, 38], to = [47.55, 38.7] }
+    track BR_THR = { layer = F.Cu, width = 0.25, from = [47.55, 38.7], to = [47.55, 41.75] }
+    track BR_THR = { layer = F.Cu, width = 0.25, from = [47.55, 41.75], to = [47.75, 42.05] }
+    track BR_STOP_SRC = { layer = F.Cu, width = 0.25, from = [5, 34], to = [5.85, 34.85] }
+    track BR_STOP_SRC = { layer = F.Cu, width = 0.25, from = [5.85, 34.85], to = [5.85, 37.3] }
+    track BR_STOP_SRC = { layer = F.Cu, width = 0.25, from = [5.85, 37.3], to = [5.95, 38] }
+    track BR_THR = { layer = F.Cu, width = 0.25, from = [41.95, 42], to = [42.45, 41.3] }
+    track BR_THR = { layer = F.Cu, width = 0.25, from = [42.45, 41.3], to = [42.45, 38.7] }
+    track BR_THR = { layer = F.Cu, width = 0.25, from = [42.45, 38.7], to = [42.95, 38] }
+    track BR_NREQ = { layer = F.Cu, width = 0.25, from = [30, 22], to = [30.5, 22.3] }
+    track BR_NREQ = { layer = F.Cu, width = 0.25, from = [30.5, 22.3], to = [30.5, 25.45] }
+    track BR_NREQ = { layer = F.Cu, width = 0.25, from = [30.5, 25.45], to = [31.05, 26] }
+    track BR_UV24 = { layer = F.Cu, width = 0.25, from = [7.95, 56], to = [8.45, 55.3] }
+    track BR_UV24 = { layer = F.Cu, width = 0.25, from = [8.45, 55.3], to = [9.05, 54.7] }
+    track BR_UV24 = { layer = F.Cu, width = 0.25, from = [9.05, 54.7], to = [9.05, 52] }
+    track GND = { layer = F.Cu, width = 0.25, from = [65.95, 32], to = [65.45, 31.3] }
+    track GND = { layer = F.Cu, width = 0.25, from = [65.45, 31.3], to = [65.05, 30.9] }
+    track GND = { layer = F.Cu, width = 0.25, from = [65.05, 30.9], to = [62.6, 30.9] }
+    track GND = { layer = F.Cu, width = 0.25, from = [62.6, 30.9], to = [61.81, 31.08] }
+    track GND = { layer = F.Cu, width = 0.25, from = [65.95, 32], to = [66.45, 32.7] }
+    track GND = { layer = F.Cu, width = 0.25, from = [66.45, 32.7], to = [66.65, 32.7] }
+    track GND = { layer = F.Cu, width = 0.25, from = [66.65, 32.7], to = [68.95, 35] }
+    track GND = { layer = F.Cu, width = 0.25, from = [35.95, 46], to = [35.65, 45.3] }
+    track GND = { layer = F.Cu, width = 0.25, from = [35.65, 45.3], to = [35.65, 45.2] }
+    track GND = { layer = B.Cu, width = 0.25, from = [35.65, 45.2], to = [34.65, 44.2] }
+    track GND = { layer = F.Cu, width = 0.25, from = [34.65, 44.2], to = [34.65, 42.5] }
+    track GND = { layer = F.Cu, width = 0.25, from = [34.65, 42.5], to = [34.25, 42.1] }
+    track GND = { layer = F.Cu, width = 0.25, from = [34.25, 42.1], to = [33.75, 42] }
+    track GND = { layer = F.Cu, width = 0.25, from = [10.95, 30.5], to = [11.45, 31.2] }
+    track GND = { layer = F.Cu, width = 0.25, from = [11.45, 31.2], to = [11.45, 34.3] }
+    track GND = { layer = F.Cu, width = 0.25, from = [11.45, 34.3], to = [11.95, 35] }
+    track GND = { layer = F.Cu, width = 0.25, from = [28, 21.05], to = [27.5, 21.35] }
+    track GND = { layer = F.Cu, width = 0.25, from = [27.5, 21.35], to = [25.85, 23] }
+    track GND = { layer = F.Cu, width = 0.25, from = [25.85, 23], to = [23.81, 23] }
+    track BR_UV12 = { layer = F.Cu, width = 0.25, from = [8.05, 40], to = [8.55, 39.3] }
+    track BR_UV12 = { layer = F.Cu, width = 0.25, from = [8.55, 39.3], to = [8.95, 38.9] }
+    track BR_UV12 = { layer = F.Cu, width = 0.25, from = [8.95, 38.9], to = [11.6, 38.9] }
+    track BR_UV12 = { layer = F.Cu, width = 0.25, from = [11.6, 38.9], to = [12.75, 40.05] }
+    track BR_CHOP = { layer = F.Cu, width = 0.25, from = [52.05, 42], to = [51.55, 42.7] }
+    track BR_CHOP = { layer = F.Cu, width = 0.25, from = [51.55, 42.7], to = [51.5, 42.75] }
+    track BR_CHOP = { layer = F.Cu, width = 0.25, from = [51.5, 42.75], to = [49.45, 42.75] }
+    track BR_CHOP = { layer = F.Cu, width = 0.25, from = [49.45, 42.75], to = [48.25, 43.95] }
+    track BR_CHOP = { layer = F.Cu, width = 0.25, from = [48.25, 43.95], to = [47.75, 43.95] }
+    track BR_RSW = { layer = F.Cu, width = 0.25, from = [44.08, 6], to = [44.88, 6.35] }
+    track BR_RSW = { layer = F.Cu, width = 0.25, from = [44.88, 6.35], to = [45.28, 6.35] }
+    track BR_RSW = { layer = F.Cu, width = 0.25, from = [45.28, 6.35], to = [47.43, 8.5] }
+    track BR_RSW = { layer = F.Cu, width = 0.25, from = [47.43, 8.5], to = [47.95, 9] }
+    track BR_E = { layer = F.Cu, width = 0.25, from = [41.95, 13], to = [41.45, 12.3] }
+    track BR_E = { layer = F.Cu, width = 0.25, from = [41.45, 12.3], to = [39.2, 10.05] }
+    track BR_E = { layer = F.Cu, width = 0.25, from = [39.2, 10.05], to = [39.2, 9.7] }
+    track BR_E = { layer = F.Cu, width = 0.25, from = [39.2, 9.7], to = [39.05, 9] }
+    track BR_TRIP = { layer = F.Cu, width = 0.25, from = [31.95, 43], to = [31.45, 42.3] }
+    track BR_TRIP = { layer = F.Cu, width = 0.25, from = [31.45, 42.3], to = [29.2, 40.05] }
+    track BR_TRIP = { layer = F.Cu, width = 0.25, from = [29.2, 40.05], to = [29.2, 39.7] }
+    track BR_TRIP = { layer = F.Cu, width = 0.25, from = [29.2, 39.7], to = [29.05, 39] }
+    track GND = { layer = F.Cu, width = 0.25, from = [28, 21.05], to = [28.5, 20.75] }
+    track GND = { layer = F.Cu, width = 0.25, from = [28.5, 20.75], to = [29.15, 20.75] }
+    track GND = { layer = F.Cu, width = 0.25, from = [29.15, 20.75], to = [31.45, 18.45] }
+    track GND = { layer = F.Cu, width = 0.25, from = [31.45, 18.45], to = [31.95, 18] }
+    track BR_V3V3 = { layer = F.Cu, width = 0.25, from = [40.05, 13], to = [40.55, 13.7] }
+    track BR_V3V3 = { layer = F.Cu, width = 0.25, from = [40.55, 13.7], to = [40.95, 14.1] }
+    track BR_V3V3 = { layer = F.Cu, width = 0.25, from = [40.95, 14.1], to = [43.95, 14.1] }
+    track BR_V3V3 = { layer = F.Cu, width = 0.25, from = [43.95, 14.1], to = [45.05, 13] }
+    track GND = { layer = F.Cu, width = 0.25, from = [68.95, 40], to = [68.95, 35] }
+    track BR_ARM_BTN = { layer = F.Cu, width = 0.25, from = [5.54, 28.5], to = [5.89, 27.7] }
+    track BR_ARM_BTN = { layer = F.Cu, width = 0.25, from = [5.89, 27.7], to = [5.89, 25.45] }
+    track BR_ARM_BTN = { layer = F.Cu, width = 0.25, from = [5.89, 25.45], to = [7.29, 24.05] }
+    track BR_ARM_BTN = { layer = F.Cu, width = 0.25, from = [7.29, 24.05], to = [7.75, 24] }
+    track BR_SUP24 = { layer = F.Cu, width = 0.25, from = [34.05, 61], to = [33.55, 60.3] }
+    track BR_SUP24 = { layer = F.Cu, width = 0.25, from = [33.55, 60.3], to = [31.25, 58] }
+    track BR_SUP24 = { layer = B.Cu, width = 0.25, from = [31.25, 58], to = [30, 58] }
+    track GND = { layer = F.Cu, width = 0.25, from = [61.81, 23.46], to = [62.01, 24.26] }
+    track GND = { layer = F.Cu, width = 0.25, from = [62.01, 24.26], to = [63.06, 25.31] }
+    track GND = { layer = F.Cu, width = 0.25, from = [63.06, 25.31], to = [63.06, 27.26] }
+    track GND = { layer = F.Cu, width = 0.25, from = [63.06, 27.26], to = [62.36, 27.96] }
+    track GND = { layer = F.Cu, width = 0.25, from = [62.36, 27.96], to = [61.81, 28.54] }
+    track GND = { layer = F.Cu, width = 0.25, from = [34.95, 56], to = [35.45, 56.7] }
+    track GND = { layer = F.Cu, width = 0.25, from = [35.45, 56.7], to = [35.45, 60.3] }
+    track GND = { layer = F.Cu, width = 0.25, from = [35.45, 60.3], to = [35.95, 61] }
+    track BR_PULL = { layer = F.Cu, width = 0.25, from = [41.05, 38], to = [40.55, 37.3] }
+    track BR_PULL = { layer = F.Cu, width = 0.25, from = [40.55, 37.3], to = [40.55, 33.7] }
+    track BR_PULL = { layer = F.Cu, width = 0.25, from = [40.55, 33.7], to = [40.05, 33] }
+    track GND = { layer = F.Cu, width = 0.25, from = [84.35, 39.7], to = [84.85, 39] }
+    track GND = { layer = F.Cu, width = 0.25, from = [84.85, 39], to = [84.85, 38.85] }
+    track GND = { layer = F.Cu, width = 0.25, from = [84.85, 38.85], to = [85.7, 38] }
+    track GND = { layer = F.Cu, width = 0.25, from = [85.7, 38], to = [87.75, 38] }
+    track GND = { layer = F.Cu, width = 0.25, from = [87.75, 38], to = [89.45, 39.7] }
+    track GND = { layer = F.Cu, width = 0.25, from = [48.95, 38], to = [48.65, 38.7] }
+    track GND = { layer = F.Cu, width = 0.25, from = [48.65, 38.7], to = [48.65, 42.5] }
+    track GND = { layer = F.Cu, width = 0.25, from = [48.65, 42.5], to = [48.25, 42.9] }
+    track GND = { layer = F.Cu, width = 0.25, from = [48.25, 42.9], to = [47.75, 43] }
+    track BR_Q1_GATE = { layer = F.Cu, width = 0.25, from = [66.46, 59], to = [65.51, 57.8] }
+    track BR_Q1_GATE = { layer = F.Cu, width = 0.25, from = [65.51, 57.8], to = [65.51, 54.7] }
+    track BR_Q1_GATE = { layer = F.Cu, width = 0.25, from = [65.51, 54.7], to = [65.46, 54.65] }
+    track BR_Q1_GATE = { layer = F.Cu, width = 0.25, from = [65.46, 54.65], to = [64.95, 54] }
+    track GND = { layer = F.Cu, width = 0.25, from = [21.95, 10], to = [22.45, 9.3] }
+    track GND = { layer = F.Cu, width = 0.25, from = [22.45, 9.3], to = [25, 6.75] }
+    track GND = { layer = F.Cu, width = 0.25, from = [25, 6.75], to = [25.32, 6] }
+    track BR_ARM_BTN = { layer = F.Cu, width = 0.25, from = [6.05, 19], to = [6.55, 19.7] }
+    track BR_ARM_BTN = { layer = F.Cu, width = 0.25, from = [6.55, 19.7], to = [6.55, 23.2] }
+    track BR_ARM_BTN = { layer = F.Cu, width = 0.25, from = [6.55, 23.2], to = [7.25, 23.9] }
+    track BR_ARM_BTN = { layer = F.Cu, width = 0.25, from = [7.25, 23.9], to = [7.75, 24] }
+    track GND = { layer = F.Cu, width = 0.25, from = [45.65, 53.365], to = [40.35, 53.365] }
+    track BR_REQUEST = { layer = F.Cu, width = 0.25, from = [28, 22.95], to = [28.5, 22.65] }
+    track BR_REQUEST = { layer = F.Cu, width = 0.25, from = [28.5, 22.65], to = [28.5, 21.95] }
+    track BR_REQUEST = { layer = B.Cu, width = 0.25, from = [28.5, 21.95], to = [28.5, 20.05] }
+    track BR_REQUEST = { layer = F.Cu, width = 0.25, from = [28.5, 20.05], to = [29.85, 18.7] }
+    track BR_REQUEST = { layer = F.Cu, width = 0.25, from = [29.85, 18.7], to = [30.05, 18] }
+    track GND = { layer = F.Cu, width = 0.25, from = [9.95, 40], to = [10.45, 39.6] }
+    track GND = { layer = B.Cu, width = 0.25, from = [10.45, 39.6], to = [10.45, 38.2] }
+    track GND = { layer = F.Cu, width = 0.25, from = [10.45, 38.2], to = [11.95, 36.7] }
+    track GND = { layer = F.Cu, width = 0.25, from = [11.95, 36.7], to = [11.95, 35] }
+    track GND = { layer = F.Cu, width = 0.25, from = [12.95, 21], to = [12.45, 20.3] }
+    track GND = { layer = F.Cu, width = 0.25, from = [12.45, 20.3], to = [11.65, 19.5] }
+    track GND = { layer = F.Cu, width = 0.25, from = [11.65, 19.5], to = [8.45, 19.5] }
+    track GND = { layer = F.Cu, width = 0.25, from = [8.45, 19.5], to = [7.95, 19] }
+    track GND = { layer = F.Cu, width = 0.25, from = [28.95, 34], to = [29.45, 34.7] }
+    track GND = { layer = F.Cu, width = 0.25, from = [29.45, 34.7], to = [30.95, 36.2] }
+    track GND = { layer = F.Cu, width = 0.25, from = [30.95, 36.2], to = [30.95, 39] }
+    track BR_UV24 = { layer = F.Cu, width = 0.25, from = [9.05, 52], to = [9.55, 51.3] }
+    track BR_UV24 = { layer = F.Cu, width = 0.25, from = [9.55, 51.3], to = [9.55, 50.85] }
+    track BR_UV24 = { layer = F.Cu, width = 0.25, from = [9.55, 50.85], to = [12.25, 48.15] }
+    track BR_UV24 = { layer = F.Cu, width = 0.25, from = [12.25, 48.15], to = [12.75, 48.05] }
+    track BR_V3V3 = { layer = F.Cu, width = 0.25, from = [11.05, 21], to = [11.55, 21.7] }
+    track BR_V3V3 = { layer = F.Cu, width = 0.25, from = [11.55, 21.7], to = [12.85, 23] }
+    track BR_V3V3 = { layer = F.Cu, width = 0.25, from = [12.85, 23], to = [16.19, 23] }
+    track GND = { layer = F.Cu, width = 0.25, from = [51.95, 47], to = [51.45, 46.3] }
+    track GND = { layer = F.Cu, width = 0.25, from = [51.45, 46.3], to = [50.95, 45.8] }
+    track GND = { layer = B.Cu, width = 0.25, from = [50.95, 45.8], to = [48.15, 43] }
+    track GND = { layer = F.Cu, width = 0.25, from = [48.15, 43], to = [47.75, 43] }
+    track GND = { layer = F.Cu, width = 0.25, from = [34.95, 56], to = [35.45, 55.3] }
+    track GND = { layer = F.Cu, width = 0.25, from = [35.45, 55.3], to = [37.3, 53.45] }
+    track GND = { layer = B.Cu, width = 0.25, from = [37.3, 53.45], to = [38.7, 53.45] }
+    track GND = { layer = F.Cu, width = 0.25, from = [38.7, 53.45], to = [39.5, 53.45] }
+    track GND = { layer = F.Cu, width = 0.25, from = [39.5, 53.45], to = [40.35, 53.365] }
+    track GND = { layer = F.Cu, width = 0.25, from = [28.95, 34], to = [28.45, 34.7] }
+    track GND = { layer = F.Cu, width = 0.25, from = [28.45, 34.7], to = [26.4, 36.75] }
+    track GND = { layer = F.Cu, width = 0.25, from = [26.4, 36.75], to = [24.35, 36.75] }
+    track GND = { layer = F.Cu, width = 0.25, from = [24.35, 36.75], to = [23.3, 35.7] }
+    track GND = { layer = F.Cu, width = 0.25, from = [23.3, 35.7], to = [23.3, 35.35] }
+    track GND = { layer = F.Cu, width = 0.25, from = [23.3, 35.35], to = [23, 35.05] }
+    track BR_PERMIT = { layer = F.Cu, width = 0.25, from = [67.05, 35], to = [67.55, 35.7] }
+    track BR_PERMIT = { layer = F.Cu, width = 0.25, from = [67.55, 35.7], to = [68.25, 36.4] }
+    track BR_PERMIT = { layer = B.Cu, width = 0.25, from = [68.25, 36.4], to = [69.7, 37.85] }
+    track BR_PERMIT = { layer = B.Cu, width = 0.25, from = [69.7, 37.85], to = [71.45, 37.85] }
+    track BR_PERMIT = { layer = B.Cu, width = 0.25, from = [71.45, 37.85], to = [72.19, 38.19] }
+    track BR_RUN = { layer = F.Cu, width = 0.25, from = [67.05, 40], to = [67.55, 40.7] }
+    track BR_RUN = { layer = F.Cu, width = 0.25, from = [67.55, 40.7], to = [70.1, 43.25] }
+    track BR_RUN = { layer = F.Cu, width = 0.25, from = [70.1, 43.25], to = [71.4, 43.25] }
+    track BR_RUN = { layer = F.Cu, width = 0.25, from = [71.4, 43.25], to = [72.19, 43.27] }
+    track BR_THR = { layer = F.Cu, width = 0.25, from = [53.95, 42], to = [53.45, 41.3] }
+    track BR_THR = { layer = F.Cu, width = 0.25, from = [53.45, 41.3], to = [53.05, 40.9] }
+    track BR_THR = { layer = F.Cu, width = 0.25, from = [53.05, 40.9], to = [49.75, 40.9] }
+    track BR_THR = { layer = F.Cu, width = 0.25, from = [49.75, 40.9], to = [49.35, 41.3] }
+    track BR_THR = { layer = B.Cu, width = 0.25, from = [49.35, 41.3], to = [48.8, 41.85] }
+    track BR_THR = { layer = B.Cu, width = 0.25, from = [48.8, 41.85], to = [47.95, 41.85] }
+    track BR_THR = { layer = F.Cu, width = 0.25, from = [47.95, 41.85], to = [47.75, 42.05] }
+    track GND = { layer = F.Cu, width = 0.25, from = [18.95, 42], to = [18.45, 42.7] }
+    track GND = { layer = F.Cu, width = 0.25, from = [18.45, 42.7], to = [18.05, 43.1] }
+    track GND = { layer = F.Cu, width = 0.25, from = [18.05, 43.1], to = [15.05, 43.1] }
+    track GND = { layer = F.Cu, width = 0.25, from = [15.05, 43.1], to = [13.65, 41.7] }
+    track GND = { layer = F.Cu, width = 0.25, from = [13.65, 41.7], to = [13.65, 41.5] }
+    track GND = { layer = F.Cu, width = 0.25, from = [13.65, 41.5], to = [13.25, 41.1] }
+    track GND = { layer = F.Cu, width = 0.25, from = [13.25, 41.1], to = [12.75, 41] }
+    track BR_REF = { layer = F.Cu, width = 0.25, from = [30.05, 43], to = [30.55, 42.4] }
+    track BR_REF = { layer = B.Cu, width = 0.25, from = [30.55, 42.4], to = [30.95, 42] }
+    track BR_REF = { layer = B.Cu, width = 0.25, from = [30.95, 42], to = [35.15, 42] }
+    track BR_REF = { layer = F.Cu, width = 0.25, from = [35.15, 42], to = [36.25, 42] }
+    track BR_CLK = { layer = B.Cu, width = 0.25, from = [16.19, 25.54], to = [15.39, 25.34] }
+    track BR_CLK = { layer = B.Cu, width = 0.25, from = [15.39, 25.34], to = [13.29, 23.24] }
+    track BR_CLK = { layer = B.Cu, width = 0.25, from = [13.29, 23.24], to = [10.44, 23.24] }
+    track BR_CLK = { layer = F.Cu, width = 0.25, from = [10.44, 23.24], to = [10.25, 23.05] }
+    track GND = { layer = F.Cu, width = 0.25, from = [12.95, 21], to = [13.45, 20.3] }
+    track GND = { layer = F.Cu, width = 0.25, from = [13.45, 20.3], to = [13.45, 18.8] }
+    track GND = { layer = F.Cu, width = 0.25, from = [13.45, 18.8], to = [16.1, 16.15] }
+    track GND = { layer = F.Cu, width = 0.25, from = [16.1, 16.15], to = [16.19, 15.38] }
+    track GND = { layer = F.Cu, width = 0.25, from = [18.95, 51], to = [18.45, 51.7] }
+    track GND = { layer = F.Cu, width = 0.25, from = [18.45, 51.7], to = [18.05, 52.1] }
+    track GND = { layer = F.Cu, width = 0.25, from = [18.05, 52.1], to = [16.05, 52.1] }
+    track GND = { layer = F.Cu, width = 0.25, from = [16.05, 52.1], to = [13.65, 49.7] }
+    track GND = { layer = F.Cu, width = 0.25, from = [13.65, 49.7], to = [13.65, 49.5] }
+    track GND = { layer = F.Cu, width = 0.25, from = [13.65, 49.5], to = [13.25, 49.1] }
+    track GND = { layer = F.Cu, width = 0.25, from = [13.25, 49.1], to = [12.75, 49] }
+    track BR_SUP24 = { layer = F.Cu, width = 0.25, from = [94.95, 53], to = [94.45, 53.7] }
+    track BR_SUP24 = { layer = F.Cu, width = 0.25, from = [94.45, 53.7], to = [90.75, 57.4] }
+    track BR_SUP24 = { layer = F.Cu, width = 0.25, from = [90.75, 57.4], to = [90.54, 58] }
+    track BR_Q2_GATE = { layer = F.Cu, width = 0.25, from = [93.05, 53], to = [93.55, 52.3] }
+    track BR_Q2_GATE = { layer = F.Cu, width = 0.25, from = [93.55, 52.3], to = [96.55, 49.3] }
+    track BR_Q2_GATE = { layer = F.Cu, width = 0.25, from = [96.55, 49.3], to = [98.05, 49.3] }
+    track BR_Q2_GATE = { layer = F.Cu, width = 0.25, from = [98.05, 49.3], to = [98.625, 49.27] }
+    track GND = { layer = F.Cu, width = 0.25, from = [51.95, 51], to = [51.45, 51.7] }
+    track GND = { layer = F.Cu, width = 0.25, from = [51.45, 51.7], to = [49.85, 53.3] }
+    track GND = { layer = F.Cu, width = 0.25, from = [49.85, 53.3], to = [49.2, 53.3] }
+    track GND = { layer = B.Cu, width = 0.25, from = [49.2, 53.3], to = [47.8, 53.3] }
+    track GND = { layer = F.Cu, width = 0.25, from = [47.8, 53.3], to = [46.5, 53.3] }
+    track GND = { layer = F.Cu, width = 0.25, from = [46.5, 53.3], to = [45.65, 53.365] }
+    track BR_SUP24 = { layer = F.Cu, width = 0.25, from = [94.95, 53], to = [95.45, 52.3] }
+    track BR_SUP24 = { layer = F.Cu, width = 0.25, from = [95.45, 52.3], to = [97.2, 52.3] }
+    track BR_SUP24 = { layer = F.Cu, width = 0.25, from = [97.2, 52.3], to = [99.6, 49.9] }
+    track BR_SUP24 = { layer = F.Cu, width = 0.25, from = [99.6, 49.9], to = [99.6, 47.75] }
+    track BR_SUP24 = { layer = F.Cu, width = 0.25, from = [99.6, 47.75], to = [99, 47.15] }
+    track BR_SUP24 = { layer = F.Cu, width = 0.25, from = [99, 47.15], to = [98.625, 46.73] }
+    track BR_V3V3 = { layer = F.Cu, width = 0.25, from = [33.05, 56], to = [33.55, 55.3] }
+    track BR_V3V3 = { layer = F.Cu, width = 0.25, from = [33.55, 55.3], to = [34.2, 54.65] }
+    track BR_V3V3 = { layer = F.Cu, width = 0.25, from = [34.2, 54.65], to = [35.1, 54.65] }
+    track BR_V3V3 = { layer = B.Cu, width = 0.25, from = [35.1, 54.65], to = [38.7, 54.65] }
+    track BR_V3V3 = { layer = F.Cu, width = 0.25, from = [38.7, 54.65], to = [39.5, 54.65] }
+    track BR_V3V3 = { layer = F.Cu, width = 0.25, from = [39.5, 54.65], to = [40.35, 54.635] }
+    track BR_CLR_N = { layer = F.Cu, width = 0.25, from = [10.05, 35], to = [10.55, 35.7] }
+    track BR_CLR_N = { layer = F.Cu, width = 0.25, from = [10.55, 35.7], to = [10.55, 37.1] }
+    track BR_CLR_N = { layer = B.Cu, width = 0.25, from = [10.55, 37.1], to = [12.7, 39.25] }
+    track BR_CLR_N = { layer = B.Cu, width = 0.25, from = [12.7, 39.25], to = [12.7, 41.9] }
+    track BR_CLR_N = { layer = F.Cu, width = 0.25, from = [12.7, 41.9], to = [12.75, 41.95] }
+    track GND = { layer = F.Cu, width = 0.25, from = [71.54, 59], to = [71.14, 57.8] }
+    track GND = { layer = F.Cu, width = 0.25, from = [71.14, 57.8], to = [69.04, 55.7] }
+    track GND = { layer = F.Cu, width = 0.25, from = [69.04, 55.7], to = [69.04, 52.7] }
+    track GND = { layer = F.Cu, width = 0.25, from = [69.04, 52.7], to = [68.95, 52] }
+    track BR_CLR_N = { layer = F.Cu, width = 0.25, from = [10.05, 35], to = [10.55, 34.3] }
+    track BR_CLR_N = { layer = F.Cu, width = 0.25, from = [10.55, 34.3], to = [10.75, 34.1] }
+    track BR_CLR_N = { layer = B.Cu, width = 0.25, from = [10.75, 34.1], to = [13.45, 31.4] }
+    track BR_CLR_N = { layer = B.Cu, width = 0.25, from = [13.45, 31.4], to = [15.4, 31.4] }
+    track BR_CLR_N = { layer = B.Cu, width = 0.25, from = [15.4, 31.4], to = [16.19, 30.62] }
+    track GND = { layer = F.Cu, width = 0.25, from = [89.45, 39.7], to = [90.15, 40.9] }
+    track GND = { layer = F.Cu, width = 0.25, from = [90.15, 40.9], to = [92.35, 43.1] }
+    track GND = { layer = F.Cu, width = 0.25, from = [92.35, 43.1], to = [92.35, 46.3] }
+    track GND = { layer = F.Cu, width = 0.25, from = [92.35, 46.3], to = [92.375, 46.73] }
+    track BR_V3V3 = { layer = F.Cu, width = 0.25, from = [23.81, 20.46], to = [23.61, 21.26] }
+    track BR_V3V3 = { layer = F.Cu, width = 0.25, from = [23.61, 21.26], to = [22.56, 22.31] }
+    track BR_V3V3 = { layer = F.Cu, width = 0.25, from = [22.56, 22.31], to = [22.56, 26.06] }
+    track BR_V3V3 = { layer = F.Cu, width = 0.25, from = [22.56, 26.06], to = [23.76, 27.26] }
+    track BR_V3V3 = { layer = F.Cu, width = 0.25, from = [23.76, 27.26], to = [23.81, 28.08] }
+    track GND = { layer = F.Cu, width = 0.25, from = [28.95, 31.5], to = [28.45, 30.8] }
+    track GND = { layer = F.Cu, width = 0.25, from = [28.45, 30.8], to = [23.95, 26.3] }
+    track GND = { layer = F.Cu, width = 0.25, from = [23.95, 26.3], to = [23.81, 25.54] }
+    track GND = { layer = F.Cu, width = 0.25, from = [21.95, 10], to = [21.45, 10.7] }
+    track GND = { layer = F.Cu, width = 0.25, from = [21.45, 10.7], to = [16.95, 15.2] }
+    track GND = { layer = F.Cu, width = 0.25, from = [16.95, 15.2], to = [16.19, 15.38] }
+    track BR_V3V3 = { layer = F.Cu, width = 0.25, from = [15.25, 49.95], to = [15.75, 49.7] }
+    track BR_V3V3 = { layer = F.Cu, width = 0.25, from = [15.75, 49.7], to = [15.9, 49.7] }
+    track BR_V3V3 = { layer = F.Cu, width = 0.25, from = [15.9, 49.7], to = [16.15, 49.45] }
+    track BR_V3V3 = { layer = F.Cu, width = 0.25, from = [16.15, 49.45], to = [16.15, 44.5] }
+    track BR_V3V3 = { layer = F.Cu, width = 0.25, from = [16.15, 44.5], to = [15.45, 43.8] }
+    track BR_V3V3 = { layer = B.Cu, width = 0.25, from = [15.45, 43.8], to = [15.45, 42.4] }
+    track BR_V3V3 = { layer = F.Cu, width = 0.25, from = [15.45, 42.4], to = [15.45, 42.25] }
+    track BR_V3V3 = { layer = F.Cu, width = 0.25, from = [15.45, 42.25], to = [15.25, 41.95] }
+    track GND = { layer = F.Cu, width = 0.25, from = [12.75, 49], to = [13.25, 48.75] }
+    track GND = { layer = F.Cu, width = 0.25, from = [13.25, 48.75], to = [13.4, 48.75] }
+    track GND = { layer = F.Cu, width = 0.25, from = [13.4, 48.75], to = [13.65, 48.5] }
+    track GND = { layer = F.Cu, width = 0.25, from = [13.65, 48.5], to = [13.65, 41.5] }
+    track GND = { layer = F.Cu, width = 0.25, from = [13.65, 41.5], to = [13.3, 41.15] }
+    track GND = { layer = F.Cu, width = 0.25, from = [13.3, 41.15], to = [12.75, 41] }
+    track BR_CLR_N = { layer = F.Cu, width = 0.25, from = [12.75, 49.95], to = [12.75, 49.9] }
+    track BR_CLR_N = { layer = B.Cu, width = 0.25, from = [12.75, 49.9], to = [12.75, 41.95] }
+    track BR_V3V3 = { layer = F.Cu, width = 0.25, from = [16.19, 23], to = [16.99, 22.8] }
+    track BR_V3V3 = { layer = F.Cu, width = 0.25, from = [16.99, 22.8], to = [19.29, 20.5] }
+    track BR_V3V3 = { layer = F.Cu, width = 0.25, from = [19.29, 20.5], to = [22.99, 20.5] }
+    track BR_V3V3 = { layer = F.Cu, width = 0.25, from = [22.99, 20.5], to = [23.81, 20.46] }
+    track GND = { layer = F.Cu, width = 0.25, from = [54.19, 18.38], to = [54.99, 18.58] }
+    track GND = { layer = F.Cu, width = 0.25, from = [54.99, 18.58], to = [57.29, 20.88] }
+    track GND = { layer = F.Cu, width = 0.25, from = [57.29, 20.88], to = [60.99, 20.88] }
+    track GND = { layer = F.Cu, width = 0.25, from = [60.99, 20.88], to = [61.81, 20.92] }
+    track GND = { layer = F.Cu, width = 0.25, from = [18.95, 42], to = [19.45, 41.3] }
+    track GND = { layer = F.Cu, width = 0.25, from = [19.45, 41.3], to = [19.45, 38.9] }
+    track GND = { layer = F.Cu, width = 0.25, from = [19.45, 38.9], to = [23, 35.35] }
+    track GND = { layer = F.Cu, width = 0.25, from = [23, 35.35], to = [23, 35.05] }
+    track BR_V3V3 = { layer = F.Cu, width = 0.25, from = [27.05, 31.5], to = [27.55, 30.9] }
+    track BR_V3V3 = { layer = B.Cu, width = 0.25, from = [27.55, 30.9], to = [28.55, 29.9] }
+    track BR_V3V3 = { layer = F.Cu, width = 0.25, from = [28.55, 29.9], to = [29, 29.9] }
+    track BR_V3V3 = { layer = F.Cu, width = 0.25, from = [29, 29.9], to = [32.45, 26.45] }
+    track BR_V3V3 = { layer = F.Cu, width = 0.25, from = [32.45, 26.45], to = [32.95, 26] }
+    track BR_V3V3 = { layer = B.Cu, width = 0.25, from = [3, 28.5], to = [4.3, 27.2] }
+    track BR_V3V3 = { layer = B.Cu, width = 0.25, from = [4.3, 27.2], to = [6.6, 27.2] }
+    track BR_V3V3 = { layer = F.Cu, width = 0.25, from = [6.6, 27.2], to = [7.8, 27.2] }
+    track BR_V3V3 = { layer = F.Cu, width = 0.25, from = [7.8, 27.2], to = [9.75, 25.25] }
+    track BR_V3V3 = { layer = F.Cu, width = 0.25, from = [9.75, 25.25], to = [10.25, 24.95] }
+    track GND = { layer = F.Cu, width = 0.25, from = [10.95, 30.5], to = [10.45, 29.8] }
+    track GND = { layer = F.Cu, width = 0.25, from = [10.45, 29.8], to = [10.45, 26.75] }
+    track GND = { layer = F.Cu, width = 0.25, from = [10.45, 26.75], to = [9.85, 26.15] }
+    track GND = { layer = B.Cu, width = 0.25, from = [9.85, 26.15], to = [8.85, 25.15] }
+    track GND = { layer = F.Cu, width = 0.25, from = [8.85, 25.15], to = [8.85, 23.75] }
+    track GND = { layer = F.Cu, width = 0.25, from = [8.85, 23.75], to = [8.25, 23.15] }
+    track GND = { layer = F.Cu, width = 0.25, from = [8.25, 23.15], to = [7.75, 23.05] }
+    track BR_PVLED = { layer = F.Cu, width = 0.25, from = [84.95, 46], to = [85.45, 46.7] }
+    track BR_PVLED = { layer = F.Cu, width = 0.25, from = [85.45, 46.7], to = [88, 49.25] }
+    track BR_PVLED = { layer = F.Cu, width = 0.25, from = [88, 49.25], to = [91.8, 49.25] }
+    track BR_PVLED = { layer = F.Cu, width = 0.25, from = [91.8, 49.25], to = [92.375, 49.27] }
+    track BR_CS = { layer = F.Cu, width = 0.25, from = [45.05, 49], to = [44.55, 49.7] }
+    track BR_CS = { layer = F.Cu, width = 0.25, from = [44.55, 49.7], to = [44.55, 49.85] }
+    track BR_CS = { layer = F.Cu, width = 0.25, from = [44.55, 49.85], to = [41.75, 52.65] }
+    track BR_CS = { layer = B.Cu, width = 0.25, from = [41.75, 52.65], to = [39.75, 54.65] }
+    track BR_CS = { layer = B.Cu, width = 0.25, from = [39.75, 54.65], to = [39.75, 55.55] }
+    track BR_CS = { layer = F.Cu, width = 0.25, from = [39.75, 55.55], to = [39.8, 55.6] }
+    track BR_CS = { layer = F.Cu, width = 0.25, from = [39.8, 55.6], to = [40.35, 55.905] }
+    track BR_PVDR = { layer = F.Cu, width = 0.25, from = [83.05, 46], to = [82.55, 45.3] }
+    track BR_PVDR = { layer = F.Cu, width = 0.25, from = [82.55, 45.3], to = [82.55, 44.25] }
+    track BR_PVDR = { layer = F.Cu, width = 0.25, from = [82.55, 44.25], to = [80.25, 41.95] }
+    track BR_PVDR = { layer = F.Cu, width = 0.25, from = [80.25, 41.95], to = [79.3, 41.95] }
+    track BR_PVDR = { layer = F.Cu, width = 0.25, from = [79.3, 41.95], to = [78.55, 41.2] }
+    track BR_PVDR = { layer = F.Cu, width = 0.25, from = [78.55, 41.2], to = [78.55, 39.45] }
+    track BR_PVDR = { layer = F.Cu, width = 0.25, from = [78.55, 39.45], to = [79.81, 38.19] }
+    track GND = { layer = F.Cu, width = 0.25, from = [35.95, 46], to = [36.45, 46.7] }
+    track GND = { layer = F.Cu, width = 0.25, from = [36.45, 46.7], to = [36.45, 47.3] }
+    track GND = { layer = F.Cu, width = 0.25, from = [36.45, 47.3], to = [40.3, 51.15] }
+    track GND = { layer = B.Cu, width = 0.25, from = [40.3, 51.15], to = [40.3, 53] }
+    track GND = { layer = F.Cu, width = 0.25, from = [40.3, 53], to = [40.3, 53.05] }
+    track GND = { layer = F.Cu, width = 0.25, from = [40.3, 53.05], to = [40.35, 53.365] }
+    track GND = { layer = F.Cu, width = 0.25, from = [48.95, 38], to = [48.45, 37.3] }
+    track GND = { layer = F.Cu, width = 0.25, from = [48.45, 37.3], to = [44.3, 33.15] }
+    track GND = { layer = F.Cu, width = 0.25, from = [44.3, 33.15], to = [42.45, 33.15] }
+    track GND = { layer = F.Cu, width = 0.25, from = [42.45, 33.15], to = [41.95, 33] }
+    track BR_CS = { layer = F.Cu, width = 0.25, from = [45.05, 49], to = [45.55, 48.3] }
+    track BR_CS = { layer = F.Cu, width = 0.25, from = [45.55, 48.3], to = [45.55, 43.2] }
+    track BR_CS = { layer = F.Cu, width = 0.25, from = [45.55, 43.2], to = [46.65, 42.1] }
+    track BR_CS = { layer = B.Cu, width = 0.25, from = [46.65, 42.1], to = [48.2, 40.55] }
+    track BR_CS = { layer = B.Cu, width = 0.25, from = [48.2, 40.55], to = [49.65, 40.55] }
+    track BR_CS = { layer = B.Cu, width = 0.25, from = [49.65, 40.55], to = [50.25, 41.15] }
+    track BR_CS = { layer = B.Cu, width = 0.25, from = [50.25, 41.15], to = [50.25, 41.6] }
+    track BR_CS = { layer = F.Cu, width = 0.25, from = [50.25, 41.6], to = [50.25, 42.05] }
+    track BR_CLR_N = { layer = F.Cu, width = 0.25, from = [23, 36.95], to = [22.5, 36.85] }
+    track BR_CLR_N = { layer = B.Cu, width = 0.25, from = [22.5, 36.85], to = [21.5, 35.85] }
+    track BR_CLR_N = { layer = F.Cu, width = 0.25, from = [21.5, 35.85], to = [17, 31.35] }
+    track BR_CLR_N = { layer = F.Cu, width = 0.25, from = [17, 31.35], to = [16.19, 30.62] }
+    track BR_V3V3 = { layer = F.Cu, width = 0.25, from = [3, 28.5], to = [3.7, 29.35] }
+    track BR_V3V3 = { layer = F.Cu, width = 0.25, from = [3.7, 29.35], to = [3.7, 37.3] }
+    track BR_V3V3 = { layer = F.Cu, width = 0.25, from = [3.7, 37.3], to = [4.05, 38] }
+    track BR_V3V3 = { layer = F.Cu, width = 0.25, from = [17.05, 42], to = [17.55, 41.3] }
+    track BR_V3V3 = { layer = F.Cu, width = 0.25, from = [17.55, 41.3], to = [18.75, 40.1] }
+    track BR_V3V3 = { layer = B.Cu, width = 0.25, from = [18.75, 40.1], to = [20.5, 40.1] }
+    track BR_V3V3 = { layer = B.Cu, width = 0.25, from = [20.5, 40.1], to = [24.6, 36] }
+    track BR_V3V3 = { layer = F.Cu, width = 0.25, from = [24.6, 36], to = [25, 36] }
+    track GND = { layer = F.Cu, width = 0.25, from = [100.54, 41], to = [99.84, 41.5] }
+    track GND = { layer = F.Cu, width = 0.25, from = [99.84, 41.5], to = [94.99, 46.35] }
+    track GND = { layer = F.Cu, width = 0.25, from = [94.99, 46.35], to = [92.94, 46.35] }
+    track GND = { layer = F.Cu, width = 0.25, from = [92.94, 46.35], to = [92.375, 46.73] }
+    track BR_V3V3 = { layer = F.Cu, width = 0.25, from = [33.05, 56], to = [33.6, 55.2] }
+    track BR_V3V3 = { layer = F.Cu, width = 0.25, from = [33.6, 55.2], to = [33.6, 46.7] }
+    track BR_V3V3 = { layer = F.Cu, width = 0.25, from = [33.6, 46.7], to = [34.05, 46] }
+    track BR_Q2_GATE = { layer = F.Cu, width = 0.25, from = [82.46, 55], to = [83.41, 53.8] }
+    track BR_Q2_GATE = { layer = F.Cu, width = 0.25, from = [83.41, 53.8], to = [84.21, 53] }
+    track BR_Q2_GATE = { layer = F.Cu, width = 0.25, from = [84.21, 53], to = [93.05, 53] }
+    track BR_V3V3 = { layer = F.Cu, width = 0.25, from = [20.05, 10], to = [20.45, 10.7] }
+    track BR_V3V3 = { layer = B.Cu, width = 0.25, from = [20.45, 10.7], to = [21.45, 11.7] }
+    track BR_V3V3 = { layer = F.Cu, width = 0.25, from = [21.45, 11.7], to = [21.45, 18.1] }
+    track BR_V3V3 = { layer = F.Cu, width = 0.25, from = [21.45, 18.1], to = [23.81, 20.46] }
+    track GND = { layer = F.Cu, width = 0.25, from = [8.96, 63], to = [9.41, 61.9] }
+    track GND = { layer = F.Cu, width = 0.25, from = [9.41, 61.9], to = [10.91, 60.4] }
+    track GND = { layer = F.Cu, width = 0.25, from = [10.91, 60.4], to = [10.91, 52.7] }
+    track GND = { layer = F.Cu, width = 0.25, from = [10.91, 52.7], to = [10.95, 52] }
+    track BR_AUX12 = { layer = F.Cu, width = 0.25, from = [86.55, 39.7], to = [87.25, 40.9] }
+    track BR_AUX12 = { layer = F.Cu, width = 0.25, from = [87.25, 40.9], to = [88.15, 40.9] }
+    track BR_AUX12 = { layer = B.Cu, width = 0.25, from = [88.15, 40.9], to = [91.15, 40.9] }
+    track BR_AUX12 = { layer = F.Cu, width = 0.25, from = [91.15, 40.9], to = [97.15, 40.9] }
+    track BR_AUX12 = { layer = F.Cu, width = 0.25, from = [97.15, 40.9], to = [98, 41] }
+    track GND = { layer = F.Cu, width = 0.25, from = [68.95, 52], to = [69.45, 51.3] }
+    track GND = { layer = F.Cu, width = 0.25, from = [69.45, 51.3], to = [73.45, 47.3] }
+    track GND = { layer = F.Cu, width = 0.25, from = [73.45, 47.3], to = [73.45, 42] }
+    track GND = { layer = F.Cu, width = 0.25, from = [73.45, 42], to = [72.75, 41.3] }
+    track GND = { layer = F.Cu, width = 0.25, from = [72.75, 41.3], to = [72.19, 40.73] }
+    track BR_CS = { layer = F.Cu, width = 0.25, from = [45.05, 49], to = [44.55, 48.3] }
+    track BR_CS = { layer = F.Cu, width = 0.25, from = [44.55, 48.3], to = [41, 44.75] }
+    track BR_CS = { layer = F.Cu, width = 0.25, from = [41, 44.75], to = [41, 41.15] }
+    track BR_CS = { layer = F.Cu, width = 0.25, from = [41, 41.15], to = [40.75, 40.9] }
+    track BR_CS = { layer = F.Cu, width = 0.25, from = [40.75, 40.9], to = [36.75, 40.9] }
+    track BR_CS = { layer = F.Cu, width = 0.25, from = [36.75, 40.9], to = [36.25, 41.05] }
+    track GND = { layer = F.Cu, width = 0.25, from = [84.35, 39.7], to = [83.85, 39] }
+    track GND = { layer = F.Cu, width = 0.25, from = [83.85, 39], to = [81.8, 36.95] }
+    track GND = { layer = F.Cu, width = 0.25, from = [81.8, 36.95], to = [76.3, 36.95] }
+    track GND = { layer = F.Cu, width = 0.25, from = [76.3, 36.95], to = [72.9, 40.35] }
+    track GND = { layer = F.Cu, width = 0.25, from = [72.9, 40.35], to = [72.19, 40.73] }
+    track BR_CLR_N = { layer = F.Cu, width = 0.25, from = [33.75, 42.95], to = [33.25, 43.25] }
+    track BR_CLR_N = { layer = F.Cu, width = 0.25, from = [33.25, 43.25], to = [33.25, 43.5] }
+    track BR_CLR_N = { layer = F.Cu, width = 0.25, from = [33.25, 43.5], to = [32.65, 44.1] }
+    track BR_CLR_N = { layer = F.Cu, width = 0.25, from = [32.65, 44.1], to = [29.35, 44.1] }
+    track BR_CLR_N = { layer = F.Cu, width = 0.25, from = [29.35, 44.1], to = [23.3, 38.05] }
+    track BR_CLR_N = { layer = F.Cu, width = 0.25, from = [23.3, 38.05], to = [23.3, 37.25] }
+    track BR_CLR_N = { layer = F.Cu, width = 0.25, from = [23.3, 37.25], to = [23, 36.95] }
+    track BR_V3V3 = { layer = F.Cu, width = 0.25, from = [50.05, 47], to = [50.55, 47.65] }
+    track BR_V3V3 = { layer = F.Cu, width = 0.25, from = [50.55, 47.65], to = [51.25, 48.35] }
+    track BR_V3V3 = { layer = B.Cu, width = 0.25, from = [51.25, 48.35], to = [52.65, 49.75] }
+    track BR_V3V3 = { layer = F.Cu, width = 0.25, from = [52.65, 49.75], to = [52.9, 50] }
+    track BR_V3V3 = { layer = F.Cu, width = 0.25, from = [52.9, 50], to = [52.9, 51.85] }
+    track BR_V3V3 = { layer = F.Cu, width = 0.25, from = [52.9, 51.85], to = [50.15, 54.6] }
+    track BR_V3V3 = { layer = F.Cu, width = 0.25, from = [50.15, 54.6], to = [49.2, 54.6] }
+    track BR_V3V3 = { layer = B.Cu, width = 0.25, from = [49.2, 54.6], to = [44.2, 54.6] }
+    track BR_V3V3 = { layer = F.Cu, width = 0.25, from = [44.2, 54.6], to = [41.2, 54.6] }
+    track BR_V3V3 = { layer = F.Cu, width = 0.25, from = [41.2, 54.6], to = [40.35, 54.635] }
+    track GND = { layer = F.Cu, width = 0.25, from = [7.54, 6], to = [7.89, 6.8] }
+    track GND = { layer = F.Cu, width = 0.25, from = [7.89, 6.8], to = [15.79, 14.7] }
+    track GND = { layer = F.Cu, width = 0.25, from = [15.79, 14.7], to = [16.19, 15.38] }
+    track BR_V3V3 = { layer = F.Cu, width = 0.25, from = [27.05, 34], to = [27.55, 34.6] }
+    track BR_V3V3 = { layer = B.Cu, width = 0.25, from = [27.55, 34.6], to = [28.8, 34.6] }
+    track BR_V3V3 = { layer = B.Cu, width = 0.25, from = [28.8, 34.6], to = [36.2, 42] }
+    track BR_V3V3 = { layer = B.Cu, width = 0.25, from = [36.2, 42], to = [36.2, 42.9] }
+    track BR_V3V3 = { layer = F.Cu, width = 0.25, from = [36.2, 42.9], to = [36.25, 42.95] }
+    track BR_PERMIT = { layer = F.Cu, width = 0.25, from = [67.05, 35], to = [66.55, 34.85] }
+    track BR_PERMIT = { layer = F.Cu, width = 0.25, from = [66.55, 34.85], to = [61.2, 34.85] }
+    track BR_PERMIT = { layer = F.Cu, width = 0.25, from = [61.2, 34.85], to = [55, 28.65] }
+    track BR_PERMIT = { layer = F.Cu, width = 0.25, from = [55, 28.65], to = [54.19, 28.54] }
+    track BR_V3V3 = { layer = F.Cu, width = 0.25, from = [32.95, 26], to = [33.45, 25.3] }
+    track BR_V3V3 = { layer = F.Cu, width = 0.25, from = [33.45, 25.3], to = [39.55, 19.2] }
+    track BR_V3V3 = { layer = F.Cu, width = 0.25, from = [39.55, 19.2], to = [39.55, 13.7] }
+    track BR_V3V3 = { layer = F.Cu, width = 0.25, from = [39.55, 13.7], to = [40.05, 13] }
+    track BR_NREQ = { layer = F.Cu, width = 0.25, from = [31.05, 26], to = [30.55, 26.7] }
+    track BR_NREQ = { layer = F.Cu, width = 0.25, from = [30.55, 26.7], to = [25.35, 26.7] }
+    track BR_NREQ = { layer = B.Cu, width = 0.25, from = [25.35, 26.7], to = [25.25, 26.8] }
+    track BR_NREQ = { layer = B.Cu, width = 0.25, from = [25.25, 26.8], to = [23.1, 26.8] }
+    track BR_NREQ = { layer = B.Cu, width = 0.25, from = [23.1, 26.8], to = [22.7, 27.2] }
+    track BR_NREQ = { layer = F.Cu, width = 0.25, from = [22.7, 27.2], to = [22.2, 27.7] }
+    track BR_NREQ = { layer = F.Cu, width = 0.25, from = [22.2, 27.7], to = [16.9, 27.7] }
+    track BR_NREQ = { layer = F.Cu, width = 0.25, from = [16.9, 27.7], to = [16.19, 28.08] }
+    track GND = { layer = B.Cu, width = 0.25, from = [41.54, 6], to = [41.09, 6.75] }
+    track GND = { layer = B.Cu, width = 0.25, from = [41.09, 6.75], to = [37.94, 9.9] }
+    track GND = { layer = F.Cu, width = 0.25, from = [37.94, 9.9], to = [37.94, 12] }
+    track GND = { layer = F.Cu, width = 0.25, from = [37.94, 12], to = [32.44, 17.5] }
+    track GND = { layer = F.Cu, width = 0.25, from = [32.44, 17.5], to = [31.95, 18] }
+    track BR_V3V3 = { layer = B.Cu, width = 0.25, from = [61.81, 33.62], to = [61.61, 34.42] }
+    track BR_V3V3 = { layer = B.Cu, width = 0.25, from = [61.61, 34.42], to = [61.61, 35.57] }
+    track BR_V3V3 = { layer = F.Cu, width = 0.25, from = [61.61, 35.57], to = [61.61, 36.12] }
+    track BR_V3V3 = { layer = F.Cu, width = 0.25, from = [61.61, 36.12], to = [54.01, 43.72] }
+    track BR_V3V3 = { layer = F.Cu, width = 0.25, from = [54.01, 43.72], to = [50.71, 43.72] }
+    track BR_V3V3 = { layer = F.Cu, width = 0.25, from = [50.71, 43.72], to = [50.25, 43.95] }
+    track BR_V3V3 = { layer = F.Cu, width = 0.25, from = [20.05, 10], to = [19.55, 9.3] }
+    track BR_V3V3 = { layer = F.Cu, width = 0.25, from = [19.55, 9.3], to = [14.1, 9.3] }
+    track BR_V3V3 = { layer = F.Cu, width = 0.25, from = [14.1, 9.3], to = [11.35, 6.55] }
+    track BR_V3V3 = { layer = F.Cu, width = 0.25, from = [11.35, 6.55], to = [11.35, 5.45] }
+    track BR_V3V3 = { layer = F.Cu, width = 0.25, from = [11.35, 5.45], to = [10.6, 4.7] }
+    track BR_V3V3 = { layer = F.Cu, width = 0.25, from = [10.6, 4.7], to = [6.5, 4.7] }
+    track BR_V3V3 = { layer = F.Cu, width = 0.25, from = [6.5, 4.7], to = [5.85, 5.35] }
+    track BR_V3V3 = { layer = F.Cu, width = 0.25, from = [5.85, 5.35], to = [5, 6] }
+    track BR_ARMED = { layer = B.Cu, width = 0.25, from = [22.78, 6], to = [22.43, 6.8] }
+    track BR_ARMED = { layer = B.Cu, width = 0.25, from = [22.43, 6.8], to = [22.43, 11.8] }
+    track BR_ARMED = { layer = B.Cu, width = 0.25, from = [22.43, 11.8], to = [20.73, 13.5] }
+    track BR_ARMED = { layer = F.Cu, width = 0.25, from = [20.73, 13.5], to = [20.73, 15.9] }
+    track BR_ARMED = { layer = F.Cu, width = 0.25, from = [20.73, 15.9], to = [16.73, 19.9] }
+    track BR_ARMED = { layer = F.Cu, width = 0.25, from = [16.73, 19.9], to = [16.19, 20.46] }
+    track BR_CHOP = { layer = F.Cu, width = 0.25, from = [52.05, 42], to = [52.55, 41.6] }
+    track BR_CHOP = { layer = B.Cu, width = 0.25, from = [52.55, 41.6], to = [52.55, 40.2] }
+    track BR_CHOP = { layer = F.Cu, width = 0.25, from = [52.55, 40.2], to = [52.55, 25.25] }
+    track BR_CHOP = { layer = F.Cu, width = 0.25, from = [52.55, 25.25], to = [53.7, 24.1] }
+    track BR_CHOP = { layer = F.Cu, width = 0.25, from = [53.7, 24.1], to = [54.19, 23.46] }
+    track BR_GATE_DR = { layer = F.Cu, width = 0.25, from = [63.05, 54], to = [63.55, 53.3] }
+    track BR_GATE_DR = { layer = F.Cu, width = 0.25, from = [63.55, 53.3], to = [63.85, 53.3] }
+    track BR_GATE_DR = { layer = B.Cu, width = 0.25, from = [63.85, 53.3], to = [69.75, 53.3] }
+    track BR_GATE_DR = { layer = F.Cu, width = 0.25, from = [69.75, 53.3], to = [79.25, 43.8] }
+    track BR_GATE_DR = { layer = F.Cu, width = 0.25, from = [79.25, 43.8], to = [79.81, 43.27] }
+    track BR_SUP24 = { layer = F.Cu, width = 0.25, from = [24.96, 63], to = [23.86, 62.55] }
+    track BR_SUP24 = { layer = F.Cu, width = 0.25, from = [23.86, 62.55], to = [21.41, 60.1] }
+    track BR_SUP24 = { layer = F.Cu, width = 0.25, from = [21.41, 60.1], to = [11.61, 60.1] }
+    track BR_SUP24 = { layer = B.Cu, width = 0.25, from = [11.61, 60.1], to = [10.21, 60.1] }
+    track BR_SUP24 = { layer = F.Cu, width = 0.25, from = [10.21, 60.1], to = [6.56, 56.45] }
+    track BR_SUP24 = { layer = F.Cu, width = 0.25, from = [6.56, 56.45], to = [6.05, 56] }
+    track BR_E = { layer = F.Cu, width = 0.25, from = [17.7, 6], to = [18.5, 5.65] }
+    track BR_E = { layer = F.Cu, width = 0.25, from = [18.5, 5.65], to = [19.45, 4.7] }
+    track BR_E = { layer = F.Cu, width = 0.25, from = [19.45, 4.7], to = [34.75, 4.7] }
+    track BR_E = { layer = F.Cu, width = 0.25, from = [34.75, 4.7], to = [39.05, 9] }
+    track BR_RUN = { layer = F.Cu, width = 0.25, from = [67.05, 40], to = [66.55, 39.3] }
+    track BR_RUN = { layer = F.Cu, width = 0.25, from = [66.55, 39.3], to = [66.55, 39.05] }
+    track BR_RUN = { layer = F.Cu, width = 0.25, from = [66.55, 39.05], to = [63.05, 35.55] }
+    track BR_RUN = { layer = B.Cu, width = 0.25, from = [63.05, 35.55], to = [63.05, 33] }
+    track BR_RUN = { layer = B.Cu, width = 0.25, from = [63.05, 33], to = [62.4, 32.35] }
+    track BR_RUN = { layer = F.Cu, width = 0.25, from = [62.4, 32.35], to = [61.35, 32.35] }
+    track BR_RUN = { layer = F.Cu, width = 0.25, from = [61.35, 32.35], to = [55.45, 26.45] }
+    track BR_RUN = { layer = F.Cu, width = 0.25, from = [55.45, 26.45], to = [55.45, 22.2] }
+    track BR_RUN = { layer = F.Cu, width = 0.25, from = [55.45, 22.2], to = [54.75, 21.5] }
+    track BR_RUN = { layer = F.Cu, width = 0.25, from = [54.75, 21.5], to = [54.19, 20.92] }
+    track BR_REQUEST = { layer = F.Cu, width = 0.25, from = [10.08, 6], to = [10.63, 6.65] }
+    track BR_REQUEST = { layer = F.Cu, width = 0.25, from = [10.63, 6.65], to = [16.48, 12.5] }
+    track BR_REQUEST = { layer = F.Cu, width = 0.25, from = [16.48, 12.5], to = [18.63, 12.5] }
+    track BR_REQUEST = { layer = B.Cu, width = 0.25, from = [18.63, 12.5], to = [20.38, 14.25] }
+    track BR_REQUEST = { layer = B.Cu, width = 0.25, from = [20.38, 14.25], to = [22.18, 14.25] }
+    track BR_REQUEST = { layer = F.Cu, width = 0.25, from = [22.18, 14.25], to = [22.28, 14.15] }
+    track BR_REQUEST = { layer = F.Cu, width = 0.25, from = [22.28, 14.15], to = [26.18, 14.15] }
+    track BR_REQUEST = { layer = F.Cu, width = 0.25, from = [26.18, 14.15], to = [29.53, 17.5] }
+    track BR_REQUEST = { layer = F.Cu, width = 0.25, from = [29.53, 17.5], to = [30.05, 18] }
+    track BR_R = { layer = F.Cu, width = 0.25, from = [20.24, 6], to = [21.04, 6.35] }
+    track BR_R = { layer = F.Cu, width = 0.25, from = [21.04, 6.35], to = [22.29, 7.6] }
+    track BR_R = { layer = F.Cu, width = 0.25, from = [22.29, 7.6], to = [23.14, 7.6] }
+    track BR_R = { layer = B.Cu, width = 0.25, from = [23.14, 7.6], to = [24.14, 8.6] }
+    track BR_R = { layer = F.Cu, width = 0.25, from = [24.14, 8.6], to = [35.19, 8.6] }
+    track BR_R = { layer = F.Cu, width = 0.25, from = [35.19, 8.6], to = [37.24, 10.65] }
+    track BR_R = { layer = B.Cu, width = 0.25, from = [37.24, 10.65], to = [40.09, 10.65] }
+    track BR_R = { layer = B.Cu, width = 0.25, from = [40.09, 10.65], to = [40.44, 10.3] }
+    track BR_R = { layer = F.Cu, width = 0.25, from = [40.44, 10.3], to = [44.74, 10.3] }
+    track BR_R = { layer = F.Cu, width = 0.25, from = [44.74, 10.3], to = [45.54, 9.5] }
+    track BR_R = { layer = F.Cu, width = 0.25, from = [45.54, 9.5], to = [46.05, 9] }
+    track BR_REQUEST = { layer = F.Cu, width = 0.25, from = [28, 22.95], to = [28.5, 23.25] }
+    track BR_REQUEST = { layer = F.Cu, width = 0.25, from = [28.5, 23.25], to = [29.8, 24.55] }
+    track BR_REQUEST = { layer = B.Cu, width = 0.25, from = [29.8, 24.55], to = [32.6, 27.35] }
+    track BR_REQUEST = { layer = F.Cu, width = 0.25, from = [32.6, 27.35], to = [48.3, 27.35] }
+    track BR_REQUEST = { layer = F.Cu, width = 0.25, from = [48.3, 27.35], to = [51.85, 30.9] }
+    track BR_REQUEST = { layer = B.Cu, width = 0.25, from = [51.85, 30.9], to = [53.4, 30.9] }
+    track BR_REQUEST = { layer = B.Cu, width = 0.25, from = [53.4, 30.9], to = [54.19, 31.08] }
+    track BR_PULL = { layer = B.Cu, width = 0.25, from = [12.62, 6], to = [12.97, 6.8] }
+    track BR_PULL = { layer = B.Cu, width = 0.25, from = [12.97, 6.8], to = [12.97, 8.8] }
+    track BR_PULL = { layer = B.Cu, width = 0.25, from = [12.97, 8.8], to = [23.37, 19.2] }
+    track BR_PULL = { layer = B.Cu, width = 0.25, from = [23.37, 19.2], to = [24.67, 19.2] }
+    track BR_PULL = { layer = B.Cu, width = 0.25, from = [24.67, 19.2], to = [29.27, 23.8] }
+    track BR_PULL = { layer = B.Cu, width = 0.25, from = [29.27, 23.8], to = [30.12, 23.8] }
+    track BR_PULL = { layer = B.Cu, width = 0.25, from = [30.12, 23.8], to = [34.37, 28.05] }
+    track BR_PULL = { layer = F.Cu, width = 0.25, from = [34.37, 28.05], to = [35.07, 28.05] }
+    track BR_PULL = { layer = F.Cu, width = 0.25, from = [35.07, 28.05], to = [39.57, 32.55] }
+    track BR_PULL = { layer = F.Cu, width = 0.25, from = [39.57, 32.55], to = [40.05, 33] }
+    track BR_ARMED = { layer = B.Cu, width = 0.25, from = [16.19, 20.46], to = [16.99, 20.66] }
+    track BR_ARMED = { layer = B.Cu, width = 0.25, from = [16.99, 20.66], to = [20.59, 24.26] }
+    track BR_ARMED = { layer = B.Cu, width = 0.25, from = [20.59, 24.26], to = [25.59, 24.26] }
+    track BR_ARMED = { layer = B.Cu, width = 0.25, from = [25.59, 24.26], to = [30.14, 28.81] }
+    track BR_ARMED = { layer = B.Cu, width = 0.25, from = [30.14, 28.81], to = [36.84, 28.81] }
+    track BR_ARMED = { layer = F.Cu, width = 0.25, from = [36.84, 28.81], to = [47.44, 28.81] }
+    track BR_ARMED = { layer = F.Cu, width = 0.25, from = [47.44, 28.81], to = [51.84, 33.21] }
+    track BR_ARMED = { layer = B.Cu, width = 0.25, from = [51.84, 33.21], to = [53.39, 33.21] }
+    track BR_ARMED = { layer = B.Cu, width = 0.25, from = [53.39, 33.21], to = [54.19, 33.62] }
+    via GND = { at = [35.65, 45.2], size = 0.7, drill = 0.3 }
+    via GND = { at = [34.65, 44.2], size = 0.7, drill = 0.3 }
+    via BR_SUP24 = { at = [31.25, 58], size = 0.7, drill = 0.3 }
+    via BR_REQUEST = { at = [28.5, 21.95], size = 0.7, drill = 0.3 }
+    via BR_REQUEST = { at = [28.5, 20.05], size = 0.7, drill = 0.3 }
+    via GND = { at = [10.45, 39.6], size = 0.7, drill = 0.3 }
+    via GND = { at = [10.45, 38.2], size = 0.7, drill = 0.3 }
+    via GND = { at = [50.95, 45.8], size = 0.7, drill = 0.3 }
+    via GND = { at = [48.15, 43], size = 0.7, drill = 0.3 }
+    via GND = { at = [37.3, 53.45], size = 0.7, drill = 0.3 }
+    via GND = { at = [38.7, 53.45], size = 0.7, drill = 0.3 }
+    via BR_PERMIT = { at = [68.25, 36.4], size = 0.7, drill = 0.3 }
+    via BR_THR = { at = [49.35, 41.3], size = 0.7, drill = 0.3 }
+    via BR_THR = { at = [47.95, 41.85], size = 0.7, drill = 0.3 }
+    via BR_REF = { at = [30.55, 42.4], size = 0.7, drill = 0.3 }
+    via BR_REF = { at = [35.15, 42], size = 0.7, drill = 0.3 }
+    via BR_CLK = { at = [10.44, 23.24], size = 0.7, drill = 0.3 }
+    via GND = { at = [49.2, 53.3], size = 0.7, drill = 0.3 }
+    via GND = { at = [47.8, 53.3], size = 0.7, drill = 0.3 }
+    via BR_V3V3 = { at = [35.1, 54.65], size = 0.7, drill = 0.3 }
+    via BR_V3V3 = { at = [38.7, 54.65], size = 0.7, drill = 0.3 }
+    via BR_CLR_N = { at = [10.55, 37.1], size = 0.7, drill = 0.3 }
+    via BR_CLR_N = { at = [12.7, 41.9], size = 0.7, drill = 0.3 }
+    via BR_CLR_N = { at = [10.75, 34.1], size = 0.7, drill = 0.3 }
+    via BR_V3V3 = { at = [15.45, 43.8], size = 0.7, drill = 0.3 }
+    via BR_V3V3 = { at = [15.45, 42.4], size = 0.7, drill = 0.3 }
+    via BR_CLR_N = { at = [12.75, 49.9], size = 0.7, drill = 0.3 }
+    via BR_V3V3 = { at = [27.55, 30.9], size = 0.7, drill = 0.3 }
+    via BR_V3V3 = { at = [28.55, 29.9], size = 0.7, drill = 0.3 }
+    via BR_V3V3 = { at = [6.6, 27.2], size = 0.7, drill = 0.3 }
+    via GND = { at = [9.85, 26.15], size = 0.7, drill = 0.3 }
+    via GND = { at = [8.85, 25.15], size = 0.7, drill = 0.3 }
+    via BR_CS = { at = [41.75, 52.65], size = 0.7, drill = 0.3 }
+    via BR_CS = { at = [39.75, 55.55], size = 0.7, drill = 0.3 }
+    via GND = { at = [40.3, 51.15], size = 0.7, drill = 0.3 }
+    via GND = { at = [40.3, 53], size = 0.7, drill = 0.3 }
+    via BR_CS = { at = [46.65, 42.1], size = 0.7, drill = 0.3 }
+    via BR_CS = { at = [50.25, 41.6], size = 0.7, drill = 0.3 }
+    via BR_CLR_N = { at = [22.5, 36.85], size = 0.7, drill = 0.3 }
+    via BR_CLR_N = { at = [21.5, 35.85], size = 0.7, drill = 0.3 }
+    via BR_V3V3 = { at = [18.75, 40.1], size = 0.7, drill = 0.3 }
+    via BR_V3V3 = { at = [24.6, 36], size = 0.7, drill = 0.3 }
+    via BR_V3V3 = { at = [20.45, 10.7], size = 0.7, drill = 0.3 }
+    via BR_V3V3 = { at = [21.45, 11.7], size = 0.7, drill = 0.3 }
+    via BR_AUX12 = { at = [88.15, 40.9], size = 0.7, drill = 0.3 }
+    via BR_AUX12 = { at = [91.15, 40.9], size = 0.7, drill = 0.3 }
+    via BR_V3V3 = { at = [51.25, 48.35], size = 0.7, drill = 0.3 }
+    via BR_V3V3 = { at = [52.65, 49.75], size = 0.7, drill = 0.3 }
+    via BR_V3V3 = { at = [49.2, 54.6], size = 0.7, drill = 0.3 }
+    via BR_V3V3 = { at = [44.2, 54.6], size = 0.7, drill = 0.3 }
+    via BR_V3V3 = { at = [27.55, 34.6], size = 0.7, drill = 0.3 }
+    via BR_V3V3 = { at = [36.2, 42.9], size = 0.7, drill = 0.3 }
+    via BR_NREQ = { at = [25.35, 26.7], size = 0.7, drill = 0.3 }
+    via BR_NREQ = { at = [22.7, 27.2], size = 0.7, drill = 0.3 }
+    via GND = { at = [37.94, 9.9], size = 0.7, drill = 0.3 }
+    via BR_V3V3 = { at = [61.61, 35.57], size = 0.7, drill = 0.3 }
+    via BR_ARMED = { at = [20.73, 13.5], size = 0.7, drill = 0.3 }
+    via BR_CHOP = { at = [52.55, 41.6], size = 0.7, drill = 0.3 }
+    via BR_CHOP = { at = [52.55, 40.2], size = 0.7, drill = 0.3 }
+    via BR_GATE_DR = { at = [63.85, 53.3], size = 0.7, drill = 0.3 }
+    via BR_GATE_DR = { at = [69.75, 53.3], size = 0.7, drill = 0.3 }
+    via BR_SUP24 = { at = [11.61, 60.1], size = 0.7, drill = 0.3 }
+    via BR_SUP24 = { at = [10.21, 60.1], size = 0.7, drill = 0.3 }
+    via BR_RUN = { at = [63.05, 35.55], size = 0.7, drill = 0.3 }
+    via BR_RUN = { at = [62.4, 32.35], size = 0.7, drill = 0.3 }
+    via BR_REQUEST = { at = [18.63, 12.5], size = 0.7, drill = 0.3 }
+    via BR_REQUEST = { at = [22.18, 14.25], size = 0.7, drill = 0.3 }
+    via BR_R = { at = [23.14, 7.6], size = 0.7, drill = 0.3 }
+    via BR_R = { at = [24.14, 8.6], size = 0.7, drill = 0.3 }
+    via BR_R = { at = [37.24, 10.65], size = 0.7, drill = 0.3 }
+    via BR_R = { at = [40.44, 10.3], size = 0.7, drill = 0.3 }
+    via BR_REQUEST = { at = [29.8, 24.55], size = 0.7, drill = 0.3 }
+    via BR_REQUEST = { at = [32.6, 27.35], size = 0.7, drill = 0.3 }
+    via BR_REQUEST = { at = [51.85, 30.9], size = 0.7, drill = 0.3 }
+    via BR_PULL = { at = [34.37, 28.05], size = 0.7, drill = 0.3 }
+    via BR_ARMED = { at = [36.84, 28.81], size = 0.7, drill = 0.3 }
+    via BR_ARMED = { at = [51.84, 33.21], size = 0.7, drill = 0.3 }
+    track BR_AUX12 = { layer = F.Cu, width = 0.25, from = [6.05, 44], to = [4.85, 44] }
+    via BR_AUX12 = { at = [4.85, 44], size = 0.70, drill = 0.30 }
+    track BR_AUX12 = { layer = In2.Cu, width = 0.28, from = [4.85, 44], to = [2.5, 46.35] }
+    track BR_AUX12 = { layer = In2.Cu, width = 0.28, from = [2.5, 46.35], to = [2.5, 70] }
+    track BR_AUX12 = { layer = In2.Cu, width = 0.28, from = [2.5, 70], to = [5, 72.5] }
+    track BR_AUX12 = { layer = In2.Cu, width = 0.28, from = [5, 72.5], to = [104, 72.5] }
+    track BR_AUX12 = { layer = In2.Cu, width = 0.28, from = [104, 72.5], to = [106, 70.5] }
+    track BR_AUX12 = { layer = In2.Cu, width = 0.28, from = [106, 70.5], to = [106, 49] }
+    track BR_AUX12 = { layer = In2.Cu, width = 0.28, from = [106, 49], to = [98, 41] }
+    text "BRAKE COIL REV A" = { layer = F.SilkS, at = [40, 73], size = 0.75, thickness = 0.15 }
+    text "J1 24V" = { layer = F.SilkS, at = [3, 57.5], size = 0.75, thickness = 0.15 }
+    text "J4 CUT24" = { layer = F.SilkS, at = [19, 57.5], size = 0.75, thickness = 0.15 }
+    text "J2 COIL" = { layer = F.SilkS, at = [52, 69.5], size = 0.75, thickness = 0.15 }
+    text "J3 DUMP" = { layer = F.SilkS, at = [95, 72], size = 0.75, thickness = 0.15 }
+    text "J8 12V" = { layer = F.SilkS, at = [99, 43.8], size = 0.75, thickness = 0.15 }
+    text "J5 ARM" = { layer = F.SilkS, at = [3, 31], size = 0.75, thickness = 0.15 }
+    text "J9 STOP" = { layer = F.SilkS, at = [2, 37], size = 0.75, thickness = 0.15 }
+    text "J6 MCU" = { layer = F.SilkS, at = [5, 2.7], size = 0.75, thickness = 0.15 }
+    text "J7 PROOF" = { layer = F.SilkS, at = [37, 3], size = 0.75, thickness = 0.15 }
+    text "Q1" = { layer = F.SilkS, at = [67, 63.2], size = 0.75, thickness = 0.15 }
+    text "Q2" = { layer = F.SilkS, at = [83, 60], size = 0.75, thickness = 0.15 }
+    text "U6 1" = { layer = F.SilkS, at = [14.8, 33.7], size = 0.75, thickness = 0.15 }
+    text "U7 1" = { layer = F.SilkS, at = [52.5, 36.1], size = 0.75, thickness = 0.15 }
+    text "U9 1" = { layer = F.SilkS, at = [71.5, 47.5], size = 0.75, thickness = 0.15 }
+    track BR_ADC = { layer = F.Cu, width = 0.25, from = [46.95, 49], to = [47.85, 49.95] }
+    track BR_ADC = { layer = In1.Cu, width = 0.25, from = [15.16, 6], to = [15.91, 6.25] }
+    track BR_ADC = { layer = In1.Cu, width = 0.25, from = [15.91, 6.25], to = [18.41, 8.75] }
+    track BR_ADC = { layer = In1.Cu, width = 0.25, from = [18.41, 8.75], to = [19.91, 8.75] }
+    track BR_ADC = { layer = In1.Cu, width = 0.25, from = [19.91, 8.75], to = [45.66, 34.5] }
+    track BR_ADC = { layer = In1.Cu, width = 0.25, from = [45.66, 34.5], to = [45.66, 47.75] }
+    track BR_ADC = { layer = In1.Cu, width = 0.25, from = [45.66, 47.75], to = [47.66, 49.75] }
+    track BR_ADC = { layer = In1.Cu, width = 0.25, from = [47.66, 49.75], to = [47.85, 49.95] }
+    via BR_ADC = { at = [47.85, 49.95], size = 0.7, drill = 0.3 }
+    sync {
+        version = 1
+        compare = {
+            ignore = [],
+            ignored_parameters = [],
+            remove_unlinked_footprints = true,
+            relink_by_designator = true,
+            rooms_per_channel = true,
+            classes_per_channel = true
+        }
+        footprint BR_C1 = "/BR_C1"
+        footprint BR_C10 = "/BR_C10"
+        footprint BR_C11 = "/BR_C11"
+        footprint BR_C12 = "/BR_C12"
+        footprint BR_C13 = "/BR_C13"
+        footprint BR_C14 = "/BR_C14"
+        footprint BR_C15 = "/BR_C15"
+        footprint BR_C2 = "/BR_C2"
+        footprint BR_C3 = "/BR_C3"
+        footprint BR_C4 = "/BR_C4"
+        footprint BR_C5 = "/BR_C5"
+        footprint BR_C6 = "/BR_C6"
+        footprint BR_C7 = "/BR_C7"
+        footprint BR_C8 = "/BR_C8"
+        footprint BR_C9 = "/BR_C9"
+        footprint BR_D1 = "/BR_D1"
+        footprint BR_J1 = "/BR_J1"
+        footprint BR_J2 = "/BR_J2"
+        footprint BR_J3 = "/BR_J3"
+        footprint BR_J4 = "/BR_J4"
+        footprint BR_J5 = "/BR_J5"
+        footprint BR_J6 = "/BR_J6"
+        footprint BR_J7 = "/BR_J7"
+        footprint BR_J8 = "/BR_J8"
+        footprint BR_J9 = "/BR_J9"
+        footprint BR_Q1 = "/BR_Q1"
+        footprint BR_Q2 = "/BR_Q2"
+        footprint BR_Q3 = "/BR_Q3"
+        footprint BR_R1 = "/BR_R1"
+        footprint BR_R10 = "/BR_R10"
+        footprint BR_R11 = "/BR_R11"
+        footprint BR_R12 = "/BR_R12"
+        footprint BR_R13 = "/BR_R13"
+        footprint BR_R14 = "/BR_R14"
+        footprint BR_R15 = "/BR_R15"
+        footprint BR_R16 = "/BR_R16"
+        footprint BR_R17 = "/BR_R17"
+        footprint BR_R18 = "/BR_R18"
+        footprint BR_R19 = "/BR_R19"
+        footprint BR_R2 = "/BR_R2"
+        footprint BR_R20 = "/BR_R20"
+        footprint BR_R21 = "/BR_R21"
+        footprint BR_R22 = "/BR_R22"
+        footprint BR_R23 = "/BR_R23"
+        footprint BR_R24 = "/BR_R24"
+        footprint BR_R25 = "/BR_R25"
+        footprint BR_R26 = "/BR_R26"
+        footprint BR_R27 = "/BR_R27"
+        footprint BR_R3 = "/BR_R3"
+        footprint BR_R4 = "/BR_R4"
+        footprint BR_R5 = "/BR_R5"
+        footprint BR_R6 = "/BR_R6"
+        footprint BR_R7 = "/BR_R7"
+        footprint BR_R8 = "/BR_R8"
+        footprint BR_R9 = "/BR_R9"
+        footprint BR_RS1 = "/BR_RS1"
+        footprint BR_U1 = "/BR_U1"
+        footprint BR_U10 = "/BR_U10"
+        footprint BR_U11 = "/BR_U11"
+        footprint BR_U2 = "/BR_U2"
+        footprint BR_U3 = "/BR_U3"
+        footprint BR_U4 = "/BR_U4"
+        footprint BR_U5 = "/BR_U5"
+        footprint BR_U6 = "/BR_U6"
+        footprint BR_U7 = "/BR_U7"
+        footprint BR_U8 = "/BR_U8"
+        footprint BR_U9 = "/BR_U9"
+        component "/BR_C1" = { designator = BR_C1, package = BR0805, pads = { "1" = BR_V3V3, "2" = GND } }
+        component "/BR_C10" = { designator = BR_C10, package = BR0805, pads = { "1" = BR_V3V3, "2" = GND } }
+        component "/BR_C11" = { designator = BR_C11, package = BR0805, pads = { "1" = BR_ARM_BTN, "2" = GND } }
+        component "/BR_C12" = { designator = BR_C12, package = C1210, pads = { "1" = BR_AUX12, "2" = GND } }
+        component "/BR_C13" = { designator = BR_C13, package = BR0805, pads = { "1" = BR_ADC, "2" = GND } }
+        component "/BR_C14" = { designator = BR_C14, package = BR0805, pads = { "1" = BR_V3V3, "2" = GND } }
+        component "/BR_C15" = { designator = BR_C15, package = BR0805, pads = { "1" = BR_SUP24, "2" = GND } }
+        component "/BR_C2" = { designator = BR_C2, package = BR0805, pads = { "1" = BR_V3V3, "2" = GND } }
+        component "/BR_C3" = { designator = BR_C3, package = BR0805, pads = { "1" = BR_V3V3, "2" = GND } }
+        component "/BR_C4" = { designator = BR_C4, package = BR0805, pads = { "1" = BR_V3V3, "2" = GND } }
+        component "/BR_C5" = { designator = BR_C5, package = BR0805, pads = { "1" = BR_V3V3, "2" = GND } }
+        component "/BR_C6" = { designator = BR_C6, package = BR0805, pads = { "1" = BR_V3V3, "2" = GND } }
+        component "/BR_C7" = { designator = BR_C7, package = BR0805, pads = { "1" = BR_V3V3, "2" = GND } }
+        component "/BR_C8" = { designator = BR_C8, package = BR0805, pads = { "1" = BR_V3V3, "2" = GND } }
+        component "/BR_C9" = { designator = BR_C9, package = BR0805, pads = { "1" = BR_AUX12, "2" = GND } }
+        component "/BR_D1" = { designator = BR_D1, package = DO201, pads = { "1" = BR_DUMP, "2" = BR_SW } }
+        component "/BR_J1" = { designator = BR_J1, package = KK2, pads = { "1" = BR_FUSED24, "2" = GND } }
+        component "/BR_J2" = { designator = BR_J2, package = KK2, pads = { "1" = BR_COIL_P, "2" = BR_SW } }
+        component "/BR_J3" = { designator = BR_J3, package = KK2, pads = { "1" = BR_DUMP, "2" = BR_SUP24 } }
+        component "/BR_J4" = { designator = BR_J4, package = KK2, pads = { "1" = BR_FUSED24, "2" = BR_SUP24 } }
+        component "/BR_J5" = { designator = BR_J5, package = H2, pads = { "1" = BR_V3V3, "2" = BR_ARM_BTN } }
+        component "/BR_J6" = {
+            designator = BR_J6,
+            package = H9,
+            pads = {
+                "1" = BR_V3V3,
+                "2" = GND,
+                "3" = BR_REQUEST,
+                "4" = BR_PULL,
+                "5" = BR_ADC,
+                "6" = BR_E,
+                "7" = BR_R,
+                "8" = BR_ARMED,
+                "9" = GND
+            }
+        }
+        component "/BR_J7" = {
+            designator = BR_J7,
+            package = H3,
+            pads = { "1" = BR_ESW, "2" = GND, "3" = BR_RSW }
+        }
+        component "/BR_J8" = { designator = BR_J8, package = H2, pads = { "1" = BR_AUX12, "2" = GND } }
+        component "/BR_J9" = { designator = BR_J9, package = H2, pads = { "1" = BR_STOP_SRC, "2" = BR_CLR_N } }
+        component "/BR_Q1" = {
+            designator = BR_Q1,
+            package = TO220,
+            pads = { "1" = BR_Q1_GATE, "2" = BR_SW, "3" = GND }
+        }
+        component "/BR_Q2" = {
+            designator = BR_Q2,
+            package = TO220,
+            pads = { "1" = BR_Q2_GATE, "2" = BR_DUMP, "3" = BR_SUP24 }
+        }
+        component "/BR_Q3" = {
+            designator = BR_Q3,
+            package = SOT3,
+            pads = { "1" = BR_REQUEST, "2" = GND, "3" = BR_NREQ }
+        }
+        component "/BR_R1" = { designator = BR_R1, package = BR0805, pads = { "1" = BR_REF, "2" = BR_THR } }
+        component "/BR_R10" = { designator = BR_R10, package = BR0805, pads = { "1" = BR_CLR_N, "2" = GND } }
+        component "/BR_R11" = { designator = BR_R11, package = BR0805, pads = { "1" = BR_REQUEST, "2" = GND } }
+        component "/BR_R12" = { designator = BR_R12, package = BR0805, pads = { "1" = BR_PULL, "2" = GND } }
+        component "/BR_R13" = { designator = BR_R13, package = BR0805, pads = { "1" = BR_NREQ, "2" = BR_V3V3 } }
+        component "/BR_R14" = { designator = BR_R14, package = BR0805, pads = { "1" = BR_ARM_BTN, "2" = GND } }
+        component "/BR_R15" = { designator = BR_R15, package = BR0805, pads = { "1" = BR_RUN, "2" = GND } }
+        component "/BR_R16" = { designator = BR_R16, package = BR0805, pads = { "1" = BR_PERMIT, "2" = GND } }
+        component "/BR_R17" = {
+            designator = BR_R17,
+            package = BR0805,
+            pads = { "1" = BR_GATE_DR, "2" = BR_Q1_GATE }
+        }
+        component "/BR_R18" = { designator = BR_R18, package = BR0805, pads = { "1" = BR_Q1_GATE, "2" = GND } }
+        component "/BR_R19" = { designator = BR_R19, package = BR0805, pads = { "1" = BR_PVDR, "2" = BR_PVLED } }
+        component "/BR_R2" = { designator = BR_R2, package = BR0805, pads = { "1" = BR_PULL, "2" = BR_THR } }
+        component "/BR_R20" = { designator = BR_R20, package = BR0805, pads = { "1" = BR_CS, "2" = BR_ADC } }
+        component "/BR_R21" = { designator = BR_R21, package = BR0805, pads = { "1" = BR_V3V3, "2" = BR_E } }
+        component "/BR_R22" = { designator = BR_R22, package = BR0805, pads = { "1" = BR_V3V3, "2" = BR_R } }
+        component "/BR_R23" = { designator = BR_R23, package = BR0805, pads = { "1" = BR_E, "2" = BR_ESW } }
+        component "/BR_R24" = { designator = BR_R24, package = BR0805, pads = { "1" = BR_R, "2" = BR_RSW } }
+        component "/BR_R25" = {
+            designator = BR_R25,
+            package = BR0805,
+            pads = { "1" = BR_Q2_GATE, "2" = BR_SUP24 }
+        }
+        component "/BR_R26" = { designator = BR_R26, package = BR0805, pads = { "1" = BR_REF, "2" = BR_TRIP } }
+        component "/BR_R27" = { designator = BR_R27, package = BR0805, pads = { "1" = BR_TRIP, "2" = GND } }
+        component "/BR_R3" = { designator = BR_R3, package = BR0805, pads = { "1" = BR_THR, "2" = GND } }
+        component "/BR_R4" = { designator = BR_R4, package = BR0805, pads = { "1" = BR_CHOP, "2" = BR_THR } }
+        component "/BR_R5" = { designator = BR_R5, package = BR0805, pads = { "1" = BR_SUP24, "2" = BR_UV24 } }
+        component "/BR_R6" = { designator = BR_R6, package = BR0805, pads = { "1" = BR_UV24, "2" = GND } }
+        component "/BR_R7" = { designator = BR_R7, package = BR0805, pads = { "1" = BR_AUX12, "2" = BR_UV12 } }
+        component "/BR_R8" = { designator = BR_R8, package = BR0805, pads = { "1" = BR_UV12, "2" = GND } }
+        component "/BR_R9" = {
+            designator = BR_R9,
+            package = BR0805,
+            pads = { "1" = BR_V3V3, "2" = BR_STOP_SRC }
+        }
+        component "/BR_RS1" = { designator = BR_RS1, package = R2512, pads = { "1" = BR_SUP24, "2" = BR_COIL_P } }
+        component "/BR_U1" = {
+            designator = BR_U1,
+            package = SO8,
+            pads = {
+                "1" = BR_COIL_P,
+                "2" = GND,
+                "3" = GND,
+                "5" = BR_CS,
+                "6" = BR_V3V3,
+                "7" = GND,
+                "8" = BR_SUP24
+            }
+        }
+        component "/BR_U10" = {
+            designator = BR_U10,
+            package = VOM4,
+            pads = { "1" = BR_PVLED, "2" = GND, "3" = BR_SUP24, "4" = BR_Q2_GATE }
+        }
+        component "/BR_U11" = {
+            designator = BR_U11,
+            package = SOT5,
+            pads = { "2" = BR_ARM_BTN, "3" = GND, "4" = BR_CLK, "5" = BR_V3V3 }
+        }
+        component "/BR_U2" = {
+            designator = BR_U2,
+            package = SOT6,
+            pads = {
+                "1" = BR_CLR_N,
+                "2" = GND,
+                "3" = BR_TRIP,
+                "4" = BR_CS,
+                "5" = BR_REF,
+                "6" = BR_V3V3
+            }
+        }
+        component "/BR_U3" = {
+            designator = BR_U3,
+            package = SOT6,
+            pads = {
+                "1" = BR_CLR_N,
+                "2" = GND,
+                "3" = BR_UV24,
+                "4" = BR_REF24,
+                "5" = BR_REF24,
+                "6" = BR_V3V3
+            }
+        }
+        component "/BR_U4" = {
+            designator = BR_U4,
+            package = SOT6,
+            pads = {
+                "1" = BR_CLR_N,
+                "2" = GND,
+                "3" = BR_UV12,
+                "4" = BR_REF12,
+                "5" = BR_REF12,
+                "6" = BR_V3V3
+            }
+        }
+        component "/BR_U5" = {
+            designator = BR_U5,
+            package = SOT3,
+            pads = { "1" = BR_CLR_N, "2" = GND, "3" = BR_V3V3 }
+        }
+        component "/BR_U6" = {
+            designator = BR_U6,
+            package = DIP14,
+            pads = {
+                "1" = BR_CLR_N,
+                "10" = BR_V3V3,
+                "11" = GND,
+                "12" = GND,
+                "13" = BR_V3V3,
+                "14" = BR_V3V3,
+                "2" = BR_NREQ,
+                "3" = BR_CLK,
+                "4" = BR_V3V3,
+                "5" = BR_ARMED,
+                "7" = GND
+            }
+        }
+        component "/BR_U7" = {
+            designator = BR_U7,
+            package = DIP14,
+            pads = {
+                "1" = BR_ARMED,
+                "10" = GND,
+                "12" = GND,
+                "13" = GND,
+                "14" = BR_V3V3,
+                "2" = BR_REQUEST,
+                "3" = BR_PERMIT,
+                "4" = BR_PERMIT,
+                "5" = BR_CHOP,
+                "6" = BR_RUN,
+                "7" = GND,
+                "9" = GND
+            }
+        }
+        component "/BR_U8" = {
+            designator = BR_U8,
+            package = SOT5,
+            pads = { "1" = BR_CHOP, "2" = GND, "3" = BR_THR, "4" = BR_CS, "5" = BR_V3V3 }
+        }
+        component "/BR_U9" = {
+            designator = BR_U9,
+            package = DIP8,
+            pads = {
+                "2" = BR_RUN,
+                "3" = GND,
+                "4" = BR_PERMIT,
+                "5" = BR_PVDR,
+                "6" = BR_AUX12,
+                "7" = BR_GATE_DR
+            }
+        }
+    }
+}

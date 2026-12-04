@@ -1,0 +1,11 @@
+Trial face E=2 MPa, apparent two-face incremental K 0.208 MN/m per guided station; lower/upper 0.104/0.104 MN/m.
+Trial face E=5 MPa, apparent two-face incremental K 0.495 MN/m per guided station; lower/upper 0.249/0.246 MN/m.
+Trial face E=10 MPa, apparent two-face incremental K 0.918 MN/m per guided station; lower/upper 0.464/0.453 MN/m.
+Trial face E=15 MPa, apparent two-face incremental K 1.283 MN/m per guided station; lower/upper 0.652/0.631 MN/m.
+Trial face E=30 MPa, apparent two-face incremental K 2.131 MN/m per guided station; lower/upper 1.095/1.037 MN/m.
+PCB annular bearing area 5.37 mm2, tube transverse section 9.42 mm2, 0.20 mm to metal shoe, 0.45 mm to copper keepout, 0.15 mm /side post running clearance.
+Per-face preload 12 N: nominal pressure 2.23 MPa, assumed 15 MPa face secant compression 14.9%.
+Per-face preload 20 N: nominal pressure 3.72 MPa, assumed 15 MPa face secant compression 24.8%.
+Per-face preload 30 N: nominal pressure 5.58 MPa, assumed 15 MPa face secant compression 37.2%.
+Per-face preload 40 N: nominal pressure 7.45 MPa, assumed 15 MPa face secant compression 49.6%.
+Per-face preload 60 N: nominal pressure 11.17 MPa, assumed 15 MPa face secant compression 74.5%.

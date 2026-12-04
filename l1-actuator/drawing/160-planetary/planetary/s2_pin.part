@@ -1,0 +1,9 @@
+runmat 0.7
+std 1
+part s2_pin {
+    sketch profile on origin.xy {
+        outer = circle(center = [0.0000000 mm, 0.0000000 mm], radius = 6.0000000 mm)
+    }
+    feature body = extrude(profile = sketch.profile, distance = 30.0000000 mm, mode = new)
+    output s2_pin = { body = feature.body.body, material = "material.steel", color = "#66778B" }
+}

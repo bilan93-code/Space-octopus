@@ -1,0 +1,12 @@
+runmat 0.7
+std 1
+part header_2x15 {
+    sketch plan on origin.xy {
+        outline_1 = line(start = [-19.05000 mm, -2.54000 mm], end = [19.05000 mm, -2.54000 mm])
+        outline_2 = line(start = [19.05000 mm, -2.54000 mm], end = [19.05000 mm, 2.54000 mm])
+        outline_3 = line(start = [19.05000 mm, 2.54000 mm], end = [-19.05000 mm, 2.54000 mm])
+        outline_4 = line(start = [-19.05000 mm, 2.54000 mm], end = [-19.05000 mm, -2.54000 mm])
+    }
+    feature body = extrude(profile = sketch.plan, distance = 2.500000 mm, mode = new)
+    output header_2x15 = { body = feature.body.body, color = "#225375" }
+}

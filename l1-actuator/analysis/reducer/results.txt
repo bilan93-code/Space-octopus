@@ -1,0 +1,9 @@
+220 Nm, 0 to 1 rpm. Current uses 0.75 static transfer; moving 0.75 efficiency.
+Gear   shaft    Hold    leg pk   Cu @100C   J rotor   2x brake min   min static  Input W  Hold motor C
+  80   3.667  16.167   22.864     46.345     2.272        7.333    1.0104   117.40        143.22
+ 100   2.933  12.934   18.291     29.661     3.550        5.867    0.8083    90.30        103.86
+ 120   2.444  10.778   15.242     20.598     5.112        4.889    0.6736    76.55         85.53
+ 160   1.833   8.083   11.432     11.586     9.088        3.667    0.5052    63.26         69.01
+160:1 break-even moving efficiency 0.6286 vs 120:1 at 0.75 for the same input power.
+160:1 break-even static transfer 0.5625 vs 120:1 at 0.75 for the same hold current.
+Output kinetic energy with 110 kg m^2 nonmotor inertia at 1 rpm: 0.6312 J (120), 0.6530 J (160).

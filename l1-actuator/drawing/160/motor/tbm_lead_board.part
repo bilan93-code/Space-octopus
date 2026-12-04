@@ -1,0 +1,10 @@
+runmat 0.7
+std 1
+part tbm_lead_board {
+    sketch ring on origin.xy {
+        outer = circle(center = [0 mm, 0 mm], radius = 56.8850 mm)
+        bore = circle(center = [0 mm, 0 mm], radius = 38.0000 mm)
+    }
+    feature body = extrude(profile = sketch.ring, distance = 1.6000 mm, mode = new)
+    output tbm_lead_board = { body = feature.body.body }
+}

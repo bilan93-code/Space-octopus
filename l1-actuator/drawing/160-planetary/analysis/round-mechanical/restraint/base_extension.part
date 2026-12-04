@@ -1,0 +1,10 @@
+runmat 0.7
+std 1
+part base_extension {
+    sketch plan on origin.xy {
+        outer = circle(center = [0.00000 mm, 0.00000 mm], radius = 9.40000 mm)
+        inner = circle(center = [0.00000 mm, 0.00000 mm], radius = 8.56000 mm)
+    }
+    feature body = extrude(profile = sketch.plan, distance = 6.900000 mm, mode = new)
+    output base_extension = { body = feature.body.body, material = "material.PEEK" }
+}

@@ -1,0 +1,12 @@
+runmat 0.7
+std 1
+part nucleo_board {
+    sketch profile on origin.xy {
+        e1 = line(start = [103.000000 mm, -89.000000 mm], end = [173.000000 mm, -89.000000 mm])
+        e2 = line(start = [173.000000 mm, -89.000000 mm], end = [173.000000 mm, -87.400000 mm])
+        e3 = line(start = [173.000000 mm, -87.400000 mm], end = [103.000000 mm, -87.400000 mm])
+        e4 = line(start = [103.000000 mm, -87.400000 mm], end = [103.000000 mm, -89.000000 mm])
+    }
+    feature body = extrude(profile = sketch.profile, distance = 82.500000 mm, mode = new)
+    output nucleo_board = { body = feature.body.body, label = "NUCLEO-G474RE bench module envelope", material = "material.fiberglass", color = "#277568" }
+}

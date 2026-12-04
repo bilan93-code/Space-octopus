@@ -1,0 +1,9 @@
+runmat 0.7
+std 1
+part s3_pin {
+    sketch profile on origin.xy {
+        outer = circle(center = [0.0000000 mm, 0.0000000 mm], radius = 8.0000000 mm)
+    }
+    feature body = extrude(profile = sketch.profile, distance = 42.0000000 mm, mode = new)
+    output s3_pin = { body = feature.body.body, material = "material.steel", color = "#66778B" }
+}

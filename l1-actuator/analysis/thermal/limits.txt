@@ -1,0 +1,27 @@
+Maximum allowable brake winding/housing R (K/W), all angle samples & 1rpm. Guarded cycling 0.655W = (8.25+11.39)J x 2/min; unscreened 0.726W = (9.07+12.71)J x 2/min.
+corner 1 Rplate 0.0001  Tcap 85.0  Rcoil_to_shell <= 5.551  limiting mode 2 angle 0
+corner 1 Rplate 0.0001  Tcap 82.0  Rcoil_to_shell <= 5.006  limiting mode 2 angle 0
+corner 1 Rplate 0.1000  Tcap 85.0  Rcoil_to_shell <= 4.465  limiting mode 2 angle 0
+corner 1 Rplate 0.1000  Tcap 82.0  Rcoil_to_shell <= 3.912  limiting mode 2 angle 0
+corner 1 Rplate 0.2000  Tcap 85.0  Rcoil_to_shell <= 3.358  limiting mode 2 angle 0
+corner 1 Rplate 0.2000  Tcap 82.0  Rcoil_to_shell <= 2.796  limiting mode 2 angle 0
+corner 2 Rplate 0.0001  Tcap 85.0  Rcoil_to_shell <= 5.240  limiting mode 2 angle 0
+corner 2 Rplate 0.0001  Tcap 82.0  Rcoil_to_shell <= 4.692  limiting mode 2 angle 0
+corner 2 Rplate 0.1000  Tcap 85.0  Rcoil_to_shell <= 3.850  limiting mode 2 angle 0
+corner 2 Rplate 0.1000  Tcap 82.0  Rcoil_to_shell <= 3.291  limiting mode 2 angle 0
+corner 2 Rplate 0.2000  Tcap 85.0  Rcoil_to_shell <= 2.428  limiting mode 2 angle 0
+corner 2 Rplate 0.2000  Tcap 82.0  Rcoil_to_shell <= 1.859  limiting mode 2 angle 0
+corner 3 Rplate 0.0001  Tcap 85.0  Rcoil_to_shell <= 4.236  limiting mode 2 angle 0
+corner 3 Rplate 0.0001  Tcap 82.0  Rcoil_to_shell <= 3.786  limiting mode 2 angle 0
+corner 3 Rplate 0.1000  Tcap 85.0  Rcoil_to_shell <= 3.071  limiting mode 2 angle 0
+corner 3 Rplate 0.1000  Tcap 82.0  Rcoil_to_shell <= 2.612  limiting mode 2 angle 0
+corner 3 Rplate 0.2000  Tcap 85.0  Rcoil_to_shell <= 1.880  limiting mode 2 angle 0
+corner 3 Rplate 0.2000  Tcap 82.0  Rcoil_to_shell <= 1.411  limiting mode 2 angle 0
+Candidate paths under external 45 C, two pulls/min incl slow tail. Limits: motor<=100, brake<85 (target 82), FET<=125, board<=95.
+case 1 plate/sink 0.20 coil/shell 7.00 coil/plate Inf transfer 0.75 SwFac 1.0: motor 91.00 brake 105.72 fet 62.19 board 67.77 C
+case 2 plate/sink 0.20 coil/shell 3.00 coil/plate Inf transfer 0.75 SwFac 1.0: motor 90.78 brake 83.08 fet 62.13 board 67.71 C
+case 3 plate/sink 0.20 coil/shell 7.00 coil/plate 10.00 transfer 0.75 SwFac 1.0: motor 89.56 brake 83.07 fet 62.11 board 67.69 C
+case 4 plate/sink 0.20 coil/shell 3.00 coil/plate Inf transfer 0.70 SwFac 2.0: motor 99.34 brake 88.06 fet 96.86 board 75.42 C
+case 5 plate/sink 0.20 coil/shell 7.00 coil/plate 10.00 transfer 0.70 SwFac 2.0: motor 98.03 brake 87.32 fet 96.84 board 75.40 C
+case 6 plate/sink 0.10 coil/shell 2.30 coil/plate Inf transfer 0.70 SwFac 2.0: motor 92.44 brake 76.79 fet 90.70 board 68.31 C
+case 7 plate/sink 0.10 coil/shell 2.30 coil/plate Inf transfer 0.70 SwFac 2.0: motor 93.11 brake 79.99 fet 90.83 board 68.44 C

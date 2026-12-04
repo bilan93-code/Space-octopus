@@ -1,0 +1,4 @@
+Long-loop 6-angle lower-frequency screen 10kHz, transfer 0.65: FET 123.617 PCB 102.213 cap 76.842 brake 75.809 C, rejected 62.631 W.
+Long-loop 6-angle lower-frequency screen 10kHz, transfer 0.75: FET 112.154 PCB 93.496 cap 71.607 brake 73.195 C, rejected 53.864 W.
+Long-loop 6-angle lower-frequency screen 12kHz, transfer 0.65: FET 135.389 PCB 108.202 cap 79.001 brake 75.324 C, rejected 65.330 W.
+Long-loop 6-angle lower-frequency screen 12kHz, transfer 0.75: FET 122.213 PCB 98.493 cap 73.376 brake 72.667 C, rejected 55.943 W.

@@ -1,0 +1,16 @@
+Schematic/BOM interlock bindings 14. Exhaustive static states 512. Q1 drive 1; Q2 drive 2. All five clear sources dominate a simultaneous arm edge.
+Brake UV 150.0k/10k: earliest-to-latest DC threshold 18.498..21.292 V.
+Brake UV 64.9k/10k: earliest-to-latest DC threshold 8.672..9.953 V.
+Nominal trip 1.82701 A; static 1.70357..1.95456 A. At intact Lmin 0.30 H and TOTAL 25us delay, upper 1.95666 A.
+If delay starts only after a specified comparator overdrive, remaining permissive overdrive at that corner 25.42 mV.
+Overdrive 5mV + 25us subsequent lag: conditional 1.96519 A peak.
+Overdrive 10mV + 25us subsequent lag: conditional 1.97371 A peak.
+Overdrive 20mV + 25us subsequent lag: conditional 1.99076 A peak.
+Disconnected, charged external C 1uF, 20uH/0.1ohm short: unconstrained first peak 5.54 A at 7.0 us, E_C 0.318 mJ.
+Disconnected, charged external C 10uF, 20uH/0.1ohm short: unconstrained first peak 16.88 A at 21.7 us, E_C 3.175 mJ.
+Disconnected, charged external C 100uF, 20uH/0.1ohm short: unconstrained first peak 47.82 A at 65.6 us, E_C 31.752 mJ.
+Disconnected, charged external C 1000uF, 20uH/0.1ohm short: unconstrained first peak 112.81 A at 182.8 us, E_C 317.520 mJ.
+CLR_N released >=2.996 V; each of four open-drain silicon sources alone must sink 3.289 mA at VOL=0.20 V under high feed. Short-circuit input <=3.500 mA.
+Thermostop opening, cable+input 0.1 nF: to conservative 30% VCC <=2.7 us after electrical contact separation.
+Thermostop opening, cable+input 1.0 nF: to conservative 30% VCC <=26.8 us after electrical contact separation.
+Thermostop opening, cable+input 10.0 nF: to conservative 30% VCC <=267.5 us after electrical contact separation.

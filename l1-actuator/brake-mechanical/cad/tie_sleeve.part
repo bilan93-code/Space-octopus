@@ -1,0 +1,10 @@
+runmat 0.7
+std 1
+part tie_sleeve {
+    sketch section on origin.xy {
+        outer = circle(center = [0.000000 mm, 0.000000 mm], radius = 4.000000 mm)
+        inner = circle(center = [0.000000 mm, 0.000000 mm], radius = 2.750000 mm)
+    }
+    feature body = extrude(profile = sketch.section, distance = 33.500000 mm, mode = new)
+    output tie_sleeve = { body = feature.body.body }
+}

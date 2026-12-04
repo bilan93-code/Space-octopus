@@ -1,0 +1,11 @@
+Profile signed coordinates yield 14770.04404551 mm2. Twelve interior cutouts remove 185.37007545 mm2.
+545 circular bores yield 221.07976552 mm2; profile less bores = 14548.96427999 mm2; scanline solid area 14548.94163718 mm2; difference -0.02264281 mm2.
+F: 1884.924527 mm2 copper, 12.95575% of substrate, global refinement delta -0.013025 mm2 and max cell delta 0.000450 mm2.
+In1: 13548.174763 mm2 copper, 93.12138% of substrate, global refinement delta -0.014025 mm2 and max cell delta 0.000689 mm2.
+In2: 5378.359221 mm2 copper, 36.96736% of substrate, global refinement delta -0.066200 mm2 and max cell delta 0.010116 mm2.
+In3: 1156.555540 mm2 copper, 7.94941% of substrate, global refinement delta -0.030268 mm2 and max cell delta 0.000722 mm2.
+In4: 5449.413516 mm2 copper, 37.45574% of substrate, global refinement delta -0.028978 mm2 and max cell delta 0.004799 mm2.
+B: 1988.582430 mm2 copper, 13.66823% of substrate, global refinement delta -0.022187 mm2 and max cell delta 0.000437 mm2.
+Area-weighted geometrical foil thickness 80.05964 um on physical substrate; copper foil volume 1.1648 cm3.
+Geometry-only foil over cell centers inside the OD: mean 77.20547, median 74.02500, min 0.00000, max 236.35801 um.
+Refinement max equivalent-film change in any cell: 0.024220 um.

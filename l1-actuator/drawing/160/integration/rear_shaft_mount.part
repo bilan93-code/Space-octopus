@@ -1,0 +1,15 @@
+runmat 0.7
+std 1
+part rear_shaft_mount {
+    sketch profile on origin.xy {
+        e1 = line(start = [-61.000000 mm, -94.000000 mm], end = [61.000000 mm, -94.000000 mm])
+        e2 = line(start = [61.000000 mm, -94.000000 mm], end = [61.000000 mm, 26.000000 mm])
+        e3 = line(start = [61.000000 mm, 26.000000 mm], end = [52.000000 mm, 35.000000 mm])
+        e4 = line(start = [52.000000 mm, 35.000000 mm], end = [-52.000000 mm, 35.000000 mm])
+        e5 = line(start = [-52.000000 mm, 35.000000 mm], end = [-61.000000 mm, 26.000000 mm])
+        e6 = line(start = [-61.000000 mm, 26.000000 mm], end = [-61.000000 mm, -94.000000 mm])
+        register = circle(center = [0.000000 mm, 0.000000 mm], radius = 21.100000 mm)
+    }
+    feature body = extrude(profile = sketch.profile, distance = 6.000000 mm, mode = new)
+    output rear_shaft_mount = { body = feature.body.body, label = "Rear input bearing support", material = "material.6061_aluminum", color = "#A3B4C0" }
+}

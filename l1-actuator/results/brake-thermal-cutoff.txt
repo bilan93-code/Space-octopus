@@ -1,0 +1,3 @@
+3.3V rail +/-5%. Minimum contact wetting 66.04 mA, maximum resistor dissipation 0.258 W.
+Healthy latch-clear minimum 2.996 V. Worst ground-fault sink via harness 3.50 mA.
+Normal modeled margin to earliest trip 3.14 K; hot spot, lag, uncertainty and afterheat allowance above latest trip 5.00 K.

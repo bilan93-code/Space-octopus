@@ -1,0 +1,2 @@
+Mode 1, all-leg peak-event admissible reference <=244.484 uJ before 25% added uncertainty, 4.890 W/event stream at 20 kHz before 25%. Limiting PCB, adverse electrical angle 0.0 deg, reinserted 93.811 C.
+Mode 2, all-leg peak-event admissible reference <=253.184 uJ before 25% added uncertainty, 5.064 W/event stream at 20 kHz before 25%. Limiting capacitor, adverse electrical angle 0.0 deg, reinserted 85.000 C.

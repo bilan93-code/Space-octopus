@@ -1,0 +1,18 @@
+runmat 0.7
+std 1
+drawing reducer_interfaces {
+    format sheet_format = {
+        size = { size = iso, name = A3 },
+        title_block = [
+            { label = "Title", source = { source = literal, text = "Size-40 160:1 reducer interfaces" } },
+            { label = "Drawing", source = { source = literal, text = "L1-R160-RED / integration model" } },
+            { label = "Units", source = { source = literal, text = "mm, dimensions govern" } },
+            { label = "Sheet", source = { source = sheet_number } }
+        ]
+    }
+    sheet "1" = { format = sheet_format, scale = [1, 1], projection = third_angle }
+    view axial = standard(orientation = top, sheet = "1", model = { assembly = reducer_160 }, at = [314, 156], display = visible_lines)
+    view side = standard(orientation = front, sheet = "1", model = { assembly = reducer_160 }, at = [110, 150], display = visible_lines)
+    table fixed = notes(rows = ["CSG-40-160-2A-GR commercial outline analogue. Input end Z0; output +Z.", "Overall diameter 135 h6. End-to-end B = 53 +0/-0.6.", "Fixed ring: Z2 to 19, 16 x dia. 6.6 on 120 PCD. Mount face Z19.", "Circular spline pilot dia. 110 h6 extends Z19 to 23.", "Output/gear housing must allow flexspline deformation."], width = 203, sheet = "1", at = [15, 279])
+    table interfaces = notes(rows = ["Input dia. 14 H7 through 29.7 +0/-0.1. Hub OD 32. Key groove 5 Js9.", "Across bore and keyway X = 16.3 +0.1/-0. Secure hub axially both ways.", "Output boss OD 64, pilot dia. 32 H6. 8 x dia. 11 on 50 PCD.", "Owner-supplied output clamp envelope: OD 68 x 7. Catalog contact R2.5.", "No functional tooth form. Obtain supplier confirmation and space configuration."], width = 194, sheet = "1", at = [216, 279])
+}

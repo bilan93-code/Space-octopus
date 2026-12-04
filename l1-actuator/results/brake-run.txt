@@ -1,0 +1,19 @@
+Custom spring brake: 4.889 Nm installed shaft proof threshold (2 x output torque).
+Spring k 36.31 N/mm; nominal preload 105.29 N each; min remaining axial clamp 475.4 N, opposing releasing force <=826.7 N; pull acceptance with margin 1033.4 N.
+Spring compressed-to-solid clearance 1.97 mm, corrected maximum shear 635 MPa.
+Track area 4596.2 mm2/face; operating mean radius 38.50 mm; acceptance radius 37.00 mm. Min/upper mean contact pressure 0.103/0.180 MPa (upper uses worst spring load).
+Conditional friction torque 7.036 Nm motor / 633.2 Nm output; five-spring sensitivity 5.844 Nm motor, excludes tilt effect. At 220 Nm proof with 2x factor min friction 0.1390.
+Remaining winding fit beyond total pack tolerance: radial 1.68 mm, axial 0.54 mm.
+Winding 608 turns AWG22; 0.326 mm^2 Cu; estimated 160.04 m conductor; channel 13.6 x 28.5 mm; pack 11.52 x 27.36 mm and copper fill 51.1%, mass 0.467 kg.
+Coil R20 8.471 ohm nominal; cold min 6.782 and hot max 11.691 ohm (-20 to 100 C, +/-5% R). Worst at 22.8 V and 100 C: margin 2.356 V at +5% pull command, 4.274 V at -5%. Full-on cold supply 3.716 A nominally possible at rail max and min R.
+Magnetic circuit: effective pole areas 1749/1882 mm2, radial yoke/armature section 1749 mm2. Required useful flux 1.534 mWb; required steel B incl leakage 1.009 T, accept up to 1.30 T for <=100 At total steel drop.
+Mode 1 (1 pull /2 hold): gap <=0.520mm each, NI min 924.2 At, required 820.6 At for specified force, screening force 1351.8 N x1.31 required.
+Mode 2 (1 pull /2 hold): gap <=0.100mm each, NI min 346.6 At, required 254.9 At for specified force, screening force 1716.1 N x1.66 required.
+Ideal no-iron-reluctance L: 0.810 H open, 7.019 H at minimum closed gap. 1.30x high estimate 9.125 H; 2A linear stored-energy screen 18.25 J. Measure nonlinear linkage & actual clamp energy.
+Hot/low-bus steady ceiling 1.876 A, headroom at nominal pull 3.315 V. At fixed maximum gap only, using L=1.053 H, rise to 1.52/1.60 A screens at 145.8/168.2 ms.
+With motion, an example additional 0.25 V*s stroke linkage at 4.274 V remaining would take 58.5 ms more. This is a sensitivity, not a 250ms release proof.
+Coil hot copper loss max: pull 32.996W (8.249 J per 250ms), release-hold 4.640W. Two pulls/min plus continuous hold: 4.915 W. At measured winding/baseplate theta <=7.50 K/W, upper winding 81.86 C. Max allowable theta 11.19 K/W at 45 C baseplate and 100 C winding.
+BOL minimum lift 0.240 mm; residual per-face clearance 0.065 mm; drag acceptance <=0.010 Nm = 0.126 W at cruise.
+Additional moving input budget from shaft drag 0.464 W. Pickup at <=2 attempts/min for 250ms: conservative extra source average <=0.392 W, <=5259600 spring cycles over 5 yr at this rate.
+Brake control+coil budget: 3.049 W coil, 76.984 W moving, 3.111 W spring-parked, 17.886 W mission mean. Same brake continuously released while holding/moving 43.505 W mean. Includes 1 W downstream control and 90% conversion; add transition and measured losses.
+Brake control+coil budget: 4.640 W coil, 78.751 W moving, 3.111 W spring-parked, 18.239 W mission mean. Same brake continuously released while holding/moving 44.918 W mean. Includes 1 W downstream control and 90% conversion; add transition and measured losses.

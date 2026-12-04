@@ -1,0 +1,9 @@
+runmat 0.7
+std 1
+part liner_key {
+    sketch pin on origin.xy {
+        shaft = circle(center = [0.000000 mm, 0.000000 mm], radius = 0.798000 mm)
+    }
+    feature body = extrude(profile = sketch.pin, distance = 3.050000 mm, mode = new)
+    output liner_key = { body = feature.body.body }
+}

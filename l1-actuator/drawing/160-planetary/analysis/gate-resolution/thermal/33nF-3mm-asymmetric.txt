@@ -1,0 +1,6 @@
+case 3/12000/2/8: Ipk 11.409, event max 12.304 A, data 1, switching 15.869 W, common allowed multiplier 3.0966, motor/brake/FET/PCB/tile 65.74/71.55/78.62/75.80/82.70 C, design spare 8.45 K, plate 62.37 C, rejected 52.21 W.
+case 4/12000/2/8: Ipk 13.269, event max 14.165 A, data 1, switching 17.494 W, common allowed multiplier 2.6747, motor/brake/FET/PCB/tile 72.39/75.36/83.69/78.95/85.56 C, design spare 4.64 K, plate 65.32 C, rejected 65.26 W.
+case 1/12000/2/8: Ipk 12.469, event max 13.036 A, data 1, switching 17.521 W, common allowed multiplier 1.8221, motor/brake/FET/PCB/tile 75.30/72.67/94.13/77.42/84.93 C, design spare 7.33 K, plate 64.77 C, rejected 53.81 W.
+case 2/12000/2/8: Ipk 14.241, event max 14.823 A, data 1, switching 19.705 W, common allowed multiplier 1.5231, motor/brake/FET/PCB/tile 84.26/76.01/101.99/80.55/87.99 C, design spare 3.99 K, plate 67.98 C, rejected 64.04 W.
+case 1/12000/3/8: Ipk 12.469, event max 13.364 A, data 1, switching 17.995 W, common allowed multiplier 1.6910, motor/brake/FET/PCB/tile 77.26/74.45/97.27/79.00/86.24 C, design spare 5.55 K, plate 66.08 C, rejected 60.87 W.
+case 2/12000/3/8: Ipk 14.241, event max 15.136 A, data 0, switching 19.780 W, common allowed multiplier 1.3480, motor/brake/FET/PCB/tile 87.68/79.19/103.96/83.05/89.58 C, design spare 0.81 K, plate 69.54 C, rejected 76.07 W.

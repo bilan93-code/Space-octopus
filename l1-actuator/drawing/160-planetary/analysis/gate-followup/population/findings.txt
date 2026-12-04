@@ -1,0 +1,18 @@
+217 modeled settings. Complete electrical CLI and native waveform results for 217; incomplete 0.
+Joint pass counts at baseline Cgd=0.9 nominal loops and Cgd=1.5 long loops (same pair of resistors and 11.432A).
+Of 21 pairs, 4 meet the die-gate criteria in both cases and 4 meet all listed electrical screens in both.
+At the longer-loop, higher-Miller nominal-rail case, each row shows Ron/Roff, die off peak, pin off peak, pin worst negative, terminal energy in uJ including the 6us on interval, and absolute peak local clamp current in A.
+2, 47/10.0 ohm, 1.721 V, 0.627 V, -1.880 V, 239.29 uJ, 0.000 A, listed screens 0
+2, 68/10.0 ohm, 1.543 V, 0.289 V, -1.881 V, 290.28 uJ, 0.000 A, listed screens 0
+2, 82/10.0 ohm, 1.224 V, 0.135 V, -1.878 V, 324.74 uJ, 0.000 A, listed screens 0
+2, 100/10.0 ohm, 0.921 V, 0.126 V, -1.878 V, 368.72 uJ, 0.000 A, listed screens 0
+2, 120/10.0 ohm, 0.671 V, 0.117 V, -1.879 V, 417.37 uJ, 0.000 A, listed screens 0
+2, 150/2.2 ohm, 0.225 V, 0.572 V, -1.931 V, 413.94 uJ, 0.000 A, listed screens 0
+2, 150/4.7 ohm, 0.284 V, 0.362 V, -1.905 V, 440.24 uJ, 0.000 A, listed screens 1
+2, 150/10.0 ohm, 0.399 V, 0.116 V, -1.876 V, 491.04 uJ, 0.000 A, listed screens 1
+2, 180/10.0 ohm, 0.205 V, 0.110 V, -1.875 V, 564.43 uJ, 0.000 A, listed screens 1
+41, 47/10.0 ohm, 1.041 V, -0.988 V, -1.811 V, 238.75 uJ, 0.506 A, listed screens 0
+41, 68/10.0 ohm, 0.554 V, -0.999 V, -1.807 V, 290.63 uJ, 0.496 A, listed screens 0
+41, 82/10.0 ohm, 0.340 V, -1.003 V, -1.806 V, 325.01 uJ, 0.492 A, listed screens 1
+41, 100/10.0 ohm, 0.135 V, -1.006 V, -1.804 V, 368.85 uJ, 0.489 A, listed screens 1
+41, 150/10.0 ohm, -0.221 V, -1.010 V, -1.803 V, 491.01 uJ, 0.485 A, listed screens 1

@@ -1,0 +1,193 @@
+{
+  "DesignRules": [
+    {
+      "Layers": "All",
+      "MinLineWidth": 0.15,
+      "PadToPad": 0.15,
+      "PadToTrack": 0.15,
+      "TrackToTrack": 0.15
+    }
+  ],
+  "FilesAttributes": [
+    {
+      "FileFunction": "Paste,Top",
+      "FilePolarity": "Positive",
+      "Path": "controller-F_Paste.gbr"
+    },
+    {
+      "FileFunction": "Legend,Top",
+      "FilePolarity": "Positive",
+      "Path": "controller-F_Silkscreen.gbr"
+    },
+    {
+      "FileFunction": "Soldermask,Top",
+      "FilePolarity": "Negative",
+      "Path": "controller-F_Mask.gbr"
+    },
+    {
+      "FileFunction": "Copper,L1,Top",
+      "FilePolarity": "Positive",
+      "Path": "controller-F_Cu.gbr"
+    },
+    {
+      "FileFunction": "Copper,L2,Inr",
+      "FilePolarity": "Positive",
+      "Path": "controller-In1_Cu.gbr"
+    },
+    {
+      "FileFunction": "Copper,L3,Inr",
+      "FilePolarity": "Positive",
+      "Path": "controller-In2_Cu.gbr"
+    },
+    {
+      "FileFunction": "Copper,L4,Inr",
+      "FilePolarity": "Positive",
+      "Path": "controller-In3_Cu.gbr"
+    },
+    {
+      "FileFunction": "Copper,L5,Inr",
+      "FilePolarity": "Positive",
+      "Path": "controller-In4_Cu.gbr"
+    },
+    {
+      "FileFunction": "Copper,L6,Bot",
+      "FilePolarity": "Positive",
+      "Path": "controller-B_Cu.gbr"
+    },
+    {
+      "FileFunction": "Soldermask,Bot",
+      "FilePolarity": "Negative",
+      "Path": "controller-B_Mask.gbr"
+    },
+    {
+      "FileFunction": "Legend,Bot",
+      "FilePolarity": "Positive",
+      "Path": "controller-B_Silkscreen.gbr"
+    },
+    {
+      "FileFunction": "Paste,Bot",
+      "FilePolarity": "Positive",
+      "Path": "controller-B_Paste.gbr"
+    },
+    {
+      "FileFunction": "Profile,NP",
+      "FilePolarity": "Positive",
+      "Path": "controller-Edge_Cuts.gbr"
+    },
+    {
+      "FileFunction": "Plated,1,6,PTH",
+      "FilePolarity": "Positive",
+      "Path": "../drill/controller-PTH-1-6.drl"
+    }
+  ],
+  "GeneralSpecs": {
+    "BoardThickness": 1.7999999999999998,
+    "Finish": "ENIG",
+    "LayerNumber": 6,
+    "ProjectId": {
+      "GUID": "e7ae8eb5-a344-834d-af90-9bfaadc56f6d",
+      "Name": "controller",
+      "Revision": "EVT-A"
+    },
+    "Size": {
+      "X": 137.0,
+      "Y": 158.0
+    }
+  },
+  "Header": {
+    "GenerationSoftware": {
+      "Application": "runmat-circuit",
+      "Vendor": "RunMat",
+      "Version": "0.7.2"
+    }
+  },
+  "MaterialStackup": [
+    {
+      "Material": "LPI solder mask",
+      "Name": "F.Mask",
+      "Thickness": 0.02,
+      "Type": "SolderMask"
+    },
+    {
+      "Name": "F.Cu",
+      "Thickness": 0.06999999999999999,
+      "Type": "Copper"
+    },
+    {
+      "DielectricConstant": 4.3,
+      "LossTangent": 0.02,
+      "Material": "FR-4",
+      "Name": "pp1",
+      "Notes": "Prepreg",
+      "Thickness": 0.16,
+      "Type": "Dielectric"
+    },
+    {
+      "Name": "In1.Cu",
+      "Thickness": 0.034999999999999996,
+      "Type": "Copper"
+    },
+    {
+      "DielectricConstant": 4.3,
+      "LossTangent": 0.02,
+      "Material": "FR-4",
+      "Name": "core",
+      "Notes": "Core",
+      "Thickness": 0.22999999999999998,
+      "Type": "Dielectric"
+    },
+    {
+      "Name": "In2.Cu",
+      "Thickness": 0.034999999999999996,
+      "Type": "Copper"
+    },
+    {
+      "DielectricConstant": 4.3,
+      "LossTangent": 0.02,
+      "Material": "FR-4",
+      "Name": "pp23",
+      "Notes": "Prepreg",
+      "Thickness": 0.7,
+      "Type": "Dielectric"
+    },
+    {
+      "Name": "In3.Cu",
+      "Thickness": 0.034999999999999996,
+      "Type": "Copper"
+    },
+    {
+      "DielectricConstant": 4.3,
+      "LossTangent": 0.02,
+      "Material": "FR-4",
+      "Name": "core34",
+      "Notes": "Core",
+      "Thickness": 0.22999999999999998,
+      "Type": "Dielectric"
+    },
+    {
+      "Name": "In4.Cu",
+      "Thickness": 0.034999999999999996,
+      "Type": "Copper"
+    },
+    {
+      "DielectricConstant": 4.3,
+      "LossTangent": 0.02,
+      "Material": "FR-4",
+      "Name": "pp2",
+      "Notes": "Prepreg",
+      "Thickness": 0.16,
+      "Type": "Dielectric"
+    },
+    {
+      "Name": "B.Cu",
+      "Thickness": 0.06999999999999999,
+      "Type": "Copper"
+    },
+    {
+      "Material": "LPI solder mask",
+      "Name": "B.Mask",
+      "Thickness": 0.02,
+      "Type": "SolderMask"
+    }
+  ]
+}

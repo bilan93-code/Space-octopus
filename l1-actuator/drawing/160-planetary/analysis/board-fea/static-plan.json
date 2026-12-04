@@ -1,0 +1,666 @@
+{
+  "schema_version": 1,
+  "root_kind": "study",
+  "root_id": "board_review",
+  "study": {
+    "module_path": "static.fea",
+    "study_id": "board_review",
+    "geometry": {
+      "definition": {
+        "module_path": "static.fea",
+        "geometry_id": "disk"
+      },
+      "arguments": []
+    },
+    "mesh": {
+      "module_path": "static.fea",
+      "mesh_id": "disk"
+    },
+    "model": {
+      "model": {
+        "module_path": "static.fea",
+        "model_id": "coupon"
+      },
+      "arguments": []
+    },
+    "inputs": [],
+    "outputs": [
+      {
+        "output_id": "displacement",
+        "expression": {
+          "kind": "analysis_field",
+          "step_id": "deflect",
+          "quantity": "displacement",
+          "location": "node"
+        },
+        "policy": {
+          "precision": null,
+          "compression": "lossless",
+          "retention": "canonical",
+          "partial_access": "manifest_and_chunks",
+          "purpose": "publication"
+        }
+      },
+      {
+        "output_id": "vm",
+        "expression": {
+          "kind": "analysis_field",
+          "step_id": "deflect",
+          "quantity": "von_mises_stress",
+          "location": "element"
+        },
+        "policy": {
+          "precision": null,
+          "compression": "lossless",
+          "retention": "canonical",
+          "partial_access": "manifest_and_chunks",
+          "purpose": "publication"
+        }
+      }
+    ],
+    "sequence": {
+      "sequence_id": "board_review.sequence",
+      "steps": [
+        {
+          "step_id": "deflect",
+          "family": "structural",
+          "procedure": "static",
+          "solution_space": "direct",
+          "independent_domain": "static",
+          "settings": "none",
+          "excitation_case_selection": "all",
+          "activations": [],
+          "state_inputs": [],
+          "state_outputs": [
+            {
+              "state_id": "structural_primary",
+              "kind": "structural_primary",
+              "completeness": "complete",
+              "persistence": "until_dependents_complete"
+            }
+          ],
+          "observations": [
+            {
+              "field": {
+                "observation_id": "displacement",
+                "quantity": "displacement",
+                "value_shape": "vector3",
+                "target": "whole_model",
+                "source_location": "node",
+                "output_location": "node",
+                "recovery": "native",
+                "component": "all",
+                "frame": "global",
+                "sign_convention": "native",
+                "complex_representation": "real",
+                "sampling": "final",
+                "reduction": null,
+                "storage": {
+                  "precision": "real64",
+                  "compression": "lossless",
+                  "retention": "canonical",
+                  "partial_access": "manifest_and_chunks"
+                },
+                "purpose": "publication",
+                "cost": {
+                  "mode": "automatic"
+                }
+              }
+            },
+            {
+              "field": {
+                "observation_id": "vm",
+                "quantity": "von_mises_stress",
+                "value_shape": "scalar",
+                "target": "whole_model",
+                "source_location": "element",
+                "output_location": "element",
+                "recovery": "native",
+                "component": "all",
+                "frame": "global",
+                "sign_convention": "native",
+                "complex_representation": "real",
+                "sampling": "final",
+                "reduction": null,
+                "storage": {
+                  "precision": "real64",
+                  "compression": "lossless",
+                  "retention": "canonical",
+                  "partial_access": "manifest_and_chunks"
+                },
+                "purpose": "publication",
+                "cost": {
+                  "mode": "automatic"
+                }
+              }
+            }
+          ],
+          "accuracy": {
+            "accuracy_plan_id": "deflect.accuracy",
+            "criteria": [
+              {
+                "criterion_id": "algebraic_residual",
+                "target": "global_equilibrium",
+                "contribution": "algebraic",
+                "tolerance": {
+                  "relative": 1E-8
+                },
+                "evidence": "residual_bound",
+                "mandatory": true
+              }
+            ],
+            "unavailable_evidence": "fail",
+            "exceeded_limit": "fail",
+            "equivalence": {
+              "relative_tolerance": 1E-10
+            },
+            "resources": {
+              "maximum_refinement_cycles": 0,
+              "maximum_solver_tightenings": 0,
+              "maximum_samples": 1000000,
+              "maximum_wall_time_milliseconds": 3600000,
+              "maximum_resident_bytes": null
+            }
+          },
+          "restart": "fresh"
+        }
+      ],
+      "dependencies": [],
+      "transitions": [],
+      "branches": []
+    }
+  },
+  "sweep": null,
+  "sweep_case_count": null,
+  "geometry": {
+    "module_path": "static.fea",
+    "geometry_id": "disk",
+    "parameters": [],
+    "source": {
+      "kind": "imported",
+      "logical_path": "disk.part",
+      "format": "step",
+      "authored_units": null,
+      "unit_evidence": {
+        "status": "declared",
+        "contexts": [
+          {
+            "context": "STEP representation #1121",
+            "source_symbol": "mm",
+            "unit": {
+              "dimension": {
+                "length": 1,
+                "mass": 0,
+                "time": 0,
+                "current": 0,
+                "temperature": 0,
+                "amount": 0,
+                "luminous_intensity": 0,
+                "information": 0
+              },
+              "scale": 0.001,
+              "offset": 0.0
+            }
+          }
+        ]
+      },
+      "content_digest": [
+        19,
+        16,
+        98,
+        125,
+        108,
+        65,
+        37,
+        45,
+        75,
+        89,
+        247,
+        129,
+        51,
+        251,
+        190,
+        1,
+        86,
+        172,
+        78,
+        126,
+        70,
+        87,
+        36,
+        191,
+        5,
+        244,
+        115,
+        23,
+        201,
+        221,
+        118,
+        222
+      ],
+      "topology_digest": [
+        183,
+        177,
+        156,
+        36,
+        119,
+        139,
+        53,
+        132,
+        134,
+        105,
+        70,
+        0,
+        58,
+        193,
+        206,
+        169,
+        134,
+        121,
+        12,
+        215,
+        186,
+        145,
+        6,
+        14,
+        183,
+        168,
+        202,
+        204,
+        128,
+        248,
+        19,
+        190
+      ],
+      "capabilities": {
+        "topology": true,
+        "persistent_ids": true,
+        "parameters": false,
+        "engineering_properties": false,
+        "material_candidates": false,
+        "regeneration": false
+      },
+      "exchange": {
+        "schemas": [
+          "AP242_MANAGED_MODEL_BASED_3D_ENGINEERING_MIM_LF. {1 0 10303 442 1 1 4 \n}"
+        ],
+        "capabilities": [
+          {
+            "capability": "product_structure",
+            "disposition": "absent",
+            "evidence_entity_ids": [],
+            "detail": "STEP exchange product structure inventory"
+          },
+          {
+            "capability": "persistent_ids",
+            "disposition": "absent",
+            "evidence_entity_ids": [],
+            "detail": "STEP exchange persistent ids inventory"
+          },
+          {
+            "capability": "parameters",
+            "disposition": "absent",
+            "evidence_entity_ids": [],
+            "detail": "STEP exchange shape parameters inventory"
+          },
+          {
+            "capability": "materials",
+            "disposition": "absent",
+            "evidence_entity_ids": [],
+            "detail": "STEP exchange physical materials inventory"
+          },
+          {
+            "capability": "engineering_properties",
+            "disposition": "absent",
+            "evidence_entity_ids": [],
+            "detail": "STEP exchange engineering properties inventory"
+          }
+        ],
+        "persistent_ids": [],
+        "parameters": [],
+        "engineering_properties": [],
+        "materials": [],
+        "associations": [],
+        "unsupported": []
+      }
+    },
+    "regions": [
+      {
+        "region_id": "laminate",
+        "role": "solid",
+        "selector": {
+          "kind": "name",
+          "value": "disk"
+        },
+        "cardinality": "exactly_one"
+      },
+      {
+        "region_id": "upper",
+        "role": "face",
+        "selector": {
+          "kind": "name",
+          "value": "upper"
+        },
+        "cardinality": "exactly_one"
+      },
+      {
+        "region_id": "m1",
+        "role": "face",
+        "selector": {
+          "kind": "name",
+          "value": "seat_1"
+        },
+        "cardinality": "exactly_one"
+      },
+      {
+        "region_id": "m2",
+        "role": "face",
+        "selector": {
+          "kind": "name",
+          "value": "seat_2"
+        },
+        "cardinality": "exactly_one"
+      },
+      {
+        "region_id": "m3",
+        "role": "face",
+        "selector": {
+          "kind": "name",
+          "value": "seat_3"
+        },
+        "cardinality": "exactly_one"
+      },
+      {
+        "region_id": "m4",
+        "role": "face",
+        "selector": {
+          "kind": "name",
+          "value": "seat_4"
+        },
+        "cardinality": "exactly_one"
+      },
+      {
+        "region_id": "m5",
+        "role": "face",
+        "selector": {
+          "kind": "name",
+          "value": "seat_5"
+        },
+        "cardinality": "exactly_one"
+      },
+      {
+        "region_id": "m6",
+        "role": "face",
+        "selector": {
+          "kind": "name",
+          "value": "seat_6"
+        },
+        "cardinality": "exactly_one"
+      }
+    ],
+    "cad_parameters": []
+  },
+  "geometry_dependencies": [],
+  "mesh": {
+    "module_path": "static.fea",
+    "mesh_id": "disk",
+    "geometry": {
+      "module_path": "static.fea",
+      "geometry_id": "disk"
+    },
+    "settings": {
+      "element_order": "tet10",
+      "deterministic_seed": 0,
+      "target_edge_length_m": 0.0009000000000000001,
+      "maximum_chordal_deviation_m": 0.00004,
+      "maximum_grading_ratio": 1.3,
+      "limits": {
+        "maximum_nodes": 10000000,
+        "maximum_elements": 10000000,
+        "maximum_recursion_depth": 256
+      },
+      "cancellation": {
+        "maximum_checkpoint_latency_ms": 1000,
+        "maximum_work_units_between_checks": 100000
+      }
+    }
+  },
+  "model_closure": [
+    {
+      "module_path": "static.fea",
+      "model_id": "coupon",
+      "thermal": null,
+      "thermo_mechanical": null,
+      "electromagnetic": null,
+      "inputs": [],
+      "includes": [],
+      "sections": [],
+      "layups": [],
+      "orientations": [],
+      "material_assignments": [
+        {
+          "material": {
+            "source": "declaration",
+            "module_path": "static.fea",
+            "material_id": "populated"
+          },
+          "target": {
+            "role": "solid",
+            "region": {
+              "source": "geometry",
+              "module_path": "static.fea",
+              "geometry_id": "disk",
+              "region_id": "laminate",
+              "role": "solid"
+            }
+          }
+        }
+      ],
+      "property_assignments": [],
+      "constraints": [
+        {
+          "constraint_id": "seat1",
+          "kind": {
+            "kind": "structural_fixed",
+            "target": {
+              "region": {
+                "source": "geometry",
+                "module_path": "static.fea",
+                "geometry_id": "disk",
+                "region_id": "m1",
+                "role": "face"
+              },
+              "cardinality": "one_or_more"
+            }
+          }
+        },
+        {
+          "constraint_id": "seat2",
+          "kind": {
+            "kind": "structural_fixed",
+            "target": {
+              "region": {
+                "source": "geometry",
+                "module_path": "static.fea",
+                "geometry_id": "disk",
+                "region_id": "m2",
+                "role": "face"
+              },
+              "cardinality": "one_or_more"
+            }
+          }
+        },
+        {
+          "constraint_id": "seat3",
+          "kind": {
+            "kind": "structural_fixed",
+            "target": {
+              "region": {
+                "source": "geometry",
+                "module_path": "static.fea",
+                "geometry_id": "disk",
+                "region_id": "m3",
+                "role": "face"
+              },
+              "cardinality": "one_or_more"
+            }
+          }
+        },
+        {
+          "constraint_id": "seat4",
+          "kind": {
+            "kind": "structural_fixed",
+            "target": {
+              "region": {
+                "source": "geometry",
+                "module_path": "static.fea",
+                "geometry_id": "disk",
+                "region_id": "m4",
+                "role": "face"
+              },
+              "cardinality": "one_or_more"
+            }
+          }
+        },
+        {
+          "constraint_id": "seat5",
+          "kind": {
+            "kind": "structural_fixed",
+            "target": {
+              "region": {
+                "source": "geometry",
+                "module_path": "static.fea",
+                "geometry_id": "disk",
+                "region_id": "m5",
+                "role": "face"
+              },
+              "cardinality": "one_or_more"
+            }
+          }
+        },
+        {
+          "constraint_id": "seat6",
+          "kind": {
+            "kind": "structural_fixed",
+            "target": {
+              "region": {
+                "source": "geometry",
+                "module_path": "static.fea",
+                "geometry_id": "disk",
+                "region_id": "m6",
+                "role": "face"
+              },
+              "cardinality": "one_or_more"
+            }
+          }
+        }
+      ],
+      "boundaries": [],
+      "connectors": [],
+      "interfaces": [],
+      "signals": [
+        {
+          "pressure": {
+            "signal_id": "load.twenty_g.value",
+            "shape": "scalar",
+            "frame": null,
+            "representation": {
+              "constant": {
+                "scalar": {
+                  "pascals": 2255.373794
+                }
+              }
+            },
+            "precision": "real64",
+            "evidence": {
+              "max_absolute_error": 0.0,
+              "max_relative_error": 0.0,
+              "derivative_max_absolute_error": null,
+              "sample_count": 1
+            },
+            "provenance": "authored"
+          }
+        }
+      ],
+      "parameterized_signals": [],
+      "excitations": [
+        {
+          "excitation_id": "load.twenty_g",
+          "kind": "pressure",
+          "target": {
+            "region": {
+              "source": "geometry",
+              "module_path": "static.fea",
+              "geometry_id": "disk",
+              "region_id": "upper",
+              "role": "face"
+            }
+          },
+          "frame": "global",
+          "direction": null,
+          "distribution": "intensity_per_area",
+          "kinematics": "fixed_frame",
+          "signal_id": "load.twenty_g.value",
+          "active_step_ids": [],
+          "combination_group": null,
+          "projection": {
+            "preserve_resultant": false,
+            "preserve_moment": false,
+            "relative_tolerance": 1E-10
+          }
+        }
+      ],
+      "excitation_cases": [
+        {
+          "case_id": "load_case.default",
+          "excitation_ids": [
+            "load.twenty_g"
+          ],
+          "activation": "always"
+        }
+      ],
+      "response_spectra": [],
+      "random_excitations": [],
+      "initial_conditions": []
+    }
+  ],
+  "material_catalog": [
+    {
+      "source": {
+        "module_path": "static.fea",
+        "material_id": "populated"
+      },
+      "definition": {
+        "material_id": "populated",
+        "name": "populated",
+        "provenance": {
+          "kind": "authored"
+        },
+        "mass_density_kg_per_m3": 6388.44785,
+        "elasticity": {
+          "kind": "isotropic_linear",
+          "properties": {
+            "youngs_modulus_pa": 20000000000.0,
+            "poisson_ratio": 0.15
+          }
+        },
+        "damping": null,
+        "thermal": null,
+        "acoustic": null,
+        "fluid": null,
+        "electrical": null,
+        "plastic": null
+      }
+    }
+  ],
+  "execution": null,
+  "phases": [
+    "materialize_geometry",
+    "generate_exact_mesh",
+    "compile_study",
+    "plan_numerical_workloads",
+    "execute_procedures",
+    "recover_outputs",
+    "publish_evidence"
+  ]
+}

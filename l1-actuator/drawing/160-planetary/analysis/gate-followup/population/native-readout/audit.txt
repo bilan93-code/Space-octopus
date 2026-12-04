@@ -1,0 +1,14 @@
+217 original intact RunMat studies completed with full waveform readout.
+maximum offgate_max control discrepancy 4.97379915032e-13 (tolerance 1e-09)
+maximum offgate_min control discrepancy 4.98712182662e-13 (tolerance 1e-09)
+maximum lowgate_max control discrepancy 4.99156271871e-13 (tolerance 1e-09)
+maximum lowgate_min control discrepancy 4.91828799909e-13 (tolerance 1e-09)
+maximum drain_peak control discrepancy 4.97379915032e-13 (tolerance 1e-09)
+maximum avg_terminal_power control discrepancy 5.11590769747e-13 (tolerance 1e-09)
+maximum rawpeak control discrepancy 5.00044450291e-13 (tolerance 1e-09)
+maximum csa_peak control discrepancy 4.97379915032e-13 (tolerance 1e-09)
+maximum on_gate control discrepancy 4.99156271871e-13 (tolerance 1e-09)
+maximum sampled_csa control discrepancy 4.99600361081e-13 (tolerance 1e-09)
+Dedicated local clamps in 75 cases; peak absolute current 0.60042 A.
+Lead off-gate > +0.50 V in 19/217 cases; internal off-gate > +0.50 V in 57/217.
+Lead off-gate <= +0.50 V while die exceeds it: 43. Die passes while lead exceeds it: 5.

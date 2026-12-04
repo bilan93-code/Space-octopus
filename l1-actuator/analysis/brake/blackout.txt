@@ -1,0 +1,96 @@
+From zero velocity, <=5.02 ms armature crossing conditional on >=47.5 N net throughout 0.46 mm and mass <=1.30 kg.
+Blackout at 1 rpm. Load 220 Nm. Tested dynamic torque floor 330 Nm REQUIRED; here it is an assumption.
+Example armature from 0.63 A, fixed-gap L, zero diode drop, 5 ms gate delay, 20 ms linear torque ramp; J=10.
+remanence 0 N bank 0.0 ohm L 1.000 H ith 0.0898 A decay 287.4 ms onset 297.4 ms stop 184.24 deg heat 707.5 J time 0.932 s
+remanence 0 N bank 0.0 ohm L 4.000 H ith 0.0898 A decay 1149.7 ms onset 1159.7 ms stop 2607.91 deg heat 10013.7 J time 3.519 s
+remanence 0 N bank 0.0 ohm L 9.125 H ith 0.0898 A decay 2622.7 ms onset 2632.7 ms stop 13252.29 deg heat 50885.2 J time 7.938 s
+remanence 0 N bank 32.3 ohm L 1.000 H ith 0.0898 A decay 49.9 ms onset 59.9 ms stop 10.49 deg heat 40.3 J time 0.219 s
+remanence 0 N bank 32.3 ohm L 4.000 H ith 0.0898 A decay 199.5 ms onset 209.5 ms stop 95.02 deg heat 364.9 J time 0.668 s
+remanence 0 N bank 32.3 ohm L 9.125 H ith 0.0898 A decay 455.0 ms onset 465.0 ms stop 435.19 deg heat 1671.1 J time 1.435 s
+remanence 80 N bank 0.0 ohm L 1.000 H ith 0.0818 A decay 301.1 ms onset 311.2 ms stop 200.79 deg heat 771.0 J time 0.973 s
+remanence 80 N bank 0.0 ohm L 4.000 H ith 0.0818 A decay 1204.6 ms onset 1214.6 ms stop 2857.38 deg heat 10971.6 J time 3.683 s
+remanence 80 N bank 0.0 ohm L 9.125 H ith 0.0818 A decay 2747.9 ms onset 2757.9 ms stop 14535.58 deg heat 55812.7 J time 8.313 s
+remanence 80 N bank 32.3 ohm L 1.000 H ith 0.0818 A decay 52.2 ms onset 62.3 ms stop 11.17 deg heat 42.9 J time 0.226 s
+remanence 80 N bank 32.3 ohm L 4.000 H ith 0.0818 A decay 209.0 ms onset 219.0 ms stop 103.27 deg heat 396.6 J time 0.697 s
+remanence 80 N bank 32.3 ohm L 9.125 H ith 0.0818 A decay 476.7 ms onset 486.7 ms stop 475.50 deg heat 1825.9 J time 1.500 s
+remanence 240 N bank 0.0 ohm L 1.000 H ith 0.0629 A decay 339.9 ms onset 349.9 ms stop 251.45 deg heat 965.5 J time 1.089 s
+remanence 240 N bank 0.0 ohm L 4.000 H ith 0.0629 A decay 1359.7 ms onset 1369.7 ms stop 3624.23 deg heat 13916.1 J time 4.149 s
+remanence 240 N bank 0.0 ohm L 9.125 H ith 0.0629 A decay 3101.9 ms onset 3111.9 ms stop 18483.82 deg heat 70972.8 J time 9.375 s
+remanence 240 N bank 32.3 ohm L 1.000 H ith 0.0629 A decay 59.0 ms onset 69.0 ms stop 13.22 deg heat 50.8 J time 0.246 s
+remanence 240 N bank 32.3 ohm L 4.000 H ith 0.0629 A decay 235.9 ms onset 245.9 ms stop 128.43 deg heat 493.2 J time 0.777 s
+remanence 240 N bank 32.3 ohm L 9.125 H ith 0.0629 A decay 538.1 ms onset 548.2 ms stop 599.09 deg heat 2300.4 J time 1.684 s
+Permissible electrical/mechanical total delay to first sliding torque for allocated output angle (negative means even zero delay fails).
+J  10.000 T 275 ramp 5 ms; onset budget ms for 1,2,5 deg: 10.70 18.03 32.64
+J  10.000 T 275 ramp 20 ms; onset budget ms for 1,2,5 deg: 3.41 10.69 25.23
+J  10.000 T 275 ramp 50 ms; onset budget ms for 1,2,5 deg: -1.00 -1.00 10.78
+J  10.000 T 330 ramp 5 ms; onset budget ms for 1,2,5 deg: 15.92 25.40 44.25
+J  10.000 T 330 ramp 20 ms; onset budget ms for 1,2,5 deg: 8.76 18.13 36.90
+J  10.000 T 330 ramp 50 ms; onset budget ms for 1,2,5 deg: -1.00 4.44 22.74
+J  10.000 T 440 ramp 5 ms; onset budget ms for 1,2,5 deg: 21.14 32.74 55.83
+J  10.000 T 440 ramp 20 ms; onset budget ms for 1,2,5 deg: 14.19 25.63 48.57
+J  10.000 T 440 ramp 50 ms; onset budget ms for 1,2,5 deg: 2.07 12.74 34.94
+J  50.000 T 275 ramp 5 ms; onset budget ms for 1,2,5 deg: 14.94 31.03 63.41
+J  50.000 T 275 ramp 20 ms; onset budget ms for 1,2,5 deg: 7.53 23.60 55.95
+J  50.000 T 275 ramp 50 ms; onset budget ms for 1,2,5 deg: -1.00 8.98 41.19
+J  50.000 T 330 ramp 5 ms; onset budget ms for 1,2,5 deg: 26.94 47.72 89.51
+J  50.000 T 330 ramp 20 ms; onset budget ms for 1,2,5 deg: 19.58 40.32 82.08
+J  50.000 T 330 ramp 50 ms; onset budget ms for 1,2,5 deg: 5.40 25.91 67.45
+J  50.000 T 440 ramp 5 ms; onset budget ms for 1,2,5 deg: 38.91 64.36 115.54
+J  50.000 T 440 ramp 20 ms; onset budget ms for 1,2,5 deg: 31.65 57.03 108.15
+J  50.000 T 440 ramp 50 ms; onset budget ms for 1,2,5 deg: 17.97 42.99 93.77
+J 115.112 T 275 ramp 5 ms; onset budget ms for 1,2,5 deg: 7.93 31.63 80.06
+J 115.112 T 275 ramp 20 ms; onset budget ms for 1,2,5 deg: 0.49 24.17 72.59
+J 115.112 T 275 ramp 50 ms; onset budget ms for 1,2,5 deg: -1.00 9.42 57.75
+J 115.112 T 330 ramp 5 ms; onset budget ms for 1,2,5 deg: 26.91 57.50 120.03
+J 115.112 T 330 ramp 20 ms; onset budget ms for 1,2,5 deg: 19.50 50.07 112.57
+J 115.112 T 330 ramp 50 ms; onset budget ms for 1,2,5 deg: 5.02 35.45 97.82
+J 115.112 T 440 ramp 5 ms; onset budget ms for 1,2,5 deg: 45.84 83.30 159.88
+J 115.112 T 440 ramp 20 ms; onset budget ms for 1,2,5 deg: 38.49 75.92 152.45
+J 115.112 T 440 ramp 50 ms; onset budget ms for 1,2,5 deg: 24.33 61.54 137.85
+Brake torque <=220 Nm cannot arrest a sustained 220 Nm overrun in this positive-speed model.
+Inverted load caps under representative switching delays, 330 Nm full torque, 20 ms ramp.
+J 10.000 onset 9 ms allocation 1 deg maximum constant overrun 218.27 Nm (-1 = even 0 Nm exceeds).
+J 10.000 onset 9 ms allocation 2 deg maximum constant overrun 265.36 Nm (-1 = even 0 Nm exceeds).
+J 10.000 onset 9 ms allocation 5 deg maximum constant overrun 301.45 Nm (-1 = even 0 Nm exceeds).
+J 10.000 onset 20 ms allocation 1 deg maximum constant overrun 147.61 Nm (-1 = even 0 Nm exceeds).
+J 10.000 onset 20 ms allocation 2 deg maximum constant overrun 210.89 Nm (-1 = even 0 Nm exceeds).
+J 10.000 onset 20 ms allocation 5 deg maximum constant overrun 271.64 Nm (-1 = even 0 Nm exceeds).
+J 10.000 onset 60 ms allocation 1 deg maximum constant overrun 35.07 Nm (-1 = even 0 Nm exceeds).
+J 10.000 onset 60 ms allocation 2 deg maximum constant overrun 79.33 Nm (-1 = even 0 Nm exceeds).
+J 10.000 onset 60 ms allocation 5 deg maximum constant overrun 157.15 Nm (-1 = even 0 Nm exceeds).
+J 10.000 onset 210 ms allocation 1 deg maximum constant overrun -1.00 Nm (-1 = even 0 Nm exceeds).
+J 10.000 onset 210 ms allocation 2 deg maximum constant overrun 4.84 Nm (-1 = even 0 Nm exceeds).
+J 10.000 onset 210 ms allocation 5 deg maximum constant overrun 24.05 Nm (-1 = even 0 Nm exceeds).
+J 10.000 onset 465 ms allocation 1 deg maximum constant overrun -1.00 Nm (-1 = even 0 Nm exceeds).
+J 10.000 onset 465 ms allocation 2 deg maximum constant overrun -1.00 Nm (-1 = even 0 Nm exceeds).
+J 10.000 onset 465 ms allocation 5 deg maximum constant overrun 3.28 Nm (-1 = even 0 Nm exceeds).
+J 50.000 onset 9 ms allocation 1 deg maximum constant overrun 259.41 Nm (-1 = even 0 Nm exceeds).
+J 50.000 onset 9 ms allocation 2 deg maximum constant overrun 293.44 Nm (-1 = even 0 Nm exceeds).
+J 50.000 onset 9 ms allocation 5 deg maximum constant overrun 315.05 Nm (-1 = even 0 Nm exceeds).
+J 50.000 onset 20 ms allocation 1 deg maximum constant overrun 218.43 Nm (-1 = even 0 Nm exceeds).
+J 50.000 onset 20 ms allocation 2 deg maximum constant overrun 269.69 Nm (-1 = even 0 Nm exceeds).
+J 50.000 onset 20 ms allocation 5 deg maximum constant overrun 304.64 Nm (-1 = even 0 Nm exceeds).
+J 50.000 onset 60 ms allocation 1 deg maximum constant overrun 91.98 Nm (-1 = even 0 Nm exceeds).
+J 50.000 onset 60 ms allocation 2 deg maximum constant overrun 173.14 Nm (-1 = even 0 Nm exceeds).
+J 50.000 onset 60 ms allocation 5 deg maximum constant overrun 252.46 Nm (-1 = even 0 Nm exceeds).
+J 50.000 onset 210 ms allocation 1 deg maximum constant overrun -1.00 Nm (-1 = even 0 Nm exceeds).
+J 50.000 onset 210 ms allocation 2 deg maximum constant overrun 18.89 Nm (-1 = even 0 Nm exceeds).
+J 50.000 onset 210 ms allocation 5 deg maximum constant overrun 84.81 Nm (-1 = even 0 Nm exceeds).
+J 50.000 onset 465 ms allocation 1 deg maximum constant overrun -1.00 Nm (-1 = even 0 Nm exceeds).
+J 50.000 onset 465 ms allocation 2 deg maximum constant overrun -1.00 Nm (-1 = even 0 Nm exceeds).
+J 50.000 onset 465 ms allocation 5 deg maximum constant overrun 14.60 Nm (-1 = even 0 Nm exceeds).
+J 115.112 onset 9 ms allocation 1 deg maximum constant overrun 249.05 Nm (-1 = even 0 Nm exceeds).
+J 115.112 onset 9 ms allocation 2 deg maximum constant overrun 288.88 Nm (-1 = even 0 Nm exceeds).
+J 115.112 onset 9 ms allocation 5 deg maximum constant overrun 313.39 Nm (-1 = even 0 Nm exceeds).
+J 115.112 onset 20 ms allocation 1 deg maximum constant overrun 218.58 Nm (-1 = even 0 Nm exceeds).
+J 115.112 onset 20 ms allocation 2 deg maximum constant overrun 272.24 Nm (-1 = even 0 Nm exceeds).
+J 115.112 onset 20 ms allocation 5 deg maximum constant overrun 306.37 Nm (-1 = even 0 Nm exceeds).
+J 115.112 onset 60 ms allocation 1 deg maximum constant overrun 111.12 Nm (-1 = even 0 Nm exceeds).
+J 115.112 onset 60 ms allocation 2 deg maximum constant overrun 202.12 Nm (-1 = even 0 Nm exceeds).
+J 115.112 onset 60 ms allocation 5 deg maximum constant overrun 273.10 Nm (-1 = even 0 Nm exceeds).
+J 115.112 onset 210 ms allocation 1 deg maximum constant overrun -1.00 Nm (-1 = even 0 Nm exceeds).
+J 115.112 onset 210 ms allocation 2 deg maximum constant overrun 31.64 Nm (-1 = even 0 Nm exceeds).
+J 115.112 onset 210 ms allocation 5 deg maximum constant overrun 131.34 Nm (-1 = even 0 Nm exceeds).
+J 115.112 onset 465 ms allocation 1 deg maximum constant overrun -1.00 Nm (-1 = even 0 Nm exceeds).
+J 115.112 onset 465 ms allocation 2 deg maximum constant overrun -1.00 Nm (-1 = even 0 Nm exceeds).
+J 115.112 onset 465 ms allocation 5 deg maximum constant overrun 28.65 Nm (-1 = even 0 Nm exceeds).

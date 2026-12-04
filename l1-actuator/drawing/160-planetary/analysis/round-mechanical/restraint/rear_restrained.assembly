@@ -1,0 +1,16 @@
+runmat 0.7
+std 1
+assembly rear_restrained {
+    use part rear_bay_shell from "../../../integration" as shell {
+        placement = { placement = offset, offset = { translation = [0 mm, 0 mm, -104 mm] } }
+    }
+    use part rear_end_cover from "../../../integration" as cover {
+        placement = { placement = offset, offset = { translation = [0 mm, 0 mm, -108 mm] } }
+    }
+    use part pcb_transfer_flange from "../../../integration" as flange {
+        placement = { placement = offset, offset = { translation = [0 mm, 0 mm, -40 mm] } }
+    }
+    use assembly round_restrained as populated {
+        placement = { placement = offset, offset = { translation = [0 mm, 0 mm, -40 mm], rotation = { rotation = axis_angle, axis = [0,1,0], angle = 180 deg } } }
+    }
+}

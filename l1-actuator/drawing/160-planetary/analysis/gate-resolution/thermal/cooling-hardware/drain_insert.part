@@ -1,0 +1,41 @@
+runmat 0.7
+std 1
+part drain_insert {
+    sketch land on origin.xy {
+        a1 = line(start=[-4.0000 mm, 4.0000 mm], end=[4.0000 mm, 4.0000 mm])
+        a2 = line(start=[4.0000 mm, 4.0000 mm], end=[4.0000 mm, 12.0000 mm])
+        a3 = line(start=[4.0000 mm, 12.0000 mm], end=[-4.0000 mm, 12.0000 mm])
+        a4 = line(start=[-4.0000 mm, 12.0000 mm], end=[-4.0000 mm, 4.0000 mm])
+    }
+    feature base = extrude(profile = sketch.land, distance = 0.300 mm, mode = new)
+    feature p1 = plane.offset(base = origin.xy, distance = 0.300 mm)
+    sketch through on plane.p1 {
+        a1 = line(start=[-2.5000 mm, 5.5000 mm], end=[2.5000 mm, 5.5000 mm])
+        a2 = line(start=[2.5000 mm, 5.5000 mm], end=[2.5000 mm, 10.5000 mm])
+        a3 = line(start=[2.5000 mm, 10.5000 mm], end=[-2.5000 mm, 10.5000 mm])
+        a4 = line(start=[-2.5000 mm, 10.5000 mm], end=[-2.5000 mm, 5.5000 mm])
+    }
+    feature boss = extrude(profile = sketch.through, distance = 0.300 mm, mode = add)
+    feature p2 = plane.offset(base = origin.xy, distance = 0.600 mm)
+    sketch collector on plane.p2 {
+        a1 = line(start=[-0.9750 mm, -1.3000 mm], end=[0.9750 mm, -1.3000 mm])
+        a2 = line(start=[0.9750 mm, -1.3000 mm], end=[0.9750 mm, 1.3000 mm])
+        a3 = line(start=[0.9750 mm, 1.3000 mm], end=[0.8000 mm, 1.3000 mm])
+        a4 = line(start=[0.8000 mm, 1.3000 mm], end=[0.8000 mm, 2.8000 mm])
+        a5 = line(start=[0.8000 mm, 2.8000 mm], end=[3.5000 mm, 2.8000 mm])
+        a6 = line(start=[3.5000 mm, 2.8000 mm], end=[3.5000 mm, 4.0000 mm])
+        a7 = line(start=[3.5000 mm, 4.0000 mm], end=[4.0000 mm, 4.0000 mm])
+        a8 = line(start=[4.0000 mm, 4.0000 mm], end=[4.0000 mm, 12.0000 mm])
+        a9 = line(start=[4.0000 mm, 12.0000 mm], end=[-4.0000 mm, 12.0000 mm])
+        a10 = line(start=[-4.0000 mm, 12.0000 mm], end=[-4.0000 mm, 4.0000 mm])
+        a11 = line(start=[-4.0000 mm, 4.0000 mm], end=[-3.5000 mm, 4.0000 mm])
+        a12 = line(start=[-3.5000 mm, 4.0000 mm], end=[-3.5000 mm, 2.8000 mm])
+        a13 = line(start=[-3.5000 mm, 2.8000 mm], end=[-0.8000 mm, 2.8000 mm])
+        a14 = line(start=[-0.8000 mm, 2.8000 mm], end=[-0.8000 mm, 1.3000 mm])
+        a15 = line(start=[-0.8000 mm, 1.3000 mm], end=[-0.9750 mm, 1.3000 mm])
+        a16 = line(start=[-0.9750 mm, 1.3000 mm], end=[-0.9750 mm, -1.3000 mm])
+        lead = circle(center = [0 mm, 0 mm], radius = 0.70 mm)
+    }
+    feature head = extrude(profile = sketch.collector, distance = 1.200 mm, mode = add)
+    output drain_insert = {body = feature.base.body,color = "#BC713B"}
+}

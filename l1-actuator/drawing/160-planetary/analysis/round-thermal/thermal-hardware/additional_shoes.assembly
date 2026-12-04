@@ -1,0 +1,40 @@
+runmat 0.7
+std 1
+assembly additional_shoes {
+    use part logic_shoe as U2_shoe {
+        placement = { placement = offset, offset = { translation = [18.0000 mm, 4.0000 mm, 5.0000 mm] } }
+    }
+    use part logic_dielectric as U2_dielectric {
+        placement = { placement = offset, offset = { translation = [18.0000 mm, 4.0000 mm, 11.5000 mm] } }
+    }
+    use part logic_shoe as U3_shoe {
+        placement = { placement = offset, offset = { translation = [20.0000 mm, -10.0000 mm, 5.0000 mm] } }
+    }
+    use part logic_dielectric as U3_dielectric {
+        placement = { placement = offset, offset = { translation = [20.0000 mm, -10.0000 mm, 11.5000 mm] } }
+    }
+    use part logic_shoe as BR_U8_shoe {
+        placement = { placement = offset, offset = { translation = [-3.0000 mm, -31.0000 mm, 5.0000 mm] } }
+    }
+    use part logic_dielectric as BR_U8_dielectric {
+        placement = { placement = offset, offset = { translation = [-3.0000 mm, -31.0000 mm, 11.5000 mm] } }
+    }
+    use part cap_shoe as CB1_shoe {
+        placement = { placement = offset, offset = { translation = [-19.0000 mm, 40.0000 mm, 5.0000 mm] } }
+    }
+    use part cap_dielectric as CB1_dielectric {
+        placement = { placement = offset, offset = { translation = [-19.0000 mm, 40.0000 mm, 11.5000 mm] } }
+    }
+    use part cap_shoe as CB2_shoe {
+        placement = { placement = offset, offset = { translation = [18.0000 mm, 40.0000 mm, 5.0000 mm] } }
+    }
+    use part cap_dielectric as CB2_dielectric {
+        placement = { placement = offset, offset = { translation = [18.0000 mm, 40.0000 mm, 11.5000 mm] } }
+    }
+    use part cap_shoe as CB3_shoe {
+        placement = { placement = offset, offset = { translation = [45.0000 mm, 22.0000 mm, 5.0000 mm] } }
+    }
+    use part cap_dielectric as CB3_dielectric {
+        placement = { placement = offset, offset = { translation = [45.0000 mm, 22.0000 mm, 11.5000 mm] } }
+    }
+}

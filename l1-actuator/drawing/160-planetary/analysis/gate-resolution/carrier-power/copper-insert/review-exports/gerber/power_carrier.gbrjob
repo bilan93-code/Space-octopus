@@ -1,0 +1,181 @@
+{
+  "DesignRules": [
+    {
+      "Layers": "All",
+      "MinLineWidth": 0.19999999999999998,
+      "PadToPad": 0.25,
+      "PadToTrack": 0.25,
+      "TrackToTrack": 0.25
+    }
+  ],
+  "FilesAttributes": [
+    {
+      "FileFunction": "Paste,Top",
+      "FilePolarity": "Positive",
+      "Path": "power_carrier-F_Paste.gbr"
+    },
+    {
+      "FileFunction": "Legend,Top",
+      "FilePolarity": "Positive",
+      "Path": "power_carrier-F_Silkscreen.gbr"
+    },
+    {
+      "FileFunction": "Soldermask,Top",
+      "FilePolarity": "Negative",
+      "Path": "power_carrier-F_Mask.gbr"
+    },
+    {
+      "FileFunction": "Copper,L1,Top",
+      "FilePolarity": "Positive",
+      "Path": "power_carrier-F_Cu.gbr"
+    },
+    {
+      "FileFunction": "Copper,L2,Inr",
+      "FilePolarity": "Positive",
+      "Path": "power_carrier-In1_Cu.gbr"
+    },
+    {
+      "FileFunction": "Copper,L3,Inr",
+      "FilePolarity": "Positive",
+      "Path": "power_carrier-In2_Cu.gbr"
+    },
+    {
+      "FileFunction": "Copper,L4,Inr",
+      "FilePolarity": "Positive",
+      "Path": "power_carrier-In3_Cu.gbr"
+    },
+    {
+      "FileFunction": "Copper,L5,Inr",
+      "FilePolarity": "Positive",
+      "Path": "power_carrier-In4_Cu.gbr"
+    },
+    {
+      "FileFunction": "Copper,L6,Bot",
+      "FilePolarity": "Positive",
+      "Path": "power_carrier-B_Cu.gbr"
+    },
+    {
+      "FileFunction": "Soldermask,Bot",
+      "FilePolarity": "Negative",
+      "Path": "power_carrier-B_Mask.gbr"
+    },
+    {
+      "FileFunction": "Legend,Bot",
+      "FilePolarity": "Positive",
+      "Path": "power_carrier-B_Silkscreen.gbr"
+    },
+    {
+      "FileFunction": "Paste,Bot",
+      "FilePolarity": "Positive",
+      "Path": "power_carrier-B_Paste.gbr"
+    },
+    {
+      "FileFunction": "Profile,NP",
+      "FilePolarity": "Positive",
+      "Path": "power_carrier-Edge_Cuts.gbr"
+    },
+    {
+      "FileFunction": "Plated,1,6,PTH",
+      "FilePolarity": "Positive",
+      "Path": "../drill/power_carrier-PTH-1-6.drl"
+    }
+  ],
+  "GeneralSpecs": {
+    "BoardThickness": 1.7999999999999998,
+    "Finish": "ENIG",
+    "LayerNumber": 6,
+    "ProjectId": {
+      "GUID": "bad27489-2c51-8755-9245-07250cde5e96",
+      "Name": "power_carrier",
+      "Revision": "CARRIER-POWER-INSERT-ISSUE2C"
+    },
+    "Size": {
+      "X": 138.0,
+      "Y": 138.0
+    }
+  },
+  "Header": {
+    "GenerationSoftware": {
+      "Application": "runmat-circuit",
+      "Vendor": "RunMat",
+      "Version": "0.7.2"
+    }
+  },
+  "MaterialStackup": [
+    {
+      "Name": "F.Cu",
+      "Thickness": 0.06999999999999999,
+      "Type": "Copper"
+    },
+    {
+      "DielectricConstant": 4.3,
+      "LossTangent": 0.02,
+      "Material": "FR-4",
+      "Name": "d1",
+      "Notes": "Core",
+      "Thickness": 0.16,
+      "Type": "Dielectric"
+    },
+    {
+      "Name": "In1.Cu",
+      "Thickness": 0.06999999999999999,
+      "Type": "Copper"
+    },
+    {
+      "DielectricConstant": 4.3,
+      "LossTangent": 0.02,
+      "Material": "FR-4",
+      "Name": "d2",
+      "Notes": "Core",
+      "Thickness": 0.19999999999999998,
+      "Type": "Dielectric"
+    },
+    {
+      "Name": "In2.Cu",
+      "Thickness": 0.06999999999999999,
+      "Type": "Copper"
+    },
+    {
+      "DielectricConstant": 4.3,
+      "LossTangent": 0.02,
+      "Material": "FR-4",
+      "Name": "d3",
+      "Notes": "Core",
+      "Thickness": 0.6599999999999999,
+      "Type": "Dielectric"
+    },
+    {
+      "Name": "In3.Cu",
+      "Thickness": 0.06999999999999999,
+      "Type": "Copper"
+    },
+    {
+      "DielectricConstant": 4.3,
+      "LossTangent": 0.02,
+      "Material": "FR-4",
+      "Name": "d4",
+      "Notes": "Core",
+      "Thickness": 0.19999999999999998,
+      "Type": "Dielectric"
+    },
+    {
+      "Name": "In4.Cu",
+      "Thickness": 0.06999999999999999,
+      "Type": "Copper"
+    },
+    {
+      "DielectricConstant": 4.3,
+      "LossTangent": 0.02,
+      "Material": "FR-4",
+      "Name": "d5",
+      "Notes": "Core",
+      "Thickness": 0.16,
+      "Type": "Dielectric"
+    },
+    {
+      "Name": "B.Cu",
+      "Thickness": 0.06999999999999999,
+      "Type": "Copper"
+    }
+  ]
+}

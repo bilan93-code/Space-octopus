@@ -1,0 +1,7 @@
+switch,driver_to_gate_resistor_mm,gate_resistor_to_FET_mm,external_forward_path_mm,distributed_driver_net_trace_mm
+Q1,46.9039,3.6750,50.5789,47.9990
+Q2,34.0251,3.6750,37.7001,34.0251
+Q3,11.7644,3.6750,15.4394,11.7644
+Q4,32.4758,3.6750,36.1508,32.4758
+Q5,44.2558,3.6750,47.9308,44.2558
+Q6,52.6968,3.6750,56.3718,52.6968

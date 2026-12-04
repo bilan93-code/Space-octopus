@@ -1,0 +1,11 @@
+# EVT-A ground engineering prototype
+
+The Gerber job describes a single 137 × 158 mm ENIG board. It contains the six-layer motor drive and custom brake coil driver. Use the procurement BOM and combined centroid file in this package. The board needs an external Nucleo-G474RE, regulated auxiliaries, 24 V brake supply and dump resistors, motor encoder, brake travel instrumentation, independent inhibit, current-limited motor bus and isolated cold-plate clamp. Assembly and bench interface documents accompany the complete project.
+
+## Board and stencil review
+
+- Build the specified 70 µm outer and 35 µm inner copper stack. The nominal finished thickness is 1.80 mm including masks. The five Würth 7460307 terminals require at least 1.60 mm through the terminal region excluding masks. The terminal specification calls for Ø1.475 ±0.050 mm finished holes, Ø1.60 −0.03 mm tool and 25–60 µm barrel copper. Reconcile this with the drill table, fabricator plating process and insertion tooling. [Terminal drawing](https://www.we-online.com/components/products/datasheet/7460307.pdf)
+- Six nonplated mounting openings are routed in the profile. Confirm hole and mounting hardware dimensions in the assembly drawing. Check polarity, connector fit, board thickness and terminal holes on the first article before press fitting.
+- Specify resin-filled, planarized, copper-capped vias in solderable lands, including the gate-driver exposed pad and affected signal escapes. Review a segmented stencil aperture for U1 with the assembler. The native top paste file supplies a reduced single aperture. Confirm the final aperture pattern, solder-volume target and exposed-pad attachment by X-ray. [TI driver and package drawings](https://www.ti.com/lit/ds/symlink/drv8353.pdf)
+- Confirm MOSFET/cold-plate clearance, drain-tab insulation, capacitor staking, bottom-side resistor assembly, shunt orientation and Kelvin connections. Clarify assembly rotations against physical part markings on the first article. Do a bare-board electrical test against the IPC-D-356 file.
+- The motor and brake returns connect at one specified off-board harness star. The test fixture supplies the hardwired stop, brake thermal interlock, travel sensing and isolation. Scope gate-source voltages, drain overshoot, shunt settling and fault clearing at limited energy before applying the full 42–54 V bus.

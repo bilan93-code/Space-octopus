@@ -1,0 +1,9 @@
+runmat 0.7
+std 1
+part cap_bung {
+    sketch plan on origin.xy {
+        od = circle(center = [0.00000 mm, 0.00000 mm], radius = 7.30000 mm)
+    }
+    feature body = extrude(profile = sketch.plan, distance = 2.000000 mm, mode = new)
+    output cap_bung = { body = feature.body.body, color = "#242D36" }
+}

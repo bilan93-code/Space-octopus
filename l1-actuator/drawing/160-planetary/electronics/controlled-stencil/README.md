@@ -1,0 +1,3 @@
+# ROUND-EVT-REVIEW top stencil
+
+For top stencil review, use **controller-F_Paste-U1-windowed.gbr** with the corresponding ROUND-EVT-REVIEW raw artwork. Its U1 exposed-pad pattern has nine 1.17 mm rounded squares at 1.37 mm pitch, 0.05 mm corner radius and 0.20 mm webs. TI's drawing specifies a 0.125 mm stencil for this example. Select only this top paste file in the stencil job. Use the original bottom paste. Keep the original raw top paste for revision traceability. The assembler should agree the final foil, aperture-wall finish, paste process and verification method before cutting. [Validation and hashes](../../analysis/round-fabrication/stencil-validation.txt) · [Assembly process](../../analysis/round-fabrication/assembly-process.md)

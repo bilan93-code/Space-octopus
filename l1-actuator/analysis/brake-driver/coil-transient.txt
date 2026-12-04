@@ -1,0 +1,42 @@
+PICKUP | 108 electrical/stroke sensitivities, 47.3..264.7 ms to 1.52 A plus modeled extra linkage; 104 leave 20 ms scan allowance before 250 ms.
+Hot, low bus, long cable, high Lopen: 146.4 ms fixed-gap to marker, 4.228 V left there; additional linkage budget in 230ms = 0.353 V*s.
+Regulated mode 1: ideal hysteretic frequency 8.52..412.12 Hz, duty 0.177..0.356 with nominal trip levels.
+Regulated mode 2: ideal hysteretic frequency 6.73..471.59 Hz, duty 0.446..0.860 with nominal trip levels.
+PULL TO HOLD | Vf 0.00 V: slow 1.279 s; assured-on dump 0.223 s; slow + 100 ms qualification 1.379 s.
+PULL TO HOLD | Vf 0.35 V: slow 1.215 s; assured-on dump 0.221 s; slow + 100 ms qualification 1.315 s.
+PULL TO HOLD | Vf 1.20 V: slow 1.084 s; assured-on dump 0.216 s; slow + 100 ms qualification 1.184 s.
+Independent population-edge screen: from 1.762 to 0.565 A = 1.524 s slow tail plus 100 ms and scan phase.
+Fast pulse L 0.300 H: from 0.680 to 0.570 A in 1.07 ms (1.2 V diode, max R).
+Fast pulse L 0.810 H: from 0.680 to 0.570 A in 2.88 ms (1.2 V diode, max R).
+Fast pulse L 7.019 H: from 0.680 to 0.570 A in 24.95 ms (1.2 V diode, max R).
+Fast pulse L 9.125 H: from 0.680 to 0.570 A in 32.43 ms (1.2 V diode, max R).
+DUMP | 0.0 ohm: 5% current 4.013s, bank energy <=0.00 J, Vds Q1/Q2 26.4/0.0 V before ringing.
+DUMP | 32.3 ohm: 5% current 0.699s, bank energy <=15.07 J, Vds Q1/Q2 91.0/64.6 V before ringing.
+DUMP | 35.7 ohm: 5% current 0.643s, bank energy <=15.33 J, Vds Q1/Q2 97.8/71.4 V before ringing.
+DUMP | 71.4 ohm: 5% current 0.350s, bank energy <=16.66 J, Vds Q1/Q2 169.2/142.8 V before ringing.
+Harness 0.1 uH transfer 0.1 us: L*dI/dt 2.0 V. Raw rating headroom if applied wholly to one device: Q1 50.2, Q2 26.6 V.
+Harness 0.1 uH transfer 1.0 us: L*dI/dt 0.2 V. Raw rating headroom if applied wholly to one device: Q1 52.0, Q2 28.4 V.
+Harness 0.1 uH transfer 5.0 us: L*dI/dt 0.0 V. Raw rating headroom if applied wholly to one device: Q1 52.2, Q2 28.6 V.
+Harness 0.5 uH transfer 0.1 us: L*dI/dt 10.0 V. Raw rating headroom if applied wholly to one device: Q1 42.2, Q2 18.6 V.
+Harness 0.5 uH transfer 1.0 us: L*dI/dt 1.0 V. Raw rating headroom if applied wholly to one device: Q1 51.2, Q2 27.6 V.
+Harness 0.5 uH transfer 5.0 us: L*dI/dt 0.2 V. Raw rating headroom if applied wholly to one device: Q1 52.0, Q2 28.4 V.
+Harness 2.0 uH transfer 0.1 us: L*dI/dt 40.0 V. Raw rating headroom if applied wholly to one device: Q1 12.2, Q2 -11.4 V.
+Harness 2.0 uH transfer 1.0 us: L*dI/dt 4.0 V. Raw rating headroom if applied wholly to one device: Q1 48.2, Q2 24.6 V.
+Harness 2.0 uH transfer 5.0 us: L*dI/dt 0.8 V. Raw rating headroom if applied wholly to one device: Q1 51.4, Q2 27.8 V.
+Short/coil L 2 uH, lag 2 us: 25.700 A at turnoff for 0.10 ohm stiff-source sensitivity.
+Short/coil L 2 uH, lag 10 us: 100.307 A at turnoff for 0.10 ohm stiff-source sensitivity.
+Short/coil L 2 uH, lag 25 us: 180.345 A at turnoff for 0.10 ohm stiff-source sensitivity.
+Short/coil L 20 uH, lag 2 us: 4.389 A at turnoff for 0.10 ohm stiff-source sensitivity.
+Short/coil L 20 uH, lag 10 us: 14.098 A at turnoff for 0.10 ohm stiff-source sensitivity.
+Short/coil L 20 uH, lag 25 us: 31.288 A at turnoff for 0.10 ohm stiff-source sensitivity.
+Short/coil L 200 uH, lag 2 us: 2.150 A at turnoff for 0.10 ohm stiff-source sensitivity.
+Short/coil L 200 uH, lag 10 us: 3.147 A at turnoff for 0.10 ohm stiff-source sensitivity.
+Short/coil L 200 uH, lag 25 us: 5.007 A at turnoff for 0.10 ohm stiff-source sensitivity.
+Short/coil L 300000 uH, lag 2 us: 1.900 A at turnoff for 0.10 ohm stiff-source sensitivity.
+Short/coil L 300000 uH, lag 10 us: 1.901 A at turnoff for 0.10 ohm stiff-source sensitivity.
+Short/coil L 300000 uH, lag 25 us: 1.902 A at turnoff for 0.10 ohm stiff-source sensitivity.
+HEAT | Guarded=1, peak pull/hold 1.680/0.630 A, pull/tail budget 8.25/11.39 J, 2/min hot average 5.295 W. At measured <=7.5 K/W, model T 84.71 C (earliest thermostat 85 C).
+One guarded pull/min gives 4.968 W conservative average and 82.26 C mean under the same assumptions.
+HEAT | Guarded=0, peak pull/hold 1.762/0.699 A, pull/tail budget 9.07/12.71 J, 2/min hot average 6.438 W. At measured <=7.5 K/W, model T 93.29 C (earliest thermostat 85 C).
+Exit pull band, 1.680 to 1.520 A | 134.1 ms at 9.125 H / 6.812 ohm and Vf=0.
+Exit pull band, 1.762 to 1.520 A | 197.9 ms at 9.125 H / 6.812 ohm and Vf=0.

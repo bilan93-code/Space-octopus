@@ -1,0 +1,8 @@
+Batch bound 0: 12000 Hz eta 0.75 interval center 2 row 290, certified 1.39301279; eq residual 5.69e-12 W.
+Batch bound 1: 12000 Hz eta 0.75 interval center 10 row 290, certified 1.37690456; eq residual 6.82e-12 W.
+Batch bound 0: 12000 Hz eta 0.65 interval center 2 row 290, certified 1.06307768; eq residual 6.31e-12 W.
+Batch bound 1: 12000 Hz eta 0.65 interval center 10 row 290, certified 1.04834816; eq residual 7.84e-12 W.
+Batch bound 0: 20000 Hz eta 0.75 interval center 2 row 290, certified 0.87402876; eq residual 1.56e-12 W.
+Batch bound 1: 20000 Hz eta 0.75 interval center 10 row 290, certified 0.86404186; eq residual 3.82e-10 W.
+Batch bound 0: 20000 Hz eta 0.65 interval center 2 row 290, certified 0.67015962; eq residual 1.92e-12 W.
+Batch bound 1: 20000 Hz eta 0.65 interval center 10 row 290, certified 0.66104438; eq residual 2.41e-12 W.

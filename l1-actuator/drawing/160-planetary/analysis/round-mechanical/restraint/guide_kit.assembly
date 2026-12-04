@@ -1,0 +1,12 @@
+runmat 0.7
+std 1
+assembly guide_kit {
+    use part guide_lower as lower_1 { placement = { placement = offset, offset = { translation = [-6.00 mm, 6.50 mm, 5.00000 mm] } } }
+    use part guide_face as lower_face_1 { placement = { placement = offset, offset = { translation = [-6.00 mm, 6.50 mm, 11.90000 mm] } } }
+    use part guide_face as upper_face_1 { placement = { placement = offset, offset = { translation = [-6.00 mm, 6.50 mm, 13.80000 mm] } } }
+    use part guide_upper as upper_1 { placement = { placement = offset, offset = { translation = [-6.00 mm, 6.50 mm, 13.90000 mm] } } }
+    use part guide_lower as lower_2 { placement = { placement = offset, offset = { translation = [6.00 mm, 6.50 mm, 5.00000 mm] } } }
+    use part guide_face as lower_face_2 { placement = { placement = offset, offset = { translation = [6.00 mm, 6.50 mm, 11.90000 mm] } } }
+    use part guide_face as upper_face_2 { placement = { placement = offset, offset = { translation = [6.00 mm, 6.50 mm, 13.80000 mm] } } }
+    use part guide_upper as upper_2 { placement = { placement = offset, offset = { translation = [6.00 mm, 6.50 mm, 13.90000 mm] } } }
+}

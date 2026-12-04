@@ -1,0 +1,45 @@
+[
+  {
+    "counts": {
+      "bodies": 1,
+      "features": 5,
+      "published": 0,
+      "regions": 0
+    },
+    "diagnostics": [],
+    "errors": 0,
+    "features": [
+      {
+        "id": "sleeve",
+        "kind": "sketch",
+        "status": "regenerated"
+      },
+      {
+        "id": "body",
+        "kind": "extrude",
+        "status": "regenerated"
+      },
+      {
+        "id": "webface",
+        "kind": "plane",
+        "status": "regenerated"
+      },
+      {
+        "id": "web",
+        "kind": "sketch",
+        "status": "regenerated"
+      },
+      {
+        "id": "internal_web",
+        "kind": "extrude",
+        "status": "regenerated"
+      }
+    ],
+    "fileState": "written",
+    "kind": "part",
+    "ok": true,
+    "path": "/workspace/l1-actuator/drawing/160-planetary/planetary/interstage_23.part",
+    "summary": "/workspace/l1-actuator/drawing/160-planetary/planetary/interstage_23.part: 0 error(s), 0 warning(s); 1 bodies, 5 features",
+    "warnings": 0
+  }
+]

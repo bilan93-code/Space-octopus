@@ -1,0 +1,7 @@
+runmat 0.7
+std 1
+part pc_pickup {sketch s on origin.xy { outside=circle(center=[0 mm,0 mm],radius=.42 mm)
+}
+feature b=extrude(profile=sketch.s,distance=7.050 mm,mode=new)
+output pc_pickup={body=feature.b.body,color="#b68b54"}
+}

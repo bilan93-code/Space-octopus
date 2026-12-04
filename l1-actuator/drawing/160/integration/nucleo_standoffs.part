@@ -1,0 +1,12 @@
+runmat 0.7
+std 1
+part nucleo_standoffs {
+    sketch profile on origin.xy {
+        e1 = line(start = [109.000000 mm, -94.000000 mm], end = [116.000000 mm, -94.000000 mm])
+        e2 = line(start = [116.000000 mm, -94.000000 mm], end = [116.000000 mm, -89.000000 mm])
+        e3 = line(start = [116.000000 mm, -89.000000 mm], end = [109.000000 mm, -89.000000 mm])
+        e4 = line(start = [109.000000 mm, -89.000000 mm], end = [109.000000 mm, -94.000000 mm])
+    }
+    feature body = extrude(profile = sketch.profile, distance = 7.000000 mm, mode = new)
+    output nucleo_standoffs = { body = feature.body.body, label = "Bench module support envelope", material = "material.6061_aluminum", color = "#7491A2" }
+}

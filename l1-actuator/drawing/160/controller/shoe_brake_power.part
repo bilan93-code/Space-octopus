@@ -1,0 +1,12 @@
+runmat 0.7
+std 1
+part shoe_brake_power {
+    sketch plan on origin.xy {
+        outline_1 = line(start = [-30.50000 mm, -8.00000 mm], end = [30.50000 mm, -8.00000 mm])
+        outline_2 = line(start = [30.50000 mm, -8.00000 mm], end = [30.50000 mm, 8.00000 mm])
+        outline_3 = line(start = [30.50000 mm, 8.00000 mm], end = [-30.50000 mm, 8.00000 mm])
+        outline_4 = line(start = [-30.50000 mm, 8.00000 mm], end = [-30.50000 mm, -8.00000 mm])
+    }
+    feature body = extrude(profile = sketch.plan, distance = 6.500000 mm, mode = new)
+    output shoe_brake_power = { body = feature.body.body, color = "#A9B6BF" }
+}

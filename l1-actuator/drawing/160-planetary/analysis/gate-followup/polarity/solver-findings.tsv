@@ -1,0 +1,4 @@
+method_group	case	issue
+euler	drv8353_low_adverse_100	switching: analysis `edge`: transient time step too small at t = 6.949183683524603e-5 s
+euler	drv8353_low_adverse_200	switching: analysis `edge`: transient time step too small at t = 6.852594864633333e-5 s
+euler	ucc21520_high_pulse_050	switching: analysis `edge`: transient time step too small at t = 5.845632101416571e-7 s

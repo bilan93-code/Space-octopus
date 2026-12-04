@@ -1,0 +1,10 @@
+runmat 0.7
+std 1
+part pillar {
+    sketch plan on origin.xy {
+        outer = circle(center = [0.00000 mm, 0.00000 mm], radius = 3.80000 mm)
+        inner = circle(center = [0.00000 mm, 0.00000 mm], radius = 1.60000 mm)
+    }
+    feature body = extrude(profile = sketch.plan, distance = 36.200000 mm, mode = new)
+    output pillar = { body = feature.body.body, material = "material.6061_aluminum" }
+}

@@ -1,0 +1,2 @@
+0 unique cross-net gap findings below 0.250 mm (1 nm numeric tolerance) on 24805 primitive comparisons, minimum 0.250000 mm.
+5556 independent drill-to-metal checks, clearance to other drills 0.713141 mm, 6 aligned Q drain lead bores.

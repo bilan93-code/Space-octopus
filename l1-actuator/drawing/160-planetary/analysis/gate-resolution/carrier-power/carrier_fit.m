@@ -1,0 +1,17 @@
+% Mechanical screening, carrier bottom z=0. Unpopulated witness and heat lands zero thickness.
+mkdir('mechanical');tiles={'gate_tile_assy.assembly','tile_laminate.part','tile_TID.part','tile_R12.part','tile_S08.part','tile_SMA.part','tile_C1206.part','tile_C1210.part','tile_C0603.part'};for i=1:numel(tiles);copyfile(['../layout/mechanical/' tiles{i}],['mechanical/' tiles{i}]);end;q=[-34 25;-17 25;9 25;26 25;-9 -9;8 -9];hi=[-34 47;9 47;-9 -24];ter=[-46 -30;-28 -45;-50 18;52 23;20 -39];bl=[-49 -.5;-32 -15;39 -39];
+f=fopen('mechanical/pc_disk.part','w');fprintf(f,'runmat 0.7\nstd 1\npart pc_disk { sketch s on origin.xy { outside=circle(center=[0 mm,0 mm],radius=69 mm)\n');holes=zeros(0,3);for k=0:5;holes(end+1,:)=[63*cosd(60*k) 63*sind(60*k) 1.6];end
+for k=1:6;for x=[-2.54 0 2.54];holes(end+1,:)=[q(k,:)+[x 0] .70];end;end;for k=1:5;for y=[-3.81 3.81];for x=[-3.81 -1.27 1.27 3.81];holes(end+1,:)=[ter(k,:)+[x y] .7375];end;end;end;for k=1:3;for x=[-3.75 3.75];holes(end+1,:)=[bl(k,:)+[x 0] .55];end;end
+for k=1:size(holes,1);fprintf(f,'h%d=circle(center=[%.4f mm,%.4f mm],radius=%.4f mm)\n',k,holes(k,:));end;finish(f,'pc_disk',1.80,'#487657');
+rect('pc_fet',[-5.335 -2.920 5.335 1.910],20.7,'#353a3e');rect('pc_tem',[-4.5 -4.5 4.5 4.5],10.5,'#896943');rect('pc_rs',[-3.175 -1.59 3.175 1.59],.89,'#5c5a51');rect('pc_c',[-1.6 -1.25 1.6 1.25],2.50,'#aa8e69');rect('pc_r',[-.8 -.4 .8 .4],.55,'#666b6c');
+f=fopen('mechanical/pc_cap.part','w');fprintf(f,'runmat 0.7\nstd 1\npart pc_cap {sketch s on origin.xy { outside=circle(center=[0 mm,0 mm],radius=8.25 mm)\n');finish(f,'pc_cap',42,'#657581');
+f=fopen('mechanical/pc_pickup.part','w');fprintf(f,'runmat 0.7\nstd 1\npart pc_pickup {sketch s on origin.xy { outside=circle(center=[0 mm,0 mm],radius=.42 mm)\n');finish(f,'pc_pickup',7.05,'#b68b54');
+f=fopen('mechanical/power_tiles.assembly','w');fprintf(f,'runmat 0.7\nstd 1\nassembly power_tiles {\n');occ(f,'part','pc_disk','carrier',[0 0 0 0]);
+for k=1:6;c=q(k,:);occ(f,'part','pc_fet',sprintf('Q%d',k),[c -21.0 0]);occ(f,'assembly','gate_tile_assy',sprintf('tile_Q%d',k),[c+[-2.54 0] 5.4 0]);for j=[-1 1];occ(f,'part','pc_pickup',sprintf('lead_Q%d_%d',k,2+j),[c+[2.54*j 0] -.3 0]);end;end
+for k=1:5;occ(f,'part','pc_tem',sprintf('J%d',k),[ter(k,:) 1.8 0]);end
+for k=1:3;sg=1;if k==3;sg=-1;end;ls=q(2*k,:)+[7.2 7.5*sg];lc=hi(k,:)+sg*[5.3 2.985];if k==1;lc(1)=lc(1)+1.4;end
+occ(f,'part','pc_rs',sprintf('RH%d',k),[hi(k,:) 1.8 90*sg]);occ(f,'part','pc_rs',sprintf('RS%d',k),[ls 1.8 90*sg]);occ(f,'part','pc_c',sprintf('C%d',k+12),[lc 1.8 90*(1-sg)]);occ(f,'part','pc_cap',sprintf('CB%d',k),[bl(k,:) 1.8 0]);for j=[-1 1];occ(f,'part','pc_r',sprintf('RK%d_%d',k,2+j),[ls+[4.4 2.855*j*sg] 1.8 0]);end;end
+fprintf(f,'}\n');fclose(f);
+function rect(id,a,h,c);f=fopen(['mechanical/' id '.part'],'w');fprintf(f,'runmat 0.7\nstd 1\npart %s { sketch s on origin.xy {\n',id);p=[a(1:2);a(3) a(2);a(3:4);a(1) a(4);a(1:2)];for i=1:4;fprintf(f,'e%d=line(start=[%.4f mm,%.4f mm],end=[%.4f mm,%.4f mm])\n',i,p(i,:),p(i+1,:));end;finish(f,id,h,c);end
+function finish(f,id,h,c);fprintf(f,'}\nfeature b=extrude(profile=sketch.s,distance=%.3f mm,mode=new)\noutput %s={body=feature.b.body,color="%s"}\n}\n',h,id,c);fclose(f);end
+function occ(f,k,id,n,p);fprintf(f,' use %s %s as %s {placement={placement=offset,offset={translation=[%.4f mm,%.4f mm,%.4f mm],rotation={rotation=axis_angle,axis=[0,0,1],angle=%.4f deg}}}}\n',k,id,n,p);end

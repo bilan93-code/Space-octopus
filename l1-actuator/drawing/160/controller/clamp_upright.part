@@ -1,0 +1,12 @@
+runmat 0.7
+std 1
+part clamp_upright {
+    sketch plan on origin.xy {
+        outline_1 = line(start = [35.00000 mm, 158.20000 mm], end = [113.00000 mm, 158.20000 mm])
+        outline_2 = line(start = [113.00000 mm, 158.20000 mm], end = [113.00000 mm, 161.20000 mm])
+        outline_3 = line(start = [113.00000 mm, 161.20000 mm], end = [35.00000 mm, 161.20000 mm])
+        outline_4 = line(start = [35.00000 mm, 161.20000 mm], end = [35.00000 mm, 158.20000 mm])
+    }
+    feature body = extrude(profile = sketch.plan, distance = 17.000000 mm, mode = new)
+    output clamp_upright = { body = feature.body.body, color = "#9BA9AD" }
+}

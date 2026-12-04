@@ -1,0 +1,19 @@
+Two specified edge windows, signed Eon/Eoff in uJ; rows on/off, columns active/quiet.
+ 5.5761  -1.2738
+10.0820  -0.6925
+Upper uncertainty in uJ for each entry.
+     0       0
+     0       0
+Active/quiet signed terminal sums 15.6581, -1.9663 uJ; upper bounds 15.6581, -1.9663 uJ.
+Bounded pin VGS off upper 0.2000 V; both gates min/max 0.2000/11.0000 V; VDS upper 50.7950 V. Pin screens within limits = 1.
+Signed terminal energy includes displacement, diode and channel currents. Intrinsic gate, overlap, thermal allocation and hardware release require separate evidence.
+Two specified edge windows, signed Eon/Eoff in uJ; rows on/off, columns active/quiet.
+ 5.5761  -1.2738
+10.0820  -0.6925
+Upper uncertainty in uJ for each entry.
+0.5146  0.5338
+0.7490  0.5295
+Active/quiet signed terminal sums 15.6581, -1.9663 uJ; upper bounds 16.9217, -0.9030 uJ.
+Bounded pin VGS off upper 0.5100 V; both gates min/max -0.1100/11.3100 V; VDS upper 51.2950 V. Pin screens within limits = 0.
+Signed terminal energy includes displacement, diode and channel currents. Intrinsic gate, overlap, thermal allocation and hardware release require separate evidence.
+Analytic signed energy, clipping at fractional samples, both polarities of measured energy, skew/error budgets and guard-band rejection verified. Synthetic input only.

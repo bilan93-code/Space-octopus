@@ -1,0 +1,35 @@
+runmat 0.7
+std 1
+part armature {
+    sketch face on origin.xy {
+        outer = circle(center = [0.000000 mm, 0.000000 mm], radius = 70.500000 mm)
+        inner = circle(center = [0.000000 mm, 0.000000 mm], radius = 23.500000 mm)
+        mount_clear1 = circle(center = [56.291651 mm, 32.500000 mm], radius = 4.450000 mm)
+        mount_clear2 = circle(center = [0.000000 mm, 65.000000 mm], radius = 4.450000 mm)
+        mount_clear3 = circle(center = [-56.291651 mm, 32.500000 mm], radius = 4.450000 mm)
+        mount_clear4 = circle(center = [-56.291651 mm, -32.500000 mm], radius = 4.450000 mm)
+        mount_clear5 = circle(center = [-0.000000 mm, -65.000000 mm], radius = 4.450000 mm)
+        mount_clear6 = circle(center = [56.291651 mm, -32.500000 mm], radius = 4.450000 mm)
+        guide1 = circle(center = [58.921475 mm, 15.787962 mm], radius = 4.075000 mm)
+        guide2 = circle(center = [-58.921475 mm, -15.787962 mm], radius = 4.075000 mm)
+        keeper1 = circle(center = [44.860116 mm, 25.900000 mm], radius = 0.800000 mm)
+        keeper2 = circle(center = [0.000000 mm, 51.800000 mm], radius = 0.800000 mm)
+        keeper3 = circle(center = [-44.860116 mm, 25.900000 mm], radius = 0.800000 mm)
+        keeper4 = circle(center = [-44.860116 mm, -25.900000 mm], radius = 0.800000 mm)
+        keeper5 = circle(center = [-0.000000 mm, -51.800000 mm], radius = 0.800000 mm)
+        keeper6 = circle(center = [44.860116 mm, -25.900000 mm], radius = 0.800000 mm)
+        liner_key1 = circle(center = [49.100000 mm, 0.000000 mm], radius = 0.800000 mm)
+        liner_key2 = circle(center = [-24.550000 mm, 42.521847 mm], radius = 0.800000 mm)
+        liner_key3 = circle(center = [-24.550000 mm, -42.521847 mm], radius = 0.800000 mm)
+    }
+    feature body = extrude(profile = sketch.face, distance = 10.000000 mm, mode = new)
+    feature witness_plane = plane.offset(base = origin.xy, distance = 10.000000 mm)
+    sketch witness_rings on plane.witness_plane {
+        mark0 = circle(center = [44.547727 mm, 44.547727 mm], radius = 3.400000 mm)
+        land0 = circle(center = [44.547727 mm, 44.547727 mm], radius = 2.900000 mm)
+        mark1 = circle(center = [-44.547727 mm, -44.547727 mm], radius = 3.400000 mm)
+        land1 = circle(center = [-44.547727 mm, -44.547727 mm], radius = 2.900000 mm)
+    }
+    feature land_marks = extrude(profile = sketch.witness_rings, distance = 0.040000 mm, mode = cut, reverse)
+    output armature = { body = feature.body.body }
+}

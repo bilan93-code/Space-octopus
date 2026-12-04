@@ -1,0 +1,3 @@
+Schematic chosen parts and symbol pins, layout pads and IPC-D-356 assignments agree on 501 pads, 156 references. Via records 369.
+Centroid XY = design XY + (69,69) mm. After translation maximum residual 0.00000 mm; packages, rotations, sides (7 bottom) and native BOM agree.
+Six copper layers, 13 closed Gerber profile contours: one 138 mm edge, six 3.2 mm and six 5.4 mm openings; 40 nominal 1.475 mm press-fit PTH drill records.

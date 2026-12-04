@@ -1,0 +1,24 @@
+runmat 0.7
+std 1
+part coin_plus {
+    sketch head on origin.xy {
+        e1 = line(start = [-1.700000 mm, 0.710000 mm], end = [1.700000 mm, 0.710000 mm])
+        e2 = line(start = [1.700000 mm, 0.710000 mm], end = [1.700000 mm, 2.810000 mm])
+        e3 = line(start = [1.700000 mm, 2.810000 mm], end = [1.235000 mm, 2.810000 mm])
+        e4 = line(start = [1.235000 mm, 2.810000 mm], end = [1.235000 mm, 4.655000 mm])
+        e5 = line(start = [1.235000 mm, 4.655000 mm], end = [0.035000 mm, 4.655000 mm])
+        e6 = line(start = [0.035000 mm, 4.655000 mm], end = [0.035000 mm, 2.810000 mm])
+        e7 = line(start = [0.035000 mm, 2.810000 mm], end = [-1.700000 mm, 2.810000 mm])
+        e8 = line(start = [-1.700000 mm, 2.810000 mm], end = [-1.700000 mm, 0.710000 mm])
+    }
+    feature base = extrude(profile = sketch.head, distance = 0.600 mm, mode = new)
+    feature step = plane.offset(base = origin.xy, distance = 0.600 mm)
+    sketch upright on plane.step {
+        e1 = line(start = [0.035000 mm, 1.315000 mm], end = [1.235000 mm, 1.315000 mm])
+        e2 = line(start = [1.235000 mm, 1.315000 mm], end = [1.235000 mm, 4.655000 mm])
+        e3 = line(start = [1.235000 mm, 4.655000 mm], end = [0.035000 mm, 4.655000 mm])
+        e4 = line(start = [0.035000 mm, 4.655000 mm], end = [0.035000 mm, 1.315000 mm])
+    }
+    feature stud = extrude(profile = sketch.upright, distance = 1.200 mm, mode = add)
+    output coin_plus = { body = feature.base.body, color = "#BC713B" }
+}

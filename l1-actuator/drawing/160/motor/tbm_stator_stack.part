@@ -1,0 +1,10 @@
+runmat 0.7
+std 1
+part tbm_stator_stack {
+    sketch ring on origin.xy {
+        outer = circle(center = [0 mm, 0 mm], radius = 57.5000 mm)
+        bore = circle(center = [0 mm, 0 mm], radius = 36.7500 mm)
+    }
+    feature body = extrude(profile = sketch.ring, distance = 26.3000 mm, mode = new)
+    output tbm_stator_stack = { body = feature.body.body }
+}

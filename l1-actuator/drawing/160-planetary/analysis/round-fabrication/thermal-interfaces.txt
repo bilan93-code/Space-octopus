@@ -1,0 +1,10 @@
+Tab-film gross 49.00 mm2, area removed by hole 9.338 => effective planar overlap 39.662 mm2.
+Conditional film k=1.0 W/(m K), 0.6mm pad => >=15.128 K/W per tab before contacts.
+Conditional film k=3.0 W/(m K), 0.6mm pad => >=5.043 K/W per tab before contacts.
+Conditional film k=6.0 W/(m K), 0.6mm pad => >=2.521 K/W per tab before contacts.
+Two solid 4.6 mm posts, L17mm, k130: >=3.934 K/W shared per half bridge, one post 7.869.
+Two solid 4.6 mm posts, L17mm, k167: >=3.063 K/W shared per half bridge, one post 6.125.
+Two solid 4.6 mm posts, L17mm, k200: >=2.557 K/W shared per half bridge, one post 5.115.
+Underboard A64 mm2: 6.5mm Al alloy k167 + 0.5mm dielectric k1/3/6 => 8.421/3.212/1.910 K/W before PCB and contact.
+Underboard A35 mm2: 6.5mm Al alloy k167 + 0.5mm dielectric k1/3/6 => 15.398/5.874/3.493 K/W before PCB and contact.
+Underboard A28 mm2: 6.5mm Al alloy k167 + 0.5mm dielectric k1/3/6 => 19.247/7.342/4.366 K/W before PCB and contact.

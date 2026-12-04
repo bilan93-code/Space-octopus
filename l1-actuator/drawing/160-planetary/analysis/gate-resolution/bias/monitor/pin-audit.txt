@@ -1,0 +1,4 @@
+104 physical pin-net assertions, two ordered trim resistors and default-low isolator checked.
+Nominal VP low/high 12.20250/12.40550V, VE most/least negative -1.59584/-1.29808V, VP−VE low/high 13.45000/14.20100V.
+Eight signed-power scenarios and all 64 assembled-domain combinations passed. Six collector-board inputs have external 100kohm fail-low pulls.
+At VP=12.3V, VE=-1.45V each network draws 0.877mA from VP, sends 0.319mA into VE and loads REF by 0.424mA.

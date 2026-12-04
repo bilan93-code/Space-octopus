@@ -1,0 +1,49 @@
+runmat 0.7
+std 1
+part s3_carrier {
+    sketch forward on origin.xy {
+        rim = circle(center = [0.0000000 mm, 0.0000000 mm], radius = 54.0000000 mm)
+        input = circle(center = [0.0000000 mm, 0.0000000 mm], radius = 13.0000000 mm)
+        pin1 = circle(center = [38.4000000 mm, 0.0000000 mm], radius = 8.0000000 mm)
+        pin2 = circle(center = [-19.2000000 mm, 33.2553755 mm], radius = 8.0000000 mm)
+        pin3 = circle(center = [-19.2000000 mm, -33.2553755 mm], radius = 8.0000000 mm)
+        light1 = circle(center = [12.0000000 mm, 20.7846097 mm], radius = 7.0000000 mm)
+        light2 = circle(center = [-24.0000000 mm, 0.0000000 mm], radius = 7.0000000 mm)
+        light3 = circle(center = [12.0000000 mm, -20.7846097 mm], radius = 7.0000000 mm)
+    }
+    feature body = extrude(profile = sketch.forward, distance = 6.0000000 mm, mode = new)
+    feature bridgeface = plane.offset(base = origin.xy, distance = 6.0000000 mm)
+    sketch bridges on plane.bridgeface {
+        column1 = circle(center = [20.0000000 mm, 34.6410162 mm], radius = 6.0000000 mm)
+        column2 = circle(center = [-40.0000000 mm, 0.0000000 mm], radius = 6.0000000 mm)
+        column3 = circle(center = [20.0000000 mm, -34.6410162 mm], radius = 6.0000000 mm)
+    }
+    feature columns = extrude(profile = sketch.bridges, distance = 28.0000000 mm, mode = add)
+    feature outputplate = plane.offset(base = origin.xy, distance = 34.0000000 mm)
+    sketch aft on plane.outputplate {
+        rim = circle(center = [0.0000000 mm, 0.0000000 mm], radius = 54.0000000 mm)
+        pilot = circle(center = [0.0000000 mm, 0.0000000 mm], radius = 16.0000000 mm)
+        pin1 = circle(center = [38.4000000 mm, 0.0000000 mm], radius = 8.0000000 mm)
+        pin2 = circle(center = [-19.2000000 mm, 33.2553755 mm], radius = 8.0000000 mm)
+        pin3 = circle(center = [-19.2000000 mm, -33.2553755 mm], radius = 8.0000000 mm)
+        light1 = circle(center = [12.0000000 mm, 20.7846097 mm], radius = 7.0000000 mm)
+        light2 = circle(center = [-24.0000000 mm, 0.0000000 mm], radius = 7.0000000 mm)
+        light3 = circle(center = [12.0000000 mm, -20.7846097 mm], radius = 7.0000000 mm)
+    }
+    feature back = extrude(profile = sketch.aft, distance = 8.0000000 mm, mode = add)
+    feature journal_face = plane.offset(base = origin.xy, distance = 42.0000000 mm)
+    sketch journal on plane.journal_face {
+        journal = circle(center = [0.0000000 mm, 0.0000000 mm], radius = 40.0000000 mm)
+        pilot = circle(center = [0.0000000 mm, 0.0000000 mm], radius = 16.0000000 mm)
+        m8tap1 = circle(center = [28.6402655 mm, 11.8631864 mm], radius = 3.4000000 mm)
+        m8tap2 = circle(center = [11.8631864 mm, 28.6402655 mm], radius = 3.4000000 mm)
+        m8tap3 = circle(center = [-11.8631864 mm, 28.6402655 mm], radius = 3.4000000 mm)
+        m8tap4 = circle(center = [-28.6402655 mm, 11.8631864 mm], radius = 3.4000000 mm)
+        m8tap5 = circle(center = [-28.6402655 mm, -11.8631864 mm], radius = 3.4000000 mm)
+        m8tap6 = circle(center = [-11.8631864 mm, -28.6402655 mm], radius = 3.4000000 mm)
+        m8tap7 = circle(center = [11.8631864 mm, -28.6402655 mm], radius = 3.4000000 mm)
+        m8tap8 = circle(center = [28.6402655 mm, -11.8631864 mm], radius = 3.4000000 mm)
+    }
+    feature journal_land = extrude(profile = sketch.journal, distance = 8.0000000 mm, mode = add)
+    output s3_carrier = { body = feature.body.body, material = "material.steel", color = "#527A76" }
+}

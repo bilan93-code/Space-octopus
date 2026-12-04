@@ -1,0 +1,21 @@
+runmat 0.7
+std 1
+part brake_mount {
+    sketch profile on origin.xy {
+        e1 = line(start = [-74.000000 mm, -94.000000 mm], end = [74.000000 mm, -94.000000 mm])
+        e2 = line(start = [74.000000 mm, -94.000000 mm], end = [74.000000 mm, 66.200000 mm])
+        e3 = line(start = [74.000000 mm, 66.200000 mm], end = [65.000000 mm, 75.200000 mm])
+        e4 = line(start = [65.000000 mm, 75.200000 mm], end = [-65.000000 mm, 75.200000 mm])
+        e5 = line(start = [-65.000000 mm, 75.200000 mm], end = [-74.000000 mm, 66.200000 mm])
+        e6 = line(start = [-74.000000 mm, 66.200000 mm], end = [-74.000000 mm, -94.000000 mm])
+        register = circle(center = [0.000000 mm, 0.000000 mm], radius = 38.000000 mm)
+        drill1 = circle(center = [56.291651 mm, 32.500000 mm], radius = 3.200000 mm)
+        drill2 = circle(center = [0.000000 mm, 65.000000 mm], radius = 3.200000 mm)
+        drill3 = circle(center = [-56.291651 mm, 32.500000 mm], radius = 3.200000 mm)
+        drill4 = circle(center = [-56.291651 mm, -32.500000 mm], radius = 3.200000 mm)
+        drill5 = circle(center = [-0.000000 mm, -65.000000 mm], radius = 3.200000 mm)
+        drill6 = circle(center = [56.291651 mm, -32.500000 mm], radius = 3.200000 mm)
+    }
+    feature body = extrude(profile = sketch.profile, distance = 6.000000 mm, mode = new)
+    output brake_mount = { body = feature.body.body, label = "Brake reaction mount", material = "material.6061_aluminum", color = "#A3B4C0" }
+}

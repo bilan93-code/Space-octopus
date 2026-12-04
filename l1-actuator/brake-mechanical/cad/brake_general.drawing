@@ -1,0 +1,19 @@
+runmat 0.7
+std 1
+
+drawing brake_general {
+    format a2 = {
+        size = { size = iso, name = A2 },
+        title_block = [
+            { label = "Title", source = { source = literal, text = "B0 brake assembly" } },
+            { label = "Drawing number", source = { source = literal, text = "B0-M-001" } },
+            { label = "Status", source = { source = literal, text = "Design study" } },
+            { label = "Sheet", source = { source = sheet_number } }
+        ]
+    }
+    sheet "1" = { format = a2, scale = [1, 1], projection = third_angle }
+    view top = standard(orientation = top, sheet = "1", model = { assembly = brake_applied }, at = [150, 286], display = visible_lines)
+    view iso = standard(orientation = isometric, sheet = "1", model = { assembly = brake_applied }, at = [425, 277], display = visible_lines)
+    view end = standard(orientation = front, sheet = "1", model = { assembly = brake_applied }, at = [145, 105], display = visible_lines)
+    table detail = notes(rows = ["DIMENSIONS IN MM. APPLIED CONDITION.", "Housing OD 142. Material stack 64.38 from back iron to reaction face. Keyed shaft bore 20 H7, key width 6.", "Six M5 mounting screws on diameter 130. Six spring seats on diameter 122. Two 7.996 diameter antirotation pins on diameter 122, 15 degrees from first spring. Two optical witness heads on diameter 126 at 45 and 225 degrees.", "Rotor thickness 3. Friction track diameter 58 to 96. Two lining rings of thickness 2.", "Release stroke 0.30. Nominal released running clearance 0.15 each face. Applied pole gap 0.38, residual gap 0.08 at release stops.", "Refer to section drawing for the axial stack. Nominal geometry only. Review tolerances, material and qualification plan before manufacture."], width = 207, sheet = "1", at = [310, 133])
+}

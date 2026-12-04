@@ -1,0 +1,10 @@
+runmat 0.7
+std 1
+part motor_clamp {
+    sketch profile on origin.xy {
+        outer = circle(center = [0.000000 mm, 0.000000 mm], radius = 64.000000 mm)
+        bore = circle(center = [0.000000 mm, 0.000000 mm], radius = 57.560000 mm)
+    }
+    feature body = extrude(profile = sketch.profile, distance = 6.000000 mm, mode = new)
+    output motor_clamp = { body = feature.body.body, label = "Isolated split-clamp envelope", material = "material.6061_aluminum", color = "#677D90" }
+}

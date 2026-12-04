@@ -1,0 +1,19 @@
+bus 12.00 V: reset latch 1, subsequent gate_request 0, q reference 0.000 A, duty span 0.000000.
+bus 24.00 V: reset latch 1, subsequent gate_request 0, q reference 0.000 A, duty span 0.000000.
+bus 36.00 V: reset latch 1, subsequent gate_request 0, q reference 0.000 A, duty span 0.000000.
+bus 41.99 V: reset latch 1, subsequent gate_request 0, q reference 0.000 A, duty span 0.000000.
+bus 42.00 V: reset latch 0, subsequent gate_request 1, q reference 0.010 A, duty span 0.000253.
+bus 44.00 V: reset latch 0, subsequent gate_request 1, q reference 0.010 A, duty span 0.000241.
+bus 48.00 V: reset latch 0, subsequent gate_request 1, q reference 0.010 A, duty span 0.000221.
+bus 54.00 V: reset latch 0, subsequent gate_request 1, q reference 0.010 A, duty span 0.000196.
+bus 54.01 V: reset latch 1, subsequent gate_request 0, q reference 0.000 A, duty span 0.000000.
+Iq 0.10 peak A: inferred shaft 0.016 Nm, illustrative output 1.92 Nm at assumed 0.75 torque transmission.
+Iq 0.50 peak A: inferred shaft 0.080 Nm, illustrative output 9.62 Nm at assumed 0.75 torque transmission.
+Iq 1.00 peak A: inferred shaft 0.160 Nm, illustrative output 19.24 Nm at assumed 0.75 torque transmission.
+Iq 2.00 peak A: inferred shaft 0.321 Nm, illustrative output 38.49 Nm at assumed 0.75 torque transmission.
+3 x 470uF nominal link at 12 V: 0.1015 J stored, before other capacitance.
+3 x 470uF nominal link at 24 V: 0.4061 J stored, before other capacitance.
+3 x 470uF nominal link at 42 V: 1.2436 J stored, before other capacitance.
+3 x 470uF nominal link at 44 V: 1.3649 J stored, before other capacitance.
+3 x 470uF nominal link at 48 V: 1.6243 J stored, before other capacitance.
+3 x 470uF nominal link at 54 V: 2.0558 J stored, before other capacitance.

@@ -1,0 +1,445 @@
+{
+  "schema_version": 1,
+  "root_kind": "study",
+  "root_id": "guide_modes",
+  "study": {
+    "module_path": "guide-modes.fea",
+    "study_id": "guide_modes",
+    "geometry": {
+      "definition": {
+        "module_path": "guide-modes.fea",
+        "geometry_id": "pin"
+      },
+      "arguments": []
+    },
+    "mesh": {
+      "module_path": "guide-modes.fea",
+      "mesh_id": "pin"
+    },
+    "model": {
+      "model": {
+        "module_path": "guide-modes.fea",
+        "model_id": "seated_guide"
+      },
+      "arguments": []
+    },
+    "inputs": [],
+    "outputs": [
+      {
+        "output_id": "shapes",
+        "expression": {
+          "kind": "analysis_field",
+          "step_id": "eigenmodes",
+          "quantity": "displacement",
+          "location": "node"
+        },
+        "policy": {
+          "precision": null,
+          "compression": "lossless",
+          "retention": "canonical",
+          "partial_access": "manifest_and_chunks",
+          "purpose": "publication"
+        }
+      }
+    ],
+    "sequence": {
+      "sequence_id": "guide_modes.sequence",
+      "steps": [
+        {
+          "step_id": "eigenmodes",
+          "family": "structural",
+          "procedure": "modal_extraction",
+          "solution_space": "direct",
+          "independent_domain": {
+            "eigenvalue": {
+              "requested_count": 4
+            }
+          },
+          "settings": "none",
+          "excitation_case_selection": "all",
+          "activations": [],
+          "state_inputs": [],
+          "state_outputs": [
+            {
+              "state_id": "basis",
+              "kind": "modal_basis",
+              "completeness": "complete",
+              "persistence": "until_dependents_complete"
+            }
+          ],
+          "observations": [
+            {
+              "field": {
+                "observation_id": "shapes",
+                "quantity": "displacement",
+                "value_shape": "vector3",
+                "target": "whole_model",
+                "source_location": "node",
+                "output_location": "node",
+                "recovery": "native",
+                "component": "all",
+                "frame": "global",
+                "sign_convention": "native",
+                "complex_representation": "real",
+                "sampling": "final",
+                "reduction": null,
+                "storage": {
+                  "precision": "real64",
+                  "compression": "lossless",
+                  "retention": "canonical",
+                  "partial_access": "manifest_and_chunks"
+                },
+                "purpose": "publication",
+                "cost": {
+                  "mode": "automatic"
+                }
+              }
+            }
+          ],
+          "accuracy": {
+            "accuracy_plan_id": "eigenmodes.accuracy",
+            "criteria": [
+              {
+                "criterion_id": "algebraic_residual",
+                "target": "global_equilibrium",
+                "contribution": "algebraic",
+                "tolerance": {
+                  "relative": 1e-12
+                },
+                "evidence": "backward_error_bound",
+                "mandatory": true
+              }
+            ],
+            "unavailable_evidence": "fail",
+            "exceeded_limit": "fail",
+            "equivalence": {
+              "relative_tolerance": 1e-10
+            },
+            "resources": {
+              "maximum_refinement_cycles": 0,
+              "maximum_solver_tightenings": 0,
+              "maximum_samples": 1000000,
+              "maximum_wall_time_milliseconds": 3600000,
+              "maximum_resident_bytes": null
+            }
+          },
+          "restart": "fresh"
+        }
+      ],
+      "dependencies": [],
+      "transitions": [],
+      "branches": []
+    }
+  },
+  "sweep": null,
+  "sweep_case_count": null,
+  "geometry": {
+    "module_path": "guide-modes.fea",
+    "geometry_id": "pin",
+    "parameters": [],
+    "source": {
+      "kind": "imported",
+      "logical_path": "guide_free_span.part",
+      "format": "step",
+      "authored_units": null,
+      "unit_evidence": {
+        "status": "declared",
+        "contexts": [
+          {
+            "context": "STEP representation #197",
+            "source_symbol": "mm",
+            "unit": {
+              "dimension": {
+                "length": 1,
+                "mass": 0,
+                "time": 0,
+                "current": 0,
+                "temperature": 0,
+                "amount": 0,
+                "luminous_intensity": 0,
+                "information": 0
+              },
+              "scale": 0.001,
+              "offset": 0.0
+            }
+          }
+        ]
+      },
+      "content_digest": [
+        202,
+        216,
+        249,
+        122,
+        101,
+        52,
+        43,
+        40,
+        120,
+        159,
+        197,
+        39,
+        87,
+        83,
+        125,
+        202,
+        184,
+        26,
+        28,
+        141,
+        104,
+        91,
+        163,
+        121,
+        185,
+        113,
+        187,
+        238,
+        79,
+        103,
+        216,
+        39
+      ],
+      "topology_digest": [
+        87,
+        85,
+        237,
+        133,
+        37,
+        147,
+        238,
+        136,
+        128,
+        194,
+        148,
+        92,
+        26,
+        98,
+        39,
+        105,
+        188,
+        244,
+        168,
+        46,
+        71,
+        106,
+        28,
+        184,
+        51,
+        61,
+        48,
+        113,
+        29,
+        9,
+        95,
+        62
+      ],
+      "capabilities": {
+        "topology": true,
+        "persistent_ids": true,
+        "parameters": false,
+        "engineering_properties": false,
+        "material_candidates": false,
+        "regeneration": false
+      },
+      "exchange": {
+        "schemas": [
+          "AP242_MANAGED_MODEL_BASED_3D_ENGINEERING_MIM_LF. {1 0 10303 442 1 1 4 \n}"
+        ],
+        "capabilities": [
+          {
+            "capability": "product_structure",
+            "disposition": "absent",
+            "evidence_entity_ids": [],
+            "detail": "STEP exchange product structure inventory"
+          },
+          {
+            "capability": "persistent_ids",
+            "disposition": "absent",
+            "evidence_entity_ids": [],
+            "detail": "STEP exchange persistent ids inventory"
+          },
+          {
+            "capability": "parameters",
+            "disposition": "absent",
+            "evidence_entity_ids": [],
+            "detail": "STEP exchange shape parameters inventory"
+          },
+          {
+            "capability": "materials",
+            "disposition": "absent",
+            "evidence_entity_ids": [],
+            "detail": "STEP exchange physical materials inventory"
+          },
+          {
+            "capability": "engineering_properties",
+            "disposition": "absent",
+            "evidence_entity_ids": [],
+            "detail": "STEP exchange engineering properties inventory"
+          }
+        ],
+        "persistent_ids": [],
+        "parameters": [],
+        "engineering_properties": [],
+        "materials": [],
+        "associations": [],
+        "unsupported": []
+      }
+    },
+    "regions": [
+      {
+        "region_id": "steel",
+        "role": "solid",
+        "selector": {
+          "kind": "name",
+          "value": "guide_free_span"
+        },
+        "cardinality": "exactly_one"
+      },
+      {
+        "region_id": "support",
+        "role": "face",
+        "selector": {
+          "kind": "name",
+          "value": "seat_mouth"
+        },
+        "cardinality": "exactly_one"
+      },
+      {
+        "region_id": "distal",
+        "role": "face",
+        "selector": {
+          "kind": "name",
+          "value": "span_end"
+        },
+        "cardinality": "exactly_one"
+      }
+    ],
+    "cad_parameters": []
+  },
+  "geometry_dependencies": [],
+  "mesh": {
+    "module_path": "guide-modes.fea",
+    "mesh_id": "pin",
+    "geometry": {
+      "module_path": "guide-modes.fea",
+      "geometry_id": "pin"
+    },
+    "settings": {
+      "element_order": "tet10",
+      "deterministic_seed": 0,
+      "target_edge_length_m": 0.0008,
+      "maximum_chordal_deviation_m": 2e-05,
+      "maximum_grading_ratio": 1.3,
+      "limits": {
+        "maximum_nodes": 10000000,
+        "maximum_elements": 10000000,
+        "maximum_recursion_depth": 256
+      },
+      "cancellation": {
+        "maximum_checkpoint_latency_ms": 1000,
+        "maximum_work_units_between_checks": 100000
+      }
+    }
+  },
+  "model_closure": [
+    {
+      "module_path": "guide-modes.fea",
+      "model_id": "seated_guide",
+      "thermal": null,
+      "thermo_mechanical": null,
+      "electromagnetic": null,
+      "inputs": [],
+      "includes": [],
+      "sections": [],
+      "layups": [],
+      "orientations": [],
+      "material_assignments": [
+        {
+          "material": {
+            "source": "declaration",
+            "module_path": "guide-modes.fea",
+            "material_id": "guide_steel"
+          },
+          "target": {
+            "role": "solid",
+            "region": {
+              "source": "geometry",
+              "module_path": "guide-modes.fea",
+              "geometry_id": "pin",
+              "region_id": "steel",
+              "role": "solid"
+            }
+          }
+        }
+      ],
+      "property_assignments": [],
+      "constraints": [
+        {
+          "constraint_id": "seated",
+          "kind": {
+            "kind": "structural_fixed",
+            "target": {
+              "region": {
+                "source": "geometry",
+                "module_path": "guide-modes.fea",
+                "geometry_id": "pin",
+                "region_id": "support",
+                "role": "face"
+              },
+              "cardinality": "one_or_more"
+            }
+          }
+        }
+      ],
+      "boundaries": [],
+      "connectors": [],
+      "interfaces": [],
+      "signals": [],
+      "parameterized_signals": [],
+      "excitations": [],
+      "excitation_cases": [],
+      "response_spectra": [],
+      "random_excitations": [],
+      "initial_conditions": []
+    }
+  ],
+  "material_catalog": [
+    {
+      "source": {
+        "module_path": "guide-modes.fea",
+        "material_id": "guide_steel"
+      },
+      "definition": {
+        "material_id": "guide_steel",
+        "name": "guide_steel",
+        "provenance": {
+          "kind": "authored"
+        },
+        "mass_density_kg_per_m3": 7800.0,
+        "elasticity": {
+          "kind": "isotropic_linear",
+          "properties": {
+            "youngs_modulus_pa": 195000000000.0,
+            "poisson_ratio": 0.29
+          }
+        },
+        "damping": null,
+        "thermal": null,
+        "acoustic": null,
+        "fluid": null,
+        "electrical": null,
+        "plastic": null
+      }
+    }
+  ],
+  "execution": null,
+  "phases": [
+    "materialize_geometry",
+    "generate_exact_mesh",
+    "compile_study",
+    "plan_numerical_workloads",
+    "execute_procedures",
+    "recover_outputs",
+    "publish_evidence"
+  ]
+}

@@ -1,0 +1,12 @@
+runmat 0.7
+std 1
+part contact_shoe_U1 {
+    sketch plan on origin.xy {
+        outline_1 = line(start = [-4.00000 mm, -4.00000 mm], end = [4.00000 mm, -4.00000 mm])
+        outline_2 = line(start = [4.00000 mm, -4.00000 mm], end = [4.00000 mm, 4.00000 mm])
+        outline_3 = line(start = [4.00000 mm, 4.00000 mm], end = [-4.00000 mm, 4.00000 mm])
+        outline_4 = line(start = [-4.00000 mm, 4.00000 mm], end = [-4.00000 mm, -4.00000 mm])
+    }
+    feature body = extrude(profile = sketch.plan, distance = 6.500000 mm, mode = new)
+    output contact_shoe_U1 = { body = feature.body.body, color = "#A9B6BF" }
+}

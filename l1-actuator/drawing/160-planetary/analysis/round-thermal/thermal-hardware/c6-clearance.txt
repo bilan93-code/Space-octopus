@@ -1,0 +1,2 @@
+Final C6 center [7.5,11.5] lower face of PCB, 180 degrees, 2.00 x 1.25 x 1.25 mm body. Closest projected shoe U1, lateral clearance 2.5000 mm.
+Closest R3.0 supported-board guide ([6,6.5]) to C6 lateral body clearance 1.4035 mm. Its R2.3 metal post clears by 2.1035 mm.

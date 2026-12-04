@@ -1,0 +1,41 @@
+// 45 degC baseplate, single-coil increment to housing; two 250 ms pulls/min plus hold.
+geometry pack {
+    file = "./winding_thermal_envelope.part"
+    region coil : solid { select name "winding_thermal_envelope"; expect exactly_one }
+    region id_wall : face { select name "inner_wall"; expect exactly_one }
+    region od_wall : face { select name "outer_wall"; expect exactly_one }
+}
+mesh pack on geometry.pack {
+    tetrahedra { order = quadratic; target_size = 2.0 mm; maximum_deviation = 0.05 mm }
+}
+material homogenized_pack {
+    mass_density = 6100 kg/m^3
+    thermal {
+        reference_temperature = 293.15 K
+        conductivity = 0.30 W/m/K
+        specific_heat = 450 J/kg/K
+        expansion_coefficient = 0.000018 K^-1
+        modulus_temperature_coefficient = 0 K^-1
+    }
+}
+model conducted_heat {
+    thermal { reference_temperature = 293.15 K }
+    assign material.homogenized_pack to geometry.pack.region.coil
+    load copper_loss { heat_generation on geometry.pack.region.coil = 59803.552760 W/m^3 }
+    load inner_path {
+        thermal.convection { target = geometry.pack.region.id_wall; ambient_temperature = 320.6075 K; coefficient = 11.089472257 W/m^2/K }
+    }
+    load outer_path {
+        thermal.convection { target = geometry.pack.region.od_wall; ambient_temperature = 320.6075 K; coefficient = 11.089472257 W/m^2/K }
+    }
+}
+study winding_hot_case {
+    geometry = geometry.pack
+    mesh = mesh.pack
+    model = model.conducted_heat
+    analysis heat { thermal steady {} }
+    output temperature = analysis.heat.field.node.temperature
+    output heat_flux = analysis.heat.field.element.heat_flux
+    output peak = max(analysis.heat.field.node.temperature, over = geometry.pack.region.coil)
+    assessment winding_ceiling { value = output.peak; maximum = 373.15 K; evidence = authored_samples }
+}

@@ -1,0 +1,48 @@
+CAD volume mass ring 1.0439, moving liner 0.0370, keeper 0.0180 kg; assumed hardware 0.012 => mass 1.1109 kg, diametral I 0.001496 kg m^2.
+Free-travel six-spring modes (excluded when stops/contact engaged).
+k scale 0.92 mass/inertia 0.85 axial 73.32 Hz, tilt 86.18 Hz, applied lift threshold 51.3 g.
+k scale 0.92 mass/inertia 1.00 axial 67.60 Hz, tilt 79.45 Hz, applied lift threshold 43.6 g.
+k scale 0.92 mass/inertia 1.15 axial 63.04 Hz, tilt 74.09 Hz, applied lift threshold 37.9 g.
+k scale 1.00 mass/inertia 0.85 axial 76.44 Hz, tilt 89.85 Hz, applied lift threshold 51.3 g.
+k scale 1.00 mass/inertia 1.00 axial 70.48 Hz, tilt 82.83 Hz, applied lift threshold 43.6 g.
+k scale 1.00 mass/inertia 1.15 axial 65.72 Hz, tilt 77.24 Hz, applied lift threshold 37.9 g.
+k scale 1.08 mass/inertia 0.85 axial 79.44 Hz, tilt 93.37 Hz, applied lift threshold 51.3 g.
+k scale 1.08 mass/inertia 1.00 axial 73.24 Hz, tilt 86.08 Hz, applied lift threshold 43.6 g.
+k scale 1.08 mass/inertia 1.15 axial 68.30 Hz, tilt 80.27 Hz, applied lift threshold 37.9 g.
+free axial 5.00 Hz damping 0.02: 0.0503 mm/g; input for 0.065 mm excursion 1.293 g.
+free axial 25.00 Hz damping 0.02: 0.0572 mm/g; input for 0.065 mm excursion 1.136 g.
+free axial 70.48 Hz damping 0.02: 1.2502 mm/g; input for 0.065 mm excursion 0.052 g.
+free axial 100.00 Hz damping 0.02: 0.0493 mm/g; input for 0.065 mm excursion 1.319 g.
+free axial 200.00 Hz damping 0.02: 0.0071 mm/g; input for 0.065 mm excursion 9.168 g.
+free axial 500.00 Hz damping 0.02: 0.0010 mm/g; input for 0.065 mm excursion 64.119 g.
+free axial 1000.00 Hz damping 0.02: 0.0002 mm/g; input for 0.065 mm excursion 260.370 g.
+free axial 2000.00 Hz damping 0.02: 0.0001 mm/g; input for 0.065 mm excursion 1045.378 g.
+free axial 5.00 Hz damping 0.05: 0.0503 mm/g; input for 0.065 mm excursion 1.293 g.
+free axial 25.00 Hz damping 0.05: 0.0572 mm/g; input for 0.065 mm excursion 1.137 g.
+free axial 70.48 Hz damping 0.05: 0.5001 mm/g; input for 0.065 mm excursion 0.130 g.
+free axial 100.00 Hz damping 0.05: 0.0489 mm/g; input for 0.065 mm excursion 1.330 g.
+free axial 200.00 Hz damping 0.05: 0.0071 mm/g; input for 0.065 mm excursion 9.174 g.
+free axial 500.00 Hz damping 0.05: 0.0010 mm/g; input for 0.065 mm excursion 64.124 g.
+free axial 1000.00 Hz damping 0.05: 0.0002 mm/g; input for 0.065 mm excursion 260.376 g.
+free axial 2000.00 Hz damping 0.05: 0.0001 mm/g; input for 0.065 mm excursion 1045.383 g.
+free axial 5.00 Hz damping 0.10: 0.0503 mm/g; input for 0.065 mm excursion 1.293 g.
+free axial 25.00 Hz damping 0.10: 0.0570 mm/g; input for 0.065 mm excursion 1.140 g.
+free axial 70.48 Hz damping 0.10: 0.2500 mm/g; input for 0.065 mm excursion 0.260 g.
+free axial 100.00 Hz damping 0.10: 0.0475 mm/g; input for 0.065 mm excursion 1.368 g.
+free axial 200.00 Hz damping 0.10: 0.0071 mm/g; input for 0.065 mm excursion 9.197 g.
+free axial 500.00 Hz damping 0.10: 0.0010 mm/g; input for 0.065 mm excursion 64.144 g.
+free axial 1000.00 Hz damping 0.10: 0.0002 mm/g; input for 0.065 mm excursion 260.395 g.
+free axial 2000.00 Hz damping 0.10: 0.0001 mm/g; input for 0.065 mm excursion 1045.403 g.
+1 engaged guides, assumed clamp: lateral tangent mode 518.9 Hz.
+lateral 1 g => 10.9 N/pin 4.67 MPa bending and 0.0009 mm elastic beyond 0.0770 mm nominal radial clearance
+lateral 5 g => 54.5 N/pin 23.34 MPa bending and 0.0046 mm elastic beyond 0.0770 mm nominal radial clearance
+lateral 10 g => 108.9 N/pin 46.68 MPa bending and 0.0092 mm elastic beyond 0.0770 mm nominal radial clearance
+lateral 20 g => 217.9 N/pin 93.36 MPa bending and 0.0185 mm elastic beyond 0.0770 mm nominal radial clearance
+2 engaged guides, assumed clamp: lateral tangent mode 733.8 Hz.
+lateral 1 g => 5.4 N/pin 2.33 MPa bending and 0.0005 mm elastic beyond 0.0770 mm nominal radial clearance
+lateral 5 g => 27.2 N/pin 11.67 MPa bending and 0.0023 mm elastic beyond 0.0770 mm nominal radial clearance
+lateral 10 g => 54.5 N/pin 23.34 MPa bending and 0.0046 mm elastic beyond 0.0770 mm nominal radial clearance
+lateral 20 g => 108.9 N/pin 46.68 MPa bending and 0.0092 mm elastic beyond 0.0770 mm nominal radial clearance
+single-spring imbalance 1 N: free tilt 0.151 mrad, ±0.009 mm inferred witness error at R63 mm; high/low pair doubles both.
+single-spring imbalance 5 N: free tilt 0.753 mrad, ±0.047 mm inferred witness error at R63 mm; high/low pair doubles both.
+single-spring imbalance 10 N: free tilt 1.505 mrad, ±0.095 mm inferred witness error at R63 mm; high/low pair doubles both.

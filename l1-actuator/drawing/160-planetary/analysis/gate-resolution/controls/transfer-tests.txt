@@ -1,0 +1,1 @@
+24 transfer-cap assertions passed at unified 12 kHz for both nominal and adverse broad-sensor assemblies, including removal at a high retained reference.

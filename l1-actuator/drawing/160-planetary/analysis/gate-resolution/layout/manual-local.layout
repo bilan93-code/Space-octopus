@@ -1,0 +1,133 @@
+runmat 0.7
+std 1
+use circuit gate_tile
+layout gate_tile {
+ stackup rigid {
+ finish=ENIG
+ layer "F.Cu" = {kind=copper, thickness=0.035, weight=1, material=copper}
+ layer d1 = {kind=core,thickness=0.160,material=fr4}
+ layer "In1.Cu" = {kind=copper, thickness=0.035, weight=1, material=copper}
+ layer d2 = {kind=core,thickness=0.380,material=fr4}
+ layer "In2.Cu" = {kind=copper, thickness=0.035, weight=1, material=copper}
+ layer d3 = {kind=core,thickness=0.160,material=fr4}
+ layer "B.Cu" = {kind=copper, thickness=0.035, weight=1, material=copper}
+ }
+ outline=[[-6.3,-11.2],[8.2,-11.2],[8.2,17.2],[-6.3,17.2]]
+ limits={clearance=.20, track=.18, via_diameter=.55, drill=.25, annular=.125, hole_to_hole=.3, copper_to_edge=.40}
+package TID = {
+ pads=[{number="1",shape=rect,size=[1.550,0.600],at=[-2.700,1.905],layers=smd},{number="2",shape=rect,size=[1.550,0.600],at=[-2.700,0.635],layers=smd},{number="3",shape=rect,size=[1.550,0.600],at=[-2.700,-0.635],layers=smd},{number="4",shape=rect,size=[1.550,0.600],at=[-2.700,-1.905],layers=smd},{number="5",shape=rect,size=[1.550,0.600],at=[2.700,-1.905],layers=smd},{number="6",shape=rect,size=[1.550,0.600],at=[2.700,-0.635],layers=smd},{number="7",shape=rect,size=[1.550,0.600],at=[2.700,0.635],layers=smd},{number="8",shape=rect,size=[1.550,0.600],at=[2.700,1.905],layers=smd}],
+ courtyard=rect([-3.720,-2.750],[3.720,2.750]), fab=[rect([-1.950,-2.450],[1.950,2.450])], body={height=1.750,size=[3.900,4.900]}, silk=[circle([-2.7,2.60],0.12,fill=true)]
+}
+package R12 = {
+ pads=[{number="1",shape=rect,size=[1.300,1.800],at=[-1.400,0.000],layers=smd},{number="2",shape=rect,size=[1.300,1.800],at=[1.400,0.000],layers=smd}],
+ courtyard=rect([-2.300,-1.100],[2.300,1.100]), fab=[rect([-1.600,-0.800],[1.600,0.800])], body={height=0.610,size=[3.200,1.600]}
+}
+package C1206 = {
+ pads=[{number="1",shape=rect,size=[1.300,1.800],at=[-1.400,0.000],layers=smd},{number="2",shape=rect,size=[1.300,1.800],at=[1.400,0.000],layers=smd}],
+ courtyard=rect([-2.300,-1.100],[2.300,1.100]), fab=[rect([-1.600,-0.800],[1.600,0.800])], body={height=1.800,size=[3.200,1.600]}
+}
+package C1210 = {
+ pads=[{number="1",shape=rect,size=[1.300,2.710],at=[-1.400,0.000],layers=smd},{number="2",shape=rect,size=[1.300,2.710],at=[1.400,0.000],layers=smd}],
+ courtyard=rect([-2.250,-1.600],[2.250,1.600]), fab=[rect([-1.600,-1.250],[1.600,1.250])], body={height=2.500,size=[3.200,2.500]}
+}
+package C0603 = {
+ pads=[{number="1",shape=rect,size=[0.800,0.950],at=[-0.750,0.000],layers=smd},{number="2",shape=rect,size=[0.800,0.950],at=[0.750,0.000],layers=smd}],
+ courtyard=rect([-1.400,-0.700],[1.400,0.700]), fab=[rect([-0.800,-0.400],[0.800,0.400])], body={height=0.900,size=[1.600,0.800]}
+}
+package S08 = {
+ pads=[{number="1",shape=rect,size=[1.050,1.400],at=[-0.825,0.000],layers=smd},{number="2",shape=rect,size=[1.050,1.400],at=[0.825,0.000],layers=smd}],
+ courtyard=rect([-1.570,-0.900],[1.570,0.900]), fab=[rect([-1.000,-0.625],[1.000,0.625])], body={height=1.250,size=[2.000,1.250]}
+}
+package SMA = {
+ pads=[{number="1",shape=rect,size=[1.750,1.800],at=[-1.765,0.000],layers=smd},{number="2",shape=rect,size=[1.750,1.800],at=[1.765,0.000],layers=smd}],
+ courtyard=rect([-2.940,-1.700],[2.940,1.700]), fab=[rect([-2.250,-1.395],[2.250,1.395])], body={height=2.290,size=[4.500,2.790]}, silk=[line([-.58,-.83],[-.58,.83])]
+}
+package LOGIC4 = {
+ pads=[{number="1",shape=rect,size=[1.700,2.600],at=[4.500,0.000],layers=smd},{number="2",shape=rect,size=[1.700,2.600],at=[1.500,0.000],layers=smd},{number="3",shape=rect,size=[1.700,2.600],at=[-1.500,0.000],layers=smd},{number="4",shape=rect,size=[1.700,2.600],at=[-4.500,0.000],layers=smd}],
+ courtyard=rect([-5.500,-1.480],[5.500,1.480]), silk=[circle([4.5,1.77],0.13,fill=true)]
+}
+package BIAS3 = {
+ pads=[{number="1",shape=rect,size=[1.800,2.600],at=[-3.300,0.000],layers=smd},{number="2",shape=rect,size=[1.800,2.600],at=[0.000,0.000],layers=smd},{number="3",shape=rect,size=[1.800,2.600],at=[3.300,0.000],layers=smd}],
+ courtyard=rect([-4.450,-1.500],[4.450,1.500]), silk=[circle([-4.65,0],0.13,fill=true)]
+}
+package LEADS = {
+ pads=[{number="1",shape=rect,size=[1.850,2.400],at=[0.000,0.000],layers=through,drill=1.40},{number="2",shape=rect,size=[1.850,2.400],at=[5.080,0.000],layers=through,drill=1.40}],
+ courtyard=rect([-1.100,-1.270],[6.180,1.270]), silk=[circle([-.95,-1.62],0.12,fill=true)]
+}
+
+ net VCC1
+ net PWM
+ net INHIBIT
+ net GND_LOGIC
+ net VPOS
+ net OUT
+ net GATE
+ net GND_VEE
+ net DISCH
+ net KSOURCE
+ footprint U1 = {package=TID, at=[0.8000,7.2000], rotation=-90.0, pads={"1"=VCC1,"2"=PWM,"3"=INHIBIT,"4"=GND_LOGIC,"5"=VPOS,"6"=OUT,"7"=GATE,"8"=GND_VEE}}
+ footprint RON = {package=R12, at=[-1.8500,2.3750], rotation=180.0, pads={"1"=OUT,"2"=GATE}}
+ footprint ROFF = {package=S08, at=[-4.3500,4.8000], rotation=0.0, pads={"1"=DISCH,"2"=OUT}}
+ footprint RGS = {package=S08, at=[-3.3000,-6.0000], rotation=0.0, side=bottom, pads={"1"=GATE,"2"=KSOURCE}}
+ footprint D1 = {package=SMA, at=[-4.3500,-1.8500], rotation=-90.0, pads={"1"=DISCH,"2"=GATE}}
+ footprint D2 = {package=SMA, at=[2.4000,-3.3000], rotation=180.0, side=bottom, pads={"1"=GATE,"2"=GND_VEE}}
+ footprint C1 = {package=S08, at=[0.8000,11.0000], rotation=180.0, side=bottom, pads={"1"=VCC1,"2"=GND_LOGIC}}
+ footprint C2 = {package=S08, at=[0.8000,4.4000], rotation=180.0, side=bottom, pads={"1"=VPOS,"2"=GND_VEE}}
+ footprint C3 = {package=S08, at=[0.8000,2.4000], rotation=180.0, side=bottom, pads={"1"=VPOS,"2"=GND_VEE}}
+ footprint C4 = {package=S08, at=[5.0800,2.6000], rotation=-90.0, side=bottom, pads={"1"=KSOURCE,"2"=GND_VEE}}
+ footprint J1 = {package=LOGIC4, at=[0.8000,15.0000], rotation=0.0, pads={"1"=VCC1,"2"=PWM,"3"=INHIBIT,"4"=GND_LOGIC}}
+ footprint J2 = {package=BIAS3, at=[1.4000,-9.3500], rotation=0.0, pads={"1"=VPOS,"2"=GND_VEE,"3"=KSOURCE}}
+ footprint J3 = {package=LEADS, at=[0.0000,0.0000], rotation=0.0, pads={"1"=GATE,"2"=KSOURCE}}
+ footprint C5 = {package=C1206, at=[6.4000,-4.6000], rotation=-90.0, pads={"1"=KSOURCE,"2"=GND_VEE}}
+ footprint C6 = {package=C1210, at=[-0.2500,-6.0000], rotation=0.0, pads={"1"=VPOS,"2"=KSOURCE}}
+ footprint C7 = {package=C1206, at=[2.5400,-2.5200], rotation=0.0, pads={"1"=GATE,"2"=KSOURCE}}
+ footprint R1 = {package=S08, at=[3.9000,12.2200], rotation=180.0, pads={"1"=PWM,"2"=GND_LOGIC}}
+ footprint R2 = {package=S08, at=[-2.4000,12.2200], rotation=180.0, pads={"1"=INHIBIT,"2"=VCC1}}
+ footprint C8 = {package=C0603, at=[2.0700,2.7000], rotation=0.0, pads={"1"=GATE,"2"=GND_VEE}}
+ cutout = [[3.5400,0.0000],[3.5314,0.1305],[3.5059,0.2588],[3.4639,0.3827],[3.4060,0.5000],[3.3334,0.6088],[3.2471,0.7071],[3.1488,0.7934],[3.0400,0.8660],[2.9227,0.9239],[2.7988,0.9659],[2.6705,0.9914],[2.5400,1.0000],[2.4095,0.9914],[2.2812,0.9659],[2.1573,0.9239],[2.0400,0.8660],[1.9312,0.7934],[1.8329,0.7071],[1.7466,0.6088],[1.6740,0.5000],[1.6161,0.3827],[1.5741,0.2588],[1.5486,0.1305],[1.5400,0.0000],[1.5486,-0.1305],[1.5741,-0.2588],[1.6161,-0.3827],[1.6740,-0.5000],[1.7466,-0.6088],[1.8329,-0.7071],[1.9312,-0.7934],[2.0400,-0.8660],[2.1573,-0.9239],[2.2812,-0.9659],[2.4095,-0.9914],[2.5400,-1.0000],[2.6705,-0.9914],[2.7988,-0.9659],[2.9227,-0.9239],[3.0400,-0.8660],[3.1488,-0.7934],[3.2471,-0.7071],[3.3334,-0.6088],[3.4060,-0.5000],[3.4639,-0.3827],[3.5059,-0.2588],[3.5314,-0.1305]]
+ keepout isolation_barrier = {layers=[F.Cu,In1.Cu,In2.Cu,B.Cu], tracks=true, vias=true, pours=true, outline=[[-6.3,5.50],[8.2,5.50],[8.2,8.90],[-6.3,8.90]]}
+
+ track GATE = {layer=F.Cu,width=0.6000,from=[1.4350,4.5000],to=[1.6200,3.9000]}
+ track GATE = {layer=F.Cu,width=0.6000,from=[1.6200,3.9000],to=[1.6200,1.7700]}
+ track GATE = {layer=F.Cu,width=0.6000,from=[1.6200,1.7700],to=[0.7200,1.0400]}
+ track GATE = {layer=F.Cu,width=0.6000,from=[0.7200,1.0400],to=[0.0000,0.0000]}
+ track GATE = {layer=F.Cu,width=0.4000,from=[1.4350,4.5000],to=[1.3200,2.7000]}
+ track GND_VEE = {layer=F.Cu,width=0.4000,from=[2.7050,4.5000],to=[2.8200,2.7000]}
+ track OUT = {layer=F.Cu,width=0.5000,from=[0.1650,4.5000],to=[0.1650,3.5500]}
+ track OUT = {layer=F.Cu,width=0.5000,from=[0.1650,3.5500],to=[-0.4500,3.1500]}
+ track OUT = {layer=F.Cu,width=0.5000,from=[-0.4500,3.1500],to=[-0.4500,2.3750]}
+ track GATE = {layer=F.Cu,width=0.6200,from=[-3.2500,2.3750],to=[-3.2500,1.7500]}
+ track GATE = {layer=F.Cu,width=0.6200,from=[-3.2500,1.7500],to=[-0.8000,0.7000]}
+ track GATE = {layer=F.Cu,width=0.6200,from=[-0.8000,0.7000],to=[0.0000,0.0000]}
+ track OUT = {layer=F.Cu,width=0.4000,from=[-0.4500,2.3750],to=[-1.6500,2.9800]}
+ via OUT = {at=[-1.6500,2.9800],size=.70,drill=.30}
+ via OUT = {at=[-3.5250,4.8000],size=.70,drill=.30}
+ track OUT = {layer=In1.Cu,width=0.5000,from=[-1.6500,2.9800],to=[-3.5250,4.8000]}
+ track GATE = {layer=F.Cu,width=0.6000,from=[0.0000,0.0000],to=[-0.9000,-1.1000]}
+ track GATE = {layer=F.Cu,width=0.6000,from=[-0.9000,-1.1000],to=[-3.0000,-2.0500]}
+ track GATE = {layer=F.Cu,width=0.6000,from=[-3.0000,-2.0500],to=[-4.3500,-3.6150]}
+ track GND_VEE = {layer=F.Cu,width=0.5500,from=[2.7050,4.5000],to=[2.9500,3.8300]}
+ track GND_VEE = {layer=F.Cu,width=0.5500,from=[2.9500,3.8300],to=[3.2500,3.5000]}
+ via GND_VEE = {at=[3.2500,3.5000],size=.70,drill=.30}
+ track GND_VEE = {layer=B.Cu,width=0.7000,from=[3.2500,3.5000],to=[3.8000,3.4250]}
+ track GND_VEE = {layer=B.Cu,width=0.7000,from=[3.8000,3.4250],to=[5.0800,3.4250]}
+ track KSOURCE = {layer=B.Cu,width=0.8500,from=[5.0800,1.7750],to=[5.0800,0.0000]}
+ track VPOS = {layer=F.Cu,width=0.5000,from=[-1.1050,4.5000],to=[-1.6000,4.5000]}
+ via VPOS = {at=[-1.6000,4.5000],size=.70,drill=.30}
+ track VPOS = {layer=B.Cu,width=0.6000,from=[-1.6000,4.5000],to=[-0.0250,4.4000]}
+ track VPOS = {layer=B.Cu,width=0.6000,from=[-0.0250,4.4000],to=[-0.0250,2.4000]}
+ track GND_VEE = {layer=B.Cu,width=0.6000,from=[3.2500,3.5000],to=[2.5300,3.6500]}
+ track GND_VEE = {layer=B.Cu,width=0.6000,from=[2.5300,3.6500],to=[1.6250,4.4000]}
+ track GND_VEE = {layer=B.Cu,width=0.6000,from=[1.6250,4.4000],to=[1.6250,2.4000]}
+ track GATE = {layer=B.Cu,width=0.6500,from=[0.0000,0.0000],to=[0.0000,-1.6500]}
+ track GATE = {layer=B.Cu,width=0.6500,from=[0.0000,-1.6500],to=[0.6350,-2.3200]}
+ track GATE = {layer=B.Cu,width=0.6500,from=[0.6350,-2.3200],to=[0.6350,-3.3000]}
+ track KSOURCE = {layer=F.Cu,width=1.0000,from=[5.0800,0.0000],to=[6.4000,-1.2000]}
+ track KSOURCE = {layer=F.Cu,width=1.0000,from=[6.4000,-1.2000],to=[6.4000,-3.2000]}
+ track GATE = {layer=F.Cu,width=0.5000,from=[0.0000,0.0000],to=[0.4500,-0.8000]}
+ track GATE = {layer=F.Cu,width=0.5000,from=[0.4500,-0.8000],to=[0.7500,-1.3500]}
+ track GATE = {layer=F.Cu,width=0.5000,from=[0.7500,-1.3500],to=[1.1400,-2.5200]}
+ track KSOURCE = {layer=F.Cu,width=0.5000,from=[5.0800,0.0000],to=[4.6300,-0.8000]}
+ track KSOURCE = {layer=F.Cu,width=0.5000,from=[4.6300,-0.8000],to=[4.3300,-1.3500]}
+ track KSOURCE = {layer=F.Cu,width=0.5000,from=[4.3300,-1.3500],to=[3.9400,-2.5200]}
+}

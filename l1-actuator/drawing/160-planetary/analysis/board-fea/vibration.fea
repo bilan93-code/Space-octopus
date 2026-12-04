@@ -1,0 +1,43 @@
+geometry disk {
+    file = "./disk.part"
+    region laminate : solid { select name "disk"; expect exactly_one }
+    region upper : face { select name "upper"; expect exactly_one }
+    region m1 : face { select name "seat_1"; expect exactly_one }
+    region m2 : face { select name "seat_2"; expect exactly_one }
+    region m3 : face { select name "seat_3"; expect exactly_one }
+    region m4 : face { select name "seat_4"; expect exactly_one }
+    region m5 : face { select name "seat_5"; expect exactly_one }
+    region m6 : face { select name "seat_6"; expect exactly_one }
+}
+mesh disk on geometry.disk { tetrahedra { order = quadratic; target_size = 0.9 mm; maximum_deviation = 0.04 mm } }
+material populated { mass_density = 6388.44785 kg/m^3
+    elastic { youngs_modulus = 20 GPa; poisson_ratio = 0.15 } }
+model coupon {
+    assign material.populated to geometry.disk.region.laminate
+    constraint seat1 { structural.fixed { target = geometry.disk.region.m1 } }
+    constraint seat2 { structural.fixed { target = geometry.disk.region.m2 } }
+    constraint seat3 { structural.fixed { target = geometry.disk.region.m3 } }
+    constraint seat4 { structural.fixed { target = geometry.disk.region.m4 } }
+    constraint seat5 { structural.fixed { target = geometry.disk.region.m5 } }
+    constraint seat6 { structural.fixed { target = geometry.disk.region.m6 } }
+    random_excitation launch {
+        frequencies = [20.0000000, 21.8101547, 23.7841423, 25.9367911, 28.2842712, 30.8442165, 33.6358566, 36.6801617, 40.0000000, 43.6203093, 47.5682846, 51.8735822, 56.5685425, 61.6884330, 67.2717132, 73.3603235, 80.0000000, 800.0000000, 847.1517992, 897.0827136, 949.9565435, 1005.9467437, 1065.2369923, 1128.0217932, 1194.5071146, 1264.9110641, 1339.4646047, 1418.4123122, 1502.0131779, 1590.5414575, 1684.2875718, 1783.5590585, 1888.6815817, 2000.0000000] Hz
+        channels = [{ id = "z", quantity = base_acceleration, direction = [0, 0, 1] }]
+        spectral_density_real = [[[0.96170384]], [[1.14366505]], [[1.36005462]], [[1.61738663]], [[1.92340768]], [[2.28733010]], [[2.72010923]], [[3.23477325]], [[3.84681537]], [[4.57466021]], [[5.44021847]], [[6.46954651]], [[7.69363074]], [[9.14932041]], [[10.88043693]], [[12.93909302]], [[15.38726148]], [[15.38726148]], [[13.72204479]], [[12.23703865]], [[10.91274056]], [[9.73175864]], [[8.67858314]], [[7.73938279]], [[6.90182314]], [[6.15490459]], [[5.48881792]], [[4.89481546]], [[4.36509623]], [[3.89270346]], [[3.47143326]], [[3.09575312]], [[2.76072926]], [[2.46196184]]] m^2/s^3
+        convention = one_sided_per_hertz
+        interpolation = linear_frequency
+        extrapolation = reject
+        equivalent_degrees_of_freedom = 32
+    }
+}
+study board_review {
+    geometry = geometry.disk
+    model = model.coupon
+    mesh = mesh.disk
+    analysis modes { structural modal { modes = 40 } retain basis }
+    analysis vibration after analysis.modes { structural random_response { basis = analysis.modes.state.basis
+        excitation = model.random_excitation.launch
+        modal_damping_ratio = 0.03
+        minimum_cumulative_mass_ratio = 0.9 } }
+    output displacement = analysis.vibration.field.node.displacement
+}

@@ -1,0 +1,145 @@
+runmat 0.7
+std 1
+assembly restraint_kit {
+    use part deck as deck {
+        placement = { placement = offset, offset = { translation = [0.000000 mm, 0.000000 mm, 50.000000 mm] } }
+    }
+    use part pillar as upper_post_1 {
+        placement = { placement = offset, offset = { translation = [63.000000 mm, 0.000000 mm, 13.800000 mm] } }
+    }
+    use part rod as tie_rod_1 {
+        placement = { placement = offset, offset = { translation = [63.000000 mm, 0.000000 mm, 0.000000 mm] } }
+    }
+    use part head as underside_head_1 {
+        placement = { placement = offset, offset = { translation = [63.000000 mm, 0.000000 mm, -3.000000 mm] } }
+    }
+    use part nut as locking_nut_1 {
+        placement = { placement = offset, offset = { translation = [63.000000 mm, 0.000000 mm, 54.000000 mm] } }
+    }
+    use part pillar as upper_post_2 {
+        placement = { placement = offset, offset = { translation = [31.500000 mm, 54.559600 mm, 13.800000 mm] } }
+    }
+    use part rod as tie_rod_2 {
+        placement = { placement = offset, offset = { translation = [31.500000 mm, 54.559600 mm, 0.000000 mm] } }
+    }
+    use part head as underside_head_2 {
+        placement = { placement = offset, offset = { translation = [31.500000 mm, 54.559600 mm, -3.000000 mm] } }
+    }
+    use part nut as locking_nut_2 {
+        placement = { placement = offset, offset = { translation = [31.500000 mm, 54.559600 mm, 54.000000 mm] } }
+    }
+    use part pillar as upper_post_3 {
+        placement = { placement = offset, offset = { translation = [-31.500000 mm, 54.559600 mm, 13.800000 mm] } }
+    }
+    use part rod as tie_rod_3 {
+        placement = { placement = offset, offset = { translation = [-31.500000 mm, 54.559600 mm, 0.000000 mm] } }
+    }
+    use part head as underside_head_3 {
+        placement = { placement = offset, offset = { translation = [-31.500000 mm, 54.559600 mm, -3.000000 mm] } }
+    }
+    use part nut as locking_nut_3 {
+        placement = { placement = offset, offset = { translation = [-31.500000 mm, 54.559600 mm, 54.000000 mm] } }
+    }
+    use part pillar as upper_post_4 {
+        placement = { placement = offset, offset = { translation = [-63.000000 mm, 0.000000 mm, 13.800000 mm] } }
+    }
+    use part rod as tie_rod_4 {
+        placement = { placement = offset, offset = { translation = [-63.000000 mm, 0.000000 mm, 0.000000 mm] } }
+    }
+    use part head as underside_head_4 {
+        placement = { placement = offset, offset = { translation = [-63.000000 mm, 0.000000 mm, -3.000000 mm] } }
+    }
+    use part nut as locking_nut_4 {
+        placement = { placement = offset, offset = { translation = [-63.000000 mm, 0.000000 mm, 54.000000 mm] } }
+    }
+    use part removable_base_stop as lower_rim_stop_1 {
+        placement = { placement = offset, offset = { translation = [-19.000000 mm, 40.000000 mm, 14.700000 mm] } }
+    }
+    use part base_extension as lower_extension_1 {
+        placement = { placement = offset, offset = { translation = [-19.000000 mm, 40.000000 mm, 15.600000 mm] } }
+    }
+    use part lower_sleeve as lower_guide_1 {
+        placement = { placement = offset, offset = { translation = [-19.000000 mm, 40.000000 mm, 22.500000 mm] } }
+    }
+    use part lower_liner as lower_liner_1 {
+        placement = { placement = offset, offset = { translation = [-19.000000 mm, 40.000000 mm, 23.500000 mm] } }
+    }
+    use part sleeve_foot as capture_shoulder_1 {
+        placement = { placement = offset, offset = { translation = [-19.000000 mm, 40.000000 mm, 49.000000 mm] } }
+    }
+    use part sleeve as capture_body_1 {
+        placement = { placement = offset, offset = { translation = [-19.000000 mm, 40.000000 mm, 50.000000 mm] } }
+    }
+    use part lip as rim_stop_1 {
+        placement = { placement = offset, offset = { translation = [-19.000000 mm, 40.000000 mm, 58.200000 mm] } }
+    }
+    use part snap_ring as upper_retention_1 {
+        placement = { placement = offset, offset = { translation = [-19.000000 mm, 40.000000 mm, 54.000000 mm] } }
+    }
+    use part fitted_liner as liner_1 {
+        placement = { placement = offset, offset = { translation = [-19.000000 mm, 40.000000 mm, 49.000000 mm] } }
+    }
+    use part fitted_rim_pad as thickness_pad_1 {
+        placement = { placement = offset, offset = { translation = [-19.000000 mm, 40.000000 mm, 56.200000 mm] } }
+    }
+    use part removable_base_stop as lower_rim_stop_2 {
+        placement = { placement = offset, offset = { translation = [18.000000 mm, 40.000000 mm, 14.700000 mm] } }
+    }
+    use part base_extension as lower_extension_2 {
+        placement = { placement = offset, offset = { translation = [18.000000 mm, 40.000000 mm, 15.600000 mm] } }
+    }
+    use part lower_sleeve as lower_guide_2 {
+        placement = { placement = offset, offset = { translation = [18.000000 mm, 40.000000 mm, 22.500000 mm] } }
+    }
+    use part lower_liner as lower_liner_2 {
+        placement = { placement = offset, offset = { translation = [18.000000 mm, 40.000000 mm, 23.500000 mm] } }
+    }
+    use part sleeve_foot as capture_shoulder_2 {
+        placement = { placement = offset, offset = { translation = [18.000000 mm, 40.000000 mm, 49.000000 mm] } }
+    }
+    use part sleeve as capture_body_2 {
+        placement = { placement = offset, offset = { translation = [18.000000 mm, 40.000000 mm, 50.000000 mm] } }
+    }
+    use part lip as rim_stop_2 {
+        placement = { placement = offset, offset = { translation = [18.000000 mm, 40.000000 mm, 58.200000 mm] } }
+    }
+    use part snap_ring as upper_retention_2 {
+        placement = { placement = offset, offset = { translation = [18.000000 mm, 40.000000 mm, 54.000000 mm] } }
+    }
+    use part fitted_liner as liner_2 {
+        placement = { placement = offset, offset = { translation = [18.000000 mm, 40.000000 mm, 49.000000 mm] } }
+    }
+    use part fitted_rim_pad as thickness_pad_2 {
+        placement = { placement = offset, offset = { translation = [18.000000 mm, 40.000000 mm, 56.200000 mm] } }
+    }
+    use part removable_base_stop as lower_rim_stop_3 {
+        placement = { placement = offset, offset = { translation = [45.000000 mm, 22.000000 mm, 14.700000 mm] } }
+    }
+    use part base_extension as lower_extension_3 {
+        placement = { placement = offset, offset = { translation = [45.000000 mm, 22.000000 mm, 15.600000 mm] } }
+    }
+    use part lower_sleeve as lower_guide_3 {
+        placement = { placement = offset, offset = { translation = [45.000000 mm, 22.000000 mm, 22.500000 mm] } }
+    }
+    use part lower_liner as lower_liner_3 {
+        placement = { placement = offset, offset = { translation = [45.000000 mm, 22.000000 mm, 23.500000 mm] } }
+    }
+    use part sleeve_foot as capture_shoulder_3 {
+        placement = { placement = offset, offset = { translation = [45.000000 mm, 22.000000 mm, 49.000000 mm] } }
+    }
+    use part sleeve as capture_body_3 {
+        placement = { placement = offset, offset = { translation = [45.000000 mm, 22.000000 mm, 50.000000 mm] } }
+    }
+    use part lip as rim_stop_3 {
+        placement = { placement = offset, offset = { translation = [45.000000 mm, 22.000000 mm, 58.200000 mm] } }
+    }
+    use part snap_ring as upper_retention_3 {
+        placement = { placement = offset, offset = { translation = [45.000000 mm, 22.000000 mm, 54.000000 mm] } }
+    }
+    use part fitted_liner as liner_3 {
+        placement = { placement = offset, offset = { translation = [45.000000 mm, 22.000000 mm, 49.000000 mm] } }
+    }
+    use part fitted_rim_pad as thickness_pad_3 {
+        placement = { placement = offset, offset = { translation = [45.000000 mm, 22.000000 mm, 56.200000 mm] } }
+    }
+}

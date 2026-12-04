@@ -1,0 +1,7 @@
+frequency_Hz,scenario,maximum_branch_fraction,ratedMotion_A,fullStress_A
+20000,matched,0.33333,1.06867,1.84167
+20000,moderate,0.40936,1.31241,2.26171
+20000,spread,0.52184,1.67301,2.88315
+100000,matched,0.33333,1.06867,1.84167
+100000,moderate,0.41732,1.33793,2.30569
+100000,spread,0.57187,1.83343,3.15960

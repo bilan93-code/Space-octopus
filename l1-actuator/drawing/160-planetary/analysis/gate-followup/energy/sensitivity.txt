@@ -1,0 +1,4 @@
+All six sensitivities 12000 Hz eta 0.75 minimum 1.39301279 at 2 degrees, maximum matrix residual 7.41e-11 W.
+All six sensitivities 12000 Hz eta 0.65 minimum 1.06307768 at 2 degrees, maximum matrix residual 6.72e-11 W.
+All six sensitivities 20000 Hz eta 0.75 minimum 0.87402876 at 2 degrees, maximum matrix residual 2.28e-11 W.
+All six sensitivities 20000 Hz eta 0.65 minimum 0.67015962 at 2 degrees, maximum matrix residual 2.26e-11 W.

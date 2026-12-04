@@ -1,0 +1,8 @@
+160:1 at 220Nm, iq 11.43177 A peak. 51840 steady electrical-angle/torque/speed/rail/parameter cases. Max duty spread 0.130518; worst interval before sample 10.119 us.
+If measured edge-to-valid signal 2.0 us, maximum duty spread 78.0% at 20kHz / 1.00us aperture / +/-0.25us trigger jitter.
+If measured edge-to-valid signal 5.0 us, maximum duty spread 54.0% at 20kHz / 1.00us aperture / +/-0.25us trigger jitter.
+If measured edge-to-valid signal 8.0 us, maximum duty spread 30.0% at 20kHz / 1.00us aperture / +/-0.25us trigger jitter.
+If measured edge-to-valid signal 10.0 us, maximum duty spread 14.0% at 20kHz / 1.00us aperture / +/-0.25us trigger jitter.
+At 54% commissioning cap: 5.000 us from switching edge to earliest aperture; 90% gives 0.500 us.
+Fixed-angle largest leg 11.432 A, plus conservative full-modulation half-ripple 2.885 A; peak shunt dissipation 2.091 W.
+Forcing 100% of that instant power continuously through 0.90 W/K would add 2.32 K at the qualified shunt shoe. Real local source-to-package/W per leg and shared sink rise need testing.

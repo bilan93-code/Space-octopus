@@ -1,0 +1,2 @@
+217 complete native traces joined to their 217 original CLI electrical cases. Maximum original-observable differences (V/A/uJ as applicable):
+4.9500e-10  4.9400e-10  4.9800e-10  4.9900e-10  4.9900e-10  4.9600e-10  4.9800e-10  4.9701e-10  4.9900e-10  4.9500e-10

@@ -1,0 +1,9 @@
+Copper at 85 C, finished track 3.00 mm x 63 um, length 40 mm
+Track 4.581 mOhm. Single through barrel 1.676 mOhm. 8 ideal parallel 0.209 mOhm.
+I[A]  track drop[mV]  track loss[W]  hottest barrel[mW]
+12.000  54.972  0.6597  8.4843
+16.971  77.742  1.3193  16.9687
+20.000  91.620  1.8324  23.5676
+Ideal dual-layer VBUS rail J1 -> Q1/Q3/Q5 drain [mOhm]: 2.2488  3.4398  4.6309
+Single outer-layer high-side source -> phase terminal centre [mOhm]: 2.5951
+At 20 A instantaneous far-leg VBUS drop + phase drop [V]: 0.1445

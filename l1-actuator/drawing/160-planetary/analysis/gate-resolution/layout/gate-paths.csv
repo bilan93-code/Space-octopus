@@ -1,0 +1,19 @@
+path,net,PCB_XY_mm,via_Z_mm,through_via_transfers
+clamp U1.7 to gate J3.1,GATE,5.18162,0.00000,0
+turn-on OUT U1.6 to RON.1,OUT,2.45864,0.00000,0
+turn-on RON.2 to gate J3.1,GATE,4.35354,0.00000,0
+return U1.8 to C4.2,GND_VEE,2.99446,0.80500,1
+return C4.1 to source J3.2,KSOURCE,1.77500,0.00000,0
+small bypass U1.5 to C2.1,VPOS,2.07317,0.80500,1
+small bypass U1.8 to C2.2,GND_VEE,3.07021,0.80500,1
+bulk bypass U1.5 to C3.1,VPOS,4.07317,0.80500,1
+bulk bypass U1.8 to C3.2,GND_VEE,5.07021,0.80500,1
+gate J3.1 to D1.2,GATE,5.79297,0.00000,0
+D1.1 to ROFF.1,DISCH,5.15464,0.00000,0
+ROFF.2 to OUT U1.6,OUT,6.41557,0.39000,2
+negative guard J3.1 to D2.1,GATE,3.55311,0.00000,0
+source J3.2 to reservoir C5.1,KSOURCE,3.78393,0.00000,0
+source local C7 gate contribution J3.1 to C7.1,GATE,2.77766,0.00000,0
+source local C7 return contribution J3.2 to C7.2,KSOURCE,2.77766,0.00000,0
+U1.7 to IC C8.1,GATE,1.80367,0.00000,0
+U1.8 to IC C8.2,GND_VEE,1.80367,0.00000,0

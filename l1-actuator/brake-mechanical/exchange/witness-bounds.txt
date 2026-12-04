@@ -1,0 +1,4 @@
+Set nose-target 3.280 to 3.460 mm (nominal 3.420); open 3.700 to 3.740 mm (nominal 3.720).
+Minimal endpoint separation 0.240 mm. Proposed calibrated endpoint band 0.015 mm, channel error <= 0.010 mm, hysteresis 0.010 mm.
+Earliest RELEASED report gives 0.0525 mm conservative per-face running clearance under stated geometry and qualified tilt/measurement bounds.
+At nominal calibrated endpoints: ASSERT applied <= 3.435 mm, release >= 3.705 mm.

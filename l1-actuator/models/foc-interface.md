@@ -1,0 +1,20 @@
+# Powered torque command, one PWM sample
+
+`foc_step.m` is a reference for the bridge firmware and a source of numeric test vectors. Run `runmat --offline test_foc.m` from this folder. The output comprises a gate-enable **request**, three normalized high-side duty fractions, updated controller state, and measured d/q current and angle. Generating six physical gate signals for the DRV8353 requires the six-PWM mode and correctly phased complementary TIM1 outputs; PWM duty alone does not establish a safe disabled state.
+
+| Input | Convention |
+|---|---|
+| state | Start [0 0 1 0]. Values are d and q integrator volts, fault latch, previous q command (peak amperes). Reset uses disabled, healthy, reset asserted; enabling requires a separate call. |
+| enabled, healthy, reset_request | Boolean scalars. The target must compute health from independent interlock, driver nFAULT, encoder freshness/parity/error status, ADC validity, board/motor thermal limits and validated configuration. Hardware can override every software request. External enable arbitration must enforce a fresh intentional arm and monotonic sample times. |
+| raw_angle, offset, encoder_sign | 14-bit single-turn motor **mechanical** angle. Positive direction and electrical-zero offset are calibrated against phase A on the unloaded fixture. Offset in electrical radians. |
+| phase_A | Three simultaneous, calibrated leg currents in A, positive towards motor, sampled where their low-side shunts conduct and amplifiers have settled. The sum residual guard is provisionally 1 A. Missing valid windows require a fault or a separately tested current reconstruction. |
+| dc_V, omega_e, iq_request_A | Main bus volts, signed electrical rad/s, requested q current in **peak-amplitude amps**. Motor speed is multiplied by 10 pole pairs to obtain electrical speed. Apply calibrated speed filtering/time alignment. |
+| duties | Fractions for centered SVPWM at 20 kHz. Disable the gate driver on any latched fault. All-zero duties by themselves can short the three motor terminals through the low-side devices, depending on driver mode. |
+
+The 54% voltage-spread limit is a provisional commissioning value. It preserves 5 µs before a centered 1 µs ADC aperture with ±0.25 µs trigger error. Replace the assumed timing with measured worst-case sampling delay before increasing the span. [RunMat aperture study](../analysis/adc/README.md)
+
+The loop uses Clarke/Park and inverse Park transforms, 500 Hz nominal current-loop bandwidth, d/q cross-coupling and flux feedforward, voltage saturation with anti-windup, and a 200 A/s commissioning slew limit. At locked rotor the angle still comes from the shaft encoder. One sign convention applies from current sensors to rotation direction and measured load torque. Commanded current gives a torque estimate conditional on the reducer model; an accurate regulated output torque requires calibrated feedback or validated load-to-current mapping. The 48-corner plant uses the same slew and voltage limit. In the original unslewed stress test, reducing the allowed voltage spread to 54% increased the observed worst late-window q-axis error to 0.497 A, above the 0.30 A screen. Keeping the slew limit is part of this commissioning reference.
+
+The .m files do not implement MCU peripheral setup, ADC synchronization/settling validation, watchdog or scheduling, SPI register configuration, fault-clearing handshake, outer angle loop, load-side torque measurement, or an STM32 binary. The actual firmware has to run within the 50 µs period and be tested for lost samples, saturation, reset and hardware inhibit. An uploaded firmware image and operating hardware are necessary to demonstrate physical motion.
+
+The current 160:1 planetary reference caps commanded q current at 11.432 A peak. The calculation uses 220 N·m at the joint, assumed static transfer of 0.75 and 0.2268 N·m/A RMS at the motor. The controller starts inhibited if a restored current state exceeds that cap. Measure the installed torque/current slope and thermal margin before raising the limit.

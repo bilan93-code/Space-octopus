@@ -1,0 +1,14 @@
+Threshold nominal 32.946 A, initial equalizer 204.590 ns (1.023 nH measured shunt target)
+Conservative settled physical pickup interval 22.724 to 43.602 A incl provisional extra 1mV; verify both polarities
+Time allocation from +10mV crossing to bridge conduction ending 1397.0 ns; effective trigger 47.602 A
+54V/25mohm 12nH: intercept 8.0ns; interruption 1405.0ns, 2045.0A, bus source 111.21mJ
+54V/25mohm 24nH: intercept 16.0ns; interruption 1413.0ns, 1667.3A, bus source 79.06mJ
+54V/25mohm 40nH: intercept 26.5ns; interruption 1423.5ns, 1278.1A, bus source 56.75mJ
+54V/25mohm 200nH: intercept 131.5ns; interruption 1528.5ns, 386.6A, bus source 16.99mJ
+Corners over 730A at 297/417/697/1147/1397ns respectively: 6 12 21 27 27 / 72.
+27/72 cases above 730 A absolute rejection bound, cross-time grid change maximum 0.50 ns (1 vs 0.50ns).
+Normal 0→13.19A transfer over 50ns at 0.5nH: positive peak 13.19A equivalent
+Normal 0→13.19A transfer over 50ns at 1.0nH: positive peak 13.19A equivalent
+Normal 0→13.19A transfer over 50ns at 5.0nH: positive peak 58.68A equivalent
+Arming truth table passed all 32 combinations.
+Budget: precision divider bank 0.243W at 5.25V, six comparators 0.221W at 7mA/channel; reserve 0.55W on isolated output and 0.8W at source with >=75% conversion.

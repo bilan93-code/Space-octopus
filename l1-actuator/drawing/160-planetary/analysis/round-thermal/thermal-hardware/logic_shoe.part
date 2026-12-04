@@ -1,0 +1,12 @@
+runmat 0.7
+std 1
+part logic_shoe {
+    sketch plan on origin.xy {
+        edge_1 = line(start = [-3.5000 mm, -3.5000 mm], end = [3.5000 mm, -3.5000 mm])
+        edge_2 = line(start = [3.5000 mm, -3.5000 mm], end = [3.5000 mm, 3.5000 mm])
+        edge_3 = line(start = [3.5000 mm, 3.5000 mm], end = [-3.5000 mm, 3.5000 mm])
+        edge_4 = line(start = [-3.5000 mm, 3.5000 mm], end = [-3.5000 mm, -3.5000 mm])
+    }
+    feature body = extrude(profile = sketch.plan, distance = 6.500000 mm, mode = new)
+    output logic_shoe = { body = feature.body.body, color = "#A9B6BF" }
+}

@@ -1,0 +1,12 @@
+runmat 0.7
+std 1
+part encoder_foot {
+    sketch profile on origin.xy {
+        e1 = line(start = [-6.000000 mm, -71.700000 mm], end = [6.000000 mm, -71.700000 mm])
+        e2 = line(start = [6.000000 mm, -71.700000 mm], end = [6.000000 mm, -69.700000 mm])
+        e3 = line(start = [6.000000 mm, -69.700000 mm], end = [-6.000000 mm, -69.700000 mm])
+        e4 = line(start = [-6.000000 mm, -69.700000 mm], end = [-6.000000 mm, -71.700000 mm])
+    }
+    feature body = extrude(profile = sketch.profile, distance = 3.200000 mm, mode = new)
+    output encoder_foot = { body = feature.body.body, label = "Encoder support foot envelope", material = "material.6061_aluminum", color = "#9DAFBC" }
+}

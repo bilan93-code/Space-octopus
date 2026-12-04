@@ -1,0 +1,4 @@
+Mode 1: allowed simultaneous multiplier over tabulated DUT hard/quiet energies at 12 kHz (incl 25%), 1.34650.
+Mode 2: allowed simultaneous multiplier over tabulated DUT hard/quiet energies at 12 kHz (incl 25%), 1.18330.
+Mode 3: allowed simultaneous multiplier over tabulated DUT hard/quiet energies at 12 kHz (incl 25%), 2.72892.
+Mode 4: allowed simultaneous multiplier over tabulated DUT hard/quiet energies at 12 kHz (incl 25%), 2.30400.

@@ -1,0 +1,9 @@
+Brake radial walls 14268.4 mm2, minimum effective wetted area 9987.9 mm2. Area impedance 0.009167 m2K/W on wetted wall, equivalent average h 76.36 W/m2K.
+Unit-heat annulus 1.5947 K/W, inner and outer heat 0.4442 / 0.5558 W. Yoke and nonuniform hot spot 0.35 + 0.35 K/W. Total 2.2947 K/W before 2.30 K/W acceptance target.
+Proposed rear-side yoke-to-shell R59..61 land at 75% contact: 565 mm2, 0.15 mm k3 film + 0.22 K/W spreading/interfaces = 0.308 K/W vs 0.35 allocation.
+Existing plate-to-flange engaged area 615.8 mm2, 0.15 mm k3 film plus contacts/spreading 0.09 K/W gives 0.171 K/W; test <=0.18 K/W.
+Alternative external 6 x 20 x 20 mm lands, effective area 1920.0 mm2, 0.15 mm k3 film plus contact+bracket 0.07 K/W gives 0.096 K/W; test <=0.10 K/W.
+Shoe 35 mm2, 32 effective solid Ø0.30mm copper vias: shoe/film 5.874 K/W, filled vias 2.040 K/W, remaining land and contact allowance 2.086 K/W to G=0.100 W/K.
+Shoe 64 mm2, 48 effective solid Ø0.30mm copper vias: shoe/film 3.212 K/W, filled vias 1.360 K/W, remaining land and contact allowance 1.310 K/W to G=0.170 W/K.
+Shoe 28 mm2, 24 effective solid Ø0.30mm copper vias: shoe/film 7.342 K/W, filled vias 2.721 K/W, remaining land and contact allowance 3.270 K/W to G=0.075 W/K.
+For a strict +45 C local plate: sufficient remote temperatures using reported hot-plate rises unchanged (routed hold/move, improved hold/move, pulse bound hold/move): 34.734 35.376 28.423 29.446 17.619 18.590 C.

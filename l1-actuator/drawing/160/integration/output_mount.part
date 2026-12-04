@@ -1,0 +1,15 @@
+runmat 0.7
+std 1
+part output_mount {
+    sketch profile on origin.xy {
+        e1 = line(start = [-69.000000 mm, -94.000000 mm], end = [69.000000 mm, -94.000000 mm])
+        e2 = line(start = [69.000000 mm, -94.000000 mm], end = [69.000000 mm, 31.120000 mm])
+        e3 = line(start = [69.000000 mm, 31.120000 mm], end = [60.000000 mm, 40.120000 mm])
+        e4 = line(start = [60.000000 mm, 40.120000 mm], end = [-60.000000 mm, 40.120000 mm])
+        e5 = line(start = [-60.000000 mm, 40.120000 mm], end = [-69.000000 mm, 31.120000 mm])
+        e6 = line(start = [-69.000000 mm, 31.120000 mm], end = [-69.000000 mm, -94.000000 mm])
+        register = circle(center = [0.000000 mm, 0.000000 mm], radius = 31.120000 mm)
+    }
+    feature body = extrude(profile = sketch.profile, distance = 8.000000 mm, mode = new)
+    output output_mount = { body = feature.body.body, label = "Output bearing support", material = "material.6061_aluminum", color = "#A3B4C0" }
+}

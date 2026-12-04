@@ -1,0 +1,11 @@
+Center-aligned 20 kHz three-shunt sampling at 15.242 A phase peak.
+Speed    worst all-low width (us)   time to aperture (us)   worst bus (V)
+ -1 rpm          22.134                   10.317                42
+ +0 rpm          24.071                   11.286                42
+ +1 rpm          22.134                   10.317                42
+144 plant/supply/sign cases x 360 electrical angles.
+At full 90% voltage spread: 2.500 us all-low width, 0.500 us before aperture.
+Measured edge-to-valid 2.0 us -> max command spread 78.0% of bus for this aperture.
+Measured edge-to-valid 3.0 us -> max command spread 70.0% of bus for this aperture.
+Measured edge-to-valid 5.0 us -> max command spread 54.0% of bus for this aperture.
+Measured edge-to-valid 8.0 us -> max command spread 30.0% of bus for this aperture.

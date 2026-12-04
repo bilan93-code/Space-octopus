@@ -1,0 +1,24 @@
+runmat 0.7
+std 1
+part stepped_shaft {
+    sketch shaft1 on origin.xy {
+        section = circle(center = [0.000000 mm, 0.000000 mm], radius = 4.850000 mm)
+    }
+    feature body = extrude(profile = sketch.shaft1, distance = 17.000000 mm, mode = new)
+    feature step_plane2 = plane.offset(base = origin.xy, distance = 17.000000 mm)
+    sketch shaft2 on plane.step_plane2 {
+        section = circle(center = [0.000000 mm, 0.000000 mm], radius = 9.950000 mm)
+    }
+    feature step2 = extrude(profile = sketch.shaft2, distance = 87.500000 mm, mode = add)
+    feature step_plane3 = plane.offset(base = origin.xy, distance = 104.500000 mm)
+    sketch shaft3 on plane.step_plane3 {
+        section = circle(center = [0.000000 mm, 0.000000 mm], radius = 12.000000 mm)
+    }
+    feature step3 = extrude(profile = sketch.shaft3, distance = 55.500000 mm, mode = add)
+    feature step_plane4 = plane.offset(base = origin.xy, distance = 160.000000 mm)
+    sketch shaft4 on plane.step_plane4 {
+        section = circle(center = [0.000000 mm, 0.000000 mm], radius = 6.950000 mm)
+    }
+    feature step4 = extrude(profile = sketch.shaft4, distance = 40.300000 mm, mode = add)
+    output stepped_shaft = { body = feature.body.body, label = "Stepped input shaft envelope", material = "material.steel", color = "#526C82" }
+}

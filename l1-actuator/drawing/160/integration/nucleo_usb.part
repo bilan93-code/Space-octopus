@@ -1,0 +1,12 @@
+runmat 0.7
+std 1
+part nucleo_usb {
+    sketch profile on origin.xy {
+        e1 = line(start = [108.000000 mm, -87.400000 mm], end = [121.000000 mm, -87.400000 mm])
+        e2 = line(start = [121.000000 mm, -87.400000 mm], end = [121.000000 mm, -81.000000 mm])
+        e3 = line(start = [121.000000 mm, -81.000000 mm], end = [108.000000 mm, -81.000000 mm])
+        e4 = line(start = [108.000000 mm, -81.000000 mm], end = [108.000000 mm, -87.400000 mm])
+    }
+    feature body = extrude(profile = sketch.profile, distance = 10.000000 mm, mode = new)
+    output nucleo_usb = { body = feature.body.body, label = "ST-LINK USB envelope", material = "material.steel", color = "#70818F" }
+}

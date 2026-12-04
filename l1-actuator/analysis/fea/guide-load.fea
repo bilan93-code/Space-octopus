@@ -1,0 +1,28 @@
+// Applied guide at the 10 mm armature bearing midpoint. Local Z=0 at the socket mouth.
+geometry pin {
+    file = "./guide_load_span.part"
+    region steel : solid { select name "guide_load_span"; expect exactly_one }
+    region support : face { select name "seat_mouth"; expect exactly_one }
+    region distal : face { select name "span_end"; expect exactly_one }
+}
+mesh pin on geometry.pin {
+    tetrahedra { order = quadratic; target_size = 0.80 mm; maximum_deviation = 0.02 mm }
+}
+material guide_steel {
+    mass_density = 7800 kg/m^3
+    elastic { youngs_modulus = 195 GPa; poisson_ratio = 0.29 }
+}
+model proof_guide {
+    assign material.guide_steel to geometry.pin.region.steel
+    constraint seated { structural.fixed { target = geometry.pin.region.support } }
+    load armature_reaction { force on geometry.pin.region.distal = [80.147541, 0, 0] N }
+}
+study guide_proof {
+    geometry = geometry.pin
+    mesh = mesh.pin
+    model = model.proof_guide
+    analysis response { structural static {} }
+    output translation = analysis.response.field.node.displacement
+    output von_mises = analysis.response.field.element.von_mises_stress
+    output distal_displacement = max(magnitude(analysis.response.field.node.displacement), over = geometry.pin.region.distal)
+}

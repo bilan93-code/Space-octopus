@@ -1,0 +1,10 @@
+runmat 0.7
+std 1
+part wave_bearing {
+    sketch ring on origin.xy {
+        outer = ellipse(center = [0 mm, 0 mm], major = 48.800000 mm, minor = 47.400000 mm, angle = 0 deg)
+        inner = ellipse(center = [0 mm, 0 mm], major = 44.650000 mm, minor = 43.250000 mm, angle = 0 deg)
+    }
+    feature body = extrude(profile = sketch.ring, distance = 11.000000 mm, mode = new)
+    output wave_bearing = { body = feature.body.body }
+}

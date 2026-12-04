@@ -1,0 +1,7 @@
+runmat 0.7
+std 1
+assembly actuator_planetary_exploded_sheet_frame {
+    use assembly actuator_planetary_exploded as joint {
+        placement = { placement = offset, offset = { rotation = { rotation = axis_angle, axis = [0, 1, 1], angle = 180 deg } } }
+    }
+}

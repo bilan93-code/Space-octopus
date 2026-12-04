@@ -1,0 +1,8 @@
+12.1606  12.2445
+12.3629  12.4482
+-1.6087  -1.5830
+-1.3106  -1.2855
+13.3971  13.5030
+14.1454  14.2567
+Direct span per-domain shutdown budget 0.066 V/us for 3.00 microseconds from trip threshold to gate-current extinction.
+All 64 six-domain health combinations passed. Monitored thresholds use ±4.5 mV comparator offset allocation, ±0.10% Vref and ±0.04% independent effective resistors.

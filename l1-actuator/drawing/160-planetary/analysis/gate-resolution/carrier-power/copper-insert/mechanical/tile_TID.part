@@ -1,0 +1,11 @@
+runmat 0.7
+std 1
+part tile_TID { sketch s on origin.xy {
+ e1=line(start=[-2.0000 mm,-2.5000 mm],end=[2.0000 mm,-2.5000 mm])
+ e2=line(start=[2.0000 mm,-2.5000 mm],end=[2.0000 mm,2.5000 mm])
+ e3=line(start=[2.0000 mm,2.5000 mm],end=[-2.0000 mm,2.5000 mm])
+ e4=line(start=[-2.0000 mm,2.5000 mm],end=[-2.0000 mm,-2.5000 mm])
+ }
+ feature b=extrude(profile=sketch.s,distance=1.7500 mm,mode=new)
+ output tile_TID={body=feature.b.body,color="#71685d"}
+}

@@ -1,0 +1,21 @@
+runmat 0.7
+std 1
+assembly gate_tile_assy {
+ use part tile_laminate as card { placement = { placement = offset, offset = { translation = [0.0000 mm,0.0000 mm,0.0000 mm], rotation = { rotation=axis_angle,axis=[0,0,1],angle=0.0000 deg } } } }
+ use part tile_TID as U1 { placement = { placement = offset, offset = { translation = [0.8000 mm,7.2000 mm,0.8400 mm], rotation = { rotation=axis_angle,axis=[0,0,1],angle=-90.0000 deg } } } }
+ use part tile_R12 as RON { placement = { placement = offset, offset = { translation = [-1.8500 mm,2.3750 mm,0.8400 mm], rotation = { rotation=axis_angle,axis=[0,0,1],angle=180.0000 deg } } } }
+ use part tile_S08 as ROFF { placement = { placement = offset, offset = { translation = [-4.3500 mm,4.8000 mm,0.8400 mm], rotation = { rotation=axis_angle,axis=[0,0,1],angle=0.0000 deg } } } }
+ use part tile_S08 as RGS { placement = { placement = offset, offset = { translation = [-3.3000 mm,-6.0000 mm,-1.2500 mm], rotation = { rotation=axis_angle,axis=[0,0,1],angle=0.0000 deg } } } }
+ use part tile_SMA as D1 { placement = { placement = offset, offset = { translation = [-4.3500 mm,-1.8500 mm,0.8400 mm], rotation = { rotation=axis_angle,axis=[0,0,1],angle=-90.0000 deg } } } }
+ use part tile_SMA as D2 { placement = { placement = offset, offset = { translation = [2.4000 mm,-3.3000 mm,-2.2900 mm], rotation = { rotation=axis_angle,axis=[0,0,1],angle=180.0000 deg } } } }
+ use part tile_S08 as C1 { placement = { placement = offset, offset = { translation = [0.8000 mm,11.0000 mm,-1.2500 mm], rotation = { rotation=axis_angle,axis=[0,0,1],angle=180.0000 deg } } } }
+ use part tile_S08 as C2 { placement = { placement = offset, offset = { translation = [0.8000 mm,4.4000 mm,-1.2500 mm], rotation = { rotation=axis_angle,axis=[0,0,1],angle=180.0000 deg } } } }
+ use part tile_S08 as C3 { placement = { placement = offset, offset = { translation = [0.8000 mm,2.4000 mm,-1.2500 mm], rotation = { rotation=axis_angle,axis=[0,0,1],angle=180.0000 deg } } } }
+ use part tile_S08 as C4 { placement = { placement = offset, offset = { translation = [5.0800 mm,2.6000 mm,-1.2500 mm], rotation = { rotation=axis_angle,axis=[0,0,1],angle=-90.0000 deg } } } }
+ use part tile_C1206 as C5 { placement = { placement = offset, offset = { translation = [6.4000 mm,-4.6000 mm,0.8400 mm], rotation = { rotation=axis_angle,axis=[0,0,1],angle=-90.0000 deg } } } }
+ use part tile_C1210 as C6 { placement = { placement = offset, offset = { translation = [-0.2500 mm,-6.0000 mm,0.8400 mm], rotation = { rotation=axis_angle,axis=[0,0,1],angle=0.0000 deg } } } }
+ use part tile_C1206 as C7 { placement = { placement = offset, offset = { translation = [2.5400 mm,-2.5200 mm,0.8400 mm], rotation = { rotation=axis_angle,axis=[0,0,1],angle=0.0000 deg } } } }
+ use part tile_S08 as R1 { placement = { placement = offset, offset = { translation = [3.9000 mm,12.2200 mm,0.8400 mm], rotation = { rotation=axis_angle,axis=[0,0,1],angle=180.0000 deg } } } }
+ use part tile_S08 as R2 { placement = { placement = offset, offset = { translation = [-2.4000 mm,12.2200 mm,0.8400 mm], rotation = { rotation=axis_angle,axis=[0,0,1],angle=180.0000 deg } } } }
+ use part tile_C0603 as C8 { placement = { placement = offset, offset = { translation = [2.0700 mm,2.7000 mm,0.8400 mm], rotation = { rotation=axis_angle,axis=[0,0,1],angle=0.0000 deg } } } }
+}

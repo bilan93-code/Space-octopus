@@ -1,0 +1,10 @@
+runmat 0.7
+std 1
+assembly board_with_shoes {
+    use assembly round_controller from "../../../electronics" as controller {
+        placement = { placement = offset, offset = { translation = [0 mm, 0 mm, 0 mm] } }
+    }
+    use assembly additional_shoes as thermal_shoes {
+        placement = { placement = offset, offset = { translation = [0 mm, 0 mm, 0 mm] } }
+    }
+}

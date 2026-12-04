@@ -1,0 +1,10 @@
+runmat 0.7
+std 1
+part output_bearing {
+    sketch profile on origin.xy {
+        outer = circle(center = [0.000000 mm, 0.000000 mm], radius = 31.050000 mm)
+        bore = circle(center = [0.000000 mm, 0.000000 mm], radius = 22.070000 mm)
+    }
+    feature body = extrude(profile = sketch.profile, distance = 8.000000 mm, mode = new)
+    output output_bearing = { body = feature.body.body, label = "Output bearing envelope", material = "material.steel", color = "#98A8B4" }
+}

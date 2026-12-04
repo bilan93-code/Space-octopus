@@ -1,0 +1,115 @@
+runmat 0.7
+std 1
+assembly actuator_160_exploded {
+    use part fixture_base from "integration" as frame {
+        placement = { placement = offset, offset = { translation = [0.000000 mm, 0.000000 mm, -86.000000 mm] } }
+    }
+    use part encoder_bracket from "integration" as encoder_support {
+        placement = { placement = offset, offset = { translation = [0.000000 mm, 0.000000 mm, -114.100000 mm] } }
+    }
+    use part encoder_head from "integration" as encoder {
+        placement = { placement = offset, offset = { translation = [0.000000 mm, 0.000000 mm, -110.900000 mm] } }
+    }
+    use part encoder_ic from "integration" as encoder_chip {
+        placement = { placement = offset, offset = { translation = [0.000000 mm, 0.000000 mm, -109.300000 mm] } }
+    }
+    use part angle_magnet from "integration" as angle_magnet {
+        placement = { placement = offset, offset = { translation = [0.000000 mm, 0.000000 mm, -107.500000 mm] } }
+    }
+    use part brake_mount from "integration" as brake_support {
+        placement = { placement = offset, offset = { translation = [0.000000 mm, 0.000000 mm, -54.000000 mm] } }
+    }
+    use assembly brake_applied from "../../brake-mechanical/cad" as parking_brake {
+        placement = { placement = offset, offset = { translation = [0.000000 mm, 0.000000 mm, -48.000000 mm] } }
+    }
+    use part rear_input_bearing from "integration" as bearing_rear {
+        placement = { placement = offset, offset = { translation = [0.000000 mm, 0.000000 mm, 27.000000 mm] } }
+    }
+    use part rear_shaft_mount from "integration" as bearing_rear_support {
+        placement = { placement = offset, offset = { translation = [0.000000 mm, 0.000000 mm, 27.000000 mm] } }
+    }
+    use part stepped_shaft from "integration" as input_shaft {
+        placement = { placement = offset, offset = { translation = [0.000000 mm, 89.000000 mm, -22.500000 mm] } }
+    }
+    use part rotor_carrier from "integration" as carrier {
+        placement = { placement = offset, offset = { translation = [-110.000000 mm, 46.000000 mm, 138.000000 mm] } }
+    }
+    use assembly tbm11526c from "motor" as motor {
+        placement = { placement = offset, offset = { translation = [0.000000 mm, 0.000000 mm, 131.000000 mm] } }
+    }
+    use part motor_clamp from "integration" as rear_clamp {
+        placement = { placement = offset, offset = { translation = [0.000000 mm, 0.000000 mm, 140.000000 mm] } }
+    }
+    use part motor_clamp from "integration" as front_clamp {
+        placement = { placement = offset, offset = { translation = [0.000000 mm, 0.000000 mm, 157.000000 mm] } }
+    }
+    use part motor_saddle from "integration" as rear_saddle {
+        placement = { placement = offset, offset = { translation = [0.000000 mm, 0.000000 mm, 140.000000 mm] } }
+    }
+    use part motor_saddle from "integration" as front_saddle {
+        placement = { placement = offset, offset = { translation = [0.000000 mm, 0.000000 mm, 157.000000 mm] } }
+    }
+    use part front_input_bearing from "integration" as bearing_front {
+        placement = { placement = offset, offset = { translation = [0.000000 mm, 0.000000 mm, 180.000000 mm] } }
+    }
+    use part front_shaft_mount from "integration" as bearing_front_support {
+        placement = { placement = offset, offset = { translation = [0.000000 mm, 0.000000 mm, 180.000000 mm] } }
+    }
+    use assembly reducer_160 from "reducer" as strain_wave {
+        placement = { placement = offset, offset = { translation = [0.000000 mm, 0.000000 mm, 264.000000 mm] } }
+    }
+    use part fixed_spline_mount from "integration" as reaction_mount {
+        placement = { placement = offset, offset = { translation = [0.000000 mm, 0.000000 mm, 283.000000 mm] } }
+    }
+    use part output_pilot from "integration" as pilot {
+        placement = { placement = offset, offset = { translation = [0.000000 mm, 0.000000 mm, 350.500000 mm] } }
+    }
+    use part output_flange from "integration" as flange {
+        placement = { placement = offset, offset = { translation = [0.000000 mm, 0.000000 mm, 353.000000 mm] } }
+    }
+    use part output_spindle from "integration" as load_output {
+        placement = { placement = offset, offset = { translation = [0.000000 mm, 0.000000 mm, 359.000000 mm] } }
+    }
+    use part output_bearing from "integration" as bearing_output {
+        placement = { placement = offset, offset = { translation = [0.000000 mm, 0.000000 mm, 362.000000 mm] } }
+    }
+    use part output_mount from "integration" as bearing_output_support {
+        placement = { placement = offset, offset = { translation = [0.000000 mm, 0.000000 mm, 362.000000 mm] } }
+    }
+    use assembly controller_module from "controller" as controller {
+        placement = { placement = offset, offset = { translation = [143.000000 mm, -80.000000 mm, 181.000000 mm], rotation = { rotation = axis_angle, axis = [1, 0, 0], angle = -90.000000 deg } } }
+    }
+    use part nucleo_standoffs from "integration" as logic_support_a {
+        placement = { placement = offset, offset = { translation = [0.000000 mm, 0.000000 mm, -75.000000 mm] } }
+    }
+    use part nucleo_standoffs from "integration" as logic_support_b {
+        placement = { placement = offset, offset = { translation = [49.000000 mm, 0.000000 mm, -75.000000 mm] } }
+    }
+    use part nucleo_standoffs from "integration" as logic_support_c {
+        placement = { placement = offset, offset = { translation = [0.000000 mm, 0.000000 mm, -9.000000 mm] } }
+    }
+    use part nucleo_standoffs from "integration" as logic_support_d {
+        placement = { placement = offset, offset = { translation = [49.000000 mm, 0.000000 mm, -9.000000 mm] } }
+    }
+    use part nucleo_board from "integration" as bench_logic {
+        placement = { placement = offset, offset = { translation = [0.000000 mm, 0.000000 mm, -79.000000 mm] } }
+    }
+    use part nucleo_usb from "integration" as programming_port {
+        placement = { placement = offset, offset = { translation = [0.000000 mm, 0.000000 mm, -76.000000 mm] } }
+    }
+    use part nucleo_soc from "integration" as bench_mcu {
+        placement = { placement = offset, offset = { translation = [0.000000 mm, 0.000000 mm, -31.000000 mm] } }
+    }
+    use part dump_foot from "integration" as dump_foot_1 {
+        placement = { placement = offset, offset = { translation = [0.000000 mm, 0.000000 mm, -78.000000 mm] } }
+    }
+    use part dump_body from "integration" as dump_resistor_1 {
+        placement = { placement = offset, offset = { translation = [0.000000 mm, 0.000000 mm, -75.000000 mm] } }
+    }
+    use part dump_foot from "integration" as dump_foot_2 {
+        placement = { placement = offset, offset = { translation = [58.000000 mm, 0.000000 mm, -78.000000 mm] } }
+    }
+    use part dump_body from "integration" as dump_resistor_2 {
+        placement = { placement = offset, offset = { translation = [58.000000 mm, 0.000000 mm, -75.000000 mm] } }
+    }
+}

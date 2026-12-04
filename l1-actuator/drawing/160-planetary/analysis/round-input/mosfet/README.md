@@ -1,0 +1,14 @@
+# Alternate 100 V TO-220 switches
+
+Two candidate TI switches retain the gate, drain and source pin order. Twelve native transient cases per device examined their potential to improve off-state gate behavior on this board. The procurement BOM retains the IRLB4030PbF. Neither alternate provided sufficient margin to adopt at the 0.50 V off-gate screen.
+
+| Candidate | 54 V, 11.432 A results | Disposition |
+|---|---|---|
+| CSD19536KCS | 1.292 V off-gate rebound with 150/300 mA drive. At 50/300 mA it fell to 0.499 V in the nominal circuit and 0.495 V with the timestep halved. Increasing the assumed loop inductances alone gave 0.805 V. With upper Miller charge, intrinsic gate resistance and longer reverse recovery the high-inductance case gave 1.570 V. | Nominal margin under 6 mV. Additional phase-current, gate-rail, temperature and parasitic measurements are necessary before considering substitution. [Case table](csd19536.csv) |
+| CSD19531KCS | With 50/300 mA drive, nominal rebound was 1.117 V. Adding 10 nF from gate to source gave 0.557 V. The uncompensated high-inductance case also reached 85.03 V VDS against the 80 V repetitive engineering screen. | Lower gate charge alone did not meet the project thresholds. [Case table](csd19531.csv) |
+
+The reduced-order models fit the 6 V and 10 V typical on-resistance, threshold and typical gate resistance. Gate-drain capacitances use the catalog Miller charge divided by a 50 V swing as a charge-equivalent approximation. Cgs and Cds start at the 50 V capacitances. Higher gate resistance and 1.5 times the effective Miller capacitance are sensitivity cases. Body-diode transit times, driver impedance and loop inductance remain assumptions. These models do not predict exact silicon turn-on current during a rebound. Manufacturer curves, temperature-dependent reverse recovery and the actual gate-loop geometry are required to correlate that behavior. [CSD19536KCS data](https://www.ti.com/lit/ds/symlink/csd19536kcs.pdf) · [CSD19531KCS data](https://www.ti.com/lit/ds/symlink/csd19531kcs.pdf)
+
+The manufacturer's unencrypted CSD19536KCS PSpice model was also tried in the native engine. Resolving the model's constant parameter aliases exposed the device-level limitation. RunMat 0.7.2 stopped at the manufacturer's MOSFET level 7 device and reported support for levels 1, 2 and 3. The tables above come from the separate reduced-order native models. [Native diagnostic](vendor-compatibility.json) · [TI vendor model](https://www.ti.com/lit/zip/SLPM101)
+
+From this directory run `runmat --offline - < generate_cases.m`, then `runmat --offline - < smaller_die.m`. Recheck any case with `runmat --offline check cases/slow/cell.circuit --json` or the corresponding file under `small`. The JSON records include individual measured limits. The table's mean terminal watts apply only over the 9.8 µs test waveform.

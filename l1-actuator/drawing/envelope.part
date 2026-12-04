@@ -1,0 +1,13 @@
+runmat 0.7
+std 1
+part envelope {
+    input outer : length = 115.04 mm
+    input inner : length = 57.52 mm
+    input axial : length = 44.39 mm
+    sketch profile on origin.xy {
+        od = circle(center = [0 mm, 0 mm], radius = input.outer / 2)
+        id = circle(center = [0 mm, 0 mm], radius = input.inner / 2)
+    }
+    feature body = extrude(profile = sketch.profile, distance = input.axial, mode = new)
+    output envelope = { body = feature.body.body }
+}

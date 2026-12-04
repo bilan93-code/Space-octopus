@@ -1,0 +1,12 @@
+runmat 0.7
+std 1
+part film_gate_driver {
+    sketch plan on origin.xy {
+        outline_1 = line(start = [-9.50000 mm, -6.00000 mm], end = [9.50000 mm, -6.00000 mm])
+        outline_2 = line(start = [9.50000 mm, -6.00000 mm], end = [9.50000 mm, 6.00000 mm])
+        outline_3 = line(start = [9.50000 mm, 6.00000 mm], end = [-9.50000 mm, 6.00000 mm])
+        outline_4 = line(start = [-9.50000 mm, 6.00000 mm], end = [-9.50000 mm, -6.00000 mm])
+    }
+    feature body = extrude(profile = sketch.plan, distance = 0.500000 mm, mode = new)
+    output film_gate_driver = { body = feature.body.body, color = "#92B1AE" }
+}

@@ -1,0 +1,19 @@
+runmat 0.7
+std 1
+assembly stage1_cut {
+    use part s1_sun as sun {
+        placement = { placement = offset, offset = { translation = [0.0000000 mm, 0.0000000 mm, 0.0000000 mm] } }
+    }
+    use part s1_ring_section as fixed_ring {
+        placement = { placement = offset, offset = { translation = [0.0000000 mm, 0.0000000 mm, 0.0000000 mm] } }
+    }
+    use part s1_planet as planet_1 {
+        placement = { placement = offset, offset = { translation = [37.5000000 mm, 0.0000000 mm, 0.0000000 mm] } }
+    }
+    use part s1_planet as planet_2 {
+        placement = { placement = offset, offset = { translation = [-18.7500000 mm, 32.4759526 mm, 0.0000000 mm] } }
+    }
+    use part s1_planet as planet_3 {
+        placement = { placement = offset, offset = { translation = [-18.7500000 mm, -32.4759526 mm, 0.0000000 mm] } }
+    }
+}

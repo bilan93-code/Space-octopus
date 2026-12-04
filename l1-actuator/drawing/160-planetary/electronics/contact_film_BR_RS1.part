@@ -1,0 +1,12 @@
+runmat 0.7
+std 1
+part contact_film_BR_RS1 {
+    sketch plan on origin.xy {
+        outline_1 = line(start = [-3.50000 mm, -2.00000 mm], end = [3.50000 mm, -2.00000 mm])
+        outline_2 = line(start = [3.50000 mm, -2.00000 mm], end = [3.50000 mm, 2.00000 mm])
+        outline_3 = line(start = [3.50000 mm, 2.00000 mm], end = [-3.50000 mm, 2.00000 mm])
+        outline_4 = line(start = [-3.50000 mm, 2.00000 mm], end = [-3.50000 mm, -2.00000 mm])
+    }
+    feature body = extrude(profile = sketch.plan, distance = 0.500000 mm, mode = new)
+    output contact_film_BR_RS1 = { body = feature.body.body, color = "#92B1AE" }
+}

@@ -1,0 +1,12 @@
+runmat 0.7
+std 1
+part clamp_rail {
+    sketch plan on origin.xy {
+        outline_1 = line(start = [35.00000 mm, 156.52000 mm], end = [113.00000 mm, 156.52000 mm])
+        outline_2 = line(start = [113.00000 mm, 156.52000 mm], end = [113.00000 mm, 161.20000 mm])
+        outline_3 = line(start = [113.00000 mm, 161.20000 mm], end = [35.00000 mm, 161.20000 mm])
+        outline_4 = line(start = [35.00000 mm, 161.20000 mm], end = [35.00000 mm, 156.52000 mm])
+    }
+    feature body = extrude(profile = sketch.plan, distance = 11.500000 mm, mode = new)
+    output clamp_rail = { body = feature.body.body, color = "#A5B5B8" }
+}

@@ -1,0 +1,10 @@
+runmat 0.7
+std 1
+part rotor_carrier {
+    sketch profile on origin.xy {
+        outer = circle(center = [0.000000 mm, 0.000000 mm], radius = 28.755000 mm)
+        bore = circle(center = [0.000000 mm, 0.000000 mm], radius = 12.015000 mm)
+    }
+    feature body = extrude(profile = sketch.profile, distance = 35.360000 mm, mode = new)
+    output rotor_carrier = { body = feature.body.body, label = "Motor rotor carrier concept", material = "material.titanium", color = "#748CA3" }
+}

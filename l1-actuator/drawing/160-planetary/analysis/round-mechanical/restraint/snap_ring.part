@@ -1,0 +1,10 @@
+runmat 0.7
+std 1
+part snap_ring {
+    sketch plan on origin.xy {
+        outer = circle(center = [0.00000 mm, 0.00000 mm], radius = 10.10000 mm)
+        inner = circle(center = [0.00000 mm, 0.00000 mm], radius = 9.40000 mm)
+    }
+    feature body = extrude(profile = sketch.plan, distance = 0.650000 mm, mode = new)
+    output snap_ring = { body = feature.body.body, material = "material.PEEK" }
+}

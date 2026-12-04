@@ -1,0 +1,68 @@
+runmat 0.7
+std 1
+assembly insert_power_tiles {
+
+ use part pc_fet as Q1 {placement={placement=offset,offset={translation=[-34.0000 mm,25.0000 mm,-21.0000 mm],rotation={rotation=axis_angle,axis=[0,0,1],angle=0.0000 deg}}}}
+ use assembly gate_tile_assy as tile_Q1 {placement={placement=offset,offset={translation=[-36.5400 mm,25.0000 mm,5.4000 mm],rotation={rotation=axis_angle,axis=[0,0,1],angle=0.0000 deg}}}}
+ use part pc_pickup as lead_Q1_1 {placement={placement=offset,offset={translation=[-36.5400 mm,25.0000 mm,-0.3000 mm],rotation={rotation=axis_angle,axis=[0,0,1],angle=0.0000 deg}}}}
+ use part pc_pickup as lead_Q1_3 {placement={placement=offset,offset={translation=[-31.4600 mm,25.0000 mm,-0.3000 mm],rotation={rotation=axis_angle,axis=[0,0,1],angle=0.0000 deg}}}}
+ use part pc_fet as Q2 {placement={placement=offset,offset={translation=[-17.0000 mm,25.0000 mm,-21.0000 mm],rotation={rotation=axis_angle,axis=[0,0,1],angle=0.0000 deg}}}}
+ use assembly gate_tile_assy as tile_Q2 {placement={placement=offset,offset={translation=[-19.5400 mm,25.0000 mm,5.4000 mm],rotation={rotation=axis_angle,axis=[0,0,1],angle=0.0000 deg}}}}
+ use part pc_pickup as lead_Q2_1 {placement={placement=offset,offset={translation=[-19.5400 mm,25.0000 mm,-0.3000 mm],rotation={rotation=axis_angle,axis=[0,0,1],angle=0.0000 deg}}}}
+ use part pc_pickup as lead_Q2_3 {placement={placement=offset,offset={translation=[-14.4600 mm,25.0000 mm,-0.3000 mm],rotation={rotation=axis_angle,axis=[0,0,1],angle=0.0000 deg}}}}
+ use part pc_fet as Q3 {placement={placement=offset,offset={translation=[9.0000 mm,25.0000 mm,-21.0000 mm],rotation={rotation=axis_angle,axis=[0,0,1],angle=0.0000 deg}}}}
+ use assembly gate_tile_assy as tile_Q3 {placement={placement=offset,offset={translation=[6.4600 mm,25.0000 mm,5.4000 mm],rotation={rotation=axis_angle,axis=[0,0,1],angle=0.0000 deg}}}}
+ use part pc_pickup as lead_Q3_1 {placement={placement=offset,offset={translation=[6.4600 mm,25.0000 mm,-0.3000 mm],rotation={rotation=axis_angle,axis=[0,0,1],angle=0.0000 deg}}}}
+ use part pc_pickup as lead_Q3_3 {placement={placement=offset,offset={translation=[11.5400 mm,25.0000 mm,-0.3000 mm],rotation={rotation=axis_angle,axis=[0,0,1],angle=0.0000 deg}}}}
+ use part pc_fet as Q4 {placement={placement=offset,offset={translation=[26.0000 mm,25.0000 mm,-21.0000 mm],rotation={rotation=axis_angle,axis=[0,0,1],angle=0.0000 deg}}}}
+ use assembly gate_tile_assy as tile_Q4 {placement={placement=offset,offset={translation=[23.4600 mm,25.0000 mm,5.4000 mm],rotation={rotation=axis_angle,axis=[0,0,1],angle=0.0000 deg}}}}
+ use part pc_pickup as lead_Q4_1 {placement={placement=offset,offset={translation=[23.4600 mm,25.0000 mm,-0.3000 mm],rotation={rotation=axis_angle,axis=[0,0,1],angle=0.0000 deg}}}}
+ use part pc_pickup as lead_Q4_3 {placement={placement=offset,offset={translation=[28.5400 mm,25.0000 mm,-0.3000 mm],rotation={rotation=axis_angle,axis=[0,0,1],angle=0.0000 deg}}}}
+ use part pc_fet as Q5 {placement={placement=offset,offset={translation=[-9.0000 mm,-9.0000 mm,-21.0000 mm],rotation={rotation=axis_angle,axis=[0,0,1],angle=0.0000 deg}}}}
+ use assembly gate_tile_assy as tile_Q5 {placement={placement=offset,offset={translation=[-11.5400 mm,-9.0000 mm,5.4000 mm],rotation={rotation=axis_angle,axis=[0,0,1],angle=0.0000 deg}}}}
+ use part pc_pickup as lead_Q5_1 {placement={placement=offset,offset={translation=[-11.5400 mm,-9.0000 mm,-0.3000 mm],rotation={rotation=axis_angle,axis=[0,0,1],angle=0.0000 deg}}}}
+ use part pc_pickup as lead_Q5_3 {placement={placement=offset,offset={translation=[-6.4600 mm,-9.0000 mm,-0.3000 mm],rotation={rotation=axis_angle,axis=[0,0,1],angle=0.0000 deg}}}}
+ use part pc_fet as Q6 {placement={placement=offset,offset={translation=[8.0000 mm,-9.0000 mm,-21.0000 mm],rotation={rotation=axis_angle,axis=[0,0,1],angle=0.0000 deg}}}}
+ use assembly gate_tile_assy as tile_Q6 {placement={placement=offset,offset={translation=[5.4600 mm,-9.0000 mm,5.4000 mm],rotation={rotation=axis_angle,axis=[0,0,1],angle=0.0000 deg}}}}
+ use part pc_pickup as lead_Q6_1 {placement={placement=offset,offset={translation=[5.4600 mm,-9.0000 mm,-0.3000 mm],rotation={rotation=axis_angle,axis=[0,0,1],angle=0.0000 deg}}}}
+ use part pc_pickup as lead_Q6_3 {placement={placement=offset,offset={translation=[10.5400 mm,-9.0000 mm,-0.3000 mm],rotation={rotation=axis_angle,axis=[0,0,1],angle=0.0000 deg}}}}
+ use part pc_tem as J1 {placement={placement=offset,offset={translation=[-46.0000 mm,-30.0000 mm,1.8000 mm],rotation={rotation=axis_angle,axis=[0,0,1],angle=0.0000 deg}}}}
+ use part pc_tem as J2 {placement={placement=offset,offset={translation=[-28.0000 mm,-45.0000 mm,1.8000 mm],rotation={rotation=axis_angle,axis=[0,0,1],angle=0.0000 deg}}}}
+ use part pc_tem as J3 {placement={placement=offset,offset={translation=[-50.0000 mm,18.0000 mm,1.8000 mm],rotation={rotation=axis_angle,axis=[0,0,1],angle=0.0000 deg}}}}
+ use part pc_tem as J4 {placement={placement=offset,offset={translation=[52.0000 mm,23.0000 mm,1.8000 mm],rotation={rotation=axis_angle,axis=[0,0,1],angle=0.0000 deg}}}}
+ use part pc_tem as J5 {placement={placement=offset,offset={translation=[20.0000 mm,-39.0000 mm,1.8000 mm],rotation={rotation=axis_angle,axis=[0,0,1],angle=0.0000 deg}}}}
+ use part pc_rs as RH1 {placement={placement=offset,offset={translation=[-34.0000 mm,47.0000 mm,1.8000 mm],rotation={rotation=axis_angle,axis=[0,0,1],angle=90.0000 deg}}}}
+ use part pc_rs as RS1 {placement={placement=offset,offset={translation=[-9.8000 mm,32.5000 mm,1.8000 mm],rotation={rotation=axis_angle,axis=[0,0,1],angle=90.0000 deg}}}}
+ use part pc_c as C13 {placement={placement=offset,offset={translation=[-27.3000 mm,49.9850 mm,1.8000 mm],rotation={rotation=axis_angle,axis=[0,0,1],angle=0.0000 deg}}}}
+ use part pc_cap as CB1 {placement={placement=offset,offset={translation=[-49.0000 mm,-0.5000 mm,1.8000 mm],rotation={rotation=axis_angle,axis=[0,0,1],angle=0.0000 deg}}}}
+ use part pc_r as RK1_1 {placement={placement=offset,offset={translation=[-5.4000 mm,29.6450 mm,1.8000 mm],rotation={rotation=axis_angle,axis=[0,0,1],angle=0.0000 deg}}}}
+ use part pc_r as RK1_3 {placement={placement=offset,offset={translation=[-5.4000 mm,35.3550 mm,1.8000 mm],rotation={rotation=axis_angle,axis=[0,0,1],angle=0.0000 deg}}}}
+ use part pc_rs as RH2 {placement={placement=offset,offset={translation=[9.0000 mm,47.0000 mm,1.8000 mm],rotation={rotation=axis_angle,axis=[0,0,1],angle=90.0000 deg}}}}
+ use part pc_rs as RS2 {placement={placement=offset,offset={translation=[33.2000 mm,32.5000 mm,1.8000 mm],rotation={rotation=axis_angle,axis=[0,0,1],angle=90.0000 deg}}}}
+ use part pc_c as C14 {placement={placement=offset,offset={translation=[14.3000 mm,49.9850 mm,1.8000 mm],rotation={rotation=axis_angle,axis=[0,0,1],angle=0.0000 deg}}}}
+ use part pc_cap as CB2 {placement={placement=offset,offset={translation=[-32.0000 mm,-15.0000 mm,1.8000 mm],rotation={rotation=axis_angle,axis=[0,0,1],angle=0.0000 deg}}}}
+ use part pc_r as RK2_1 {placement={placement=offset,offset={translation=[37.6000 mm,29.6450 mm,1.8000 mm],rotation={rotation=axis_angle,axis=[0,0,1],angle=0.0000 deg}}}}
+ use part pc_r as RK2_3 {placement={placement=offset,offset={translation=[37.6000 mm,35.3550 mm,1.8000 mm],rotation={rotation=axis_angle,axis=[0,0,1],angle=0.0000 deg}}}}
+ use part pc_rs as RH3 {placement={placement=offset,offset={translation=[-9.0000 mm,-24.0000 mm,1.8000 mm],rotation={rotation=axis_angle,axis=[0,0,1],angle=-90.0000 deg}}}}
+ use part pc_rs as RS3 {placement={placement=offset,offset={translation=[15.2000 mm,-16.5000 mm,1.8000 mm],rotation={rotation=axis_angle,axis=[0,0,1],angle=-90.0000 deg}}}}
+ use part pc_c as C15 {placement={placement=offset,offset={translation=[-14.3000 mm,-26.9850 mm,1.8000 mm],rotation={rotation=axis_angle,axis=[0,0,1],angle=180.0000 deg}}}}
+ use part pc_cap as CB3 {placement={placement=offset,offset={translation=[39.0000 mm,-39.0000 mm,1.8000 mm],rotation={rotation=axis_angle,axis=[0,0,1],angle=0.0000 deg}}}}
+ use part pc_r as RK3_1 {placement={placement=offset,offset={translation=[19.6000 mm,-13.6450 mm,1.8000 mm],rotation={rotation=axis_angle,axis=[0,0,1],angle=0.0000 deg}}}}
+ use part pc_r as RK3_3 {placement={placement=offset,offset={translation=[19.6000 mm,-19.3550 mm,1.8000 mm],rotation={rotation=axis_angle,axis=[0,0,1],angle=0.0000 deg}}}}
+
+use part pc_insert_1 as substrate1 {placement={placement=offset,offset={translation=[0.0000 mm,0.0000 mm,0.0000 mm],rotation={rotation=axis_angle,axis=[0,0,1],angle=0.0000 deg}}}}
+use part pc_insert_2 as substrate2 {placement={placement=offset,offset={translation=[0.0000 mm,0.0000 mm,0.3000 mm],rotation={rotation=axis_angle,axis=[0,0,1],angle=0.0000 deg}}}}
+use part pc_insert_3 as substrate3 {placement={placement=offset,offset={translation=[0.0000 mm,0.0000 mm,0.6000 mm],rotation={rotation=axis_angle,axis=[0,0,1],angle=0.0000 deg}}}}
+use part drain_insert as C110_Q1 {placement={placement=offset,offset={translation=[-34.0000 mm,25.0000 mm,0.0000 mm],rotation={rotation=axis_angle,axis=[0,0,1],angle=0.0000 deg}}}}
+use part drain_insert as C110_Q2 {placement={placement=offset,offset={translation=[-17.0000 mm,25.0000 mm,0.0000 mm],rotation={rotation=axis_angle,axis=[0,0,1],angle=0.0000 deg}}}}
+use part drain_insert as C110_Q3 {placement={placement=offset,offset={translation=[9.0000 mm,25.0000 mm,0.0000 mm],rotation={rotation=axis_angle,axis=[0,0,1],angle=0.0000 deg}}}}
+use part drain_insert as C110_Q4 {placement={placement=offset,offset={translation=[26.0000 mm,25.0000 mm,0.0000 mm],rotation={rotation=axis_angle,axis=[0,0,1],angle=0.0000 deg}}}}
+use part drain_insert as C110_Q5 {placement={placement=offset,offset={translation=[-9.0000 mm,-9.0000 mm,0.0000 mm],rotation={rotation=axis_angle,axis=[0,0,1],angle=0.0000 deg}}}}
+use part drain_insert as C110_Q6 {placement={placement=offset,offset={translation=[8.0000 mm,-9.0000 mm,0.0000 mm],rotation={rotation=axis_angle,axis=[0,0,1],angle=0.0000 deg}}}}
+use part coin_plus as C110_SH1_pos {placement={placement=offset,offset={translation=[-34.0000 mm,47.0000 mm,0.0000 mm],rotation={rotation=axis_angle,axis=[0,0,1],angle=0.0000 deg}}}}
+use part coin_minus as C110_SH1_neg {placement={placement=offset,offset={translation=[-34.0000 mm,47.0000 mm,0.0000 mm],rotation={rotation=axis_angle,axis=[0,0,1],angle=0.0000 deg}}}}
+use part coin_plus as C110_SH2_pos {placement={placement=offset,offset={translation=[9.0000 mm,47.0000 mm,0.0000 mm],rotation={rotation=axis_angle,axis=[0,0,1],angle=0.0000 deg}}}}
+use part coin_minus as C110_SH2_neg {placement={placement=offset,offset={translation=[9.0000 mm,47.0000 mm,0.0000 mm],rotation={rotation=axis_angle,axis=[0,0,1],angle=0.0000 deg}}}}
+use part coin_plus as C110_SH3_pos {placement={placement=offset,offset={translation=[-9.0000 mm,-24.0000 mm,0.0000 mm],rotation={rotation=axis_angle,axis=[0,0,1],angle=180.0000 deg}}}}
+use part coin_minus as C110_SH3_neg {placement={placement=offset,offset={translation=[-9.0000 mm,-24.0000 mm,0.0000 mm],rotation={rotation=axis_angle,axis=[0,0,1],angle=180.0000 deg}}}}
+}

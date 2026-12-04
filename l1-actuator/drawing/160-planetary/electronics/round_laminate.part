@@ -1,0 +1,21 @@
+runmat 0.7
+std 1
+part round_laminate {
+    sketch plan on origin.xy {
+        perimeter = circle(center = [0.00000 mm, 0.00000 mm], radius = 69.00000 mm)
+        mount_1 = circle(center = [63.00000 mm, 0.00000 mm], radius = 1.60000 mm)
+        mount_2 = circle(center = [31.50000 mm, 54.55960 mm], radius = 1.60000 mm)
+        mount_3 = circle(center = [-31.50000 mm, 54.55960 mm], radius = 1.60000 mm)
+        mount_4 = circle(center = [-63.00000 mm, 0.00000 mm], radius = 1.60000 mm)
+        mount_5 = circle(center = [-31.50000 mm, -54.55960 mm], radius = 1.60000 mm)
+        mount_6 = circle(center = [31.50000 mm, -54.55960 mm], radius = 1.60000 mm)
+        post_1 = circle(center = [-24.00000 mm, 27.50000 mm], radius = 2.70000 mm)
+        post_2 = circle(center = [-12.00000 mm, 27.50000 mm], radius = 2.70000 mm)
+        post_3 = circle(center = [12.00000 mm, 27.50000 mm], radius = 2.70000 mm)
+        post_4 = circle(center = [24.00000 mm, 27.50000 mm], radius = 2.70000 mm)
+        post_5 = circle(center = [-6.00000 mm, 6.50000 mm], radius = 2.70000 mm)
+        post_6 = circle(center = [6.00000 mm, 6.50000 mm], radius = 2.70000 mm)
+    }
+    feature body = extrude(profile = sketch.plan, distance = 1.800000 mm, mode = new)
+    output round_laminate = { body = feature.body.body, color = "#205C51" }
+}

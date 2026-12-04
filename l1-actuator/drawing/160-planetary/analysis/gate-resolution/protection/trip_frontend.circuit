@@ -1,0 +1,200 @@
+runmat 0.7
+std 1
+use "./trip_packages.circuit"
+// Ground bench. A physical implementation must meet the fault-overdrive and current extinction timing budgets.
+circuit trip_frontend {
+ root=main
+ part "TLV3602DGKR"={category=ic,prefix="U",package=DGK8,pins=[{name=IN1P,pad="1",type=input},{name=IN1N,pad="2",type=input},{name=IN2N,pad="3",type=input},{name=IN2P,pad="4",type=input},{name=VEE,pad="5",type=power_in},{name=OUT2,pad="6",type=output},{name=OUT1,pad="7",type=output},{name=VCC,pad="8",type=power_in}]}
+ part "CD74HC30M96"={category=ic,prefix="U",package=SO14,pins=[{name=A,pad="1",type=input},{name=B,pad="2",type=input},{name=C,pad="3",type=input},{name=D,pad="4",type=input},{name=E,pad="5",type=input},{name=F,pad="6",type=input},{name=GND,pad="7",type=power_in},{name=Y,pad="8",type=output},{name=NC9,pad="9",type=no_connect},{name=NC10,pad="10",type=no_connect},{name=G,pad="11",type=input},{name=H,pad="12",type=input},{name=NC13,pad="13",type=no_connect},{name=VCC,pad="14",type=power_in}]}
+ part "TPS3808G50DBVR"={category=ic,prefix="U",package=SOT6,pins=[{name=RESET_N,pad="1",type=output},{name=GND,pad="2",type=power_in},{name=MR_N,pad="3",type=input},{name=CT_OPEN,pad="4",type=no_connect},{name=SENSE,pad="5",type=input},{name=VDD,pad="6",type=power_in}]}
+ part "ISO7710D"={category=ic,prefix="U",package=SO8,pins=[{name=VCC1A,pad="1",type=power_in},{name=IN,pad="2",type=input},{name=VCC1B,pad="3",type=power_in},{name=GND1,pad="4",type=power_in},{name=GND2,pad="5",type=power_in},{name=OUT,pad="6",type=output},{name=NC7,pad="7",type=no_connect},{name=VCC2,pad="8",type=power_in}]}
+ part "SN74LVC1G02DBVR"={category=ic,prefix="U",package=SOT5,pins=[{name=A,pad="1",type=input},{name=B,pad="2",type=input},{name=GND,pad="3",type=power_in},{name=Y,pad="4",type=output},{name=VCC,pad="5",type=power_in}]}
+ part "SN74LVC1G74DCUR"={category=ic,prefix="U",package=DCU8,pins=[{name=CLK,pad="1",type=input},{name=D,pad="2",type=input},{name=QB,pad="3",type=output},{name=GND,pad="4",type=power_in},{name=Q,pad="5",type=output},{name=CLR_N,pad="6",type=input},{name=PRE_N,pad="7",type=input},{name=VCC,pad="8",type=power_in}]}
+ part "TNPU0603499RAZEA00"={params={resistance="499 ohm"},category=resistor,prefix="R",package=S06,pins=[{name=A,pad="1",type=passive},{name=B,pad="2",type=passive}]}
+ part "TNPU060334R0AZEA00"={params={resistance="34 ohm"},category=resistor,prefix="R",package=S06,pins=[{name=A,pad="1",type=passive},{name=B,pad="2",type=passive}]}
+ part "RC0603FR-0710KL"={params={resistance="10 kohm"},category=resistor,prefix="R",package=S06,pins=[{name=A,pad="1",type=passive},{name=B,pad="2",type=passive}]}
+ part "GRM1885C1H821JA01D"={params={capacitance="820 pF"},category=capacitor,prefix="C",package=S06,pins=[{name=A,pad="1",type=passive},{name=B,pad="2",type=passive}]}
+ part "GRM188R71H104KA93D"={params={capacitance="100 nF"},category=capacitor,prefix="C",package=S06,pins=[{name=A,pad="1",type=passive},{name=B,pad="2",type=passive}]}
+ part "GRM188R71C105KA12D"={params={capacitance="1 uF"},category=capacitor,prefix="C",package=S06,pins=[{name=A,pad="1",type=passive},{name=B,pad="2",type=passive}]}
+ part "M20-9990945"={category=connector,prefix="J",package=H9,pins=[{name=P1,pad="1",type=passive},{name=P2,pad="2",type=passive},{name=P3,pad="3",type=passive},{name=P4,pad="4",type=passive},{name=P5,pad="5",type=passive},{name=P6,pad="6",type=passive},{name=P7,pad="7",type=passive},{name=P8,pad="8",type=passive},{name=P9,pad="9",type=passive}]}
+ part "M20-9990245"={category=connector,prefix="J",package=H2,pins=[{name=P1,pad="1",type=passive},{name=P2,pad="2",type=passive}]}
+ part "SN74LVC08ADR"={category=ic,prefix="U",package=SO14,pins=[{name=A1,pad="1",type=input},{name=B1,pad="2",type=input},{name=Y1,pad="3",type=output},{name=A2,pad="4",type=input},{name=B2,pad="5",type=input},{name=Y2,pad="6",type=output},{name=G,pad="7",type=power_in},{name=Y3,pad="8",type=output},{name=A3,pad="9",type=input},{name=B3,pad="10",type=input},{name=Y4,pad="11",type=output},{name=A4,pad="12",type=input},{name=B4,pad="13",type=input},{name=V,pad="14",type=power_in}]}
+ part "SN74LVC32ADR"={category=ic,prefix="U",package=SO14,pins=[{name=A1,pad="1",type=input},{name=B1,pad="2",type=input},{name=Y1,pad="3",type=output},{name=A2,pad="4",type=input},{name=B2,pad="5",type=input},{name=Y2,pad="6",type=output},{name=G,pad="7",type=power_in},{name=Y3,pad="8",type=output},{name=A3,pad="9",type=input},{name=B3,pad="10",type=input},{name=Y4,pad="11",type=output},{name=A4,pad="12",type=input},{name=B4,pad="13",type=input},{name=V,pad="14",type=power_in}]}
+ part "SN74LVC1G332DBVR"={category=ic,prefix="U",package=SOT6,pins=[{name=A,pad="1",type=input},{name=G,pad="2",type=power_in},{name=B,pad="3",type=input},{name=Y,pad="4",type=output},{name=V,pad="5",type=power_in},{name=C,pad="6",type=input}]}
+ part "SN74LVC14ADR"={category=ic,prefix="U",package=SO14,pins=[{name=A1,pad="1",type=input},{name=Y1,pad="2",type=output},{name=A2,pad="3",type=input},{name=Y2,pad="4",type=output},{name=A3,pad="5",type=input},{name=Y3,pad="6",type=output},{name=G,pad="7",type=power_in},{name=Y4,pad="8",type=output},{name=A4,pad="9",type=input},{name=Y5,pad="10",type=output},{name=A5,pad="11",type=input},{name=Y6,pad="12",type=output},{name=A6,pad="13",type=input},{name=V,pad="14",type=power_in}]}
+ part "TPS3808G33DBVR"={category=ic,prefix="U",package=SOT6,pins=[{name=RESET_N,pad="1",type=output},{name=GND,pad="2",type=power_in},{name=MR_N,pad="3",type=input},{name=CT,pad="4",type=input},{name=SENSE,pad="5",type=input},{name=VDD,pad="6",type=power_in}]}
+ part "RC0603FR-07100KL"={params={resistance="100 kohm"},category=resistor,prefix="R",package=S06,pins=[{name=A,pad="1",type=passive},{name=B,pad="2",type=passive}]}
+ part "SN74LVC00ADR"={category=ic,prefix="U",package=SO14,pins=[{name=A1,pad="1",type=input},{name=B1,pad="2",type=input},{name=Y1,pad="3",type=output},{name=A2,pad="4",type=input},{name=B2,pad="5",type=input},{name=Y2,pad="6",type=output},{name=G,pad="7",type=power_in},{name=Y3,pad="8",type=output},{name=A3,pad="9",type=input},{name=B3,pad="10",type=input},{name=Y4,pad="11",type=output},{name=A4,pad="12",type=input},{name=B4,pad="13",type=input},{name=V,pad="14",type=power_in}]}
+ part "SN74LVC1G14DBVR"={category=ic,prefix="U",package=SOT5,pins=[{name=NC,pad="1",type=no_connect},{name=A,pad="2",type=input},{name=G,pad="3",type=power_in},{name=Y,pad="4",type=output},{name=V,pad="5",type=power_in}]}
+ sheet main {
+  component U_READY={part="SN74LVC00ADR"}
+  component U_BUTTON={part="SN74LVC1G14DBVR"}
+  component U_D={part="SN74LVC1G14DBVR"}
+  component C_A1={part="GRM188R71H104KA93D"}
+  component C_A2={part="GRM188R71H104KA93D"}
+  component C_A3={part="GRM188R71H104KA93D"}
+  component US_U={part="TLV3602DGKR"}
+  component RT_U={part="TNPU0603499RAZEA00"}
+  component RB_U={part="TNPU0603499RAZEA00"}
+  component RLT_U={part="TNPU0603499RAZEA00"}
+  component RLX_U={part="TNPU060334R0AZEA00"}
+  component RLB_U={part="TNPU0603499RAZEA00"}
+  component RHT_U={part="TNPU0603499RAZEA00"}
+  component RHX_U={part="TNPU060334R0AZEA00"}
+  component RHB_U={part="TNPU0603499RAZEA00"}
+  component CEQ_U={part="GRM1885C1H821JA01D"}
+  component CB_U={part="GRM188R71H104KA93D"}
+  component US_V={part="TLV3602DGKR"}
+  component RT_V={part="TNPU0603499RAZEA00"}
+  component RB_V={part="TNPU0603499RAZEA00"}
+  component RLT_V={part="TNPU0603499RAZEA00"}
+  component RLX_V={part="TNPU060334R0AZEA00"}
+  component RLB_V={part="TNPU0603499RAZEA00"}
+  component RHT_V={part="TNPU0603499RAZEA00"}
+  component RHX_V={part="TNPU060334R0AZEA00"}
+  component RHB_V={part="TNPU0603499RAZEA00"}
+  component CEQ_V={part="GRM1885C1H821JA01D"}
+  component CB_V={part="GRM188R71H104KA93D"}
+  component US_W={part="TLV3602DGKR"}
+  component RT_W={part="TNPU0603499RAZEA00"}
+  component RB_W={part="TNPU0603499RAZEA00"}
+  component RLT_W={part="TNPU0603499RAZEA00"}
+  component RLX_W={part="TNPU060334R0AZEA00"}
+  component RLB_W={part="TNPU0603499RAZEA00"}
+  component RHT_W={part="TNPU0603499RAZEA00"}
+  component RHX_W={part="TNPU060334R0AZEA00"}
+  component RHB_W={part="TNPU0603499RAZEA00"}
+  component CEQ_W={part="GRM1885C1H821JA01D"}
+  component CB_W={part="GRM188R71H104KA93D"}
+  component U_OK={part="CD74HC30M96"}
+  component U_UV={part="TPS3808G50DBVR"}
+  component U_ISO={part="ISO7710D"}
+  component U_CLEAR={part="SN74LVC1G02DBVR"}
+  component U_ARM={part="SN74LVC1G74DCUR"}
+  component JH={part="M20-9990945"}
+  component JP={part="M20-9990945"}
+  component JCMD={part="M20-9990945"}
+  component JPWR={part="M20-9990245"}
+  component JTEST={part="M20-9990245"}
+  component U_COLL={part="SN74LVC08ADR"}
+  component U_ORC={part="SN74LVC1G332DBVR"}
+  component U_ANY={part="SN74LVC32ADR"}
+  component U_ORA={part="SN74LVC1G332DBVR"}
+  component U_POL={part="SN74LVC14ADR"}
+  component U_FAULT={part="SN74LVC32ADR"}
+  component U_POR={part="TPS3808G33DBVR"}
+  component R_MAN={part="RC0603FR-0710KL"}
+  component C_MAN={part="GRM188R71C105KA12D"}
+  component R_POR={part="RC0603FR-0710KL"}
+  component C_POR={part="GRM188R71H104KA93D"}
+  component RPU1={part="RC0603FR-0710KL"}
+  component RPU2={part="RC0603FR-0710KL"}
+  component RPU3={part="RC0603FR-0710KL"}
+  component RPU4={part="RC0603FR-0710KL"}
+  component RPD1={part="RC0603FR-0710KL"}
+  component RPD2={part="RC0603FR-0710KL"}
+  component RPD3={part="RC0603FR-0710KL"}
+  component RPD4={part="RC0603FR-0710KL"}
+  component CB1={part="GRM188R71H104KA93D"}
+  component CB2={part="GRM188R71H104KA93D"}
+  component CB3={part="GRM188R71H104KA93D"}
+  component CB4={part="GRM188R71C105KA12D"}
+  component CB5={part="GRM188R71H104KA93D"}
+  component CB6={part="GRM188R71H104KA93D"}
+  component CB7={part="GRM188R71H104KA93D"}
+  component ROP1={part="RC0603FR-07100KL"}
+  component ROP2={part="RC0603FR-07100KL"}
+  component ROP3={part="RC0603FR-07100KL"}
+  component ROP4={part="RC0603FR-07100KL"}
+  component ROP5={part="RC0603FR-07100KL"}
+  component ROP6={part="RC0603FR-07100KL"}
+  component C_PR1={part="GRM188R71H104KA93D"}
+  component C_PR2={part="GRM188R71H104KA93D"}
+  component C_PR3={part="GRM188R71H104KA93D"}
+  component C_PR4={part="GRM188R71H104KA93D"}
+  component C_PR5={part="GRM188R71H104KA93D"}
+  component C_PR6={part="GRM188R71H104KA93D"}
+  component C_PR7={part="GRM188R71H104KA93D"}
+  connect=[net.BUTTON_RELEASED,U_BUTTON.Y,U_READY.B1]
+  connect=[net.READY_SET_N,U_READY.Y1,U_READY.A2]
+  connect=[net.RELEASE_WITNESS,U_READY.Y2,U_READY.B3,U_READY.A4]
+  connect=[net.RELEASE_WITNESS_N,U_READY.Y3,U_READY.B2]
+  connect=[net.DATA_N,U_READY.Y4,U_D.A]
+  connect=[net.ANY_ON,U_ANY.Y4,U_POL.A1]
+  connect=[net.ANY_RAW,U_ANY.A4,U_ORA.Y]
+  connect=[net.ARM_EDGE,U_ARM.CLK,U_POL.Y6]
+  connect=[net.ARM_ELIGIBLE,U_ARM.D,U_D.Y]
+  connect=[net.ALL_PWM_LOW,U_POL.Y1,U_READY.B4]
+  connect=[net.ARM_INV,U_POL.Y5,U_POL.A6]
+  connect=[net.ARM_RAW,JP.P8,R_MAN.A,RPD1.B,U_BUTTON.A]
+  connect=[net.ARM_RC,U_POL.A5,R_MAN.B,C_MAN.A]
+  connect=[net.A_U,U_ANY.Y1,U_ORA.A]
+  connect=[net.A_V,U_ANY.Y2,U_ORA.B]
+  connect=[net.A_W,U_ANY.Y3,U_ORA.C]
+  connect=[net.CLEAR_N,U_CLEAR.Y,U_ARM.CLR_N,U_READY.A1,U_READY.A3]
+  connect=[net.COMPOSITE_FAULT,U_CLEAR.B,U_FAULT.Y4]
+  connect=[net.C_U,U_COLL.Y1,U_ORC.A]
+  connect=[net.C_V,U_COLL.Y2,U_ORC.B]
+  connect=[net.C_W,U_COLL.Y3,U_ORC.C]
+  connect=[net.DN_U,RB_U.B,JH.P2]
+  connect=[net.DN_V,RB_V.B,JH.P4]
+  connect=[net.DN_W,RB_W.B,JH.P6]
+  connect=[net.DRIVE_BAD,U_POL.Y2,U_FAULT.A2]
+  connect=[net.DRIVE_ENABLE,JP.P4,U_POL.A2,RPD2.B]
+  net GND_FLOAT_VBUS={power_flag=true}
+  connect=[net.GND_FLOAT_VBUS,US_U.VEE,CB_U.B,US_V.VEE,CB_V.B,US_W.VEE,CB_W.B,U_OK.GND,U_UV.GND,U_ISO.GND1,JH.P7,JH.P8,JH.P9,JPWR.P2,JTEST.P2,CB1.B,CB2.B,CB3.B,CB4.B]
+  net FLOAT5={power_flag=true}
+  connect=[net.FLOAT5,US_U.VCC,RT_U.A,RLT_U.A,RHT_U.A,CB_U.A,US_V.VCC,RT_V.A,RLT_V.A,RHT_V.A,CB_V.A,US_W.VCC,RT_W.A,RLT_W.A,RHT_W.A,CB_W.A,U_OK.VCC,U_UV.MR_N,U_UV.SENSE,U_UV.VDD,U_ISO.VCC1A,U_ISO.VCC1B,JPWR.P1,RPU1.A,RPU2.A,CB1.A,CB2.A,CB3.A,CB4.A]
+  connect=[net.FLOAT_OK,U_OK.G,U_UV.RESET_N,RPU1.B]
+  connect=[net.FLOAT_TRIP,U_OK.Y,U_ISO.IN]
+  connect=[net.F_LOAD,U_FAULT.Y1,U_FAULT.A3]
+  connect=[net.F_PERM,U_FAULT.Y2,U_FAULT.B3]
+  connect=[net.F_SUB,U_FAULT.Y3,U_FAULT.A4]
+  connect=[net.HITR_U,RHX_U.B,RHB_U.A]
+  connect=[net.HITR_V,RHX_V.B,RHB_V.A]
+  connect=[net.HITR_W,RHX_W.B,RHB_W.A]
+  connect=[net.HI_U,US_U.IN2P,RHT_U.B,RHX_U.A]
+  connect=[net.HI_V,US_V.IN2P,RHT_V.B,RHX_V.A]
+  connect=[net.HI_W,US_W.IN2P,RHT_W.B,RHX_W.A]
+  connect=[net.KILL_H,U_ARM.QB,JP.P5]
+  net LOGIC3V3={power_flag=true}
+  connect=[net.LOGIC3V3,U_ISO.VCC2,U_CLEAR.VCC,U_ARM.PRE_N,U_ARM.VCC,JP.P1,U_COLL.B4,U_COLL.V,U_ORC.V,U_ANY.V,U_ORA.V,U_POL.V,U_FAULT.V,U_POR.MR_N,U_POR.SENSE,U_POR.VDD,R_POR.B,RPU3.A,RPU4.A,CB5.A,CB6.A,CB7.A,ROP1.A,ROP2.A,ROP3.A,ROP4.A,ROP5.A,ROP6.A,C_PR1.A,C_PR2.A,C_PR3.A,C_PR4.A,C_PR5.A,C_PR6.A,C_PR7.A,U_READY.V,U_BUTTON.V,U_D.V,C_A1.A,C_A2.A,C_A3.A]
+  net GND_LOGIC={power_flag=true}
+  connect=[net.GND_LOGIC,U_ISO.GND2,U_CLEAR.GND,U_ARM.GND,JP.P2,JP.P9,JCMD.P7,JCMD.P8,JCMD.P9,U_COLL.G,U_ORC.G,U_ANY.G,U_ANY.B4,U_ORA.G,U_POL.G,U_FAULT.G,U_POR.GND,C_MAN.B,C_POR.B,RPD1.A,RPD2.A,RPD3.A,RPD4.A,CB5.B,CB6.B,CB7.B,C_PR1.B,C_PR2.B,C_PR3.B,C_PR4.B,C_PR5.B,C_PR6.B,C_PR7.B,U_READY.G,U_BUTTON.G,U_D.G,C_A1.B,C_A2.B,C_A3.B]
+  connect=[net.LOTR_U,RLT_U.B,RLX_U.A]
+  connect=[net.LOTR_V,RLT_V.B,RLX_V.A]
+  connect=[net.LOTR_W,RLT_W.B,RLX_W.A]
+  connect=[net.LO_U,US_U.IN1N,RLX_U.B,RLB_U.A]
+  connect=[net.LO_V,US_V.IN1N,RLX_V.B,RLB_V.A]
+  connect=[net.LO_W,US_W.IN1N,RLX_W.B,RLB_W.A]
+  connect=[net.MON_U,US_U.IN1P,US_U.IN2N,RT_U.B,RB_U.A,CEQ_U.A]
+  connect=[net.MON_V,US_V.IN1P,US_V.IN2N,RT_V.B,RB_V.A,CEQ_V.A]
+  connect=[net.MON_W,US_W.IN1P,US_W.IN2N,RT_W.B,RB_W.A,CEQ_W.A]
+  connect=[net.NEG_OK_U,US_U.OUT2,U_OK.B]
+  connect=[net.NEG_OK_V,US_V.OUT2,U_OK.D]
+  connect=[net.NEG_OK_W,US_W.OUT2,U_OK.F]
+  connect=[net.OTHER_FAULT_H,JP.P3,U_FAULT.A1,RPU4.B]
+  connect=[net.PAIR_CONFLICT,U_COLL.Y4,U_FAULT.B1]
+  connect=[net.PAIR_RAW,U_COLL.A4,U_ORC.Y]
+  connect=[net.POR_CT,U_POR.CT,C_POR.A]
+  connect=[net.POR_OK,U_POL.A4,U_POR.RESET_N,R_POR.A]
+  connect=[net.POS_OK_U,US_U.OUT1,U_OK.A]
+  connect=[net.POS_OK_V,US_V.OUT1,U_OK.C]
+  connect=[net.POS_OK_W,US_W.OUT1,U_OK.E]
+  connect=[net.RAILS_BAD,U_POL.Y3,U_FAULT.B2]
+  connect=[net.RAILS_GOOD,JP.P7,U_POL.A3,RPD3.B]
+  connect=[net.STARTUP,U_POL.Y4,U_FAULT.B4]
+  connect=[net.TEST_OK,U_OK.H,JTEST.P1,RPU2.B]
+  connect=[net.TIMER_PERMIT,U_ARM.Q,JP.P6,RPD4.B]
+  connect=[net.TRIP_HS,U_ISO.OUT,U_CLEAR.A,RPU3.B]
+  connect=[net.UH,JCMD.P1,U_COLL.A1,U_ANY.A1,ROP1.B]
+  connect=[net.UL,JCMD.P2,U_COLL.B1,U_ANY.B1,ROP2.B]
+  connect=[net.UP_U,RLB_U.B,RHB_U.B,CEQ_U.B,JH.P1]
+  connect=[net.UP_V,RLB_V.B,RHB_V.B,CEQ_V.B,JH.P3]
+  connect=[net.UP_W,RLB_W.B,RHB_W.B,CEQ_W.B,JH.P5]
+  connect=[net.VH,JCMD.P3,U_COLL.A2,U_ANY.A2,ROP3.B]
+  connect=[net.VL,JCMD.P4,U_COLL.B2,U_ANY.B2,ROP4.B]
+  connect=[net.WH,JCMD.P5,U_COLL.A3,U_ANY.A3,ROP5.B]
+  connect=[net.WL,JCMD.P6,U_COLL.B3,U_ANY.B3,ROP6.B]
+ }
+}

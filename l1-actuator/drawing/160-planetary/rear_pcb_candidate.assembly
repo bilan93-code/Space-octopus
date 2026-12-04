@@ -1,0 +1,8 @@
+runmat 0.7
+std 1
+assembly rear_pcb_candidate {
+    use assembly round_controller from "./electronics" as controller
+    use assembly restraint_kit from "./analysis/round-mechanical/restraint" as capacitor_restraint
+    use assembly guide_all from "./analysis/round-mechanical/restraint" as insulated_guides
+    use assembly additional_shoes from "./analysis/round-thermal/thermal-hardware" as thermal_shoes
+}

@@ -1,0 +1,12 @@
+runmat 0.7
+std 1
+part kk_contact {
+    sketch plan on origin.xy {
+        outline_1 = line(start = [-0.50000 mm, -0.50000 mm], end = [0.50000 mm, -0.50000 mm])
+        outline_2 = line(start = [0.50000 mm, -0.50000 mm], end = [0.50000 mm, 0.50000 mm])
+        outline_3 = line(start = [0.50000 mm, 0.50000 mm], end = [-0.50000 mm, 0.50000 mm])
+        outline_4 = line(start = [-0.50000 mm, 0.50000 mm], end = [-0.50000 mm, -0.50000 mm])
+    }
+    feature body = extrude(profile = sketch.plan, distance = 6.500000 mm, mode = new)
+    output kk_contact = { body = feature.body.body, color = "#C29E62" }
+}

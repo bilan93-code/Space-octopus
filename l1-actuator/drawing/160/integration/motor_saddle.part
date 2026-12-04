@@ -1,0 +1,16 @@
+runmat 0.7
+std 1
+part motor_saddle {
+    sketch blank on origin.xy {
+        b1 = line(start = [-58.000000 mm, -94.000000 mm], end = [58.000000 mm, -94.000000 mm])
+        b2 = line(start = [58.000000 mm, -94.000000 mm], end = [58.000000 mm, -37.000000 mm])
+        b3 = line(start = [58.000000 mm, -37.000000 mm], end = [-58.000000 mm, -37.000000 mm])
+        b4 = line(start = [-58.000000 mm, -37.000000 mm], end = [-58.000000 mm, -94.000000 mm])
+    }
+    feature body = extrude(profile = sketch.blank, distance = 6 mm, mode = new)
+    sketch seat on origin.xy {
+        clearance = circle(center = [0.000000 mm, 0.000000 mm], radius = 64.120000 mm)
+    }
+    feature clear = extrude(profile = sketch.seat, distance = 6 mm, mode = cut)
+    output motor_saddle = { body = feature.body.body, label = "Motor cold saddle envelope", material = "material.6061_aluminum", color = "#849CAD" }
+}

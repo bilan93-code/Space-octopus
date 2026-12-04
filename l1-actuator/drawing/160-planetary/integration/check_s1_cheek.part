@@ -1,0 +1,10 @@
+runmat 0.7
+std 1
+part check_s1_cheek {
+    sketch profile on origin.xy {
+        outer = circle(center = [0.000000 mm, 0.000000 mm], radius = 54.000000 mm)
+        bore = circle(center = [0.000000 mm, 0.000000 mm], radius = 12.000000 mm)
+    }
+    feature body = extrude(profile = sketch.profile, distance = 3.000000 mm, mode = new)
+    output check_s1_cheek = { body = feature.body.body, label = "Check only: front rotating carrier sweep", material = "material.steel", color = "#51687A" }
+}

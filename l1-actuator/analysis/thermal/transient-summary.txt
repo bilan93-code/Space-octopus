@@ -1,0 +1,3 @@
+Remote 45 C, +0.20 K/W. First 1-minute sample reaching 85 C brake earliest actuation = 43 min. Time marching max discrepancy at sample times, dt=1 vs dt=2 s: 0.0348 K.
+1-degree refinement at 45 C remote sink: hottest winding 90.475 C at 60 electrical deg; coil 96.775 C.
+1-degree refinement at -20 C remote sink: hottest winding 15.487 C at 60 electrical deg; coil 20.437 C.

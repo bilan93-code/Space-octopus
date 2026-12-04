@@ -1,0 +1,18 @@
+runmat 0.7
+std 1
+part output_flange {
+    sketch profile on origin.xy {
+        outer = circle(center = [0.000000 mm, 0.000000 mm], radius = 36.000000 mm)
+        bore = circle(center = [0.000000 mm, 0.000000 mm], radius = 12.500000 mm)
+        drill1 = circle(center = [25.000000 mm, 0.000000 mm], radius = 5.100000 mm)
+        drill2 = circle(center = [17.677670 mm, 17.677670 mm], radius = 5.100000 mm)
+        drill3 = circle(center = [0.000000 mm, 25.000000 mm], radius = 5.100000 mm)
+        drill4 = circle(center = [-17.677670 mm, 17.677670 mm], radius = 5.100000 mm)
+        drill5 = circle(center = [-25.000000 mm, 0.000000 mm], radius = 5.100000 mm)
+        drill6 = circle(center = [-17.677670 mm, -17.677670 mm], radius = 5.100000 mm)
+        drill7 = circle(center = [-0.000000 mm, -25.000000 mm], radius = 5.100000 mm)
+        drill8 = circle(center = [17.677670 mm, -17.677670 mm], radius = 5.100000 mm)
+    }
+    feature body = extrude(profile = sketch.profile, distance = 6.000000 mm, mode = new)
+    output output_flange = { body = feature.body.body, label = "Output adapter concept", material = "material.titanium", color = "#5E7489" }
+}

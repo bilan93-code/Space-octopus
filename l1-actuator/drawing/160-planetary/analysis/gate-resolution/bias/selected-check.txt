@@ -1,0 +1,1 @@
+44 signed port-current histories produced 352 combinations of side, carrier and installed feed impedance. Four input handoffs used exactly 3.388235 microseconds.

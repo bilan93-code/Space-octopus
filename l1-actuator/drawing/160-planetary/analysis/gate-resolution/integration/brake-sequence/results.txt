@@ -1,0 +1,16 @@
+Profile 3: 12.00/10.94Apk locked/moving; at moving cap + 0.010Nm drag signed transfer needs >=0.830202 for 220Nm; with static eta 0.750 yields only 198.747Nm; at 1rpm gives 220.101Nm.
+Profile 4: 13.77/12.80Apk locked/moving; at moving cap + 0.010Nm drag signed transfer needs >=0.704446 for 220Nm; with static eta 0.650 yields only 202.996Nm; at 1rpm gives 220.163Nm.
+Scenario 1, profile 3, direction +1: parked-after-transfer 1, run-state reached 1, latched reason 0.
+Scenario 2, profile 4, direction -1: parked-after-transfer 1, run-state reached 1, latched reason 0.
+Scenario 3, profile 3, direction +1: parked-after-transfer 1, run-state reached 1, latched reason 0.
+Scenario 4, profile 4, direction -1: parked-after-transfer 1, run-state reached 1, latched reason 0.
+Scenario 5, profile 3, direction +1: parked-after-transfer 0, run-state reached 0, latched reason 0.
+Scenario 6, profile 4, direction -1: parked-after-transfer 1, run-state reached 1, latched reason 0.
+Scenario 7, profile 3, direction +1: parked-after-transfer 0, run-state reached 0, latched reason 6.
+Scenario 8, profile 4, direction -1: parked-after-transfer 0, run-state reached 0, latched reason 6.
+Scenario 9, profile 3, direction +1: parked-after-transfer 0, run-state reached 0, latched reason 3.
+Scenario 10, profile 4, direction -1: parked-after-transfer 0, run-state reached 1, latched reason 2.
+Scenario 11, profile 3, direction +1: parked-after-transfer 0, run-state reached 1, latched reason 2.
+Scenario 12, profile 4, direction -1: parked-after-transfer 0, run-state reached 0, latched reason 2.
+Scenario 13, profile 3, direction +1: parked-after-transfer 0, run-state reached 1, latched reason 2.
+Scenario 14, profile 4, direction -1: parked-after-transfer 1, run-state reached 1, latched reason 0.

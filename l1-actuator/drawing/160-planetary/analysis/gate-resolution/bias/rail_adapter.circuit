@@ -1,0 +1,19 @@
+runmat 0.7
+std 1
+use "./adapter_packages.circuit"
+circuit rail_adapter {
+ root = main
+ part "SOLDER3_3P30" = {category=connector,prefix="J",package=WIRE3,pins=[{name=P,pad="1",type=passive},{name=N,pad="2",type=passive},{name=S,pad="3",type=passive}]}
+ part "GRM21BR71E105KA99L" = {category=capacitor,prefix="C",manufacturer="Murata",package=CAP08,description="1 uF 25 V X7R",pins=[{name=A,pad="1",type=passive},{name=B,pad="2",type=passive}]}
+ part "GRM21BR71H104KA01L" = {category=capacitor,prefix="C",manufacturer="Murata",package=CAP08,description="100 nF 50 V X7R",pins=[{name=A,pad="1",type=passive},{name=B,pad="2",type=passive}]}
+ sheet main {
+  component JF = {part="SOLDER3_3P30"}
+  component JX = {part="SOLDER3_3P30"}
+  component CP = {part="GRM21BR71E105KA99L"}
+  component CN = {part="GRM21BR71E105KA99L"}
+  component CH = {part="GRM21BR71H104KA01L"}
+  connect=[net.POS,JF.P,JX.P,CP.A,CH.A]
+  connect=[net.NEG,JF.N,JX.N,CN.A]
+  connect=[net.SRC,JF.S,JX.S,CP.B,CN.B,CH.B]
+ }
+}
